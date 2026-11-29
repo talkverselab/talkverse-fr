@@ -6,6 +6,7 @@
 - **멈춘 지시(풀리는 것은 사용자가 말할 때)**: Grok 작업 전부 중지(11-26), 단어 목록·단어 그림 중지(베트남어만, 11-25), 65편 밖 회화 그림 중지(fr 은 해당 편 없음). 돌던 Grok·그림·빌드 작업 없음.
 - **커밋 안 한 변경(의도적으로 둠)**: `assets/data/grammar/verbs_core.json`(이 세션 것 아님 — 커밋 금지), `data/tts/audio_fr.json`(pack 이 고친 음성 색인 — 65편 끝난 뒤 함께 정리), `.gitignore`·`analysis_options.yaml`·android/ios/macos/linux/windows 플랫폼 파일들(예전부터 있던 변경, 내용 확인 전 커밋 금지), 추적 안 함: `data/review/grok/write/batch*.sh·.out·run.log·scene.log`·`grok/in/`(Grok 작업 기록), `ios/Podfile*`·swiftpm, `.wrangler/`·`__pycache__`(지울 후보).
 - **다음 할 일(음성 끝난 뒤, 3090 불필요)**: ① 1·2묶음 qa 다시 돌려 나아진 편만 재업로드 ② 아직 불합격인 클립 목록(지금 275개 중 13개) → 사용자 결정 ③ pt 의 pack.py TRIM(-45dB) 고침이 uk 로 확정되면 적용 뒤 재포장.
+- **11-29 임시 파일 정리(uk 전달)**: 지움 android/.gradle·ios/Pods·.wrangler/·tools/__pycache__·tools/tts/__pycache__·세션 scratchpad → 약 13MB(build/·.dart_tool/ 는 이미 없었음). 남김(애매·지울 후보): `~/tts_work/fr` 의 ref·wav·job·run.log 약 35MB(옛 4편 음성 작업, 완성본은 R2), `data/review/grok/write/*.log·batch*`(Grok 작업 기록). `~/tts_work/fr/run65` 는 원본 유지.
 - **사용자에게 물을 것**: 불합격 클립을 다시 만들지, 녹음을 빼고 TTS 로 둘지 · `kCustomScriptLive` 를 켤지 · 문법 스텝 2~15 내용을 만들지.
 
 ## 2026-11-22 결과 — 회화 65편 전부 Grok 대사 · 서버 원고 rev 4 · 장면 컷 10장

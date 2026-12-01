@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""절벽구간 분석(2026-12-01 공지 방식) — 빈도표 data/cliff/fr_lemma_freq.csv 와 앱 회화로 표·그래프 자료를 만든다.
+  ~/.venvs/fr/bin/python tools/cliff_fr.py <out.json>
+끊는 법은 vi tools/freq/cliff_levels.py 와 같다(끝 = 문턱을 넘기 직전 순위). 분모는 전체 토큰(TOTAL).
+회화는 spaCy fr_core_news_sm 으로 원형을 잡아 빈도표 순위와 맞춘다(고유명사·구두점·{name} 제외)."""
+import csv, glob, json, re, sys
+from pathlib import Path
+R = Path(__file__).resolve().parents[1]
+TOTAL = 125880443
+rows = list(csv.DictReader(open(R / 'data/cliff/fr_lemma_freq.csv', encoding='utf-8')))
+f = [int(r['freq']) for r in rows]
+rank = {r['word']: i + 1 for i, r in enumerate(rows)}
+
+def ends(base, start, targets):
+    s, out, ti = 0, [], 0
+    for i in range(start, len(f)):
+        s += f[i]
+        while ti < len(targets) and s / base * 100 >= targets[ti]:
+            out.append(i); ti += 1
+    return out + [None] * (len(targets) - len(out))
+
+def levels(total):
+    a, b = ends(total, 0, [55, 60])
+    (l1,) = ends(total - sum(f[:b]), b, [55])
+    l234 = ends(total - sum(f[:l1]), l1, [60, 70, 80]) if l1 else [None] * 3
+    return dict(zip(['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4'], [a, b, l1] + l234))
+
+A = levels(TOTAL)
+CAP = 2000
+B = levels(sum(f[:CAP]))
+
+import spacy
+nlp = spacy.load('fr_core_news_sm')
+FIX = {'ça': 'cela', 'ca': 'cela', "c'": 'ce', "j'": 'je', "l'": 'le', "d'": 'de', "n'": 'ne', "m'": 'me', "t'": 'te', "s'": 'se', "qu'": 'que',
+       'du': 'de', 'des': 'un', 'les': 'le', 'la': 'le', 'une': 'un', 'ma': 'mon', 'mes': 'mon', 'ta': 'ton', 'tes': 'ton', 'sa': 'son', 'ses': 'son',
+       'nos': 'notre', 'vos': 'votre', 'aux': 'au', 'elle': 'il', 'elles': 'il', 'ils': 'il', 'cette': 'ce', 'ces': 'ce', 'cet': 'ce', "t'es": 'être'}
+def rk(tok):
+    for c in (tok.lemma_.lower(), FIX.get(tok.lower_), tok.lower_, FIX.get(tok.lemma_.lower())):
+        if c and c in rank: return rank[c]
+    return 0
+eps = []
+for p in sorted(glob.glob(str(R / 'assets/data/dialogues/R[0-5]/*/*.json'))):
+    d = json.load(open(p, encoding='utf-8'))
+    lines = []
+    for t in d['turns']:
+        s = re.sub(r'\{name\}', '', t.get('fr') or '').replace('’', "'")
+        ks = [rk(x) for x in nlp(s) if not (x.is_punct or x.is_space or x.like_num or x.pos_ == 'PROPN' or not re.search(r'[a-zà-ÿœ]', x.lower_))]
+        if ks: lines.append(ks)
+    eps.append({'id': d['id'], 'title': d.get('title', ''), 'region': d['region'], 'lines': lines})
+
+def cover(end):
+    tok = [k for e in eps for l in e['lines'] for k in l]
+    ls = [l for e in eps for l in e['lines']]
+    known = lambda k: 0 < k <= end
+    return round(100 * sum(map(known, tok)) / len(tok), 1), round(100 * sum(all(map(known, l)) for l in ls) / len(ls), 1)
+used = {k for e in eps for l in e['lines'] for k in l}
+
+def table(lv, total, tail_to):
+    out, prev = [], 0
+    names = [n for n in lv if lv[n]] + ['밖']
+    for n in names:
+        end = lv.get(n) or tail_to
+        share = sum(f[prev:end]) / total * 100
+        c = cover(end)
+        out.append({'level': n, 'from': prev + 1, 'to': end, 'words': end - prev, 'share': round(share, 1), 'cum': round(sum(f[:end]) / total * 100, 1),
+                    'per100': round(share / (end - prev) * 100, 2), 'known': c[0], 'lines': c[1],
+                    'held': round(100 * sum(1 for k in range(prev + 1, end + 1) if k in used) / (end - prev))})
+        prev = end
+    return out
+
+def place(lv, e):
+    tok = [k for l in e['lines'] for k in l]
+    for n, end in lv.items():
+        if end and sum(0 < k <= end for k in tok) / len(tok) >= .9: return n
+    return '밖'
+ntok = sum(len(l) for e in eps for l in e['lines'])
+out = {'total': TOTAL, 'rows': len(rows), 'tableCum': round(sum(f) / TOTAL * 100, 1), 'A': table(A, TOTAL, len(f)), 'B': table(B, sum(f[:CAP]), CAP),
+       'endsA': A, 'endsB': B, 'cap': CAP, 'f': f, 'words': [[r['word'], r['ko']] for r in rows],
+       'eps': [{'id': e['id'], 'title': e['title'], 'region': e['region'], 'A': place(A, e), 'B': place(B, e)} for e in eps],
+       'dialogues': len(eps), 'lines': sum(len(e['lines']) for e in eps), 'tokens': ntok,
+       'unknown': round(100 * sum(1 for e in eps for l in e['lines'] for k in l if k == 0) / ntok, 1)}
+json.dump(out, open(sys.argv[1], 'w', encoding='utf-8'), ensure_ascii=False)
+for k in ('A', 'B'):
+    print(k, out['ends' + k])
+    for o in out[k]: print('  ', o)
+print({k: out[k] for k in ('dialogues', 'lines', 'tokens', 'unknown', 'tableCum')})

@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 
+import '../services/usage.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
@@ -134,15 +135,15 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                           trailing: IconButton(
                             tooltip: tr('테스트'),
                             icon: const Icon(Icons.quiz, color: AppColors.rojo),
-                            onPressed: () => Navigator.push(
-                              context,
-                              MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)),
-                            ),
+                            onPressed: () {
+                              Usage.grammar(l.number); // 열람 기록(잠긴 스텝은 위에서 막힘)
+                              Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)));
+                            },
                           ),
-                          onTap: () => Navigator.push(
-                            context,
-                            MaterialPageRoute(builder: (_) => GrammarLessonScreen(lesson: l)),
-                          ),
+                          onTap: () {
+                            Usage.grammar(l.number); // 열람 기록(잠긴 스텝은 위에서 막힘)
+                            Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarLessonScreen(lesson: l)));
+                          },
                         ),
                       ),
                   ],

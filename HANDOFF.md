@@ -1,5 +1,12 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-11-28 세션 종료
 
+## 2026-12-01 화면 이름 L0A·L0B·L1·L2·L3 · VI_STANDARD 맞춤(uk 전달)
+- §1 절벽 구간 = `cliffLabel`(lib/core/cliff.dart), 내부 키 R1~R5 그대로. 회화 R1~R4 → L1~L4, **R0 「짧은 회화」·R5 「심화 회화」는 세션 임시 이름**(L5 없음, 옮길 단계는 사용자 결정 대기). 커리큘럼 「1단계~5단계」는 서버 제목이라 그대로.
+- §2 언어감각 S1~S10(`senseLabel`, 내부 id `L<n>` 그대로) · §3 무료 S5(앱 커리큘럼 JSON rev 4 > 서버 rev 3, 단계 목록은 서버와 같음).
+- §4 열람 기록: `lib/usage_log.dart`(공용 복사)·`lib/services/usage.dart`·「내 정보」 열람률·결제 화면 한 줄·`tool/usage_catalog.json` 80개(free 31·pro 49, 다시 내기 `python3 tools/usage_catalog_fr.py`). 올리기는 uk.
+- §5 음성: 11-29 65편 끝(uk 실행, 미달은 가장 나은 판). §6 맞춤 회화: 해당 없음(`kCustomScriptLive=false`).
+- 남은 것: 회화가 구간 누적 낱말로 몇 % 읽히는지는 안 잼(턴 `lemmas` 는 내용어만이라 관사·전치사가 빠져 비교가 안 됨). `data/tts/audio_fr.json` 은 커밋 전.
+
 ## 2026-11-28 세션 닫음(uk 전달: 베트남어·일본어만 남기고 언어 세션 닫기) — 다시 열면 `~/talkverse/CHANGES.md` 먼저
 - **하던 일**: 회화 65편 음성 — 24/65 올림, 41편 남음. 실행기 꺼짐(자동 재시작·예약 없음), PC 3090 비움. 셋째 묶음 12편은 PC `D:\tts_test\job\out\fr\` 에 클립만 있고 검사·업로드 전. 재개 방법은 아래 11-24 절(사용자 재개 지시 + uk 「fr 지금 시작」 + PC 5분 유휴 확인 뒤에만).
 - **11-25 끝낸 일**: 「데이팅앱」→「언어교류앱」(사용자 지시, 12세 등급) — `r2_love_c1` scene·where·goal 3곳, 서버 원고 rev 7(715bcc7). 데이팅앱을 가리키는 프랑스어 대사는 0줄.

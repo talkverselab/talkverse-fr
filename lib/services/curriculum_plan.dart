@@ -43,10 +43,10 @@ class CurriculumStage {
 class CurriculumPlan {
   final int rev;
   final List<CurriculumStage> stages;
-  /// 무료 문법 스텝 수·언어감각 급 수(PAYWALL_SPEC §2, 없으면 2·1).
+  /// 무료 문법 스텝 수·언어감각 급 수(PAYWALL_SPEC §2, 없으면 2·5 — S5 까지 무료, 2026-11-29 전 언어 통일).
   final int freeSteps;
   final int freeSenseLevels;
-  const CurriculumPlan(this.rev, this.stages, {this.freeSteps = 2, this.freeSenseLevels = 1});
+  const CurriculumPlan(this.rev, this.stages, {this.freeSteps = 2, this.freeSenseLevels = 5});
 
   /// 깨진 JSON·단계 0개면 null.
   static CurriculumPlan? parse(String raw) {
@@ -56,7 +56,7 @@ class CurriculumPlan {
         ..sort((a, b) => a.n.compareTo(b.n));
       if (stages.isEmpty) return null;
       return CurriculumPlan((j['rev'] as num?)?.toInt() ?? 0, stages,
-          freeSteps: ((j['freeSteps'] as num?)?.toInt() ?? 2).clamp(0, 99), freeSenseLevels: ((j['freeSenseLevels'] as num?)?.toInt() ?? 1).clamp(0, 99));
+          freeSteps: ((j['freeSteps'] as num?)?.toInt() ?? 2).clamp(0, 99), freeSenseLevels: ((j['freeSenseLevels'] as num?)?.toInt() ?? 5).clamp(0, 99));
     } catch (_) {
       return null;
     }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../widgets/usage_rate_tile.dart';
 import '../core/pane.dart';
 import '../embed.dart' show switchLanguage;
 import '../services/ko_reading.dart';
@@ -93,6 +94,7 @@ class ProfileScreen extends StatelessWidget {
           ),
           const SizedBox(height: 16),
           const _AccountSection(),
+          const UsageRateTile(),
           const SizedBox(height: 16),
           _SectionTitle(tr('설정')),
           if (switchLanguage != null) // 통합 앱(Talkverse) 안에서만 — EMBED_GUIDE §6

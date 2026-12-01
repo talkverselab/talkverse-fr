@@ -21,7 +21,7 @@ class Access {
 
   static CurriculumPlan? get _plan => CurriculumPlanStore.instance.plan;
   static int get freeSteps => _plan?.freeSteps ?? 2;
-  static int get freeSenseLevels => _plan?.freeSenseLevels ?? 1;
+  static int get freeSenseLevels => _plan?.freeSenseLevels ?? 5;
 
   /// 커리큘럼 단계 [n] 이 잠겼나.
   static bool stageLocked(int n) {

@@ -18,6 +18,7 @@ import 'services/curriculum_plan.dart';
 import 'services/ko_reading.dart';
 import 'services/learner_prefs.dart';
 import 'services/script_sync.dart';
+import 'services/usage.dart';
 
 export 'core/embed_env.dart' show embedded;
 
@@ -46,6 +47,7 @@ Future<void> embedInit({bool standalone = false}) async {
   await LearnerPrefs.load(); // 학습자 이름·성별 — 회화의 {name}·학습자 목소리
   await AchievementService.instance.load(); // 편 완주·그림 카드 기록(성과 데스크)
   Account.load(); // Talkverse ID — 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음). 로그인은 선택
+  Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
   Purchase.ownStream = standalone; // 통합 앱이면 공용 결제가 구매 스트림을 넘겨준다
   // 상품 = PAYWALL_SPEC §1. 가격은 스토어 값만 보인다(코드에 원화를 두지 않음).
   await Purchase.configure('fr', const [

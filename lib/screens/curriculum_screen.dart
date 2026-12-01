@@ -9,6 +9,7 @@ import '../data/entitlement.dart';
 import '../services/curriculum_service.dart';
 import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
+import '../services/usage.dart';
 import '../widgets/spanish_decor.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22). 일본어앱이 기준 구현.
@@ -149,8 +150,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     );
   }
 
-  /// 단계 이름 — 서버 단계 목록이 있으면 그 제목(「1단계」), 없으면 「R1 기초」 꼴.
-  String _label(String k) => _svc.plan != null ? _svc.levelTitle(k) : '$k ${tr(DialogueService.levelKo[k] ?? '')}';
+  /// 단계 이름 — 서버 단계 목록이 있으면 그 제목(「1단계」), 없으면 회화 레벨 이름(L1~L4).
+  String _label(String k) => _svc.plan != null ? _svc.levelTitle(k) : tr(DialogueService.levelKo[k] ?? k);
 
   // ── 단계(레벨) 고르기 ──
   List<Widget> _levelPicker() {
@@ -453,6 +454,12 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   bool _stop = false;
 
   Dialogue get d => widget.dialogue;
+
+  @override
+  void initState() {
+    super.initState();
+    Usage.dialogue(d.id); // 열람 기록 — 잠긴 단계는 고르기에서 막힌다
+  }
 
   @override
   void dispose() {

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../services/usage.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/pane.dart';
@@ -215,6 +216,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
   void initState() {
     super.initState();
     DialogueService.instance.setLastOpened(d.id);
+    if (DialogueService.instance.byId(d.id) != null) Usage.dialogue(d.id); // 맞춤 회화는 목록에 없어 세지 않는다. 열람 기록 — 잠긴 편은 openDialogue 에서 막혀 여기 오지 않는다
   }
 
   @override

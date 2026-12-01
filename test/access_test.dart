@@ -28,12 +28,13 @@ void main() {
     Access.premiumOverride = null;
   });
 
-  test('앱 안 커리큘럼 JSON 은 rev 2 — 1단계만 무료, 문법 2스텝·언어감각 1급 무료', () {
+  test('앱 안 커리큘럼 JSON 은 rev 2 — 1단계만 무료, 문법 2스텝·언어감각 S5 까지 무료', () {
     final p = CurriculumPlanStore.instance.plan!;
     expect(p.rev, greaterThanOrEqualTo(2));
     expect(p.stages.where((s) => s.free).map((s) => s.n), [1]);
     expect(p.freeSteps, 2);
-    expect(p.freeSenseLevels, 1);
+    expect(p.freeSenseLevels, 5); // S5 까지(전 언어 통일)
+    expect(p.rev, greaterThan(3), reason: '서버 rev 3 보다 높아야 앱 값이 쓰인다');
   });
 
   test('이용권 없음 — 1단계 열림, 2단계 이상 잠김', () async {
@@ -49,7 +50,7 @@ void main() {
     expect(Access.regionLocked('R1'), isFalse);
     expect(Access.regionLocked('R5'), isTrue);
     expect([0, 1, 2].map(Access.grammarStepLocked), [false, false, true]);
-    expect([0, 1].map(Access.senseLevelLocked), [false, true]);
+    expect([0, 4, 5].map(Access.senseLevelLocked), [false, false, true]);
   });
 
   test('이용권 있으면 모두 열림', () async {
@@ -78,7 +79,7 @@ void main() {
     expect(Access.stageLocked(2), isFalse);
     expect(Access.stageLocked(3), isTrue);
     expect(Access.grammarStepLocked(2), isFalse);
-    expect(Access.senseLevelLocked(1), isTrue, reason: 'freeSenseLevels 없으면 1');
+    expect([4, 5].map(Access.senseLevelLocked), [false, true], reason: 'freeSenseLevels 없으면 5');
   });
 
   test('이용권 기록 — 언어 것은 fr_entitlement_v1, 종합은 all_entitlement_v1 에도 · 종합이면 프랑스어 열림', () async {

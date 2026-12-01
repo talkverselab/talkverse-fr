@@ -403,7 +403,7 @@ class _MenuGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final groups = <(String, List<_MenuItem>)>[
       (tr('정규과정'), [
-        _MenuItem(label: tr('언어감각 익히기'), sub: tr('L1 관사부터 L10까지 · 대화 통째로 외우기'), badge: '感', color: AppColors.ai,
+        _MenuItem(label: tr('언어감각 익히기'), sub: tr('S1 관사부터 S10까지 · 대화 통째로 외우기'), badge: '感', color: AppColors.ai,
           builder: (_) => const SenseCourseScreen()),
       ]),
       (tr('기초'), [
@@ -429,7 +429,7 @@ class _MenuGrid extends StatelessWidget {
           builder: (_) => const SentenceFlashcardScreen()),
       ]),
       (tr('단어'), [
-        _MenuItem(label: tr('절벽 단어'), sub: 'R1~R5', badge: 'F', color: AppColors.francais,
+        _MenuItem(label: tr('절벽 단어'), sub: 'L0A~L3', badge: 'F', color: AppColors.francais,
           builder: (_) => const WordFreqScreen()),
         _MenuItem(label: tr('단어'), sub: 'Vocabulaire', badge: 'W', color: AppColors.oliva, soon: true,
           builder: (_) => const TopicVocabScreen()),

@@ -187,7 +187,8 @@ class DialogueService {
   };
   /// 회화 레벨 0~5 = 문법 단계(단어 구간 R1~R5 와 다른 번호 — docs/APP_STRATEGY_FR.md A1).
   static const levels = ['R0', 'R1', 'R2', 'R3', 'R4', 'R5'];
-  static const levelKo = {'R0': '레벨 0 · 짧은 회화', 'R1': '레벨 1', 'R2': '레벨 2', 'R3': '레벨 3', 'R4': '레벨 4', 'R5': '레벨 5'};
+  /// 화면 이름은 L1~L4 네 단계까지(2026-12-01, VI_STANDARD §1) — R0·R5 는 옮길 단계를 사용자가 정할 때까지 번호 없이 부른다.
+  static const levelKo = {'R0': '짧은 회화', 'R1': 'L1', 'R2': 'L2', 'R3': 'L3', 'R4': 'L4', 'R5': '심화 회화'};
   static const _prefLast = 'dialogue_last';
 
   final List<Dialogue> _all = [];

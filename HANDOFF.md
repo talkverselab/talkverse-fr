@@ -1,5 +1,10 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-11-28 세션 종료
 
+## 2026-12-02 L0 「자주 쓰는 문장」 초안(uk 공지 — Claude 초안까지, 검수·음성·앱 반영은 대기)
+- `data/review/l0/fr_l0_sentences.json`(219문장, 하루 20문장씩 11일분, 문장마다 독음·뜻) · 원고 `data/review/l0/fr_l0_draft.txt`(한 줄 = 프랑스어|독음|뜻 — 고칠 때는 이 파일을 고치고 json 을 다시 만든다).
+- L0 낱말 = 빈도표 1~59위(대사 전체 기준, 모집단이 정해지면 다시 잼). **59개 중 59개가 문장에 나옴(100%)**, 문장 낱말의 90.7%가 L0 낱말. 적게 나온 낱말: ton·sur 1회, mon·dans·son·votre 2회.
+- 아직: 원어민·Gemini·Grok 검수 없음(독음은 세션이 적은 그대로, r=ㄹ·된소리 기준), 음성 없음, 앱에 안 넣음.
+
 ## 2026-12-01 절벽구간 분석 아티팩트(uk 공지 — 분석만, 앱 구간·단원·기록 키는 안 바꿈)
 - 아티팩트 https://claude.ai/artifact/XK9UWvT5K1evKZMrsLyFRD (lab 계정). 다시 만들기: `~/.venvs/fr/bin/python tools/cliff_fr.py out.json` → `data/cliff/page_tpl.html` 의 `__DATA__` 자리에 넣어 같은 주소로 올림.
 - 빈도표 `data/cliff/fr_lemma_freq.csv`(레마 2,502개·등장 횟수·뜻). **원본 집계 폴더는 11-29 에 지워져** 예전 작업 기록에서 상위 2,900개 횟수를 되살렸다 — 2,900위 뒤는 없음. 44개 낱말은 앞 낱말 횟수로 채움.

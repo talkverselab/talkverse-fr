@@ -192,3 +192,15 @@
 - 1~5단계, 단계별 편 목록은 `assets/curriculum_fr.json`(uk 의 `~/talkverse/curriculum/fr.json` 복사, rev 1) → 시작 때 `https://talkverse.uk/api/curriculum/fr` rev 가 크면 받아 기기에 두고 씀(`lib/services/curriculum_plan.dart`). 지금 서버는 배포 전(404) → 기본 JSON.
 - 앱에 없는 편 id 는 건너뜀, 편 0개 단계 숨김, 옛 저장 `level:"R2"` 는 단계 `"2"` 로(R0·R1 → 1). JSON 이 깨지면 회화 레벨(R0~R5)로 돈다.
 - 코스·연습·복습·시험·매일 분량은 그대로. 오답 보기는 같은 회화 레벨 편에서(`poolFor`). prep(JLPT/HSK)은 fr 에 없음.
+
+## 운영 사실(프로젝트 CLAUDE.md 에서 옮김, 2026-12-02)
+
+- **이름**: Zealot 앱 이름 「프랑스어유니버스」(바꾸면 Zealot 에 다른 앱이 새로 생김) · Android applicationId `com.talkverse.french_universe` · iOS 번들 ID `com.talkverse.frenchUniverse` · 저장소 `talkverselab/talkverse-fr`(공개).
+- **서명 키 — 새로 만들지 않는다**: 폰에 깔린 앱과 같은 키 SHA-1 `9C:C4:BC:93:26:38:BE:43:A3:98:2D:F2:0B:71:C4:75:02:88:47:6B`. 로컬은 `android/key.properties` + `android/app/signing-key.jks`(이미 있음, 커밋 금지), CI 는 리포 시크릿 `ANDROID_DEBUG_KEYSTORE_BASE64`. 백업은 Doppler `keys/prd` 의 `SIGNKEY_*`(어느 이름인지는 `SIGNKEY_INDEX`) + PC `D:\backup\signing_keys\talkverse-fr\`. M6·M4 의 `~/.android/debug.keystore` 는 **다른 키**라서 그것을 `signing-key.jks` 로 복사하면 안 된다. 서명이 바뀌면 폰에서 앱을 지워야 하고 학습 기록이 사라진다.
+- **서명 확인**: `~/Library/Android/sdk/build-tools/36.0.0/apksigner verify --print-certs <apk> | grep SHA-1`. `INSTALL_FAILED_UPDATE_INCOMPATIBLE` 이 나오면 앱을 지우지 말고 서명부터 본다.
+- **Android 배포**: master 푸시 → `.github/workflows/release.yml` 이 서명한 APK 와 `latest.json` 을 `latest` 릴리스에 올림(빌드 번호 = 워크플로 실행 번호, `**.md`·`ios/**`·`docs/**`·`tools/**` 만 바뀐 푸시는 건너뜀). CI 의 `Restore signing key` 단계를 지우거나 release 서명을 debug 로 되돌리지 않는다. Zealot 은 `bash tools/zealot_push.sh ["변경 한 줄"]`(가장 최근 release APK, 서명이 다르면 올리지 않음) 또는 CI APK 를 받아 `~/bin/zealot-upload`. 로컬 빌드는 `--build-number` 를 폰에 깔린 번호보다 크게. APK 백업 PC `D:\OneDrive\app project\talkverse-fr\talkverse-fr-latest.apk`.
+- **케이블 설치**: `adb -s <기기> install --user 0 -r <apk>` — `--user 0` 을 빼면 듀얼 메신저 프로필에도 깔려 아이콘이 둘이 된다.
+- **iOS**: `ios-build.yml`(서명 없는 IPA), `ios-testflight.yml`(Variables `IOS_TESTFLIGHT_ENABLED=true` 일 때만), 절차 `docs/ios-build-and-testflight.md`. `Info.plist` 의 마이크·음성 인식 문구를 지우면 크래시.
+- **서버 원고 올리기**: `python3 tools/script_publish.py --publish` → `assets/data/script_rev.json` 커밋.
+- **공개 저장소**: 자막·말뭉치 제공처, 책·작품 이름을 코드·에셋·문서·파일명 어디에도 남기지 않고, 저작권 있는 원문을 넣지 않는다.
+- **코드 약속**: 화면 문구는 `tr()`/`trf()`(사전 `lib/core/l10n_dict.dart`, const 불가) · 플랫폼 판단은 `lib/core/platform.dart` 만 · 아래 고정 버튼·목록 바닥에 `bottomInset(context)` · 대상어 문장 칸 이름은 `es`(복제 흔적).

@@ -204,3 +204,4 @@
 - **서버 원고 올리기**: `python3 tools/script_publish.py --publish` → `assets/data/script_rev.json` 커밋.
 - **공개 저장소**: 자막·말뭉치 제공처, 책·작품 이름을 코드·에셋·문서·파일명 어디에도 남기지 않고, 저작권 있는 원문을 넣지 않는다.
 - **코드 약속**: 화면 문구는 `tr()`/`trf()`(사전 `lib/core/l10n_dict.dart`, const 불가) · 플랫폼 판단은 `lib/core/platform.dart` 만 · 아래 고정 버튼·목록 바닥에 `bottomInset(context)` · 대상어 문장 칸 이름은 `es`(복제 흔적).
+- **음성학 자료(문법 세션, 12-02)**: M6 `~/talkverse/grammar-anim/phon/`(안내 `phon/data/README.md`) — 언어별 음소 목록(자동 추출·검수 전, 프랑스어 항목은 쓰기 전에 직접 검수), 조음 요점, 입 단면 조음도. 읽기만 하고 필요한 것만 복사. 조음도는 사용 조건이 세트마다 달라 앱에 넣기 전에 그 폴더의 안내를 확인.

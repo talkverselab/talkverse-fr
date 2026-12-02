@@ -2,6 +2,7 @@
 
 ## 2026-12-02 L0 「자주 쓰는 문장」 — 앱에 넣음(사용자 「L0는 리뷰없이 바로 게시, 음성도 바로 반영」, uk 공지)
 - 화면 `lib/screens/l0_course_screen.dart`(홈 메뉴 「정규과정」 맨 위, 무료): 하루 20문장 × 11일, 2일차부터 맨 위 누적 복습(뜻 보고 말하기 → 뒤집기 → 아는 문장만 체크), 달성률·칭찬만. 기록 키 `l0_known_v1`·`l0_days_v1`·`l0_last_v1`·`l0_streak_v1`·`l0_best_v1`.
+- **12-02 저녁 학습자 이름 Alex·Stella(전 언어, uk 공지)**: L0 f209·f210(출신 문장 2개) → 「Je m'appelle Alex.」·「Moi, c'est Stella.」(id 그대로). 이름을 안 정한 학습자의 `{name}` = Alex(남)/Stella(여)(`LearnerPrefs.defaultName`), 이름 입력 예시·회화 작성 규칙(dialogue_fr.md·GROK_WRITE_fr.md)도 같게. 옛 회화 대사는 그대로.
 - 자료 `assets/data/sentences/fr_l0_sentences.json`(219문장, id `f001`~ — 기록·음성 키라 바꾸지 말고 더할 때는 뒤에 붙임) · 원고 `data/review/l0/fr_l0_draft.txt`(프랑스어|독음|뜻). L0 낱말 59개(대사 전체 기준 1~59위) 모두 나옴.
 - 세션이 한 번 훑어 고친 것 4곳(독음 3·뜻 1). 원어민·Gemini·Grok 검수는 없음. 실기기 화면은 안 봄(테스트 4개).
 - 음성: 서버 음성 목록에서 편 id 가 `l0_` 로 시작하는 줄을 문장 글자로 찾아 있으면 녹음, 없으면 기기 TTS(`DialogueAudio.sentenceLine`·`speakSentence`). 녹음 219문장은 uk 가 12-02 밤 음성 묶음에 넣음 — 올라온 뒤 실제 재생은 아직 확인 못 함.

@@ -206,8 +206,8 @@ Qui a dit ça ?|끼 아 디 싸?|누가 그런 말을 했어?
 Qui veut venir avec nous ?|끼 뵈 브니르 아베끄 누?|우리랑 같이 갈 사람?
 C'est nous !|쎄 누!|우리 왔어!
 Nous sommes là.|누 쏨 라.|저희 왔습니다.
-Vous êtes de Corée ?|부 제뜨 드 꼬레?|한국에서 오셨어요?
-Je viens de Corée.|쥬 비앵 드 꼬레.|한국에서 왔어요.
+Je m'appelle Alex.|쥬 마뻴 알렉스.|제 이름은 알렉스예요.
+Moi, c'est Stella.|무아, 쎄 스뗄라.|저는 스텔라예요.
 Tu viens d'où ?|뛰 비앵 두?|어디에서 왔어?
 Votre nom, s'il vous plaît ?|보트르 농, 씰 부 쁠레?|성함이 어떻게 되세요?
 Tout le monde est là ?|뚜 르 몽드 에 라?|다들 왔어?

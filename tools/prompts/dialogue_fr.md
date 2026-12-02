@@ -21,7 +21,7 @@
 - 말투: 낯선 사이·가게·일 = vous(한국어 존댓말), 친구·연인 = tu(반말). 가까워지는 전환 장면도 넣는다. `register` = polite·casual·chat·mixed.
 
 ## 인물
-A = 학습자, `{name}`·`{country}`·`{city}` 변수만, 국적 고정 금지. 성별은 남녀 모두 가능하다.
+A = 학습자, `{name}`·`{country}`·`{city}` 변수만, 국적 고정 금지. 학습자 이름이 대사에 글자로 나와야 하면 Alex(남)·Stella(여)만 쓴다 — 한국 이름 금지, 「Je viens de Corée」 같은 출신 문장 금지(사용자 2026-12-02, 전 언어). 성별은 남녀 모두 가능하다.
 - Camille(카미유, 여): 재치·직설, 카페 일, 영화 좋아함 — 주 무대 friends·culture
 - Léa(레아, 여): 미대생, 몽상가, 먼저 설레고 먼저 들킴 — 주 무대 love·study
 - Hugo(위고, 남): 느긋한 요리사 지망생, 농담 많음 — 주 무대 life·love(일부)·work

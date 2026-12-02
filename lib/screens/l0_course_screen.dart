@@ -10,12 +10,12 @@ import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
-import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../services/usage.dart';
 
 /// L0 「자주 쓰는 문장」 — 하루 20문장, 2일차부터 맨 위에 누적 복습(베트남어앱 l0_course_screen 과 같은 과정, 2026-12-02 사용자 「L0는 리뷰없이 바로 게시」).
 /// 누적 복습 = 한국어 뜻을 보고 말해 본 뒤 카드를 뒤집고 **아는 문장만 체크**. 달성률 = 복습한 문장 가운데 아는 문장의 비율. 꾸짖는 말은 없다.
-/// 자료 `assets/data/sentences/fr_l0_sentences.json`(원고 data/review/l0/fr_l0_draft.txt). 무료. 음성은 녹음이 올라오기 전까지 기기 TTS.
+/// 자료 `assets/data/sentences/fr_l0_sentences.json`(원고 data/review/l0/fr_l0_draft.txt). 무료. 음성은 서버 목록(편 id `l0_…`)에 녹음이 있으면 녹음, 없으면 기기 TTS.
 class L0Item {
   final String id, fr, rd, ko;
   const L0Item(this.id, this.fr, this.rd, this.ko);
@@ -263,7 +263,7 @@ class _SentenceCard extends StatelessWidget {
               Text(item.ko, style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w600)),
             ]),
           ),
-          IconButton(tooltip: tr('듣기'), icon: const Icon(Icons.volume_up, color: AppColors.beni), onPressed: () => TtsService.instance.speak(item.fr)),
+          IconButton(tooltip: tr('듣기'), icon: const Icon(Icons.volume_up, color: AppColors.beni), onPressed: () => speakSentence(item.fr)),
         ]),
       );
 }
@@ -314,6 +314,12 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
   }
 
   @override
+  void dispose() {
+    DialogueAudio.instance.stop();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     final cheer = _cheer;
     if (cheer != null) {
@@ -350,7 +356,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
               borderRadius: BorderRadius.circular(16),
               onTap: () {
                 setState(() => _open = true);
-                TtsService.instance.speak(x.fr);
+                speakSentence(x.fr);
               },
               child: Container(
                 padding: const EdgeInsets.all(20),

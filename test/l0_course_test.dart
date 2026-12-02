@@ -5,6 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:french_universe/screens/l0_course_screen.dart';
+import 'package:french_universe/services/content_sync.dart';
+import 'package:french_universe/services/dialogue_audio.dart';
 
 /// L0 자주 쓰는 문장 — 자료 모양·하루 묶음·누적 복습 기록(2026-12-02).
 void main() {
@@ -31,6 +33,17 @@ void main() {
     expect(a.length, 2);
     final b = await L0Cheer.record(10, now: DateTime(2026, 12, 3));
     expect(b.single, contains('2'));
+  });
+
+  test('녹음 찾기 — 편 id 가 l0_ 로 시작하는 줄을 문장 글자로, 없으면 null(TTS)', () {
+    final saved = ContentSync.instance.audioIndex;
+    addTearDown(() => ContentSync.instance.audioIndex = saved);
+    ContentSync.instance.audioIndex = {
+      'l0_day1': {3: {'f': const AudioLine('audio/fr/l0_day1/3_f.mp4', 900, 'Ça va ?')}},
+      'r0_x': {1: {'m': const AudioLine('k', 900, 'Merci.')}},
+    };
+    expect(DialogueAudio.instance.sentenceLine('ça va?')?.key, 'audio/fr/l0_day1/3_f.mp4');
+    expect(DialogueAudio.instance.sentenceLine('Merci.'), isNull, reason: '회화 녹음은 쓰지 않는다');
   });
 
   testWidgets('복습 화면 — 뒤집고 아는 문장을 누르면 달성률과 칭찬', (t) async {

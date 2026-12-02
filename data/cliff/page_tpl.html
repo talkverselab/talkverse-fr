@@ -58,7 +58,6 @@ ul.plain{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:4px;
 <section><h2>L0 제외 — 나머지를 100%로</h2><p class="mut">L0를 뺀 나머지의 55%를 넘기 직전이 L1의 끝입니다.</p><div class="fig" id="g2"></div></section>
 <section><h2>L0 · L1 제외 — 다시 나머지를 100%로</h2><p class="mut" id="g3n"></p><div class="fig" id="g3"></div></section>
 <section><h2>기울기 — 낱말 100개가 보태는 몫</h2><p class="mut">순위 100개씩 묶어 그 묶음이 덮는 몫(%p)을 그렸습니다. 세로축은 로그 눈금입니다. 꺾이는 자리가 구간 끝과 맞는지 볼 수 있습니다.</p><div class="fig" id="g4"></div></section>
-<section><h2>회화 배치 — 지금 65편을 구간에 놓기</h2><p class="mut">편마다 그 구간까지 익히면 대사 낱말의 90%를 처음 넘는 구간에 놓았습니다. 괄호는 지금 앱의 회화 단계입니다.</p><div id="eps" style="margin-top:8px"></div></section>
 <section><h2>구간별 낱말</h2><div id="lists"></div></section>
 <section><h2>계산 방법과 한계</h2><ul class="plain mut" id="how"></ul></section>
 </main>
@@ -106,8 +105,6 @@ function render(){
   const last=chart($('g3'),c,e.L1,cuts,tg.slice(c.m.vi?cuts.length:cuts.length));
   $('g3n').textContent=(c.m.vi?'L0 · L1을 뺀 나머지의 30 · 60%를 넘기 직전이 L2 · L3의 끝이고, L4는 그다음 1,200개입니다.':'L0 · L1을 뺀 나머지의 60 · 70 · 80%를 넘기 직전이 L2 · L3 · L4의 끝입니다.')+(miss.length?' 단어표 끝에서 나머지의 '+last.toFixed(1)+'%에 그쳐 '+miss.join(' · ')+'는 정할 수 없습니다.':'');
   slope($('g4'),c);
-  const order=['L0A','L0B','L1','L2','L3','L4','밖'],g={},lastLv=['L4','L3','L2','L1'].find(k=>e[k]);D.eps.forEach((ep,i)=>{(g[c.m.place[i]]=g[c.m.place[i]]||[]).push(ep)});
-  $('eps').innerHTML=order.filter(k=>g[k]).map((k,i)=>`<details class="lv"${i===0?' open':''}><summary><span class="dot" style="background:var(--${COL[k]})"></span><b>${k==='밖'?lastLv+'까지 익혀도 90%가 안 됨':k}</b><span class="sm">${g[k].length}편</span></summary><ul class="tiles ep">${g[k].map(ep=>`<li><span class="ko" style="font-size:14px;font-weight:500">${esc(ep.title)}</span><span class="rk">${esc(ep.region)} · ${esc(ep.id)}</span></li>`).join('')}</ul></details>`).join('');
   $('lists').innerHTML=rows.map(r=>{let li='';for(let i=r.from;i<=r.to;i++){const w=D.words[i-1];li+=`<li><span class="rk">${i}</span><span class="w" lang="fr">${esc(w[0])}</span><span class="ko">${esc(w[1])}</span></li>`}
     return `<details class="lv"><summary><span class="dot" style="background:var(--${COL[r.level]})"></span><b>${name(r.level,c)}</b><span class="sm">${nf(r.from)}~${nf(r.to)}위 · ${nf(r.words)}개</span></summary><ul class="tiles">${li}</ul></details>`}).join('');
 }

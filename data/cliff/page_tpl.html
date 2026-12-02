@@ -15,6 +15,7 @@ h2{font-size:18px;font-weight:700;margin:0 0 10px;text-wrap:balance}
 p{margin:0;max-width:64ch}.mut{color:var(--mut)}
 .note{background:var(--warnbg);border-left:4px solid var(--warn);padding:12px 14px;border-radius:4px;display:flex;flex-direction:column;gap:6px}
 .note b{color:var(--warn)}
+#cmp tbody tr{cursor:pointer}#cmp tr[aria-selected="true"]{background:var(--card);box-shadow:inset 4px 0 0 var(--acc)}#cmp tr:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
 .seg{display:flex;flex-wrap:wrap;gap:8px}
 .seg button{font:inherit;font-weight:700;padding:9px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
 .seg button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
@@ -48,14 +49,15 @@ ul.plain{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:4px;
 <header><h1>프랑스어 절벽구간</h1>
 <p class="mut">회화에 나오는 말을 자주 쓰는 순서로 세우면 앞쪽 몇십 개가 절반을 넘게 차지하고, 뒤로 갈수록 한 낱말이 보태는 몫이 급하게 줄어듭니다. 베트남어에서 확정한 방법 그대로 끊었습니다. 순위는 활용형을 원형으로 모은 낱말(레마) 단위입니다.</p></header>
 <section class="note" id="verdict"></section>
-<section><h2>100%를 무엇으로 볼지</h2>
-<p class="mut">베트남어는 대사 전체를 100%로 놓았습니다. 프랑스어는 같은 기준이면 뒤쪽 구간이 단어표 밖으로 나가서, 앱 단어표(2,000위)를 100%로 놓은 계산도 함께 실었습니다.</p>
-<div class="seg" style="margin-top:10px" role="group" aria-label="기준"><button id="bA" type="button" aria-pressed="true">대사 전체 = 100%</button><button id="bB" type="button" aria-pressed="false">앱 단어표 2,000위 = 100%</button></div></section>
+<section><h2>고를 것 — 100%로 놓을 범위와 끊는 법</h2>
+<p class="mut">모집단은 100%로 놓는 표의 길이입니다. 끊는 법은 둘입니다. 「60·70·80%」는 L0·L1을 뺀 나머지의 60·70·80%에서 L2·L3·L4를 끊고, 「vi 끊는 법」은 나머지의 30·60%에서 L2·L3를 끊은 뒤 L4를 그다음 1,200개로 잡습니다. 줄을 누르면 아래 표와 그래프가 그 안으로 바뀝니다.</p>
+<div class="tw"><table id="cmp"><thead><tr><th>안</th><th>L0A 끝</th><th>L0B 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L4 끝</th><th class="grp">L1까지 아는 낱말</th><th>끝 구간까지 아는 낱말</th></tr></thead><tbody id="cmpb"></tbody></table></div></section>
 <section><h2 id="tt"></h2><p class="mut" id="tnote"></p>
 <div class="bars" id="bars"></div><div class="tw"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>누적</th><th>낱말 100개당 %p</th><th class="grp">지금 회화 65편에서 아는 낱말(누적)</th><th>통째로 읽히는 줄(누적)</th><th>회화가 담은 구간 낱말</th></tr></thead><tbody id="tb"></tbody></table></div></section>
 <section><h2>L0 포함 — 전체 낱말로 끊기</h2><p class="mut">누적 55% · 60%를 넘기 직전 순위가 L0A · L0B의 끝입니다.</p><div class="fig" id="g1"></div></section>
 <section><h2>L0 제외 — 나머지를 100%로</h2><p class="mut">L0를 뺀 나머지의 55%를 넘기 직전이 L1의 끝입니다.</p><div class="fig" id="g2"></div></section>
 <section><h2>L0 · L1 제외 — 다시 나머지를 100%로</h2><p class="mut" id="g3n"></p><div class="fig" id="g3"></div></section>
+<section><h2>기울기 — 낱말 100개가 보태는 몫</h2><p class="mut">순위 100개씩 묶어 그 묶음이 덮는 몫(%p)을 그렸습니다. 세로축은 로그 눈금입니다. 꺾이는 자리가 구간 끝과 맞는지 볼 수 있습니다.</p><div class="fig" id="g4"></div></section>
 <section><h2>회화 배치 — 지금 65편을 구간에 놓기</h2><p class="mut">편마다 그 구간까지 익히면 대사 낱말의 90%를 처음 넘는 구간에 놓았습니다. 괄호는 지금 앱의 회화 단계입니다.</p><div id="eps" style="margin-top:8px"></div></section>
 <section><h2>구간별 낱말</h2><div id="lists"></div></section>
 <section><h2>계산 방법과 한계</h2><ul class="plain mut" id="how"></ul></section>
@@ -65,49 +67,64 @@ const D=__DATA__;
 const COL={L0A:'c0',L0B:'c1',L1:'c2',L2:'c3',L3:'c5',L4:'c6','밖':'c4'};
 const nf=n=>n.toLocaleString('ko-KR'),$=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-let mode='A';
-function ctx(){const B=mode==='B',N=B?D.cap:D.rows,f=D.f.slice(0,N),total=B?f.reduce((a,b)=>a+b,0):D.total;return{B,N,f,total,rows:D[mode],ends:D['ends'+mode]}}
-function name(l,c){return l==='밖'?(c.B?'L4 밖':(c.ends.L2?'L4 밖':'L1 밖(표 끝까지)')):l}
+let mi=0;
+function ctx(){const m=D.modes[mi];return{m,B:m.pop,N:m.n,f:D.f.slice(0,m.n),total:m.total,rows:m.rows,ends:m.ends}}
+function name(l,c){if(l!=='밖')return l;const last=['L4','L3','L2','L1'].find(k=>c.ends[k]);return c.ends.L4?(c.m.vi?'학습범위 밖':'L4 밖'):last+' 밖(표 끝까지)'}
 function chart(el,c,start,cuts,miss){
-  const W=720,H=300,L=44,R=14,T=16,Bm=34,f=c.f,N=c.N;let base=0;for(let i=start;i<N;i++)base+=f[i];if(!c.B)base=c.total-f.slice(0,start).reduce((a,b)=>a+b,0);
+  const W=720,H=300,L=44,R=14,T=16,Bm=34,f=c.f,N=c.N;let base=c.total;for(let i=0;i<start;i++)base-=f[i];
   const x=r=>L+(r-start)/(N-start)*(W-L-R),y=p=>T+(100-p)/100*(H-T-Bm);
   let s='';for(const p of[0,20,40,60,80,100])s+=`<line x1="${L}" x2="${W-R}" y1="${y(p)}" y2="${y(p)}" class="g"/><text x="${L-6}" y="${y(p)+4}" class="ax" text-anchor="end">${p}%</text>`;
   const pts=[[start,0]];let cum=0;for(let i=start;i<N;i++){cum+=f[i];pts.push([i+1,cum/base*100])}
   const bounds=[start,...cuts.map(k=>k[1]),N],names=[...cuts.map(k=>k[0]),'밖'];
   for(let b=0;b<bounds.length-1;b++){const a=bounds[b],z=bounds[b+1];if(z<=a)continue;const seg=pts.slice(a-start,z-start+1);
     s+=`<polygon points="${x(a)},${y(0)} ${seg.map(p=>x(p[0]).toFixed(1)+','+y(p[1]).toFixed(1)).join(' ')} ${x(z)},${y(0)}" fill="var(--${COL[names[b]]})" opacity=".8"/>`}
-  for(const[n,k]of cuts){const p=pts[k-start][1];s+=`<line x1="${x(k)}" x2="${x(k)}" y1="${y(p)-20}" y2="${y(0)}" class="cut"/><text x="${x(k)+4}" y="${y(p)-22}" class="cl">${n} 끝 ${nf(k)}위</text>`}
+  cuts.forEach(([n,k],i)=>{const p=pts[k-start][1],ty=Math.max(y(p)-22-(i%2)*14,T+2),right=x(k)>W-150;s+=`<line x1="${x(k)}" x2="${x(k)}" y1="${ty+4}" y2="${y(0)}" class="cut"/><text x="${x(k)+(right?-4:4)}" y="${ty}" class="cl" text-anchor="${right?'end':'start'}">${n} 끝 ${nf(k)}위</text>`});
   for(const m of miss||[]){s+=`<line x1="${L}" x2="${W-R}" y1="${y(m)}" y2="${y(m)}" class="miss"/><text x="${W-R-4}" y="${y(m)-4}" class="axw" text-anchor="end">${m}% — 표 안에서 못 닿음</text>`}
   const step=N-start>1200?500:N-start>400?200:100;for(let r=Math.ceil((start+1)/step)*step;r<=N;r+=step)s+=`<text x="${x(r)}" y="${H-12}" class="ax" text-anchor="middle">${nf(r)}위</text>`;
-  const last=pts[pts.length-1][1];s+=`<text x="${W-R-4}" y="${Math.max(y(last)-6,T+10)}" class="ax" text-anchor="end">표 끝 ${last.toFixed(1)}%</text>`;
+  const last=pts[pts.length-1][1];if(last<97)s+=`<text x="${W-R-4}" y="${y(last)+16}" class="ax" text-anchor="end">표 끝 ${last.toFixed(1)}%</text>`;
   el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="누적 커버율">${s}</svg>`;return last}
+function slope(el,c){
+  const W=720,H=260,L=52,R=14,T=14,Bm=34,f=c.f,N=c.N,bins=[];for(let i=0;i<N;i+=100){let s=0;for(let j=i;j<Math.min(i+100,N);j++)s+=f[j];bins.push(s/c.total*100*100/Math.min(100,N-i))}
+  const lo=Math.log10(0.1),hi=Math.log10(200),x=r=>L+r/N*(W-L-R),y=v=>T+(hi-Math.log10(Math.max(v,0.1)))/(hi-lo)*(H-T-Bm);
+  let s='';for(const v of[0.1,1,10,100])s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" class="g"/><text x="${L-6}" y="${y(v)+4}" class="ax" text-anchor="end">${v}%p</text>`;
+  const lv=r=>{for(const k of['L0A','L0B','L1','L2','L3','L4'])if(c.ends[k]&&r<=c.ends[k])return k;return'밖'};
+  bins.forEach((v,i)=>{const a=x(i*100)+1,z=x(Math.min((i+1)*100,N))-1;s+=`<rect x="${a}" y="${y(v)}" width="${Math.max(z-a,1)}" height="${y(0.1)-y(v)}" fill="var(--${COL[lv(i*100+50)]})"><title>${nf(i*100+1)}~${nf(Math.min((i+1)*100,N))}위 ${v.toFixed(2)}%p</title></rect>`});
+  for(const k of['L0B','L1','L2','L3','L4'])if(c.ends[k])s+=`<line x1="${x(c.ends[k])}" x2="${x(c.ends[k])}" y1="${T}" y2="${y(0.1)}" class="cut"/>`;
+  for(let r=500;r<=N;r+=500)s+=`<text x="${x(r)}" y="${H-12}" class="ax" text-anchor="middle">${nf(r)}위</text>`;
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="낱말 100개당 덮는 몫">${s}</svg>`}
 function render(){
-  const c=ctx(),rows=c.rows;
-  $('bA').setAttribute('aria-pressed',mode==='A');$('bB').setAttribute('aria-pressed',mode==='B');
-  $('tt').textContent=c.B?'앱 단어표 기준 — L0A · L0B · L1 · L2 · L3 · L4':'대사 전체 기준 — L0A · L0B · L1 까지만 정해짐';
-  $('tnote').textContent=c.B?'2,000위까지의 등장 횟수 합을 100%로 놓았습니다. 누적 %는 그 안에서의 비율이라, 대사 전체로 치면 약 '+(D.f.slice(0,D.cap).reduce((a,b)=>a+b,0)/D.total*100).toFixed(1)+'%가 100%입니다.':'대사 전체를 100%로 놓았습니다. 단어표는 '+nf(D.rows)+'위까지 있고 거기까지가 '+D.tableCum+'%입니다.';
-  $('bars').innerHTML='<span class="lab">낱말 수</span><div class="bar">'+rows.map(r=>`<span class="${COL[r.level]}" style="flex:${r.words};background:var(--${COL[r.level]})" title="${name(r.level,c)} ${nf(r.words)}개"></span>`).join('')+'</div><span class="lab">덮는 몫</span><div class="bar">'+rows.map(r=>`<span style="flex:${r.share};background:var(--${COL[r.level]})" title="${name(r.level,c)} ${r.share}%p">${r.share>=4?r.level==='밖'?'':r.level:''}</span>`).join('')+'</div>';
+  const c=ctx(),rows=c.rows,e=c.ends;
+  document.querySelectorAll('#cmpb tr').forEach((tr,i)=>tr.setAttribute('aria-selected',i===mi));
+  $('tt').textContent=c.m.label;
+  const miss=['L2','L3','L4'].filter(k=>!e[k]);
+  $('tnote').textContent=(c.B?'상위 '+nf(c.N)+'개의 등장 횟수 합을 100%로 놓았습니다. 대사 전체로 치면 '+(c.total/D.total*100).toFixed(1)+'%가 여기의 100%입니다.':'대사 전체를 100%로 놓았습니다. 단어표는 '+nf(D.rows)+'위까지 있고 거기까지가 '+D.tableCum+'%입니다.')+(miss.length?' '+miss.join(' · ')+'는 표 안에서 정해지지 않습니다.':'');
+  $('bars').innerHTML='<span class="lab">낱말 수</span><div class="bar">'+rows.map(r=>`<span style="flex:${r.words};background:var(--${COL[r.level]})" title="${name(r.level,c)} ${nf(r.words)}개"></span>`).join('')+'</div><span class="lab">덮는 몫</span><div class="bar">'+rows.map(r=>`<span style="flex:${r.share};background:var(--${COL[r.level]})" title="${name(r.level,c)} ${r.share}%p">${r.share>=4&&r.level!=='밖'?r.level:''}</span>`).join('')+'</div>';
   $('tb').innerHTML=rows.map(r=>`<tr><th><span class="dot" style="background:var(--${COL[r.level]})"></span>${name(r.level,c)}</th><td>${nf(r.from)}~${nf(r.to)}위</td><td>${nf(r.words)}</td><td>${r.share}%p</td><td>${r.cum}%</td><td>${r.per100}</td><td class="grp">${r.known}%</td><td>${r.lines}%</td><td>${r.held}%</td></tr>`).join('');
-  const e=c.ends;
   chart($('g1'),c,0,[['L0A',e.L0A],['L0B',e.L0B]]);
   chart($('g2'),c,e.L0B,[['L1',e.L1]]);
-  const has=!!e.L2;const last=chart($('g3'),c,e.L1,has?[['L2',e.L2],['L3',e.L3],['L4',e.L4]]:[],has?[]:[60,70,80]);
-  $('g3n').textContent=has?'L0 · L1을 뺀 나머지의 60 · 70 · 80%를 넘기 직전이 L2 · L3 · L4의 끝입니다. 55~60% 좁은 구간은 L2에 합쳤습니다.':'나머지의 60%가 L2의 끝이어야 하는데, 단어표 끝('+nf(D.rows)+'위)에서도 '+last.toFixed(1)+'%에 그칩니다. L2 · L3 · L4는 이 표로는 정할 수 없습니다.';
-  const order=['L0A','L0B','L1','L2','L3','L4','밖'],g={};for(const ep of D.eps)(g[ep[mode]]=g[ep[mode]]||[]).push(ep);
-  $('eps').innerHTML=order.filter(k=>g[k]).map((k,i)=>`<details class="lv"${i===0?' open':''}><summary><span class="dot" style="background:var(--${COL[k]})"></span><b>${k==='밖'?(c.B?'L4까지 익혀도 90%가 안 됨':'L1까지 익혀도 90%가 안 됨'):k}</b><span class="sm">${g[k].length}편</span></summary><ul class="tiles ep">${g[k].map(ep=>`<li><span class="ko" style="font-size:14px;font-weight:500">${esc(ep.title)}</span><span class="rk">${esc(ep.region)} · ${esc(ep.id)}</span></li>`).join('')}</ul></details>`).join('');
+  const cuts=['L2','L3','L4'].filter(k=>e[k]).map(k=>[k,e[k]]),tg=c.m.vi?[30,60]:[60,70,80];
+  const last=chart($('g3'),c,e.L1,cuts,tg.slice(c.m.vi?cuts.length:cuts.length));
+  $('g3n').textContent=(c.m.vi?'L0 · L1을 뺀 나머지의 30 · 60%를 넘기 직전이 L2 · L3의 끝이고, L4는 그다음 1,200개입니다.':'L0 · L1을 뺀 나머지의 60 · 70 · 80%를 넘기 직전이 L2 · L3 · L4의 끝입니다.')+(miss.length?' 단어표 끝에서 나머지의 '+last.toFixed(1)+'%에 그쳐 '+miss.join(' · ')+'는 정할 수 없습니다.':'');
+  slope($('g4'),c);
+  const order=['L0A','L0B','L1','L2','L3','L4','밖'],g={},lastLv=['L4','L3','L2','L1'].find(k=>e[k]);D.eps.forEach((ep,i)=>{(g[c.m.place[i]]=g[c.m.place[i]]||[]).push(ep)});
+  $('eps').innerHTML=order.filter(k=>g[k]).map((k,i)=>`<details class="lv"${i===0?' open':''}><summary><span class="dot" style="background:var(--${COL[k]})"></span><b>${k==='밖'?lastLv+'까지 익혀도 90%가 안 됨':k}</b><span class="sm">${g[k].length}편</span></summary><ul class="tiles ep">${g[k].map(ep=>`<li><span class="ko" style="font-size:14px;font-weight:500">${esc(ep.title)}</span><span class="rk">${esc(ep.region)} · ${esc(ep.id)}</span></li>`).join('')}</ul></details>`).join('');
   $('lists').innerHTML=rows.map(r=>{let li='';for(let i=r.from;i<=r.to;i++){const w=D.words[i-1];li+=`<li><span class="rk">${i}</span><span class="w" lang="fr">${esc(w[0])}</span><span class="ko">${esc(w[1])}</span></li>`}
     return `<details class="lv"><summary><span class="dot" style="background:var(--${COL[r.level]})"></span><b>${name(r.level,c)}</b><span class="sm">${nf(r.from)}~${nf(r.to)}위 · ${nf(r.words)}개</span></summary><ul class="tiles">${li}</ul></details>`}).join('');
 }
 (function(){
-  const A=D.endsA,B=D.endsB,f=D.f,tail=f.slice(-200).reduce((a,b)=>a+b,0)/200/D.total*100;
-  const l1cum=D.A.find(r=>r.level==='L1').cum,need=l1cum+(100-l1cum)*.6,more=Math.ceil((need-D.tableCum)/tail);
-  $('verdict').innerHTML=`<p><b>대사 전체 기준 끝 순위: L0A ${A.L0A}위 · L0B ${A.L0B}위 · L1 ${nf(A.L1)}위.</b> L2부터는 단어표(${nf(D.rows)}위, 누적 ${D.tableCum}%) 밖입니다.</p><p>L2 끝은 누적 ${need.toFixed(1)}%에 닿아야 하는데, 표 끝에서 낱말 하나가 보태는 몫으로 셈해도 ${nf(more)}개가 더 필요합니다. 뒤로 갈수록 몫이 줄어드니 실제로는 ${nf(D.rows+more)}위보다 뒤입니다. ${nf(D.rows)}위 뒤의 등장 횟수는 원본이 남아 있지 않아 다시 세어야 정해집니다.</p><p><b>앱 단어표(2,000위)를 100%로 놓으면:</b> ${B.L0A} · ${B.L0B} · ${nf(B.L1)} · ${nf(B.L2)} · ${nf(B.L3)} · ${nf(B.L4)}위. 여섯 구간이 모두 정해지지만 L0가 ${B.L0B}개로 줄어듭니다. 어느 쪽을 쓸지는 정해야 합니다.</p>`;
-  $('how').innerHTML=[`빈도표: 낱말(레마) ${nf(D.rows)}개의 등장 횟수. 대사 전체 토큰은 ${nf(D.total)}개이고, 사람·지명과 조각난 글자는 표에서 뺐지만 100%에는 들어 있습니다.`,
+  const A=D.modes[0],f=D.f,tail=f.slice(-200).reduce((a,b)=>a+b,0)/200/D.total*100;
+  const l1cum=A.rows.find(r=>r.level==='L1').cum,need=l1cum+(100-l1cum)*.6,more=Math.ceil((need-D.tableCum)/tail);
+  const E=m=>['L0A','L0B','L1','L2','L3','L4'].map(k=>m.ends[k]?nf(m.ends[k]):'—');
+  $('verdict').innerHTML=`<p><b>모집단과 끊는 법을 골라야 구간이 정해집니다.</b> 아래 여섯 안을 나란히 놓았습니다.</p><p>대사 전체를 100%로 놓으면 L0A ${A.ends.L0A} · L0B ${A.ends.L0B} · L1 ${nf(A.ends.L1)}위까지만 정해집니다. 단어표가 ${nf(D.rows)}위(누적 ${D.tableCum}%)에서 끝나서, 60%를 채우는 구간 끝(누적 ${need.toFixed(1)}%)은 적어도 ${nf(D.rows+more)}위 뒤입니다. vi 끊는 법으로도 L2 끝 ${nf(D.modes[1].ends.L2)}위까지만 나옵니다.</p><p>상위 2,000개나 2,500개를 100%로 놓으면 여섯 끝이 모두 나오지만, L0가 ${D.modes[2].ends.L0B}~${D.modes[4].ends.L0B}개로 줄어듭니다.</p>`;
+  $('cmpb').innerHTML=D.modes.map((m,i)=>{const l1=m.rows.find(r=>r.level==='L1'),lastRow=m.rows.filter(r=>r.level!=='밖').pop();return `<tr tabindex="0" role="button" data-i="${i}"><th>${esc(m.label)}</th>${E(m).map(v=>`<td>${v}</td>`).join('')}<td class="grp">${l1.known}%</td><td>${lastRow.known}% <span class="sm">(${lastRow.level})</span></td></tr>`}).join('');
+  $('cmpb').addEventListener('click',ev=>{const tr=ev.target.closest('tr');if(tr){mi=+tr.dataset.i;render()}});
+  $('cmpb').addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){const tr=ev.target.closest('tr');if(tr){ev.preventDefault();mi=+tr.dataset.i;render()}}});
+  $('how').innerHTML=[`빈도표: 낱말(레마) ${nf(D.rows)}개의 등장 횟수. 활용형은 원형으로 묶었고 사람·지명·사전에 없는 조각은 뺐습니다. 대사 전체 토큰은 ${nf(D.total)}개이고, 뺀 말도 「대사 전체」의 100%에는 들어 있습니다.`,
    `끝 순위는 문턱을 넘기 직전 순위입니다. 예전 값 44 · 61위는 「처음 닿는 순위」로 센 것이라 한두 칸 다릅니다.`,
-   `표의 순서는 앱 「절벽 단어」 순위 그대로입니다. 44개 낱말은 원래 횟수를 되찾지 못해 바로 앞 낱말의 횟수로 채웠습니다(1,400위 뒤, 합쳐서 0.1%p 안쪽).`,
+   `표의 순서는 앱 「절벽 단어」 순위 그대로입니다. 44개 낱말은 원래 횟수를 되찾지 못해 바로 앞 낱말의 횟수로 채웠습니다(1,400위 뒤, 합쳐서 0.1%p 안쪽). ${nf(D.rows)}위 뒤의 횟수는 원본이 남아 있지 않습니다.`,
    `회화: 65편 ${nf(D.lines)}줄, 낱말 ${nf(D.tokens)}개. 줄 = 한 턴, 구두점 · 이름 · 숫자는 뺐습니다. 활용형은 자동 분석기로 원형을 잡았고, 분석기가 틀리면 「모르는 낱말」로 셉니다. 표 밖 낱말은 ${D.unknown}%입니다.`,
    `「회화가 담은 구간 낱말」은 그 구간 낱말 가운데 65편에 한 번이라도 나온 비율입니다.`,
    `앱의 구간 · 단원 · 기록은 바꾸지 않았습니다. 분석만입니다.`].map(t=>`<li>${t}</li>`).join('');
-  $('bA').onclick=()=>{mode='A';render()};$('bB').onclick=()=>{mode='B';render()};render();
+  render();
 })();
 </script>

@@ -19,15 +19,22 @@ def ends(base, start, targets):
             out.append(i); ti += 1
     return out + [None] * (len(targets) - len(out))
 
-def levels(total):
+def levels(total, vi=False, n=None):
+    """vi=False: L2·L3·L4 = 나머지의 60·70·80%(12-01) / vi=True: L2·L3 = 나머지의 30·60%, L4 = 그 뒤 1,200개(12-02 vi 확정)."""
+    n = n or len(f)
     a, b = ends(total, 0, [55, 60])
     (l1,) = ends(total - sum(f[:b]), b, [55])
-    l234 = ends(total - sum(f[:l1]), l1, [60, 70, 80]) if l1 else [None] * 3
-    return dict(zip(['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4'], [a, b, l1] + l234))
+    rest = total - sum(f[:l1]) if l1 else 0
+    if not l1: tail = [None] * 3
+    elif vi:
+        l2, l3 = ends(rest, l1, [30, 60])
+        tail = [l2, l3, min(l3 + 1200, n) if l3 else None]
+    else: tail = ends(rest, l1, [60, 70, 80])
+    return {k: (v if v and v <= n else None) for k, v in zip(['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4'], [a, b, l1] + tail)}
 
-A = levels(TOTAL)
-CAP = 2000
-B = levels(sum(f[:CAP]))
+MODES = [('all', '대사 전체 = 100% · 60·70·80%', None, False), ('allv', '대사 전체 = 100% · vi 끊는 법', None, True),
+         ('p2000', '상위 2,000개 = 100% · 60·70·80%', 2000, False), ('p2000v', '상위 2,000개 = 100% · vi 끊는 법', 2000, True),
+         ('p2500', '상위 2,500개 = 100% · 60·70·80%', 2500, False), ('p2500v', '상위 2,500개 = 100% · vi 끊는 법', 2500, True)]
 
 import spacy
 nlp = spacy.load('fr_core_news_sm')
@@ -74,13 +81,17 @@ def place(lv, e):
         if end and sum(0 < k <= end for k in tok) / len(tok) >= .9: return n
     return '밖'
 ntok = sum(len(l) for e in eps for l in e['lines'])
-out = {'total': TOTAL, 'rows': len(rows), 'tableCum': round(sum(f) / TOTAL * 100, 1), 'A': table(A, TOTAL, len(f)), 'B': table(B, sum(f[:CAP]), CAP),
-       'endsA': A, 'endsB': B, 'cap': CAP, 'f': f, 'words': [[r['word'], r['ko']] for r in rows],
-       'eps': [{'id': e['id'], 'title': e['title'], 'region': e['region'], 'A': place(A, e), 'B': place(B, e)} for e in eps],
+modes = []
+for key, label, pop, vi in MODES:
+    n = pop or len(f); total = sum(f[:pop]) if pop else TOTAL
+    lv = levels(total, vi, n)
+    modes.append({'key': key, 'label': label, 'n': n, 'total': total, 'pop': bool(pop), 'vi': vi, 'ends': lv, 'rows': table(lv, total, n),
+                  'place': [place(lv, e) for e in eps]})
+out = {'total': TOTAL, 'rows': len(rows), 'tableCum': round(sum(f) / TOTAL * 100, 1), 'modes': modes, 'f': f, 'words': [[r['word'], r['ko']] for r in rows],
+       'eps': [{'id': e['id'], 'title': e['title'], 'region': e['region']} for e in eps],
        'dialogues': len(eps), 'lines': sum(len(e['lines']) for e in eps), 'tokens': ntok,
        'unknown': round(100 * sum(1 for e in eps for l in e['lines'] for k in l if k == 0) / ntok, 1)}
 json.dump(out, open(sys.argv[1], 'w', encoding='utf-8'), ensure_ascii=False)
-for k in ('A', 'B'):
-    print(k, out['ends' + k])
-    for o in out[k]: print('  ', o)
-print({k: out[k] for k in ('dialogues', 'lines', 'tokens', 'unknown', 'tableCum')})
+for m in modes:
+    print(m['key'], m['ends'])
+    for o in m['rows']: print('  ', o)

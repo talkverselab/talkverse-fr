@@ -53,7 +53,7 @@
 - **11-22 19시 사용자(uk 경유)**: ① 「pc 작업은 잠시멈춤」 — 풀렸다는 전달 전엔 PC 작업(11-29 음성 포함) 시작 안 함. ② 「전체 심사」 — 통합 앱 심사(11-23)에 fr 포함, 작업 폴더를 늘 빌드되는 상태로. 빈 메뉴·자리표시는 uk 판단(지우지 말고 데이터 있을 때만 보이게)대로 숨김 002d70a — 데이터가 생기면 `soon` 빼기·`_showComingSoon` 켜기·영상 주소 넣기. 음성 끝나면 「GPU 끝」을 uk·페르시아어앱에 같이.
 - **녹음 우선·없으면 TTS(11-22)**: ja `DialogueAudio` 를 옮김 — `lib/services/dialogue_audio.dart`(`speakTurn`, 원고와 안 맞는 옛 녹음은 TTS), `ContentSync.audioIndex`(`/art/fr/audio/manifest`, 실패해도 그림 받기 그대로). 회화 재생 `episode_play_pane.dart`·`dialogue_screen.dart`. 음성 올릴 때 매니페스트 `text` 칸에 그 판(남·여) 대사를 넣어야 맞음 판정이 된다.
 - **진행 페이지(11-22)**: 상태가 바뀌면 `~/bin/tv-progress fr <stop|wait|user|run|done> "멈춘 것" "이유" "필요한 것" ["보고"]` (https://talkverse.uk/talkverse/review/release/). 지금 wait. 3090 순서 「한자 → 짐프리 → 문법 → 음성」, 음성은 낮에도 — uk 가 「지금 시작」을 보내면 시작, 앞 순서가 달라면 묶음 경계에서 비움.
-- 남은 것: Grok 독음이 fr 표기 기준(된소리 ㄲㄸㅃㅆ·r=ㄹ)과 군데군데 다름 — 손대지 않았음. 새 편 음성(새벽 01~07). 새 빌드는 하지 않음(원고는 서버로 감, pubspec 폴더는 다음 빌드에 반영). `missing_lemmas.csv` 220개 갱신됨.
+- 남은 것: Grok 독음이 fr 표기 기준(된소리 ㄲㄸㅃㅆ·r=ㄹ)과 군데군데 다름 — 손대지 않았음. 새 편 음성(시간창 없음 — 3090 이 비면). 새 빌드는 하지 않음(원고는 서버로 감, pubspec 폴더는 다음 빌드에 반영). `missing_lemmas.csv` 220개 갱신됨.
 
 ## 2026-11-24 회화 65편 음성 — 멈춤 24/65(사용자 「음성작업 하던거 하고 멈춰줘」 23:4x, 재개는 사용자가 다시 하라고 한 뒤 uk 「fr 지금 시작」으로만)
 - 이어받기: `cd ~/talkverse/fr && (nohup ~/venvs/th/bin/python tools/tts/run_all.py ~/tts_work/fr/run65 12 >> ~/tts_work/fr/run65/run.log 2>&1 & echo $! > ~/tts_work/fr/run65/pid)` — 시작 전 PC job.log·moss_jobs.json 5분 멈춤·'TTS job 2060' Ready·3090·메모리 확인. 끝난 편은 done.txt(24), PC 에 있는 조각은 건너뜀. 자동 재시작·예약 없음.

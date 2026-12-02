@@ -40,6 +40,7 @@ class Usage {
 
   static void dialogue(String id) => UsageLog.view(id);
   static void sense(String lessonId) => UsageLog.view('sense/$lessonId');
+  static void l0Day(int day) => UsageLog.view('l0/day$day');
   static void grammar(int number) => UsageLog.view('grammar/lesson$number');
 
   /// 유료 화면 중 연 수·전체(로그인했고 서버가 답할 때만). 못 받으면 null.

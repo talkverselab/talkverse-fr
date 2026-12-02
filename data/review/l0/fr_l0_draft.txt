@@ -43,7 +43,7 @@ C'est qui ?|쎄 끼?|누구야?
 C'est moi.|쎄 무아.|나야.
 C'est à toi ?|쎄 따 뚜아?|이거 네 거야?
 C'est à moi.|쎄 따 무아.|내 거야.
-C'est pour toi.|쎄 뿌르 뚜아.|너 주려고 가져왔어.
+C'est pour toi.|쎄 뿌르 뚜아.|너한테 주는 거야.
 C'est pour moi ?|쎄 뿌르 무아?|나 주는 거야?
 C'est comme ça.|쎄 꼼 싸.|원래 그런 거야.
 C'est pas ça.|쎄 빠 싸.|그게 아니야.
@@ -143,7 +143,7 @@ C'est là.|쎄 라.|저기예요.
 C'est sur la table.|쎄 쒸르 라 따블.|탁자 위에 있어.
 C'est dans mon sac.|쎄 당 몽 싸끄.|내 가방 안에 있어.
 Il est dans son lit.|일 레 당 쏭 리.|그 사람 침대에 있어.
-On est au café.|오 네 또 까페.|우리 카페에 있어.
+On est au café.|오 네 오 까페.|우리 카페에 있어.
 Je vais au travail.|쥬 베 오 트라바이.|나 일하러 가.
 On va au cinéma ?|옹 바 오 씨네마?|우리 영화 보러 갈까?
 C'est votre sac ?|쎄 보트르 싸끄?|당신 가방이에요?
@@ -168,9 +168,9 @@ On se parle plus.|옹 쓰 빠를르 쁠뤼.|우린 이제 서로 말 안 해.
 Je te vois plus.|쥬 뜨 부아 쁠뤼.|네가 이제 안 보여.
 J'en veux plus.|쟝 뵈 쁠뤼.|이제 그만 먹을래. · 더는 필요 없어.
 J'en veux un.|쟝 뵈 앙.|나 하나 줘.
-J'en ai pas.|쟈 네 빠.|난 없어.
+J'en ai pas.|쟝 네 빠.|난 없어.
 Tu en veux ?|뛰 앙 뵈?|너도 줄까?
-Il y en a plus.|일 리 아 나 쁠뤼.|이제 다 떨어졌어.
+Il y en a plus.|일 리 앙 나 쁠뤼.|이제 다 떨어졌어.
 J'en peux plus.|쟝 뾔 쁠뤼.|더는 못 하겠어.
 J'en sais rien.|쟝 쎄 리앵.|난 전혀 몰라.
 Qu'est-ce que tu en dis ?|께스 끄 뛰 앙 디?|넌 어떻게 생각해?

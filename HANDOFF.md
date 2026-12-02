@@ -1,9 +1,12 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-11-28 세션 종료
 
-## 2026-12-02 L0 「자주 쓰는 문장」 초안(uk 공지 — Claude 초안까지, 검수·음성·앱 반영은 대기)
-- `data/review/l0/fr_l0_sentences.json`(219문장, 하루 20문장씩 11일분, 문장마다 독음·뜻) · 원고 `data/review/l0/fr_l0_draft.txt`(한 줄 = 프랑스어|독음|뜻 — 고칠 때는 이 파일을 고치고 json 을 다시 만든다).
-- L0 낱말 = 빈도표 1~59위(대사 전체 기준, 모집단이 정해지면 다시 잼). **59개 중 59개가 문장에 나옴(100%)**, 문장 낱말의 90.7%가 L0 낱말. 적게 나온 낱말: ton·sur 1회, mon·dans·son·votre 2회.
-- 아직: 원어민·Gemini·Grok 검수 없음(독음은 세션이 적은 그대로, r=ㄹ·된소리 기준), 음성 없음, 앱에 안 넣음.
+## 2026-12-02 L0 「자주 쓰는 문장」 — 앱에 넣음(사용자 「L0는 리뷰없이 바로 게시, 음성도 바로 반영」, uk 공지)
+- 화면 `lib/screens/l0_course_screen.dart`(홈 메뉴 「정규과정」 맨 위, 무료): 하루 20문장 × 11일, 2일차부터 맨 위 누적 복습(뜻 보고 말하기 → 뒤집기 → 아는 문장만 체크), 달성률·칭찬만. 기록 키 `l0_known_v1`·`l0_days_v1`·`l0_last_v1`·`l0_streak_v1`·`l0_best_v1`.
+- 자료 `assets/data/sentences/fr_l0_sentences.json`(219문장, id `f001`~ — 기록·음성 키라 바꾸지 말고 더할 때는 뒤에 붙임) · 원고 `data/review/l0/fr_l0_draft.txt`(프랑스어|독음|뜻). L0 낱말 59개(대사 전체 기준 1~59위) 모두 나옴.
+- 세션이 한 번 훑어 고친 것 4곳(독음 3·뜻 1). 원어민·Gemini·Grok 검수는 없음. 실기기 화면은 안 봄(테스트 4개).
+- 음성: **지금은 기기 TTS**. 녹음은 uk 가 밤 음성 묶음에 넣기로 — 녹음이 올라오면 듣기 단추(`_SentenceCard`·복습 카드)를 녹음 우선으로 바꿔야 함(주소 규칙은 uk 가 정함).
+- 그림: 그리지 않음(사용자가 fr 창에서 직접 말할 때까지).
+- 열람 기록 `l0/day<일차>` free 11개 → `tool/usage_catalog.json` 91개(free 42·pro 49).
 
 ## 2026-12-01 절벽구간 분석 아티팩트(uk 공지 — 분석만, 앱 구간·단원·기록 키는 안 바꿈)
 - 아티팩트 https://claude.ai/artifact/XK9UWvT5K1evKZMrsLyFRD (lab 계정). 다시 만들기: `~/.venvs/fr/bin/python tools/cliff_fr.py out.json` → `data/cliff/page_tpl.html` 의 `__DATA__` 자리에 넣어 같은 주소로 올림.

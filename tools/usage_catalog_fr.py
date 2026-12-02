@@ -19,6 +19,10 @@ for f in sorted(glob.glob(f'{A}/dialogues/R[0-5]/*/*.json')):
     e = J(f)
     add(e['id'], 'free' if e['id'] in free_ids else 'pro', e.get('title') or e['id'])
 
+n = len(J(f'{A}/sentences/fr_l0_sentences.json')['sentences'])
+for d in range(1, -(-n // 20) + 1):
+    add(f'l0/day{d}', 'free', f'L0 자주 쓰는 문장 {d}일차')
+
 levels = [l for l in J(f'{A}/grammar/sense_course.json')['levels'] if l.get('lessons')]
 for i, lv in enumerate(levels):
     for ls in lv['lessons']:

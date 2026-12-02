@@ -7,6 +7,7 @@ import '../main.dart';
 import '../widgets/spanish_decor.dart';
 import 'about_screen.dart';
 import 'alphabet_chart_screen.dart';
+import 'l0_course_screen.dart';
 import 'sense_course_screen.dart';
 import 'chunk_search_screen.dart';
 import 'conversation_screen.dart';
@@ -403,6 +404,8 @@ class _MenuGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final groups = <(String, List<_MenuItem>)>[
       (tr('정규과정'), [
+        _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: tr('하루 20문장 · 누적 복습'), badge: 'L0', color: AppColors.beni,
+          builder: (_) => const L0CourseScreen()),
         _MenuItem(label: tr('언어감각 익히기'), sub: tr('S1 관사부터 S10까지 · 대화 통째로 외우기'), badge: '感', color: AppColors.ai,
           builder: (_) => const SenseCourseScreen()),
       ]),

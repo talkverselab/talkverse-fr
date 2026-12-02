@@ -106,6 +106,7 @@ flutter:
     - assets/data/script_rev.json
     - assets/images/ipa/
     - assets/data/freq/
+    - assets/data/sentences/
     - assets/data/grammar/
     - assets/data/vocab/
     - assets/data/version.json

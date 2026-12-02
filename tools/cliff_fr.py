@@ -51,9 +51,15 @@ for p in sorted(glob.glob(str(R / 'assets/data/dialogues/R[0-5]/*/*.json'))):
     lines = []
     for t in d['turns']:
         s = re.sub(r'\{name\}', '', t.get('fr') or '').replace('’', "'")
-        ks = [rk(x) for x in nlp(s) if not (x.is_punct or x.is_space or x.like_num or x.pos_ == 'PROPN' or not re.search(r'[a-zà-ÿœ]', x.lower_))]
+        ks = [rk(x) for x in nlp(s) if not (x.is_punct or x.is_space or x.is_digit or x.pos_ == 'PROPN' or not re.search(r'[a-zà-ÿœ]', x.lower_))]
         if ks: lines.append(ks)
     eps.append({'id': d['id'], 'title': d.get('title', ''), 'region': d['region'], 'lines': lines})
+
+def sent_ranks(s):
+    s = re.sub(r'\{name\}', '', s).replace('’', "'")
+    return [rk(x) for x in nlp(s) if not (x.is_punct or x.is_space or x.is_digit or x.pos_ == 'PROPN' or not re.search(r'[a-zà-ÿœ]', x.lower_))]
+L0S = json.load(open(R / 'assets/data/sentences/fr_l0_sentences.json', encoding='utf-8'))['sentences']
+l0ranks = sorted({k for x in L0S for k in sent_ranks(x['fr']) if k})
 
 def cover(end):
     tok = [k for e in eps for l in e['lines'] for k in l]
@@ -88,7 +94,8 @@ for key, label, pop, vi in MODES:
     modes.append({'key': key, 'label': label, 'n': n, 'total': total, 'pop': bool(pop), 'vi': vi, 'ends': lv, 'rows': table(lv, total, n),
                   'place': [place(lv, e) for e in eps]})
 out = {'total': TOTAL, 'rows': len(rows), 'tableCum': round(sum(f) / TOTAL * 100, 1), 'modes': modes, 'f': f, 'words': [[r['word'], r['ko']] for r in rows],
-       'eps': [{'id': e['id'], 'title': e['title'], 'region': e['region']} for e in eps],
+       'eps': [{'id': e['id'], 'title': e['title'], 'region': e['region'], 'tok': [k for l in e['lines'] for k in l]} for e in eps],
+       'l0ranks': l0ranks, 'l0n': len(L0S),
        'dialogues': len(eps), 'lines': sum(len(e['lines']) for e in eps), 'tokens': ntok,
        'unknown': round(100 * sum(1 for e in eps for l in e['lines'] for k in l if k == 0) / ntok, 1)}
 json.dump(out, open(sys.argv[1], 'w', encoding='utf-8'), ensure_ascii=False)

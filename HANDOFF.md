@@ -8,6 +8,13 @@
 - 그림: 그리지 않음(사용자가 fr 창에서 직접 말할 때까지).
 - 열람 기록 `l0/day<일차>` free 11개 → `tool/usage_catalog.json` 91개(free 42·pro 49).
 
+## 2026-12-02 「프랑스어 절벽구간과 진행률」 — 베트남어 페이지와 같은 형식(사용자 「베트남어와 똑같은 형식으로」, uk 공지)
+- 주소 그대로 https://claude.ai/artifact/XK9UWvT5K1evKZMrsLyFRD. 만드는 법: `~/.venvs/fr/bin/python tools/cliff_fr.py x.json && python3 tools/progress_fr.py x.json out.html` → 같은 주소로 올림(틀·스타일 `data/cliff/page_style.html` = vi 사본의 스타일). 옛 틀 page_tpl.html(단추로 바꿔 보는 판)은 지움.
+- 차례: 레벨의 뜻과 회화 목표 → 레벨별 낱말 목표 → 구간 표 + 「고를 안」 표 + 구간별 특징 → 그래프 3개 → 낱말 목록(제외·학습범위 밖).
+- **구간 확정 전** — 임시로 「상위 2,500개 = 100% · vi 끊는 법」(30·39·200·362·717·1,917)으로 채움. 확정되면 `tools/progress_fr.py` 의 `PICK` 만 바꿔 다시 냄.
+- 임시 값: 옛 회화 65편 분류 L1 0 · L2 4 · L3 5 · L4 56(90% 규칙만 — 확정 뒤 vi 기준으로 다시). 만나는 낱말/목표 L0 39/37 · L1 49/151 · L2 13/151 · L3 22/332. 제외 15개(비속어 14 + musique 음향 자막).
+- 그래프 가로축은 빈도표 끝 2,500위까지(vi 는 3,000).
+
 ## 2026-12-01 절벽구간 분석 아티팩트(uk 공지 — 분석만, 앱 구간·단원·기록 키는 안 바꿈)
 - 아티팩트 https://claude.ai/artifact/XK9UWvT5K1evKZMrsLyFRD (lab 계정). 다시 만들기: `~/.venvs/fr/bin/python tools/cliff_fr.py out.json` → `data/cliff/page_tpl.html` 의 `__DATA__` 자리에 넣어 같은 주소로 올림.
 - 빈도표 `data/cliff/fr_lemma_freq.csv`(레마 2,502개·등장 횟수·뜻). **원본 집계 폴더는 11-29 에 지워져** 예전 작업 기록에서 상위 2,900개 횟수를 되살렸다 — 2,900위 뒤는 없음. 44개 낱말은 앞 낱말 횟수로 채움.

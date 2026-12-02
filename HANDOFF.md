@@ -10,7 +10,8 @@
 - 열람 기록 `l0/day<일차>` free 11개 → `tool/usage_catalog.json` 91개(free 42·pro 49).
 
 ## 2026-12-02 「프랑스어 절벽구간과 진행률」 — 베트남어 페이지와 같은 형식(사용자 「베트남어와 똑같은 형식으로」, uk 공지)
-- 주소 그대로 https://claude.ai/artifact/XK9UWvT5K1evKZMrsLyFRD. 만드는 법: `~/.venvs/fr/bin/python tools/cliff_fr.py x.json && python3 tools/progress_fr.py x.json out.html` → 같은 주소로 올림(틀·스타일 `data/cliff/page_style.html` = vi 사본의 스타일). 옛 틀 page_tpl.html(단추로 바꿔 보는 판)은 지움.
+- **주소가 바뀜(12-02 저녁, 계정 변경으로 옛 주소를 못 고침)**: https://claude.ai/artifact/5mhZ1wNYfbPX7tLoQZCk2m (slug 26a24586-3e0f-4023-8217-f337af23a68a). 옛 주소 XK9UWvT5K1evKZMrsLyFRD 는 다른 계정 것이라 「옮김」 한 줄도 못 넣음. 「새 회화 리뷰 진행」 구역 추가(새 회화 0편 → 리뷰 페이지 없음, 리뷰 페이지가 생기면 `tools/progress_fr.py` 의 `REVIEW`·`NEW` 를 채움).
+- 옛 줄: 만드는 법: `~/.venvs/fr/bin/python tools/cliff_fr.py x.json && python3 tools/progress_fr.py x.json out.html` → 같은 주소로 올림(틀·스타일 `data/cliff/page_style.html` = vi 사본의 스타일). 옛 틀 page_tpl.html(단추로 바꿔 보는 판)은 지움.
 - 차례: 레벨의 뜻과 회화 목표 → 레벨별 낱말 목표 → 구간 표 + 「고를 안」 표 + 구간별 특징 → 그래프 3개 → 낱말 목록(제외·학습범위 밖).
 - **구간 확정 전** — 임시로 「상위 2,500개 = 100% · vi 끊는 법」(30·39·200·362·717·1,917)으로 채움. 확정되면 `tools/progress_fr.py` 의 `PICK` 만 바꿔 다시 냄.
 - 임시 값: 옛 회화 65편 분류 L1 0 · L2 4 · L3 5 · L4 56(90% 규칙만 — 확정 뒤 vi 기준으로 다시). 만나는 낱말/목표 L0 39/37 · L1 49/151 · L2 13/151 · L3 22/332. 제외 15개(비속어 14 + musique 음향 자막).

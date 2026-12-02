@@ -102,12 +102,24 @@ GR = [('L0A', 1, E_['L0A']), ('L0B', E_['L0A'] + 1, E_['L0B'])] + [(l, *RNG[l]) 
 lists = ''.join(f'<details class="lv"><summary><span class="dot {col[n]}"></span><b>{n}</b><span class="sm">{nf(a)}~{nf(b)}위 · 학습 {nf(sum(1 for k in range(a, b + 1) if k not in EXC))}개</span></summary><ul class="tiles">{tiles(a, b)}</ul></details>' for n, a, b in GR)
 lists += f'<details class="lv"><summary><span class="dot c4"></span><b>학습범위 밖</b><span class="sm">{nf(END + 1)}~{nf(len(W))}위 · {nf(len(W) - END)}개</span></summary><ul class="tiles">{tiles(END + 1, len(W))}</ul></details>'
 nex = sum(1 for k in EXC if k <= END)
+# 새 회화 리뷰 진행(사용자 12-02 저녁). 리뷰 페이지가 생기면 REVIEW 에 (이름, 주소)를 넣고 숫자를 채운다.
+REVIEW = []
+NEW = {'L1': (0, 0, 0), 'L2': (0, 0, 0), 'L3': (0, 0, 0)}   # 쓴 편, 리뷰 끝, 앱에 넣음
+link = ' · '.join(f'<a href="{e(u)}">{e(n)}</a>' for n, u in REVIEW) if REVIEW else f'없음 — 초안 {sum(v[0] for v in NEW.values())}편'
+rrows = ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{NEW[l][0]} / {GOAL[l][2]}</td><td>{NEW[l][1]}</td><td>{NEW[l][2]}</td><td class="tx">{link}</td></tr>' for l in ('L1', 'L2', 'L3'))
+BUND = [(f'L0 자주 쓰는 문장 {D["l0n"]}개', 'L0', D['l0n'], 'c3', '앱에 넣음 · 리뷰 없음', '사용자 방침(12-02) — 리뷰 없이 바로 게시, 세션이 한 번 훑어 고침. 녹음은 12-03 새벽 묶음'),
+        ('새 회화(절벽구간 낱말에 맞춰 새로 쓰는 것)', 'L1~L3', 0, 'c4', '아직 안 씀', '구간 확정과 Grok 사용 재개를 기다림 · 목표 110편'),
+        ('옛 회화 65편', 'L1~L4', 65, 'c4', '이번 리뷰 대상 아님', '11월에 Grok 으로 다시 쓰고 음성까지 끝난 편 · 구간이 확정되면 쓸 편만 L1~L3 에 남김')]
+brows = ''.join(f'<tr><th>{e(a)}</th><td>{l}</td><td>{n}</td><td class="tx"><span class="dot {c}"></span>{e(s)}</td><td class="tx">{e(m)}</td></tr>' for a, l, n, c, s, m in BUND)
+REVIEW_LEAD = '새 회화는 아직 쓰지 않아 리뷰 페이지가 없습니다(초안 0편). 새 회화를 쓰면 편마다 판정·메모 칸이 있는 리뷰 페이지를 만들어 여기에 링크합니다.' if not REVIEW else '리뷰 페이지: ' + link
+
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 style = open(R / 'data/cliff/page_style.html', encoding='utf-8').read()
-page = f'''<title>프랑스어 절벽구간과 진행률</title>
+page = f'''<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>프랑스어 절벽구간과 진행률</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
-{style}<main>
+{style}</head><body><main>
 <header><h1>프랑스어 절벽구간과 진행률</h1>
 <p class="mut">{now} 기준입니다. <b>절벽구간은 아직 확정 전입니다.</b> 아래 숫자는 여섯 안 가운데 「{e(M["label"])}」(L0 1~{E_["L0B"]}위 · L1 ~{E_["L1"]} · L2 ~{E_["L2"]} · L3 ~{E_["L3"]} · L4 ~{nf(END)}위, 원형 낱말 단위)로 임시로 채운 것입니다. 안이 정해지면 다시 냅니다. 회화는 65편입니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
@@ -116,6 +128,10 @@ page = f'''<title>프랑스어 절벽구간과 진행률</title>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{''.join(wrow(l) for l in LV)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {WS["L1"]["learn"]}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 L0 문장과 앱의 어느 회화에든 나오는 낱말 수입니다. 활용형은 자동 분석기로 원형을 잡아 셌습니다.</p></section>
+<section><h2>새 회화 리뷰 진행</h2>
+<p class="mut">{REVIEW_LEAD}</p>
+<div class="tw" style="margin-top:12px"><table><thead><tr><th>레벨</th><th>쓴 편 수 / 목표</th><th>사용자 리뷰 끝</th><th>앱에 넣음</th><th style="text-align:left">리뷰 페이지</th></tr></thead><tbody>{rrows}</tbody></table></div>
+<div class="tw" style="margin-top:12px"><table><thead><tr><th>묶음</th><th>레벨</th><th>편 수</th><th style="text-align:left">상태</th><th style="text-align:left">메모</th></tr></thead><tbody>{brows}</tbody></table></div></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 <p class="wait"><b>확정 전.</b> 이 표는 「{e(M["label"])}」 안입니다. 다른 안은 아래 「고를 안」 표에 있습니다.</p>
@@ -134,6 +150,6 @@ page = f'''<title>프랑스어 절벽구간과 진행률</title>
 <section><h2>낱말 목록 — {nf(END)}위가 기준</h2>
 <p class="mut">학습 범위 안에서 가르치지 않을 낱말 {nex}개는 지우지 않고 「○○로 제외」라고 적었고, {nf(END + 1)}위부터는 「학습범위 밖」으로 두었습니다. 사람·지명과 사전에 없는 조각은 빈도표를 만들 때 이미 뺐습니다. 음향 자막 때문에 부풀었을 수 있는 낱말은 musique만 제외로 표시했고, rire · cri · bruit는 실제 대사에도 많이 나와 남겼습니다. 44개 낱말(1,400위 뒤)은 등장 횟수를 되찾지 못해 앞 낱말의 횟수로 채웠습니다.</p>
 <div style="margin-top:14px">{lists}</div></section>
-</main>'''
+</main></body></html>'''
 open(sys.argv[2], 'w', encoding='utf-8').write(page)
 print(len(page), cnt, {l: WS[l] for l in LV})

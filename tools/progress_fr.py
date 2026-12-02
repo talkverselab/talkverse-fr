@@ -56,6 +56,8 @@ rows = [r for r in M['rows'] if r['level'] != '밖']; rest = 100 - rows[-1]['cum
 bars = ('<div class="bars" style="margin-top:6px"><span class="lab">낱말 수</span><div class="bar">' + ''.join(f'<span class="{col[r["level"]]}" style="flex:{r["words"]}" title="{r["level"]}"></span>' for r in rows)
         + '</div><span class="lab">덮는 몫</span><div class="bar">' + ''.join(f'<span class="{col[r["level"]]}" style="flex:{r["share"]}" title="{r["level"]}"><b>{r["level"]}</b></span>' for r in rows) + f'<span class="rest" style="flex:{rest:.1f}"></span></div></div>')
 ctab = ''.join(f'<tr><th><span class="dot {col[r["level"]]}"></span>{r["level"]}</th><td>{nf(r["from"])}~{nf(r["to"])}위</td><td>{nf(r["words"])}</td><td>{r["share"]}%p</td><td>{r["cum"]}%</td><td>{r["per100"]}</td><td class="grp">{r["known"]}%</td></tr>' for r in rows)
+out_ = next((r for r in M['rows'] if r['level'] == '밖'), None)
+if out_: ctab += f'<tr><th><span class="dot c4"></span>학습범위 제외</th><td>{nf(out_["from"])}~{nf(out_["to"])}위</td><td>{nf(out_["words"])}</td><td>{out_["share"]}%p</td><td>{out_["cum"]}%</td><td>{out_["per100"]}</td><td class="grp">{out_["known"]}%</td></tr>'
 cmp_ = ''.join('<tr' + (' class="sel"' if m['key'] == PICK else '') + f'><th>{e(m["label"])}{"<span class=sub>이 페이지가 임시로 쓴 안</span>" if m["key"] == PICK else ""}</th>'
                + ''.join(f'<td>{nf(m["ends"][k]) if m["ends"][k] else "—"}</td>' for k in ('L0A', 'L0B', 'L1', 'L2', 'L3', 'L4')) + '</tr>' for m in D['modes'])
 fq = lambda a, b: f'{nf(F[a - 1])}~{nf(F[b - 1])}번'
@@ -85,11 +87,13 @@ def chart(x0, cuts, cols, lab):
             yy = Y(cumv[c - x0 - 1]); anchor = 'end' if X(c) > Wd - 90 else 'middle'
             o += f'<line x1="{X(c):.1f}" x2="{X(c):.1f}" y1="{yy - 22 - (i % 2) * 12:.1f}" y2="{Y(0):.1f}" class="cut"/><text x="{X(c):.1f}" y="{max(yy - 26 - (i % 2) * 12, 10):.1f}" class="ax" text-anchor="{anchor}">{nf(c)}위 · {cumv[c - x0 - 1]:.0f}%</text>'
         prev = c
+    if cuts and cuts[-1] == END and XM > END:
+        o += f'<text x="{(X(END) + X(XM)) / 2:.1f}" y="{Y(0) - 8:.1f}" class="ax" text-anchor="middle">학습범위 제외</text>'
     o += f'<polyline points="{" ".join(f"{X(k):.1f},{Y(cumv[k - x0 - 1]):.1f}" for k in range(x0 + 1, XM + 1, 3))}" fill="none" stroke="var(--fg)" stroke-width="1.6"/>'
     for xt in (x0 + 1, 1000, 2000, XM):
         if xt > x0: o += f'<text x="{X(xt):.1f}" y="{H - 12}" class="ax" text-anchor="middle">{nf(xt)}위</text>'
     return o + '</svg>'
-legend = '<div class="leg">' + ''.join(f'<span><span class="dot {col[k]}"></span>{k if k != "밖" else "학습범위 밖"}</span>' for k in ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4', '밖']) + '</div>'
+legend = '<div class="leg">' + ''.join(f'<span><span class="dot {col[k]}"></span>{k if k != "밖" else "학습범위 제외"}</span>' for k in ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4', '밖']) + '</div>'
 g1 = chart(0, [E_['L0A'], E_['L0B']], ['c0', 'c1', 'c4'], 'L0 포함'); g2 = chart(E_['L0B'], [E_['L1']], ['c2', 'c4'], 'L0 제외'); g3 = chart(E_['L1'], [E_['L2'], E_['L3'], END], ['c3', 'c5', 'c6', 'c4'], 'L0·L1 제외')
 
 def tiles(a, b):
@@ -100,7 +104,7 @@ def tiles(a, b):
     return o
 GR = [('L0A', 1, E_['L0A']), ('L0B', E_['L0A'] + 1, E_['L0B'])] + [(l, *RNG[l]) for l in LV[1:]]
 lists = ''.join(f'<details class="lv"><summary><span class="dot {col[n]}"></span><b>{n}</b><span class="sm">{nf(a)}~{nf(b)}위 · 학습 {nf(sum(1 for k in range(a, b + 1) if k not in EXC))}개</span></summary><ul class="tiles">{tiles(a, b)}</ul></details>' for n, a, b in GR)
-lists += f'<details class="lv"><summary><span class="dot c4"></span><b>학습범위 밖</b><span class="sm">{nf(END + 1)}~{nf(len(W))}위 · {nf(len(W) - END)}개</span></summary><ul class="tiles">{tiles(END + 1, len(W))}</ul></details>'
+lists += f'<details class="lv"><summary><span class="dot c4"></span><b>학습범위 제외</b><span class="sm">{nf(END + 1)}~{nf(len(W))}위 · {nf(len(W) - END)}개</span></summary><ul class="tiles">{tiles(END + 1, len(W))}</ul></details>'
 nex = sum(1 for k in EXC if k <= END)
 # 새 회화 리뷰 진행(사용자 12-02 저녁). 리뷰 페이지가 생기면 REVIEW 에 (이름, 주소)를 넣고 숫자를 채운다.
 REVIEW = []
@@ -141,14 +145,14 @@ page = f'''<!DOCTYPE html>
 <div class="tw"><table id="cmp"><thead><tr><th>안</th><th>L0A 끝</th><th>L0B 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L4 끝</th></tr></thead><tbody>{cmp_}</tbody></table></div>
 <p class="mut" style="margin-top:8px">「대사 전체 = 100%」는 뺀 이름·조각까지 분모에 넣은 것이고, 빈도표가 {nf(len(W))}위(누적 {D["tableCum"]}%)에서 끝나 뒤 구간이 정해지지 않습니다. 「60·70·80%」는 L0·L1을 뺀 나머지의 60·70·80%에서 L2·L3·L4를 끊는 12월 1일 방식입니다.</p>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frow}</tbody></table></div>
-<p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 이 안의 학습 범위는 1~{nf(END)}위이고, 그 뒤는 학습범위 밖입니다.</p>
+<p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 이 안의 학습 범위는 1~{nf(END)}위이고, 그 뒤는 학습범위 제외입니다.</p>
 <p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. L4는 그 뒤 낱말 1,200개. 전체 = 이름과 사전 밖 말을 뺀 상위 {nf(N)}개의 등장 횟수 합.</p></section>
 <section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{g1}{legend}</div></section>
 <section><h2>그래프 2 — L0 제외, {E_["L0B"] + 1}위부터 남은 낱말로</h2><div class="fig">{g2}{legend}</div></section>
 <section><h2>그래프 3 — L0 · L1 제외, {E_["L1"] + 1}위부터 남은 낱말로</h2><div class="fig">{g3}{legend}</div>
 <p class="mut" style="margin-top:8px">가로축은 빈도표가 있는 {nf(N)}위까지입니다(베트남어 페이지는 3,000위까지). 그 뒤의 등장 횟수는 원본이 남아 있지 않습니다.</p></section>
 <section><h2>낱말 목록 — {nf(END)}위가 기준</h2>
-<p class="mut">학습 범위 안에서 가르치지 않을 낱말 {nex}개는 지우지 않고 「○○로 제외」라고 적었고, {nf(END + 1)}위부터는 「학습범위 밖」으로 두었습니다. 사람·지명과 사전에 없는 조각은 빈도표를 만들 때 이미 뺐습니다. 음향 자막 때문에 부풀었을 수 있는 낱말은 musique만 제외로 표시했고, rire · cri · bruit는 실제 대사에도 많이 나와 남겼습니다. 44개 낱말(1,400위 뒤)은 등장 횟수를 되찾지 못해 앞 낱말의 횟수로 채웠습니다.</p>
+<p class="mut">학습 범위 안에서 가르치지 않을 낱말 {nex}개는 지우지 않고 「○○로 제외」라고 적었고, {nf(END + 1)}위부터는 「학습범위 제외」으로 두었습니다. 사람·지명과 사전에 없는 조각은 빈도표를 만들 때 이미 뺐습니다. 음향 자막 때문에 부풀었을 수 있는 낱말은 musique만 제외로 표시했고, rire · cri · bruit는 실제 대사에도 많이 나와 남겼습니다. 44개 낱말(1,400위 뒤)은 등장 횟수를 되찾지 못해 앞 낱말의 횟수로 채웠습니다.</p>
 <div style="margin-top:14px">{lists}</div></section>
 </main></body></html>'''
 open(sys.argv[2], 'w', encoding='utf-8').write(page)

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """「프랑스어 절벽구간과 진행률」 페이지 — 베트남어 페이지(vi tools/review/progress_vi.py)와 같은 차례·표·그래프.
   ~/.venvs/fr/bin/python tools/cliff_fr.py /tmp/x.json && python3 tools/progress_fr.py /tmp/x.json out.html
-구간은 사용자 확정 전 — PICK 안(상위 2,500개 = 100% · vi 끊는 법)으로 임시로 채운다. 확정되면 PICK 만 바꾼다."""
+구간은 사용자 확정 전 — PICK 안(원형 상위 2,500개 · 60·70·80%)으로 임시로 채운다. 확정되면 PICK 만 바꾼다."""
 import csv, json, sys, html, datetime
 from pathlib import Path
 R = Path(__file__).resolve().parents[1]; e = html.escape
 D = json.load(open(sys.argv[1], encoding='utf-8'))
-PICK = 'p2500v'
+PICK = 'p2500'
 M = {m['key']: m for m in D['modes']}[PICK]; E_ = M['ends']; N = M['n']; TOT = M['total']; F = D['f']; W = D['words']
 END = E_['L4']
 LV = ['L0', 'L1', 'L2', 'L3', 'L4']; col = {'L0A': 'c0', 'L0B': 'c1', 'L0': 'c0', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', '밖': 'c4'}
@@ -64,10 +64,10 @@ fq = lambda a, b: f'{nf(F[a - 1])}~{nf(F[b - 1])}번'
 FEAT = [
     ('L0A', 'c0', '말의 뼈대', f'관사·대명사·부정·전치사와 être · avoir · aller · faire · pouvoir · dire. 문장마다 나오는 말입니다. 낱말 하나가 {fq(1, E_["L0A"])} 나옵니다.', 'le · de · je · ce · être · pas · avoir · tu · aller · faire'),
     ('L0B', 'c1', '뼈대 마무리', '묻는 말 qui, 바라고 아는 말 vouloir · savoir, 대답 non · bien · si. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다.', 'qui · vouloir · non · dans · savoir · son · nous · bien · si'),
-    ('L1', 'c2', '기본 동사·형용사', f'날마다 쓰는 동사와 가족·시간·수, 묻는 말(où · quand · comment), 맞장구(voilà · hein · ben). {fq(E_["L0B"] + 1, E_["L1"])}.', 'parler · prendre · penser · attendre · petit · jour · père · ami · problème · truc'),
-    ('L2', 'c3', '생활 낱말', f'집·일·돈·몸·마음을 말하는 낱말과 구어 표현. {fq(E_["L1"] + 1, E_["L2"])}.', 'famille · travail · voiture · payer · chambre · oublier · envie · boire · photo · pays'),
-    ('L3', 'c5', '장면 낱말', f'직업·사건·성격을 말하는 낱말과 장면마다 다른 물건 이름. {fq(E_["L2"] + 1, E_["L3"])}이라 한 편에 한두 번만 나옵니다.', 'vérité · médecin · lettre · expliquer · protéger · journal · conseil · imaginer · détester'),
-    ('L4', 'c6', '분야 낱말', f'음식·학교·병원·일 같은 분야에 들어가야 쓰는 낱말. {fq(E_["L3"] + 1, END)}뿐이라 순위가 우연에 가깝습니다.', 'déjeuner · poisson · magasin · étage · douche · étudier · fromage · divorce · dessiner'),
+    ('L1', 'c2', '기본 동사·형용사', f'날마다 쓰는 동사와 가족·시간·수, 묻는 말(où · quand · comment), 맞장구(voilà · ok · désolé). {fq(E_["L0B"] + 1, E_["L1"])}.', 'parler · prendre · penser · regarder · petit · vie · mère · famille · musique · essayer'),
+    ('L2', 'c3', '생활 낱말', f'집·일·돈·몸·마음을 말하는 낱말과 구어 표현, 날·주·모임. {fq(E_["L1"] + 1, E_["L2"])}.', 'dormir · semaine · chef · préparer · fête · prix · soirée · journal · surprise · détester'),
+    ('L3', 'c5', '장면 낱말', f'직업·사건·성격·감정을 말하는 낱말과 장면마다 다른 물건 이름. {fq(E_["L2"] + 1, E_["L3"])}이라 한 편에 한두 번만 나옵니다.', 'cuisine · radio · chanson · professeur · voisin · colère · métier · fumer · chanter · traverser'),
+    ('L4', 'c6', '분야 낱말', f'여행·집·몸·일 같은 분야에 들어가야 쓰는 낱말. {fq(E_["L3"] + 1, END)}뿐이라 순위가 우연에 가깝습니다.', 'habiter · étranger · montagne · bouteille · gare · week-end · repas · invité · réparer · rassurer'),
 ]
 frow = ''.join(f'<tr><th><span class="dot {c}"></span>{n}</th><td class="tx"><b>{t}</b></td><td class="tx">{d}</td><td class="tx" lang="fr">{x}</td></tr>' for n, c, t, d, x in FEAT)
 
@@ -125,7 +125,7 @@ page = f'''<!DOCTYPE html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
 {style}</head><body><main>
 <header><h1>프랑스어 절벽구간과 진행률</h1>
-<p class="mut">{now} 기준입니다. <b>절벽구간은 아직 확정 전입니다.</b> 아래 숫자는 여섯 안 가운데 「{e(M["label"])}」(L0 1~{E_["L0B"]}위 · L1 ~{E_["L1"]} · L2 ~{E_["L2"]} · L3 ~{E_["L3"]} · L4 ~{nf(END)}위, 원형 낱말 단위)로 임시로 채운 것입니다. 안이 정해지면 다시 냅니다. 회화는 65편입니다.</p></header>
+<p class="mut">{now} 기준입니다. <b>절벽구간은 아직 확정 전이고, L4는 다시 산정 중입니다.</b> 「L3 끝 뒤 1,200개」는 베트남어만 쓰는 방식이라 뺐습니다(12-02 밤). 아래 숫자는 여섯 안 가운데 「{e(M["label"])}」(L0 1~{E_["L0B"]}위 · L1 ~{E_["L1"]} · L2 ~{E_["L2"]} · L3 ~{E_["L3"]} · L4 ~{nf(END)}위, 원형 낱말 단위)로 임시로 채운 것입니다. 안이 정해지면 다시 냅니다. 회화는 65편입니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{''.join(drow(l) for l in LV)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">옛 회화 65편은 장면을 먼저 정하고 쓴 것입니다. 여기서는 임시로, 그 레벨까지 익히면 대사 낱말의 90% 이상을 아는 가장 낮은 레벨에 놓고 나머지는 L4에 두었습니다. 구간이 확정되면 베트남어와 같은 기준(레벨 밖 낱말 4종류 이하, 그 레벨 낱말을 실제로 쓰는 편)으로 다시 고릅니다. L1~L3는 절벽구간 낱말에 맞춰 새로 씁니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐입니다. 새 회화는 아직 쓰지 않았습니다.</p></section>
@@ -138,7 +138,7 @@ page = f'''<!DOCTYPE html>
 <div class="tw" style="margin-top:12px"><table><thead><tr><th>묶음</th><th>레벨</th><th>편 수</th><th style="text-align:left">상태</th><th style="text-align:left">메모</th></tr></thead><tbody>{brows}</tbody></table></div></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
-<p class="wait"><b>확정 전.</b> 이 표는 「{e(M["label"])}」 안입니다. 다른 안은 아래 「고를 안」 표에 있습니다.</p>
+<p class="wait"><b>확정 전 · L4 다시 산정 중.</b> 이 표는 「{e(M["label"])}」 안입니다. 다른 안은 아래 「고를 안」 표에 있습니다.</p>
 {bars}
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>전체 누적</th><th>낱말 100개당 %p</th><th class="grp">지금 회화 65편에서 아는 낱말(누적)</th></tr></thead><tbody>{ctab}</tbody></table></div>
 <h2 style="margin-top:22px">고를 안</h2>
@@ -146,7 +146,7 @@ page = f'''<!DOCTYPE html>
 <p class="mut" style="margin-top:8px">「대사 전체 = 100%」는 뺀 이름·조각까지 분모에 넣은 것이고, 빈도표가 {nf(len(W))}위(누적 {D["tableCum"]}%)에서 끝나 뒤 구간이 정해지지 않습니다. 「60·70·80%」는 L0·L1을 뺀 나머지의 60·70·80%에서 L2·L3·L4를 끊는 12월 1일 방식입니다.</p>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frow}</tbody></table></div>
 <p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 이 안의 학습 범위는 1~{nf(END)}위이고, 그 뒤는 학습범위 제외입니다.</p>
-<p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. L4는 그 뒤 낱말 1,200개. 전체 = 이름과 사전 밖 말을 뺀 상위 {nf(N)}개의 등장 횟수 합.</p></section>
+<p class="mut" style="margin-top:6px">끊는 법(it·es·pt·ru 와 같은 조건): L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%. 감탄사 10개(oh · ah · hein · ben · eh · hé · euh · chut · aïe · hélas)는 모집단에서 뺐습니다. 빈도표가 2,502개까지라 감탄사를 빼면 모집단은 2,500이 아니라 {nf(N)}개입니다. 전체 = 이름과 사전 밖 말을 뺀 상위 {nf(N)}개의 등장 횟수 합.</p></section>
 <section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{g1}{legend}</div></section>
 <section><h2>그래프 2 — L0 제외, {E_["L0B"] + 1}위부터 남은 낱말로</h2><div class="fig">{g2}{legend}</div></section>
 <section><h2>그래프 3 — L0 · L1 제외, {E_["L1"] + 1}위부터 남은 낱말로</h2><div class="fig">{g3}{legend}</div>

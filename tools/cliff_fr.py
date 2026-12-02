@@ -8,6 +8,9 @@ from pathlib import Path
 R = Path(__file__).resolve().parents[1]
 TOTAL = 125880443
 rows = list(csv.DictReader(open(R / 'data/cliff/fr_lemma_freq.csv', encoding='utf-8')))
+# 감탄사(소리만 내는 말)는 모집단에서 뺀다 — it·es·pt·ru 와 같은 조건(uk 공지 12-02 밤). 인사·대답(merci·bonjour·ouais·ok…)은 낱말로 남긴다.
+INTJ = {'oh', 'ah', 'hein', 'ben', 'eh', 'hé', 'euh', 'chut', 'aïe', 'hélas'}
+rows = [r for r in rows if r['word'] not in INTJ]
 f = [int(r['freq']) for r in rows]
 rank = {r['word']: i + 1 for i, r in enumerate(rows)}
 
@@ -32,9 +35,9 @@ def levels(total, vi=False, n=None):
     else: tail = ends(rest, l1, [60, 70, 80])
     return {k: (v if v and v <= n else None) for k, v in zip(['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4'], [a, b, l1] + tail)}
 
-MODES = [('all', '대사 전체 = 100% · 60·70·80%', None, False), ('allv', '대사 전체 = 100% · vi 끊는 법', None, True),
-         ('p2000', '상위 2,000개 = 100% · 60·70·80%', 2000, False), ('p2000v', '상위 2,000개 = 100% · vi 끊는 법', 2000, True),
-         ('p2500', '상위 2,500개 = 100% · 60·70·80%', 2500, False), ('p2500v', '상위 2,500개 = 100% · vi 끊는 법', 2500, True)]
+MODES = [('all', '대사 전체 = 100% · 60·70·80%', None, False), ('allv', '대사 전체 = 100% · vi 끊는 법(베트남어 전용)', None, True),
+         ('p2000', '상위 2,000개 = 100% · 60·70·80%', 2000, False), ('p2000v', '상위 2,000개 = 100% · vi 끊는 법(베트남어 전용)', 2000, True),
+         ('p2500', '원형 상위 2,500개 = 100% · 60·70·80%(it·es·pt·ru 조건)', 2500, False), ('p2500v', '상위 2,500개 = 100% · vi 끊는 법(베트남어 전용 — 쓰지 않음)', 2500, True)]
 
 import spacy
 nlp = spacy.load('fr_core_news_sm')
@@ -89,7 +92,7 @@ def place(lv, e):
 ntok = sum(len(l) for e in eps for l in e['lines'])
 modes = []
 for key, label, pop, vi in MODES:
-    n = pop or len(f); total = sum(f[:pop]) if pop else TOTAL
+    n = min(pop, len(f)) if pop else len(f); total = sum(f[:n]) if pop else TOTAL
     lv = levels(total, vi, n)
     modes.append({'key': key, 'label': label, 'n': n, 'total': total, 'pop': bool(pop), 'vi': vi, 'ends': lv, 'rows': table(lv, total, n),
                   'place': [place(lv, e) for e in eps]})

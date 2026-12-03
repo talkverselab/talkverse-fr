@@ -1,0 +1,1054 @@
+{
+ "id": "l2_travel_03",
+ "region": "R2",
+ "island": "travel",
+ "kind": "shadow",
+ "title": "숲 산책길, 길을 안다던 위고와 같은 말 앞을 또 지나간다",
+ "emoji": "✈️",
+ "scene": "숲속 산책길, 해 질 무렵",
+ "where": "숲속 산책길, 해 질 무렵",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "expressions": [
+  "Mais non",
+  "je m'en souviens",
+  "Aucun risque",
+  "je te jure",
+  "T'en es capable"
+ ],
+ "keys": [
+  {
+   "fr": "Mais non",
+   "turn": 2,
+   "ko": "아니라니까 — 상대 걱정이나 말을 가볍게 부정할 때"
+  },
+  {
+   "fr": "je m'en souviens",
+   "turn": 3,
+   "ko": "나 그거 기억나 — 본 적이 있다고 할 때"
+  },
+  {
+   "fr": "Aucun risque",
+   "turn": 8,
+   "ko": "위험할 거 하나도 없어 — 안심시킬 때"
+  },
+  {
+   "fr": "je te jure",
+   "turn": 9,
+   "ko": "맹세하는데, 진짜로 — 경고나 다짐에 힘을 줄 때"
+  },
+  {
+   "fr": "T'en es capable",
+   "turn": 10,
+   "ko": "넌 그거 할 수 있어 — 해낸 사람을 북돋울 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Attends. Ce cheval noir, on l'a déjà vu, non ?",
+   "rd": "아땅. 쓰 슈발 누아르, 옹 라 데쟈 뷔, 농?",
+   "ko": "잠깐. 저 검은 말, 아까 본 거 아니야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Attends",
+     "attend",
+     ""
+    ],
+    [
+     "cheval",
+     "cheval",
+     ""
+    ],
+    [
+     "noir",
+     "noir",
+     ""
+    ],
+    [
+     "déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "vu",
+     "voir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Attends",
+     "attend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "cheval",
+     "cheval",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "noir",
+     "noir",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vu",
+     "voir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Mais non. C'est un cheval différent.",
+   "rd": "메 농. 쎄 땡 슈발 디페랑.",
+   "ko": "아니야. 다른 말이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "cheval",
+     "cheval",
+     ""
+    ],
+    [
+     "différent",
+     "différent",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "cheval",
+     "cheval",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "C'est le même, je m'en souviens ! On tourne en rond dans ce bois.",
+   "rd": "쎄 르 멤, 쥬 망 쑤비앵! 옹 뚜른 앙 롱 당 쓰 부아.",
+   "ko": "같은 말이야, 기억난다고! 우리 이 숲에서 뱅뱅 돌고 있잖아.",
+   "note": "tourner en rond = 제자리를 맴돌다",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "souviens",
+     "souvenir",
+     ""
+    ],
+    [
+     "tourne",
+     "tourne",
+     ""
+    ],
+    [
+     "rond",
+     "rond",
+     ""
+    ],
+    [
+     "bois",
+     "boire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "souviens",
+     "souvenir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "tourne",
+     "tourne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rond",
+     "rond",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "bois",
+     "bois",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Calme-toi, je connais cet endroit. C'est à gauche, juste après l'eau.",
+   "rd": "깔므 뚜아, 쥬 꼬네 쎄 땅드루아. 쎄 따 고슈, 쥐스뜨 아프레 로.",
+   "ko": "진정해, 나 여기 알아. 저 물만 건너면 바로 왼쪽이야.",
+   "note": "eau = 물",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "endroit",
+     "endroit",
+     ""
+    ],
+    [
+     "gauche",
+     "gauche",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "eau",
+     "eau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "toi",
+     "toi",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "connais",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cet",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "endroit",
+     "endroit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "gauche",
+     "gauche",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "eau",
+     "eau",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Et on passe comment ?",
+   "rd": "에 옹 빠쓰 꼬망?",
+   "ko": "근데 어떻게 건너?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "passe",
+     "passer",
+     ""
+    ],
+    [
+     "comment",
+     "comment",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "passe",
+     "passer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "On saute.",
+   "rd": "옹 쏘뜨.",
+   "ko": "뛰어넘지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "saute",
+     "saute",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "saute",
+     "saute",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Sauter ? C'est pas un jeu ! C'est dangereux, et il fait presque noir.",
+   "rd": "쏘떼? 쎄 빠 앵 죄! 쎄 당쥬뢰, 에 일 페 프레스끄 누아르.",
+   "ko": "뛰어? 장난이 아니야! 위험하다고, 거의 깜깜해졌고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Sauter",
+     "sauter",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "jeu",
+     "jeu",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "presque",
+     "presque",
+     ""
+    ],
+    [
+     "noir",
+     "noir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Sauter",
+     "sauter",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "jeu",
+     "jeu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dangereux",
+     "dangereux",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "noir",
+     "noir",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Aucun risque. Donne-moi ton bras, et tu me lâches pas.",
+   "rd": "오꾕 리스끄. 돈 무아 똥 브라, 에 뛰 므 라슈 빠.",
+   "ko": "위험할 거 하나도 없어. 팔 이리 줘, 절대 놓지 말고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "risque",
+     "risque",
+     ""
+    ],
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "bras",
+     "bras",
+     ""
+    ],
+    [
+     "lâches",
+     "lâcher",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Aucun",
+     "aucun",
+     "DET",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "risque",
+     "risque",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ton",
+     "ton",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bras",
+     "bra",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "lâches",
+     "lâcher",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Si je tombe, je te jure…",
+   "rd": "씨 쥬 똥브, 쥬 뜨 쥐르…",
+   "ko": "나 빠지면, 진짜 가만 안 둬…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "tombe",
+     "tombe",
+     ""
+    ],
+    [
+     "jure",
+     "jurer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "tombe",
+     "tombe",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "jure",
+     "jurer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "…",
+     "…",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Tu vois ? T'en es capable. Et regarde, là, derrière les arbres !",
+   "rd": "뛰 부아? 땅 네 까빠블. 에 르가르드, 라, 데리에르 레 자르브르!",
+   "ko": "봤지? 너도 할 수 있잖아. 그리고 저기 봐, 나무 뒤에!",
+   "note": "arbre = 나무",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "vois",
+     "voir",
+     ""
+    ],
+    [
+     "capable",
+     "capable",
+     ""
+    ],
+    [
+     "regarde",
+     "regarder",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "arbres",
+     "arbre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vois",
+     "voi",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "es",
+     "être",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "capable",
+     "capable",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "regarde",
+     "regarder",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "arbres",
+     "arbre",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "La voiture ! Et le cheval noir, juste à côté.",
+   "rd": "라 부아뛰르! 에 르 슈발 누아르, 쥐스뜨 아 꼬떼.",
+   "ko": "차다! 그리고 그 검은 말도, 바로 옆에 있네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "voiture",
+     "voiture",
+     ""
+    ],
+    [
+     "cheval",
+     "cheval",
+     ""
+    ],
+    [
+     "noir",
+     "noir",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "côté",
+     "côté",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "voiture",
+     "voiture",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "cheval",
+     "cheval",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "noir",
+     "noir",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Bon, d'accord. C'était le même cheval.",
+   "rd": "봉, 다꼬르. 쎄떼 르 멤 슈발.",
+   "ko": "그래, 알았어. 같은 말이었네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "accord",
+     "accord",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "cheval",
+     "cheval",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "même",
+     "même",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "cheval",
+     "cheval",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Bravo. La prochaine fois, c'est moi qui lis la carte.",
+   "rd": "브라보. 라 프로셴 푸아, 쎄 무아 끼 리 라 까르뜨.",
+   "ko": "잘했다. 다음엔 지도는 내가 본다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "prochaine",
+     "prochain",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "carte",
+     "carte",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "prochaine",
+     "prochain",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "carte",
+     "carte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

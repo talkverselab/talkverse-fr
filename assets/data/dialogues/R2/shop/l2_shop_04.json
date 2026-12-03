@@ -1,0 +1,865 @@
+{
+ "id": "l2_shop_04",
+ "region": "R2",
+ "island": "shop",
+ "kind": "shadow",
+ "title": "위고가 비밀이라며 고르던 크리스마스 선물이 알고 보니 내 것이다",
+ "emoji": "🛍️",
+ "scene": "선물 가게",
+ "where": "선물 가게",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "expressions": [
+  "C'est un secret",
+  "promis",
+  "t'as gagné",
+  "Mais si",
+  "Bien essayé"
+ ],
+ "keys": [
+  {
+   "fr": "C'est un secret",
+   "turn": 3,
+   "ko": "비밀이야 — 말해 줄 수 없다고 할 때"
+  },
+  {
+   "fr": "promis",
+   "turn": 4,
+   "ko": "약속할게 — 꼭 그러겠다고 다짐할 때"
+  },
+  {
+   "fr": "t'as gagné",
+   "turn": 9,
+   "ko": "네가 이겼어, 졌다 — 상대 말이 맞다고 물러설 때"
+  },
+  {
+   "fr": "Mais si",
+   "turn": 10,
+   "ko": "아니야, 그렇지 않아 — 부정하는 말에 맞설 때"
+  },
+  {
+   "fr": "Bien essayé",
+   "turn": 12,
+   "ko": "시도는 좋았어 — 상대 꾀에 안 넘어갈 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Bon, aide-moi. Je cherche un cadeau de Noël pour quelqu'un.",
+   "rd": "봉, 에드 무아. 쥬 셰르슈 앵 까도 드 노엘 뿌르 껠깽.",
+   "ko": "자, 좀 도와줘. 누구 줄 크리스마스 선물을 찾고 있거든.",
+   "note": "cadeau = 선물",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "aide",
+     "aide",
+     ""
+    ],
+    [
+     "cherche",
+     "cherche",
+     ""
+    ],
+    [
+     "cadeau",
+     "cadeau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "aide",
+     "aide",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "cherche",
+     "cherche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "cadeau",
+     "cadeau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "quelqu'",
+     "quelque",
+     "DET",
+     "Definite=Ind|Number=Sing|PronType=Art"
+    ],
+    [
+     "un",
+     "un",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Pour ton frère ?",
+   "rd": "뿌르 똥 프레르?",
+   "ko": "네 동생 거?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "frère",
+     "frère",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ton",
+     "ton",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "frère",
+     "frère",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Non. C'est un secret.",
+   "rd": "농. 쎄 땡 쓰크레.",
+   "ko": "아니. 비밀이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "secret",
+     "secret",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "secret",
+     "secret",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Allez, raconte ! Je dis rien, promis.",
+   "rd": "알레, 라꽁뜨! 쥬 디 리앵, 프로미.",
+   "ko": "아, 말해 봐! 아무한테도 말 안 할게, 약속.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "raconte",
+     "racont",
+     ""
+    ],
+    [
+     "promis",
+     "promis",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "raconte",
+     "racont",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "promis",
+     "promis",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Non non. Dis-moi seulement, tu préfères ce sac ou ce livre de voyage ?",
+   "rd": "농 농. 디 무아 쐴르망, 뛰 프레페르 쓰 싹 우 쓰 리브르 드 부아야쥬?",
+   "ko": "안 돼. 이것만 말해 줘, 이 가방이 좋아, 아니면 이 여행 책이 좋아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "seulement",
+     "seulement",
+     ""
+    ],
+    [
+     "préfères",
+     "préfère",
+     ""
+    ],
+    [
+     "sac",
+     "sac",
+     ""
+    ],
+    [
+     "livre",
+     "livre",
+     ""
+    ],
+    [
+     "voyage",
+     "voyage",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "préfères",
+     "préfère",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "sac",
+     "sac",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "livre",
+     "livre",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "voyage",
+     "voyage",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Moi ? Le livre, sûrement. Mais c'est pas pour moi, hein ?",
+   "rd": "무아? 르 리브르, 쒸르망. 메 쎄 빠 뿌르 무아, 엥?",
+   "ko": "나? 당연히 책이지. 근데 내 선물은 아니지, 응?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "livre",
+     "livre",
+     ""
+    ],
+    [
+     "sûrement",
+     "sûrement",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "livre",
+     "livre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "sûrement",
+     "sûrement",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "hein",
+     "hein",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Euh… non. C'est pour un copain. Un garçon qui te ressemble beaucoup.",
+   "rd": "으… 농. 쎄 뿌르 앵 꼬뺑. 앵 가르쏭 끼 뜨 르쌍블 보꾸.",
+   "ko": "어… 아니. 친구 거야. 너랑 엄청 닮은 애.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Euh",
+     "euh",
+     ""
+    ],
+    [
+     "copain",
+     "copain",
+     ""
+    ],
+    [
+     "garçon",
+     "garçon",
+     ""
+    ],
+    [
+     "ressemble",
+     "ressembler",
+     ""
+    ],
+    [
+     "beaucoup",
+     "beaucoup",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Euh",
+     "euh",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "copain",
+     "copain",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "garçon",
+     "garçon",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "te",
+     "te",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ressemble",
+     "ressembler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Hugo. Tu mens très mal, tu sais.",
+   "rd": "위고. 뛰 망 트레 말, 뛰 쎄.",
+   "ko": "위고. 너 거짓말 진짜 못한다, 알지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "mens",
+     "men",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ],
+    [
+     "sais",
+     "savoir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "mens",
+     "men",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "sais",
+     "sai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Bon, d'accord, c'est pour toi. Voilà, t'as gagné, y a plus de surprise.",
+   "rd": "봉, 다꼬르, 쎄 뿌르 뚜아. 부알라, 따 가녜, 이 아 쁠뤼 드 쒸르프리즈.",
+   "ko": "그래, 알았어, 네 거야. 됐지, 네가 이겼어, 이제 깜짝 선물은 없다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "accord",
+     "accord",
+     ""
+    ],
+    [
+     "Voilà",
+     "voilà",
+     ""
+    ],
+    [
+     "gagné",
+     "gagner",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "surprise",
+     "surprise",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "as",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "gagné",
+     "gagner",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "surprise",
+     "surprise",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Mais si ! Je vais tout oublier, promis.",
+   "rd": "메 씨! 쥬 베 뚜 뚜블리에, 프로미.",
+   "ko": "아니야, 있어! 나 다 잊어버릴게, 약속.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "oublier",
+     "oublier",
+     ""
+    ],
+    [
+     "promis",
+     "promis",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "oublier",
+     "oublier",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "promis",
+     "promis",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Puisque t'es là, tu peux aussi le payer, non ?",
+   "rd": "쀠스끄 떼 라, 뛰 뾔 오씨 르 뻬예, 농?",
+   "ko": "어차피 온 김에, 계산도 네가 하면 되겠네, 안 그래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "aussi",
+     "aussi",
+     ""
+    ],
+    [
+     "payer",
+     "payer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "peux",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "payer",
+     "payer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Bien essayé. Je t'attends dehors.",
+   "rd": "비앵 에쎄예. 쥬 따땅 드오르.",
+   "ko": "시도는 좋았어. 밖에서 기다릴게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bien",
+     "bien",
+     ""
+    ],
+    [
+     "essayé",
+     "essayer",
+     ""
+    ],
+    [
+     "attends",
+     "attendre",
+     ""
+    ],
+    [
+     "dehors",
+     "dehors",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "essayé",
+     "essayer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "attends",
+     "attendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dehors",
+     "dehor",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

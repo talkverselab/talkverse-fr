@@ -1,0 +1,628 @@
+{
+ "id": "l1_work_04",
+ "region": "R1",
+ "island": "work",
+ "kind": "shadow",
+ "title": "레아가 새로 온 사람을 신입인 줄 알고 챙기려 든다",
+ "emoji": "💼",
+ "scene": "사무실 복도",
+ "where": "사무실 복도",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "expressions": [
+  "je crois",
+  "comme moi",
+  "t'es sûre",
+  "c'est pas vrai"
+ ],
+ "keys": [
+  {
+   "fr": "je crois",
+   "turn": 4,
+   "ko": "~인 것 같아 — 확실하진 않지만 그렇게 생각할 때"
+  },
+  {
+   "fr": "comme moi",
+   "turn": 5,
+   "ko": "나처럼, 나랑 똑같이"
+  },
+  {
+   "fr": "t'es sûre",
+   "turn": 6,
+   "ko": "확실해? — 상대 말을 못 믿겠을 때(남자한테는 t'es sûr, 소리는 같다)"
+  },
+  {
+   "fr": "c'est pas vrai",
+   "turn": 9,
+   "ko": "말도 안 돼! 설마! — 믿기 힘든 말을 들었을 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Tu vois la fille qui parle avec Hugo ?",
+   "rd": "뛰 부아 라 피유 끼 빠를르 아벡 위고?",
+   "ko": "위고랑 얘기하는 저 여자 보여?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "vois",
+     "voir",
+     ""
+    ],
+    [
+     "fille",
+     "fille",
+     ""
+    ],
+    [
+     "parle",
+     "parler",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vois",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fille",
+     "fille",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "parle",
+     "parler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Celle avec le café ?",
+   "rd": "쎌 아벡 르 까페?",
+   "ko": "커피 든 사람?",
+   "note": "café = 커피",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "café",
+     "café",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Celle",
+     "celui",
+     "PRON",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "café",
+     "café",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Oui. Elle est nouvelle. Elle a quoi, vingt ans ?",
+   "rd": "위. 엘 레 누벨. 엘 라 꾸아, 뱅 땅?",
+   "ko": "응. 새로 왔대. 몇 살일까, 스무 살?",
+   "note": "vingt = 스물",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "nouvelle",
+     "nouveau",
+     ""
+    ],
+    [
+     "ans",
+     "an",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "nouvelle",
+     "nouveau",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ans",
+     "an",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Plus, je crois.",
+   "rd": "쁠뤼스, 쥬 크루아.",
+   "ko": "더 될걸.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Plus",
+     "plus",
+     ""
+    ],
+    [
+     "crois",
+     "croire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crois",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Elle est comme moi, le premier jour. Elle connaît personne.",
+   "rd": "엘 레 꼼 무아, 르 프르미에 쥬르. 엘 꼬네 뻬르쏜.",
+   "ko": "첫날의 나 같아. 아는 사람이 아무도 없잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "premier",
+     "premier",
+     ""
+    ],
+    [
+     "jour",
+     "jour",
+     ""
+    ],
+    [
+     "connaît",
+     "connaître",
+     ""
+    ],
+    [
+     "personne",
+     "personne",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "premier",
+     "premier",
+     "ADJ",
+     "Gender=Masc|NumType=Ord|Number=Sing"
+    ],
+    [
+     "jour",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "connaît",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "personne",
+     "personn",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "T'es sûre ?",
+   "rd": "떼 쒸르?",
+   "ko": "확실해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sûre",
+     "sûre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "sûre",
+     "sûre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Mais oui. Je vais lui dire bonjour.",
+   "rd": "메 위. 쥬 베 뤼 디르 봉쥬르.",
+   "ko": "그렇다니까. 내가 가서 인사해야지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "oui",
+     "oui",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "bonjour",
+     "bonjour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Oui, c'est vrai, elle est nouvelle. C'est notre nouvelle chef.",
+   "rd": "위, 쎄 브레, 엘 레 누벨. 쎄 노트르 누벨 쉐프.",
+   "ko": "응, 새로 온 건 맞아. 우리 새 팀장님이야.",
+   "note": "chef = 상사, 팀장",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "vrai",
+     "vrai",
+     ""
+    ],
+    [
+     "nouvelle",
+     "nouveau",
+     ""
+    ],
+    [
+     "chef",
+     "chef",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "nouvelle",
+     "nouveau",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "notre",
+     "notre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "nouvelle",
+     "nouveau",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "chef",
+     "chef",
+     "NOUN",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Quoi ? Notre chef ? C'est pas vrai !",
+   "rd": "꾸아? 노트르 쉐프? 쎄 빠 브레!",
+   "ko": "뭐? 팀장님? 말도 안 돼!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "chef",
+     "chef",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "vrai",
+     "vrai",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "Notre",
+     "notre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "chef",
+     "chef",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Si. Et elle nous regarde, là.",
+   "rd": "씨. 에 엘 누 르가르드, 라.",
+   "ko": "맞아. 그리고 지금 우리 보고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "regarde",
+     "regarder",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "nous",
+     "nous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "regarde",
+     "regarder",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  }
+ ]
+}

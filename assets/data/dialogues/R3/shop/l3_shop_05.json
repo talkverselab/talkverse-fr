@@ -1,0 +1,1436 @@
+{
+ "id": "l3_shop_05",
+ "region": "R3",
+ "island": "shop",
+ "kind": "shadow",
+ "title": "휴가 마지막 저녁에 식당에 갔더니 예약이 내일로 잡혀 있다",
+ "emoji": "🛍️",
+ "scene": "식당 입구",
+ "where": "식당 입구",
+ "speakers": {
+  "A": "{name}",
+  "C": "Serveur"
+ },
+ "register": "polite",
+ "expressions": [
+  "Au nom de",
+  "C'est étrange",
+  "tout est plein",
+  "Je ne peux pas rater ça",
+  "mourir de faim",
+  "Rien ne vous empêche de",
+  "tenir compagnie"
+ ],
+ "keys": [
+  {
+   "fr": "Au nom de",
+   "turn": 2,
+   "ko": "~의 이름으로 (예약했어요)"
+  },
+  {
+   "fr": "C'est étrange",
+   "turn": 4,
+   "ko": "이상하네요 — 예상과 다를 때"
+  },
+  {
+   "fr": "tout est plein",
+   "turn": 9,
+   "ko": "자리가 꽉 찼어요"
+  },
+  {
+   "fr": "Je ne peux pas rater ça",
+   "turn": 10,
+   "ko": "이건 놓칠 수 없어요"
+  },
+  {
+   "fr": "mourir de faim",
+   "turn": 12,
+   "ko": "배고파 죽겠다"
+  },
+  {
+   "fr": "Rien ne vous empêche de",
+   "turn": 13,
+   "ko": "~하셔도 아무 문제 없어요 — 부드럽게 권할 때"
+  },
+  {
+   "fr": "tenir compagnie",
+   "turn": 14,
+   "ko": "곁에 있어 주다, 말동무가 되다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonsoir. Vous avez réservé ?",
+   "rd": "봉수아르. 부 자베 레제르베?",
+   "ko": "안녕하세요. 예약하셨나요?",
+   "note": "réserver = 예약하다",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "réservé",
+     "réserver",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "réservé",
+     "réserver",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonsoir. Oui, une table pour deux, à sept heures. Au nom de {name}.",
+   "rd": "봉수아르. 위, 윈 따블르 뿌르 되, 아 쎄 뙤르. 오 농 드 {name}.",
+   "ko": "안녕하세요. 네, 일곱 시에 두 명이요. {name} 이름으로 했어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "table",
+     "table",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ],
+    [
+     "nom",
+     "nom",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "table",
+     "table",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "nom",
+     "nom",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Voyons... Je ne vous trouve pas sur la liste de ce soir.",
+   "rd": "부아용… 쥬 느 부 트루브 빠 쒸르 라 리스뜨 드 쓰 수아르.",
+   "ko": "어디 보자… 오늘 저녁 명단에는 안 보이는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "trouve",
+     "trouver",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "liste",
+     "liste",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "trouve",
+     "trouver",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "liste",
+     "liste",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "C'est étrange. J'ai appelé hier, pourtant.",
+   "rd": "쎄 떼트랑쥬. 줴 아쁠레 이에르, 뿌르땅.",
+   "ko": "이상하네요. 분명히 어제 전화했는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "étrange",
+     "étrange",
+     ""
+    ],
+    [
+     "appelé",
+     "appeler",
+     ""
+    ],
+    [
+     "hier",
+     "hier",
+     ""
+    ],
+    [
+     "pourtant",
+     "pourtant",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "étrange",
+     "étrange",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "appelé",
+     "appeler",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Ah, voilà. Sept heures, deux personnes... mais demain soir.",
+   "rd": "아, 부알라. 쎄 뙤르, 되 뻬르쏜… 메 드맹 수아르.",
+   "ko": "아, 여기 있네요. 일곱 시, 두 분… 그런데 내일 저녁이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "voilà",
+     "voilà",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ],
+    [
+     "personnes",
+     "personne",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "voilà",
+     "voilà",
+     "VERB",
+     "Tense=Pres|VerbForm=Part"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "personnes",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Demain ?",
+   "rd": "드맹?",
+   "ko": "내일요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Oui, demain. C'est écrit là, regardez.",
+   "rd": "위, 드맹. 쎄 떼크리 라, 르가르데.",
+   "ko": "네, 내일요. 여기 적혀 있어요, 보세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "écrit",
+     "écrire",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "regardez",
+     "regarder",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "écrit",
+     "écrire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "regardez",
+     "regarder",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Non, non, c'est impossible. Demain, je serai dans l'avion. C'est mon dernier soir de vacances !",
+   "rd": "농, 농, 쎄 땡뽀씨블르. 드맹, 쥬 스레 당 라비옹. 쎄 몽 데르니에 수아르 드 바깡쓰!",
+   "ko": "아니, 그건 안 돼요. 내일은 비행기 안에 있을 거예요. 오늘이 휴가 마지막 저녁이라고요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "impossible",
+     "impossible",
+     ""
+    ],
+    [
+     "Demain",
+     "demain",
+     ""
+    ],
+    [
+     "avion",
+     "avion",
+     ""
+    ],
+    [
+     "dernier",
+     "dernier",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "vacances",
+     "vacances",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "impossible",
+     "impossible",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "serai",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "avion",
+     "avion",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "dernier",
+     "dernier",
+     "ADJ",
+     "Gender=Masc|NumType=Ord|Number=Sing"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vacances",
+     "vacance",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Je suis désolé, mais ce soir, tout est plein. Même un ministre devrait attendre.",
+   "rd": "쥬 쒸 데졸레, 메 쓰 수아르, 뚜 떼 쁠랭. 멤 앵 미니스트르 드브레 아땅드르.",
+   "ko": "죄송하지만 오늘 저녁은 자리가 꽉 찼어요. 장관이 와도 기다려야 할 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "désolé",
+     "désolé",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "plein",
+     "plein",
+     ""
+    ],
+    [
+     "Même",
+     "même",
+     ""
+    ],
+    [
+     "ministre",
+     "ministre",
+     ""
+    ],
+    [
+     "devrait",
+     "devoir",
+     ""
+    ],
+    [
+     "attendre",
+     "attendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "désolé",
+     "désolé",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tout",
+     "tout",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "plein",
+     "plein",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "ministre",
+     "ministre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "devrait",
+     "devoir",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "attendre",
+     "attendre",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "S'il vous plaît. Je rêve de ce dîner depuis une semaine. Je ne peux pas rater ça.",
+   "rd": "씰 부 쁠레. 쥬 레브 드 쓰 디네 드쀠 쥔 스멘. 쥬 느 쁘 빠 라떼 싸.",
+   "ko": "부탁드려요. 일주일 전부터 이 저녁만 기다렸어요. 이건 놓칠 수 없어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "plaît",
+     "plaire",
+     ""
+    ],
+    [
+     "rêve",
+     "rêve",
+     ""
+    ],
+    [
+     "dîner",
+     "dîner",
+     ""
+    ],
+    [
+     "semaine",
+     "semaine",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "rater",
+     "rater",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "plaît",
+     "plaire",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "rêve",
+     "rêve",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "dîner",
+     "dîner",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "semaine",
+     "semaine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "peux",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rater",
+     "rater",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ça",
+     "ça",
+     "ADJ",
+     "Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Bon. Une table va probablement se libérer vers neuf heures. Mais il faut être patient.",
+   "rd": "봉. 윈 따블르 바 프로바블르망 쓰 리베레 베르 뇌 뵈르. 메 일 포 떼트르 빠씨앙.",
+   "ko": "음. 아홉 시쯤 아마 한 테이블이 빌 거예요. 다만 좀 기다리셔야 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "table",
+     "table",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "probablement",
+     "probablement",
+     ""
+    ],
+    [
+     "libérer",
+     "libérer",
+     ""
+    ],
+    [
+     "neuf",
+     "neuf",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ],
+    [
+     "faut",
+     "falloir",
+     ""
+    ],
+    [
+     "patient",
+     "patient",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "table",
+     "table",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "libérer",
+     "libérer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "neuf",
+     "neuf",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "faut",
+     "falloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "être",
+     "être",
+     "AUX",
+     "VerbForm=Inf"
+    ],
+    [
+     "patient",
+     "patient",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Neuf heures ? Je vais mourir de faim avant.",
+   "rd": "뇌 뵈르? 쥬 베 무리르 드 팽 아방.",
+   "ko": "아홉 시요? 그 전에 배고파 죽을 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "heures",
+     "heure",
+     ""
+    ],
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "mourir",
+     "mourir",
+     ""
+    ],
+    [
+     "faim",
+     "faim",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mourir",
+     "mourir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "faim",
+     "faim",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Alors attendez au bar. Rien ne vous empêche de commencer là-bas, avec un verre et du pain.",
+   "rd": "알로르 아땅데 오 바르. 리앵 느 부 장뻬슈 드 꼬망쎄 라 바, 아벡 깽 베르 에 뒤 뺑.",
+   "ko": "그럼 바에서 기다리세요. 거기서 한잔하면서 빵부터 드셔도 되니까요.",
+   "note": "pain = 빵",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "attendez",
+     "attendre",
+     ""
+    ],
+    [
+     "bar",
+     "bar",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "empêche",
+     "empêcher",
+     ""
+    ],
+    [
+     "commencer",
+     "commencer",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "bas",
+     "bas",
+     ""
+    ],
+    [
+     "verre",
+     "verre",
+     ""
+    ],
+    [
+     "pain",
+     "pain",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "attendez",
+     "attendre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "bar",
+     "bar",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "empêche",
+     "empêcher",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "commencer",
+     "commencer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "-",
+     "-",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bas",
+     "bas",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "verre",
+     "verre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "pain",
+     "pain",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Au bar... Bon, ça me va. Mon ami arrive, il va me tenir compagnie.",
+   "rd": "오 바르… 봉, 싸 므 바. 모 나미 아리브, 일 바 므 뜨니르 꽁빠니.",
+   "ko": "바에서요… 좋아요, 그럴게요. 친구가 곧 오니까 같이 있어 줄 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "bar",
+     "bar",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "ami",
+     "ami",
+     ""
+    ],
+    [
+     "arrive",
+     "arriv",
+     ""
+    ],
+    [
+     "tenir",
+     "tenir",
+     ""
+    ],
+    [
+     "compagnie",
+     "compagnie",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "bar",
+     "bar",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "ami",
+     "ami",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "arrive",
+     "arriv",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "tenir",
+     "tenir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "compagnie",
+     "compagnie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "fr": "Parfait. Et pour demain soir, je libère votre table ?",
+   "rd": "빠르페. 에 뿌르 드맹 수아르, 쥬 리베르 보트르 따블르?",
+   "ko": "좋습니다. 그럼 내일 저녁 예약은 취소해 드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Parfait",
+     "parfait",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "libère",
+     "libérer",
+     ""
+    ],
+    [
+     "table",
+     "table",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Parfait",
+     "parfaire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "libère",
+     "libérer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "table",
+     "table",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Oui. Enfin, non, gardez-la ! Si mon avion part sans moi, je reviens.",
+   "rd": "위. 앙팽, 농, 가르데 라! 씨 모 나비옹 빠르 쌍 무아, 쥬 르비앵.",
+   "ko": "네. 아, 아니요, 그냥 두세요! 비행기를 놓치면 다시 올게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Enfin",
+     "enfin",
+     ""
+    ],
+    [
+     "gardez",
+     "garder",
+     ""
+    ],
+    [
+     "avion",
+     "avion",
+     ""
+    ],
+    [
+     "part",
+     "part",
+     ""
+    ],
+    [
+     "reviens",
+     "revenir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "gardez",
+     "garder",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "avion",
+     "avion",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "part",
+     "part",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "reviens",
+     "revenir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  }
+ ]
+}

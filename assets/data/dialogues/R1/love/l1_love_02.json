@@ -1,0 +1,543 @@
+{
+ "id": "l1_love_02",
+ "region": "R1",
+ "island": "love",
+ "kind": "shadow",
+ "title": "우리 엄마를 처음 만나러 가는 길에 떼오가 겁을 먹었다",
+ "emoji": "💘",
+ "scene": "집 근처 길",
+ "where": "집 근처 길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "expressions": [
+  "j'ai peur de",
+  "je dis quoi",
+  "on y va"
+ ],
+ "keys": [
+  {
+   "fr": "j'ai peur de",
+   "turn": 3,
+   "ko": "~이 무서워 — 겁나는 대상을 말할 때"
+  },
+  {
+   "fr": "je dis quoi",
+   "turn": 7,
+   "ko": "나 뭐라고 해? — 할 말을 모르겠을 때"
+  },
+  {
+   "fr": "on y va",
+   "turn": 10,
+   "ko": "가자 — 같이 움직이자고 할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Attends, attends. Je peux pas y aller maintenant.",
+   "rd": "아땅, 아땅. 쥬 뾔 빠 이 알레 맹뜨낭.",
+   "ko": "잠깐, 잠깐만. 나 지금은 못 가겠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Attends",
+     "attend",
+     ""
+    ],
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "aller",
+     "aller",
+     ""
+    ],
+    [
+     "maintenant",
+     "maintenant",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Attends",
+     "attend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "attends",
+     "attend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "peux",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "aller",
+     "aller",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Quoi ? Pourquoi ?",
+   "rd": "꾸아? 뿌르꾸아?",
+   "ko": "뭐? 왜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Pourquoi",
+     "pourquoi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "J'ai peur de ta mère.",
+   "rd": "줴 뾔르 드 따 메르.",
+   "ko": "너희 어머니가 무서워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "peur",
+     "peur",
+     ""
+    ],
+    [
+     "mère",
+     "mère",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "peur",
+     "peur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ta",
+     "ton",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "mère",
+     "mère",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "De ma mère ? Mais elle t'aime déjà !",
+   "rd": "드 마 메르? 메 엘 뗌 데쟈!",
+   "ko": "우리 엄마가? 엄마는 벌써 널 좋아하는데!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mère",
+     "mère",
+     ""
+    ],
+    [
+     "aime",
+     "aimer",
+     ""
+    ],
+    [
+     "déjà",
+     "déjà",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "mère",
+     "mère",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "aime",
+     "aimer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Elle va me poser beaucoup de questions, non ?",
+   "rd": "엘 바 므 뽀제 보꾸 드 께스띠옹, 농?",
+   "ko": "나한테 이것저것 엄청 물어보실 거잖아, 아니야?",
+   "note": "poser = (질문을) 하다",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "poser",
+     "poser",
+     ""
+    ],
+    [
+     "beaucoup",
+     "beaucoup",
+     ""
+    ],
+    [
+     "questions",
+     "question",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "poser",
+     "poser",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "questions",
+     "question",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Oui. Sur toi, sur ta vie, sur tout.",
+   "rd": "위. 쒸르 뚜아, 쒸르 따 비, 쒸르 뚜.",
+   "ko": "응. 너에 대해, 네 인생에 대해, 전부 다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "vie",
+     "vie",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ta",
+     "ton",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vie",
+     "vie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "tout",
+     "tout",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Et je dis quoi, moi ?",
+   "rd": "에 쥬 디 꾸아, 무아?",
+   "ko": "그럼 난 뭐라고 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Rien. Tu dis bonjour et tu la laisses parler.",
+   "rd": "리앵. 뛰 디 봉쥬르 에 뛰 라 레쓰 빠를레.",
+   "ko": "아무 말도 하지 마. 인사만 하고 엄마가 말하게 둬.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "parler",
+     "parler",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "bonjour",
+     "bonjour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "parler",
+     "parler",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Comme toi, alors.",
+   "rd": "꼼 뚜아, 알로르.",
+   "ko": "그럼 너랑 똑같네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "alors",
+     "alors",
+     ""
+    ]
+   ],
+   "morph_tags": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Très drôle. Allez, on y va, elle nous attend à la maison.",
+   "rd": "트레 드롤. 알레, 옹 이 바, 엘 누 자땅 알 라 메종.",
+   "ko": "퍽이나 웃기네. 자, 가자, 엄마가 집에서 기다려.",
+   "note": "drôle = 웃긴",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "Allez",
+     "aller",
+     ""
+    ],
+    [
+     "attend",
+     "attendre",
+     ""
+    ],
+    [
+     "maison",
+     "maison",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "drôle",
+     "drôle",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "Allez",
+     "aller",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "nous",
+     "nous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "attend",
+     "attendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "maison",
+     "maison",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

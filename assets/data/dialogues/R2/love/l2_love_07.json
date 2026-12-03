@@ -1,0 +1,1145 @@
+{
+ "id": "l2_love_07",
+ "region": "R2",
+ "island": "love",
+ "kind": "shadow",
+ "title": "박물관에서 그림 이야기를 들려주던 낯선 사람이 알고 보니 직원이 아니다",
+ "emoji": "💘",
+ "scene": "박물관 전시실, 옛 그림 앞",
+ "where": "박물관 전시실, 옛 그림 앞",
+ "speakers": {
+  "A": "{name}",
+  "C": "Inconnu"
+ },
+ "register": "polite",
+ "expressions": [
+  "à cause d'",
+  "en effet",
+  "pour le plaisir",
+  "Vous aviez l'air de",
+  "à présent"
+ ],
+ "keys": [
+  {
+   "fr": "à cause d'",
+   "turn": 1,
+   "ko": "~ 때문에 — 안 좋은 일의 원인을 말할 때"
+  },
+  {
+   "fr": "en effet",
+   "turn": 7,
+   "ko": "과연, 정말로 그렇죠 — 상대 말을 받아 그렇다고 할 때"
+  },
+  {
+   "fr": "pour le plaisir",
+   "turn": 8,
+   "ko": "재미로, 그냥 좋아서"
+  },
+  {
+   "fr": "Vous aviez l'air de",
+   "turn": 9,
+   "ko": "~하시는 것처럼 보였어요 — avoir l'air de"
+  },
+  {
+   "fr": "à présent",
+   "turn": 10,
+   "ko": "이제, 지금은"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Vous voyez le seigneur, en face de vous ? Il a perdu cette guerre à cause d'une lettre.",
+   "rd": "부 부아예 르 쎄녀르, 앙 파쓰 드 부? 일 라 뻬르뒤 쎄뜨 게르 아 꼬즈 뒨 레트르.",
+   "ko": "앞에 있는 저 영주 보이시죠? 편지 한 통 때문에 이 전쟁에서 졌답니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "voyez",
+     "voir",
+     ""
+    ],
+    [
+     "seigneur",
+     "seigneur",
+     ""
+    ],
+    [
+     "face",
+     "face",
+     ""
+    ],
+    [
+     "perdu",
+     "perdre",
+     ""
+    ],
+    [
+     "guerre",
+     "guerre",
+     ""
+    ],
+    [
+     "cause",
+     "cause",
+     ""
+    ],
+    [
+     "lettre",
+     "lettre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "voyez",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "seigneur",
+     "seigneur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "face",
+     "face",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2|PronType=Prs"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "perdu",
+     "perdre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "guerre",
+     "guerre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "cause",
+     "cause",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "lettre",
+     "lettre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Une lettre ?",
+   "rd": "윈 레트르?",
+   "ko": "편지요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "lettre",
+     "lettre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "lettre",
+     "lettre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Une fausse lettre d'amour. Il est parti retrouver la dame, et son camp est resté vide.",
+   "rd": "윈 포쓰 레트르 다무르. 일 레 빠르띠 르트루베 라 담, 에 쏭 깡 에 레스떼 비드.",
+   "ko": "가짜 연애편지였죠. 그 부인을 만나러 떠났고, 진영은 텅 비어 버렸어요.",
+   "note": "vide = 텅 빈",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "fausse",
+     "faux",
+     ""
+    ],
+    [
+     "lettre",
+     "lettre",
+     ""
+    ],
+    [
+     "amour",
+     "amour",
+     ""
+    ],
+    [
+     "parti",
+     "partir",
+     ""
+    ],
+    [
+     "retrouver",
+     "retrouver",
+     ""
+    ],
+    [
+     "dame",
+     "dame",
+     ""
+    ],
+    [
+     "camp",
+     "camp",
+     ""
+    ],
+    [
+     "resté",
+     "rester",
+     ""
+    ],
+    [
+     "vide",
+     "vide",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fausse",
+     "faux",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "lettre",
+     "lettr",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "amour",
+     "amour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "parti",
+     "partir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "retrouver",
+     "retrouver",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "dame",
+     "dame",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "son",
+     "son",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "camp",
+     "camp",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "resté",
+     "rester",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "vide",
+     "vide",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "C'est fou, une telle histoire. Vous travaillez ici depuis longtemps ?",
+   "rd": "쎄 푸, 윈 뗄 이스뚜아르. 부 트라바예 이씨 드쀠 롱땅?",
+   "ko": "그런 이야기가 있다니 놀랍네요. 여기서 일하신 지 오래되셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fou",
+     "fou",
+     ""
+    ],
+    [
+     "telle",
+     "tel",
+     ""
+    ],
+    [
+     "histoire",
+     "histoire",
+     ""
+    ],
+    [
+     "travaillez",
+     "travailler",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "longtemps",
+     "longtemps",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fou",
+     "fou",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "telle",
+     "tel",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "histoire",
+     "histoire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "travaillez",
+     "travailler",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Moi ? Je ne travaille pas ici.",
+   "rd": "무아? 쥬 느 트라바유 빠 이씨.",
+   "ko": "저요? 저 여기서 일 안 하는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "travaille",
+     "travailler",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "travaille",
+     "travailler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Pardon ? Mais alors, tout ce que vous m'avez raconté...",
+   "rd": "빠르동? 메 알로르, 뚜 쓰 끄 부 마베 라꽁떼…",
+   "ko": "네? 그럼 저한테 해 주신 얘기는 전부…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "raconté",
+     "raconter",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "que",
+     "que",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "avez",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "raconté",
+     "raconter",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Est peut-être faux, en effet. Je n'ai rien vérifié.",
+   "rd": "에 뾔 떼트르 포, 앙 네페. 쥬 네 리앵 베리피에.",
+   "ko": "틀렸을 수도 있죠, 정말로. 확인해 본 건 하나도 없어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "peut-être",
+     "peut-être",
+     ""
+    ],
+    [
+     "faux",
+     "faux",
+     ""
+    ],
+    [
+     "effet",
+     "effet",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "vérifié",
+     "vérifier",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "faux",
+     "faux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "effet",
+     "effet",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "vérifié",
+     "vérifier",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Vous racontez n'importe quoi aux gens, comme ça, pour le plaisir ?",
+   "rd": "부 라꽁떼 냉뽀르뜨 꾸아 오 쟝, 꼼 싸, 뿌르 르 쁠레지르?",
+   "ko": "사람들한테 그냥 재미로 아무 말이나 지어내서 하세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "racontez",
+     "raconter",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "importe",
+     "importer",
+     ""
+    ],
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "gens",
+     "gens",
+     ""
+    ],
+    [
+     "plaisir",
+     "plaisir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "racontez",
+     "raconter",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "importe",
+     "importer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "gens",
+     "gens",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "plaisir",
+     "plaisir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Pas à tout le monde. Vous aviez l'air de vous ennuyer devant ce tableau.",
+   "rd": "빠 아 뚜 르 몽드. 부 자비에 레르 드 부 장뉘예 드방 쓰 따블로.",
+   "ko": "아무한테나 그러진 않아요. 이 그림 앞에서 심심해 보이셔서요.",
+   "note": "avoir l'air = ~처럼 보이다 · s'ennuyer = 심심해하다 · tableau = 그림",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "air",
+     "air",
+     ""
+    ],
+    [
+     "ennuyer",
+     "ennuyer",
+     ""
+    ],
+    [
+     "tableau",
+     "tableau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "aviez",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "air",
+     "air",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "ennuyer",
+     "ennuyer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "tableau",
+     "tableau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Exactement. Et à présent, je veux connaître la suite de l'histoire.",
+   "rd": "에그작뜨망. 에 아 프레장, 쥬 뵈 꼬네트르 라 쉬뜨 드 리스뚜아르.",
+   "ko": "맞아요. 그런데 이제는 그 이야기 뒷부분이 궁금하네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Exactement",
+     "exactement",
+     ""
+    ],
+    [
+     "présent",
+     "présent",
+     ""
+    ],
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "connaître",
+     "connaître",
+     ""
+    ],
+    [
+     "suite",
+     "suite",
+     ""
+    ],
+    [
+     "histoire",
+     "histoire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "présent",
+     "présent",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "veux",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "connaître",
+     "connaître",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "suite",
+     "suite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "histoire",
+     "histoire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "La suite, je la raconte seulement autour d'un café.",
+   "rd": "라 쉬뜨, 쥬 라 라꽁뜨 쐴망 오뚜르 댕 까페.",
+   "ko": "뒷이야기는 커피 한잔하면서만 해 드려요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "suite",
+     "suite",
+     ""
+    ],
+    [
+     "raconte",
+     "racont",
+     ""
+    ],
+    [
+     "seulement",
+     "seulement",
+     ""
+    ],
+    [
+     "autour",
+     "autour",
+     ""
+    ],
+    [
+     "café",
+     "café",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "suite",
+     "suite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "raconte",
+     "racont",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "café",
+     "café",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Celui d'en face, par exemple ? Je crois qu'un seigneur y a perdu une guerre.",
+   "rd": "쓸뤼 당 파쓰, 빠 레그장쁠? 쥬 크루아 깽 쎄녀르 이 아 뻬르뒤 윈 게르.",
+   "ko": "예를 들면 길 건너 카페요? 어떤 영주가 거기서 전쟁에 졌다던데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "face",
+     "face",
+     ""
+    ],
+    [
+     "exemple",
+     "exemple",
+     ""
+    ],
+    [
+     "crois",
+     "croire",
+     ""
+    ],
+    [
+     "seigneur",
+     "seigneur",
+     ""
+    ],
+    [
+     "perdu",
+     "perdre",
+     ""
+    ],
+    [
+     "guerre",
+     "guerre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Celui",
+     "celui",
+     "PRON",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "face",
+     "face",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "exemple",
+     "exemple",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crois",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "seigneur",
+     "seigneur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "perdu",
+     "perdre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "guerre",
+     "guerre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

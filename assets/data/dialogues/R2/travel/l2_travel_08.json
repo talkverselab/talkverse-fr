@@ -1,0 +1,1037 @@
+{
+ "id": "l2_travel_08",
+ "region": "R2",
+ "island": "travel",
+ "kind": "shadow",
+ "title": "박물관 분실물 창구에 내 시계를 찾으러 갔는데 직원은 자꾸 전시된 대령의 시계 얘기만 한다",
+ "emoji": "✈️",
+ "scene": "박물관 분실물 창구",
+ "where": "박물관 분실물 창구",
+ "speakers": {
+  "A": "{name}",
+  "C": "Employé"
+ },
+ "register": "polite",
+ "expressions": [
+  "je crois",
+  "La mienne",
+  "je ne parle pas de",
+  "Elle est à vous",
+  "Aucune idée"
+ ],
+ "keys": [
+  {
+   "fr": "je crois",
+   "turn": 3,
+   "ko": "그런 것 같아요 — 확실하지 않을 때 끝에 붙이는 말"
+  },
+  {
+   "fr": "La mienne",
+   "turn": 5,
+   "ko": "제 거요 — 남의 것이 아니라 내 것이라고 할 때"
+  },
+  {
+   "fr": "je ne parle pas de",
+   "turn": 7,
+   "ko": "저는 ~ 얘기를 하는 게 아니에요 — 오해를 바로잡을 때"
+  },
+  {
+   "fr": "Elle est à vous",
+   "turn": 10,
+   "ko": "손님 거예요? — 물건 주인을 확인할 때"
+  },
+  {
+   "fr": "Aucune idée",
+   "turn": 12,
+   "ko": "전혀 모르겠어요 — 짐작도 안 갈 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour. J'ai perdu ma montre dans le musée, ce matin.",
+   "rd": "봉쥬르. 줴 뻬르뒤 마 몽트르 당 르 뮈제, 쓰 마땡.",
+   "ko": "안녕하세요. 오늘 아침에 박물관에서 시계를 잃어버렸어요.",
+   "note": "musée = 박물관",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "perdu",
+     "perdre",
+     ""
+    ],
+    [
+     "montre",
+     "montre",
+     ""
+    ],
+    [
+     "musée",
+     "musée",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "perdu",
+     "perdre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "montre",
+     "montre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "musée",
+     "musée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Une montre ? Dans quelle salle ?",
+   "rd": "윈 몽트르? 당 껠 쌀?",
+   "ko": "시계요? 어느 전시실에서요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "montre",
+     "montre",
+     ""
+    ],
+    [
+     "salle",
+     "salle",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "montre",
+     "montre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "quelle",
+     "quel",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Int"
+    ],
+    [
+     "salle",
+     "salle",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "La salle sur la guerre, je crois.",
+   "rd": "라 쌀 쒸르 라 게르, 쥬 크루아.",
+   "ko": "전쟁 전시실이었던 것 같아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "salle",
+     "salle",
+     ""
+    ],
+    [
+     "guerre",
+     "guerre",
+     ""
+    ],
+    [
+     "crois",
+     "croire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "salle",
+     "salle",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "guerre",
+     "guerre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crois",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Ah, la montre du colonel ! Elle est toujours là, personne n'y touche.",
+   "rd": "아, 라 몽트르 뒤 꼴로넬! 엘 레 뚜쥬르 라, 뻬르쏜 니 뚜슈.",
+   "ko": "아, 대령의 시계요! 그대로 있습니다, 아무도 손 못 대요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "montre",
+     "montre",
+     ""
+    ],
+    [
+     "colonel",
+     "colonel",
+     ""
+    ],
+    [
+     "toujours",
+     "toujours",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "personne",
+     "personne",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "touche",
+     "touche",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "montre",
+     "montre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "colonel",
+     "colonel",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "personne",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "touche",
+     "touch",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Non, non. La mienne. Elle est petite, noire…",
+   "rd": "농, 농. 라 미엔. 엘 레 쁘띠뜨, 누아르…",
+   "ko": "아니요, 아니요. 제 거요. 작고, 검은색이고…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "mienne",
+     "mienne",
+     ""
+    ],
+    [
+     "petite",
+     "petit",
+     ""
+    ],
+    [
+     "noire",
+     "noir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mienne",
+     "mienne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "petite",
+     "petit",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "noire",
+     "noir",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Celle du colonel est en or. Il l'a portée pendant toute la guerre.",
+   "rd": "쎌 뒤 꼴로넬 에 따 노르. 일 라 뽀르떼 빵당 뚜뜨 라 게르.",
+   "ko": "대령의 시계는 금이에요. 전쟁 내내 차고 다녔죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "colonel",
+     "colonel",
+     ""
+    ],
+    [
+     "or",
+     "or",
+     ""
+    ],
+    [
+     "portée",
+     "porter",
+     ""
+    ],
+    [
+     "toute",
+     "tout",
+     ""
+    ],
+    [
+     "guerre",
+     "guerre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Celle",
+     "celui",
+     "PRON",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "colonel",
+     "colonel",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "or",
+     "or",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "portée",
+     "porter",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "toute",
+     "tout",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "guerre",
+     "guerre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Monsieur, je ne parle pas de sa montre. Je parle de la mienne !",
+   "rd": "므씨외, 쥬 느 빠를르 빠 드 싸 몽트르. 쥬 빠를르 들 라 미엔!",
+   "ko": "저기요, 저는 그분 시계 얘기를 하는 게 아니에요. 제 시계 얘기라고요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Monsieur",
+     "monsieur",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "parle",
+     "parler",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "montre",
+     "montre",
+     ""
+    ],
+    [
+     "mienne",
+     "mienne",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Monsieur",
+     "monsieur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "parle",
+     "parler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sa",
+     "son",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "montre",
+     "montre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "parle",
+     "parler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mienne",
+     "mienne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Ah, pardon. Un agent a retrouvé quelque chose ce matin. Attendez.",
+   "rd": "아, 빠르동. 앵 나쟝 아 르트루베 껠끄 쇼즈 쓰 마땡. 아땅데.",
+   "ko": "아, 죄송합니다. 오늘 아침에 직원이 뭘 하나 찾았어요. 잠깐만요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pardon",
+     "pardon",
+     ""
+    ],
+    [
+     "agent",
+     "agent",
+     ""
+    ],
+    [
+     "retrouvé",
+     "retrouver",
+     ""
+    ],
+    [
+     "chose",
+     "chose",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ],
+    [
+     "Attendez",
+     "attendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "pardon",
+     "pardon",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "agent",
+     "agent",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "retrouvé",
+     "retrouver",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "quelque",
+     "quelque",
+     "DET",
+     "Definite=Ind|Number=Sing|PronType=Art"
+    ],
+    [
+     "chose",
+     "chose",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Attendez",
+     "attendre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Merci.",
+   "rd": "메르씨.",
+   "ko": "감사합니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Voilà. Une montre noire et une lettre d'amour. Elle est à vous aussi, la lettre ?",
+   "rd": "부알라. 윈 몽트르 누아르 에 윈 레트르 다무르. 엘 레 따 부 오씨, 라 레트르?",
+   "ko": "여기요. 검은 시계 하나랑 연애편지 한 통. 편지도 손님 거예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "montre",
+     "montre",
+     ""
+    ],
+    [
+     "noire",
+     "noir",
+     ""
+    ],
+    [
+     "lettre",
+     "lettre",
+     ""
+    ],
+    [
+     "amour",
+     "amour",
+     ""
+    ],
+    [
+     "aussi",
+     "aussi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "montre",
+     "montre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "noire",
+     "noir",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "lettre",
+     "lettre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "amour",
+     "amour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2|PronType=Prs"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "lettre",
+     "lettre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Non, juste la montre. Mais… elle est pour qui, cette lettre ?",
+   "rd": "농, 쥐스뜨 라 몽트르. 메… 엘 레 뿌르 끼, 쎗 레트르?",
+   "ko": "아니요, 시계만요. 근데… 그 편지, 누구한테 쓴 거예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "montre",
+     "montre",
+     ""
+    ],
+    [
+     "lettre",
+     "lettre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "montre",
+     "montre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "lettre",
+     "lettre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Aucune idée. Elle reste ici une semaine. Revenez voir, si vous voulez.",
+   "rd": "오뀐 이데. 엘 레스뜨 이씨 윈 쓰멘. 르브네 부아르, 씨 부 불레.",
+   "ko": "전혀 모르죠. 여기 일주일 있을 거예요. 궁금하면 또 보러 오세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "idée",
+     "idée",
+     ""
+    ],
+    [
+     "reste",
+     "reste",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "semaine",
+     "semaine",
+     ""
+    ],
+    [
+     "Revenez",
+     "revenir",
+     ""
+    ],
+    [
+     "voir",
+     "voir",
+     ""
+    ],
+    [
+     "voulez",
+     "vouloir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Aucune",
+     "aucun",
+     "DET",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "idée",
+     "idée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "semaine",
+     "semaine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Revenez",
+     "revenir",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "voir",
+     "voir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "voulez",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  }
+ ]
+}

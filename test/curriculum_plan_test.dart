@@ -26,7 +26,7 @@ void main() {
     if (dir.existsSync()) dir.deleteSync(recursive: true);
   });
 
-  test('앱 안 기본 JSON — 5단계, 편 id 가 모두 앱 회화에 있고 65편 전부, prep 없음', () async {
+  test('앱 안 기본 JSON — 5단계, 편 id 가 모두 앱 회화에 있고 옛 회화 65편 전부, prep 없음', () async {
     final raw = File('assets/curriculum_fr.json').readAsStringSync();
     final p = CurriculumPlan.parse(raw)!;
     expect(p.stages.map((s) => s.n), [1, 2, 3, 4, 5]);
@@ -35,7 +35,8 @@ void main() {
     await svc.ensureLoaded();
     final ids = [for (final s in p.stages) ...s.dialogueIds];
     expect(ids.where((id) => svc.byId(id) == null), isEmpty);
-    expect(ids.toSet().length, svc.all.length);
+    expect(ids.toSet().length, 65); // 새 회화 140편(kind shadow)은 아직 코스에 넣지 않음 — 회화 화면에서 고른다
+    expect(svc.all.length, 205);
   });
 
   test('서버 rev 가 크면 받아 쓰고 다음 실행에도 남는다 · 작거나 깨지면 그대로', () async {

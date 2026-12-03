@@ -1,0 +1,1072 @@
+{
+ "id": "l2_love_04",
+ "region": "R2",
+ "island": "love",
+ "kind": "shadow",
+ "title": "카페에서 같은 신문에 손을 뻗은 낯선 사람과 말을 트게 된다",
+ "emoji": "💘",
+ "scene": "아침의 카페",
+ "where": "아침의 카페",
+ "speakers": {
+  "A": "{name}",
+  "C": "Inconnue"
+ },
+ "register": "polite",
+ "expressions": [
+  "je vous en prie",
+  "Aucune idée",
+  "À mon avis",
+  "se dire tu",
+  "c'est sûr"
+ ],
+ "keys": [
+  {
+   "fr": "je vous en prie",
+   "turn": 2,
+   "ko": "그러세요, 어서요 — 공손하게 양보할 때"
+  },
+  {
+   "fr": "Aucune idée",
+   "turn": 5,
+   "ko": "전혀 모르겠어요"
+  },
+  {
+   "fr": "À mon avis",
+   "turn": 6,
+   "ko": "제 생각에는"
+  },
+  {
+   "fr": "se dire tu",
+   "turn": 10,
+   "ko": "서로 말을 놓다"
+  },
+  {
+   "fr": "c'est sûr",
+   "turn": 12,
+   "ko": "확실해요, 틀림없어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Oh, pardon. Vous vouliez le journal ?",
+   "rd": "오, 빠르동. 부 불리에 르 쥬르날?",
+   "ko": "아, 죄송해요. 신문 보시려던 거예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pardon",
+     "pardon",
+     ""
+    ],
+    [
+     "vouliez",
+     "vouloir",
+     ""
+    ],
+    [
+     "journal",
+     "journal",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Oh",
+     "oh",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "pardon",
+     "pardon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "vouliez",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "journal",
+     "journal",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Non non, je vous en prie, prenez-le. Je peux très bien le lire après vous.",
+   "rd": "농 농, 쥬 부 장 프리, 프르네 르. 쥬 뾔 트레 비앵 르 리르 아프레 부.",
+   "ko": "아니에요, 먼저 보세요. 저는 다음에 읽어도 괜찮아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "prie",
+     "prie",
+     ""
+    ],
+    [
+     "prenez",
+     "prendre",
+     ""
+    ],
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "lire",
+     "lire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "prie",
+     "prie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "prenez",
+     "prendre",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "peux",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "lire",
+     "lire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Merci. En fait, je cherche juste une page. Celle sur les pays où il fait bon vivre.",
+   "rd": "메르씨. 앙 페뜨, 쥬 셰르슈 쥐스뜨 윈 빠쥬. 쎌 쉬르 레 뻬이 우 일 페 봉 비브르.",
+   "ko": "고마워요. 사실 한 쪽만 찾고 있어요. 살기 좋은 나라들 기사요.",
+   "note": "page = 쪽, 면",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "cherche",
+     "cherche",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "page",
+     "page",
+     ""
+    ],
+    [
+     "pays",
+     "pays",
+     ""
+    ],
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "vivre",
+     "vivre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "fait",
+     "fait",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "cherche",
+     "cherche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "page",
+     "page",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Celle",
+     "celui",
+     "PRON",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "pays",
+     "pays",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "où",
+     "où",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vivre",
+     "vivre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Ah oui ? Et dans lequel on est le plus heureux, cette année ?",
+   "rd": "아 위? 에 당 르껠 옹 네 르 쁠뤼 죄뢰, 쎄 따네?",
+   "ko": "아, 그래요? 올해는 어느 나라 사람들이 제일 행복하대요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "heureux",
+     "heureux",
+     ""
+    ],
+    [
+     "année",
+     "année",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "lequel",
+     "lequel",
+     "PRON",
+     "Gender=Masc|Number=Sing|PronType=Rel"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "heureux",
+     "heureux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "année",
+     "année",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Aucune idée. C'est pour ça que je cherche.",
+   "rd": "오뀐 이데. 쎄 뿌르 싸 끄 쥬 셰르슈.",
+   "ko": "전혀 몰라요. 그래서 찾는 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "idée",
+     "idée",
+     ""
+    ],
+    [
+     "cherche",
+     "cherche",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Aucune",
+     "aucun",
+     "DET",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "idée",
+     "idée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "que",
+     "que",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "cherche",
+     "cherche",
+     "NOUN",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "À mon avis, ce n'est pas ici. Les gens ne se parlent jamais.",
+   "rd": "아 모 나비, 쓰 네 빠 지씨. 레 장 느 쓰 빠를 자메.",
+   "ko": "제 생각엔 여기는 아니에요. 사람들이 서로 말을 안 하잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "avis",
+     "avis",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "gens",
+     "gens",
+     ""
+    ],
+    [
+     "parlent",
+     "parler",
+     ""
+    ],
+    [
+     "jamais",
+     "jamais",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "avis",
+     "avis",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "gens",
+     "gens",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "parlent",
+     "parler",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Et nous, alors ?",
+   "rd": "에 누, 알로르?",
+   "ko": "그럼 우리는요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "alors",
+     "alors",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "nous",
+     "nous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "C'est vrai. Vous êtes la première personne que j'ai rencontrée ici.",
+   "rd": "쎄 브레. 부 제뜨 라 프르미에르 뻬르쏜 끄 줴 랑꽁트레 이씨.",
+   "ko": "그러네요. 여기서 누굴 만난 건 그쪽이 처음이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "vrai",
+     "vrai",
+     ""
+    ],
+    [
+     "première",
+     "premier",
+     ""
+    ],
+    [
+     "personne",
+     "personne",
+     ""
+    ],
+    [
+     "rencontrée",
+     "rencontrer",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "êtes",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "première",
+     "premier",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Sing"
+    ],
+    [
+     "personne",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "que",
+     "que",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rencontrée",
+     "rencontrer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Alors je pose le journal entre nous. On peut le lire à deux.",
+   "rd": "알로르 쥬 뽀즈 르 쥬르날 앙트르 누. 옹 뾔 르 리르 아 되.",
+   "ko": "그럼 신문을 우리 사이에 놓을게요. 둘이 같이 읽어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "pose",
+     "pose",
+     ""
+    ],
+    [
+     "journal",
+     "journal",
+     ""
+    ],
+    [
+     "peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "lire",
+     "lire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "pose",
+     "pose",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "journal",
+     "journal",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "nous",
+     "nous",
+     "PRON",
+     "Number=Plur|Person=1|PronType=Prs"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "peut",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "lire",
+     "lire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "deux",
+     "deux",
+     "PRON",
+     "NumType=Card"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bonne idée. Mais on peut se dire tu, peut-être ?",
+   "rd": "본 이데. 메 옹 뾔 쓰 디르 뛰, 뾔 떼트르?",
+   "ko": "좋은 생각이에요. 근데 우리 말 놓아도 될까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Bonne",
+     "bon",
+     ""
+    ],
+    [
+     "idée",
+     "idée",
+     ""
+    ],
+    [
+     "peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ],
+    [
+     "peut-être",
+     "peut-être",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bonne",
+     "bon",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "idée",
+     "idée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "peut",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "tu",
+     "taire",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Si tu veux. Tu viens ici chaque matin ?",
+   "rd": "씨 뛰 뵈. 뛰 비앵 이씨 샤끄 마땡?",
+   "ko": "그래, 좋아. 여기 매일 아침 와?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "viens",
+     "venir",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tu",
+     "tu",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Int"
+    ],
+    [
+     "veux",
+     "veu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "viens",
+     "vien",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "chaque",
+     "chaque",
+     "DET",
+     "Number=Sing"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Presque. Mais à partir de demain, chaque matin, c'est sûr.",
+   "rd": "프레스끄. 메 아 빠르띠르 드 드맹, 샤끄 마땡, 쎄 쉬르.",
+   "ko": "거의. 근데 내일부터는 매일 아침이야, 확실해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Presque",
+     "presque",
+     ""
+    ],
+    [
+     "partir",
+     "partir",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ],
+    [
+     "sûr",
+     "sûr",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "partir",
+     "partir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "chaque",
+     "chaque",
+     "DET",
+     "Number=Sing"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sûr",
+     "sûr",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

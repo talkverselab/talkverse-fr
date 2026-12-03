@@ -1,0 +1,661 @@
+{
+ "id": "l1_travel_02",
+ "region": "R1",
+ "island": "travel",
+ "kind": "shadow",
+ "title": "밤길에 길을 잃었는데 레아는 태평하기만 하다",
+ "emoji": "✈️",
+ "scene": "낯선 도시의 골목",
+ "where": "낯선 도시의 골목",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "expressions": [
+  "on est un peu perdus",
+  "il fait nuit",
+  "et alors",
+  "par là"
+ ],
+ "keys": [
+  {
+   "fr": "on est un peu perdus",
+   "turn": 4,
+   "ko": "우리 길을 좀 잃었네"
+  },
+  {
+   "fr": "il fait nuit",
+   "turn": 5,
+   "ko": "밤이야, 날이 어두워"
+  },
+  {
+   "fr": "et alors",
+   "turn": 6,
+   "ko": "그래서 뭐? 그게 어때서? — 걱정하는 말에 대수롭지 않게 받을 때"
+  },
+  {
+   "fr": "par là",
+   "turn": 8,
+   "ko": "저쪽으로 — 손으로 방향을 가리키며"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Léa, on est déjà passés par ici, non ?",
+   "rd": "레아, 옹 네 데쟈 빠쎄 빠르 이씨, 농?",
+   "ko": "레아, 우리 여기 아까 지나갔지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "passés",
+     "passer",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "passés",
+     "passer",
+     "VERB",
+     "Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Pas du tout, j'en suis sûre.",
+   "rd": "빠 뒤 뚜, 쟝 쒸이 쒸르.",
+   "ko": "전혀 아니야, 확실해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "sûre",
+     "sûr",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tout",
+     "tout",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sûre",
+     "sûr",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Si ! Regarde, c'est la même petite porte.",
+   "rd": "씨! 르가르드, 쎄 라 멤 쁘띠뜨 뽀르뜨.",
+   "ko": "맞아! 봐, 아까 그 작은 문이잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Regarde",
+     "regarde",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "petite",
+     "petit",
+     ""
+    ],
+    [
+     "porte",
+     "porte",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Regarde",
+     "regarde",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "petite",
+     "petit",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "porte",
+     "porte",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "C'est vrai… Bon, on est un peu perdus.",
+   "rd": "쎄 브레… 봉, 옹 네 앵 뾔 뻬르뒤.",
+   "ko": "그러네… 음, 우리 길 좀 잃었다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "vrai",
+     "vrai",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "perdus",
+     "perdre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "perdus",
+     "perdre",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Un peu ? Il fait nuit, et on est partis sans téléphone !",
+   "rd": "앵 뾔? 일 페 뉘, 에 옹 네 빠르띠 쌍 뗄레폰!",
+   "ko": "좀? 밤인 데다 휴대폰도 없이 나왔잖아!",
+   "note": "téléphone = 전화, 휴대폰",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "nuit",
+     "nuit",
+     ""
+    ],
+    [
+     "partis",
+     "partir",
+     ""
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "fait",
+     "faire",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "nuit",
+     "nuit",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "partis",
+     "partir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Et alors ? La nuit, c'est beau. Et t'es avec moi.",
+   "rd": "에 알로르? 라 뉘, 쎄 보. 에 떼 아벡 무아.",
+   "ko": "그게 어때서? 밤은 예쁘잖아. 그리고 나랑 있잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "nuit",
+     "nuit",
+     ""
+    ],
+    [
+     "beau",
+     "beau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "nuit",
+     "nuit",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "beau",
+     "beau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "T'es vraiment folle.",
+   "rd": "떼 브레망 폴.",
+   "ko": "너 진짜 못 말려.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "folle",
+     "fou",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "folle",
+     "fou",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Peut-être. Allez, on passe par là.",
+   "rd": "뾔떼트르. 알레, 옹 빠쓰 빠르 라.",
+   "ko": "그럴지도. 가자, 저쪽으로 가 보자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "Allez",
+     "aller",
+     ""
+    ],
+    [
+     "passe",
+     "passer",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Allez",
+     "aller",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "passe",
+     "passer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "là",
+     "là",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Pourquoi par là ?",
+   "rd": "뿌르꾸아 빠르 라?",
+   "ko": "왜 저쪽인데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Pourquoi",
+     "pourquoi",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "là",
+     "là",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Je sais pas. Mais j'entends de la musique.",
+   "rd": "쥬 쎄 빠. 메 쟝땅 드 라 뮈지끄.",
+   "ko": "몰라. 근데 음악 소리가 들려.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "entends",
+     "entendre",
+     ""
+    ],
+    [
+     "musique",
+     "musique",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "entends",
+     "entendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "musique",
+     "musique",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1424 @@
+{
+ "id": "l3_meet_02",
+ "region": "R3",
+ "island": "meet",
+ "kind": "shadow",
+ "title": "첫 수업에 들어가 옆자리와 인사했는데 프랑스어 반이 아니라 러시아어 반이다",
+ "emoji": "👋",
+ "scene": "어학원 교실",
+ "where": "어학원 교실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "expressions": [
+  "faire attention",
+  "juste à côté",
+  "Il faut que j'y aille",
+  "Tant pis",
+  "t'en as marre",
+  "Ça marche"
+ ],
+ "keys": [
+  {
+   "fr": "faire attention",
+   "turn": 4,
+   "ko": "조심하다, 신경 쓰다"
+  },
+  {
+   "fr": "juste à côté",
+   "turn": 9,
+   "ko": "바로 옆(에)"
+  },
+  {
+   "fr": "Il faut que j'y aille",
+   "turn": 12,
+   "ko": "나 가 봐야 해 — 자리를 뜰 때 하는 말"
+  },
+  {
+   "fr": "Tant pis",
+   "turn": 13,
+   "ko": "어쩔 수 없지, 할 수 없네 — 아쉽지만 받아들일 때"
+  },
+  {
+   "fr": "t'en as marre",
+   "turn": 13,
+   "ko": "네가 질리면, 지긋지긋해지면"
+  },
+  {
+   "fr": "Ça marche",
+   "turn": 15,
+   "ko": "좋아, 그렇게 하자 — 제안을 받아들일 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Salut ! On se connaît pas, non ? C'est la première fois que je te vois dans cette classe.",
+   "rd": "쌀뤼! 옹 쓰 꼬네 빠, 농? 쎄 라 프르미에르 푸아 끄 쥬 뜨 부아 당 쎗 끌라쓰.",
+   "ko": "안녕! 우리 처음 보지? 이 반에서 널 보는 건 처음인데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "connaît",
+     "connaître",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "première",
+     "premier",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "vois",
+     "voir",
+     ""
+    ],
+    [
+     "classe",
+     "classe",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "connaît",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "première",
+     "premier",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "vois",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "classe",
+     "classe",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Salut ! Ouais, c'est mon premier jour. Moi, c'est {name}.",
+   "rd": "쌀뤼! 웨, 쎄 몽 프르미에 쥬르. 무아, 쎄 {name}.",
+   "ko": "안녕! 응, 오늘이 첫날이야. 난 {name}.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Ouais",
+     "ouais",
+     ""
+    ],
+    [
+     "premier",
+     "premier",
+     ""
+    ],
+    [
+     "jour",
+     "jour",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ouais",
+     "ouai",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "premier",
+     "premier",
+     "ADJ",
+     "Gender=Masc|NumType=Ord|Number=Sing"
+    ],
+    [
+     "jour",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "X.",
+     "x.",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Hugo. Le professeur est sympa, mais il a une mémoire incroyable. J'ai raté un cours une fois, et il s'en souvient encore.",
+   "rd": "위고. 르 프로페쐬르 에 쌩빠, 메 일 라 윈 메무아르 앵크루아야블르. 줴 라떼 앵 꾸르 윈 푸아, 에 일 쌍 쑤비앵 앙꼬르.",
+   "ko": "난 위고. 선생님은 좋은 분인데 기억력이 엄청나. 내가 수업 딱 한 번 빠졌는데 아직도 기억하셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "professeur",
+     "professeur",
+     ""
+    ],
+    [
+     "sympa",
+     "sympa",
+     ""
+    ],
+    [
+     "mémoire",
+     "mémoire",
+     ""
+    ],
+    [
+     "incroyable",
+     "incroyable",
+     ""
+    ],
+    [
+     "raté",
+     "rater",
+     ""
+    ],
+    [
+     "cours",
+     "cours",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "souvient",
+     "souvenir",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "professeur",
+     "professeur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sympa",
+     "sympa",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mémoire",
+     "mémoire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "incroyable",
+     "incroyable",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "raté",
+     "rater",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "cours",
+     "cours",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "s'",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "souvient",
+     "souvenir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Ah bon ? Je vais faire attention, alors.",
+   "rd": "아 봉? 쥬 베 페르 아땅씨옹, 알로르.",
+   "ko": "그래? 그럼 조심해야겠네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "faire",
+     "faire",
+     ""
+    ],
+    [
+     "attention",
+     "attention",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "faire",
+     "faire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "attention",
+     "attention",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Et t'as déjà fait du russe avant, ou c'est le début ?",
+   "rd": "에 따 데쟈 페 뒤 뤼쓰 아방, 우 쎄 르 데뷔?",
+   "ko": "근데 러시아어는 전에 해 봤어, 아니면 처음이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "russe",
+     "russe",
+     ""
+    ],
+    [
+     "début",
+     "début",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "russe",
+     "russe",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "début",
+     "début",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Du russe ?",
+   "rd": "뒤 뤼쓰?",
+   "ko": "러시아어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "russe",
+     "russe",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "russe",
+     "russe",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Ben oui, du russe. On est en cours de russe, là.",
+   "rd": "뱅 위, 뒤 뤼쓰. 옹 네 땅 꾸르 드 뤼쓰, 라.",
+   "ko": "그럼, 러시아어지. 여기 지금 러시아어 수업이잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "russe",
+     "russe",
+     ""
+    ],
+    [
+     "cours",
+     "cours",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "russe",
+     "russe",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cours",
+     "cours",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "russe",
+     "russe",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Attends, c'est pas le cours de français, salle sept ?",
+   "rd": "아땅, 쎄 빠 르 꾸르 드 프랑쎄, 쌀 쎗?",
+   "ko": "잠깐, 여기 프랑스어 수업 아니야? 칠 번 교실?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "cours",
+     "cours",
+     ""
+    ],
+    [
+     "français",
+     "français",
+     ""
+    ],
+    [
+     "salle",
+     "salle",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "cours",
+     "cours",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "français",
+     "français",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "salle",
+     "salle",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Ici, c'est la salle six. Le français, c'est juste à côté.",
+   "rd": "이씨, 쎄 라 쌀 씨쓰. 르 프랑쎄, 쎄 쥐스뜨 아 꼬떼.",
+   "ko": "여긴 육 번 교실이야. 프랑스어는 바로 옆이고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Ici",
+     "ici",
+     ""
+    ],
+    [
+     "salle",
+     "salle",
+     ""
+    ],
+    [
+     "français",
+     "français",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "côté",
+     "côté",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "salle",
+     "salle",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "français",
+     "français",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Non, non, non... Et j'ai déjà signé la liste en entrant !",
+   "rd": "농, 농, 농… 에 줴 데쟈 씨녜 라 리스뜨 앙 낭트랑!",
+   "ko": "아, 안 돼… 들어오면서 출석 명단에 벌써 서명했는데!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "signé",
+     "signer",
+     ""
+    ],
+    [
+     "liste",
+     "liste",
+     ""
+    ],
+    [
+     "entrant",
+     "entrer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "signé",
+     "signer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "liste",
+     "liste",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "entrant",
+     "entrer",
+     "VERB",
+     "Tense=Pres|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Sérieux ? Alors c'est trop tard. Camarade de classe un jour, camarade de classe toujours !",
+   "rd": "쎄리외? 알로르 쎄 트로 따르. 까마라드 드 끌라쓰 앵 쥬르, 까마라드 드 끌라쓰 뚜쥬르!",
+   "ko": "진짜? 그럼 이미 늦었네. 한번 같은 반 친구는 영원한 같은 반 친구지!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Sérieux",
+     "sérieux",
+     ""
+    ],
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "tard",
+     "tard",
+     ""
+    ],
+    [
+     "Camarade",
+     "camarade",
+     ""
+    ],
+    [
+     "classe",
+     "classe",
+     ""
+    ],
+    [
+     "jour",
+     "jour",
+     ""
+    ],
+    [
+     "toujours",
+     "toujours",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Sérieux",
+     "sérieux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Camarade",
+     "camarade",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "classe",
+     "classe",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "jour",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "camarade",
+     "camarade",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "classe",
+     "classe",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Arrête, c'est pas drôle. Il faut que j'y aille, le cours a probablement commencé.",
+   "rd": "아렛, 쎄 빠 드롤. 일 포 끄 지 아이, 르 꾸르 아 프로바블르망 꼬망쎄.",
+   "ko": "그만해, 안 웃겨. 나 가 봐야 해, 수업 아마 시작했을 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Arrête",
+     "arrête",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "drôle",
+     "drôle",
+     ""
+    ],
+    [
+     "faut",
+     "falloir",
+     ""
+    ],
+    [
+     "aille",
+     "aille",
+     ""
+    ],
+    [
+     "cours",
+     "cours",
+     ""
+    ],
+    [
+     "probablement",
+     "probablement",
+     ""
+    ],
+    [
+     "commencé",
+     "commencer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Arrête",
+     "arrête",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "drôle",
+     "drôle",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "faut",
+     "falloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "aille",
+     "aille",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "cours",
+     "cours",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "commencé",
+     "commencer",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Tant pis. Mais si t'en as marre du français, tu sais où me trouver !",
+   "rd": "땅 삐. 메 씨 땅 나 마르 뒤 프랑쎄, 뛰 쎄 우 므 트루베!",
+   "ko": "아쉽네, 어쩔 수 없지. 그래도 프랑스어가 지긋지긋해지면 나 어디 있는지 알지!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tant",
+     "tant",
+     ""
+    ],
+    [
+     "as",
+     "as",
+     ""
+    ],
+    [
+     "marre",
+     "marre",
+     ""
+    ],
+    [
+     "français",
+     "français",
+     ""
+    ],
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "où",
+     "où",
+     ""
+    ],
+    [
+     "trouver",
+     "trouver",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "pis",
+     "pis",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "as",
+     "as",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "marre",
+     "marre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "français",
+     "français",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tu",
+     "taire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "trouver",
+     "trouver",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Promis. Et toi, si ton russe se passe mal, tu peux recommencer à côté, avec moi.",
+   "rd": "프로미. 에 뚜아, 씨 똥 뤼쓰 쓰 빠쓰 말, 뛰 쁘 르꼬망쎄 아 꼬떼, 아벡 무아.",
+   "ko": "약속할게. 너도 러시아어가 잘 안 되면 옆 반에서 나랑 다시 시작해도 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "russe",
+     "russe",
+     ""
+    ],
+    [
+     "passe",
+     "passer",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ],
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "recommencer",
+     "recommencer",
+     ""
+    ],
+    [
+     "côté",
+     "côté",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ton",
+     "ton",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "russe",
+     "russe",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "passe",
+     "passer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "peux",
+     "peu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "recommencer",
+     "recommencer",
+     "VERB",
+     "Tense=Pres|VerbForm=Part"
+    ],
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Ça marche. Allez, cours !",
+   "rd": "싸 마르슈. 알레, 꾸르!",
+   "ko": "좋아. 자, 뛰어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "marche",
+     "marche",
+     ""
+    ],
+    [
+     "Allez",
+     "aller",
+     ""
+    ],
+    [
+     "cours",
+     "cours",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "marche",
+     "march",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "Allez",
+     "aller",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cours",
+     "cours",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,623 @@
+{
+ "id": "l1_life_03",
+ "region": "R1",
+ "island": "life",
+ "kind": "shadow",
+ "title": "일해야 하는데 까미유가 음악을 크게 튼다",
+ "emoji": "🏠",
+ "scene": "같이 사는 집",
+ "where": "같이 사는 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "J'entends rien",
+  "c'est ça, le problème",
+  "j'ai besoin de",
+  "C'est bon"
+ ],
+ "keys": [
+  {
+   "fr": "J'entends rien",
+   "turn": 2,
+   "ko": "아무것도 안 들려 — 시끄럽거나 소리가 작을 때"
+  },
+  {
+   "fr": "c'est ça, le problème",
+   "turn": 3,
+   "ko": "그게 바로 문제야 — 상대 말이 곧 문제의 핵심일 때"
+  },
+  {
+   "fr": "j'ai besoin de",
+   "turn": 5,
+   "ko": "~해야 해, ~가 필요해"
+  },
+  {
+   "fr": "C'est bon",
+   "turn": 8,
+   "ko": "이제 됐어? 괜찮아? — 맞게 됐는지 확인할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu peux arrêter ta musique ? J'essaie de travailler.",
+   "rd": "뛰 뾔 아레떼 따 뮈지끄? 줴쎄 드 트라바이예.",
+   "ko": "음악 좀 꺼 줄래? 나 일하는 중이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "arrêter",
+     "arrêter",
+     ""
+    ],
+    [
+     "musique",
+     "musique",
+     ""
+    ],
+    [
+     "essaie",
+     "essayer",
+     ""
+    ],
+    [
+     "travailler",
+     "travailler",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "peux",
+     "peux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "arrêter",
+     "arrêter",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ta",
+     "ton",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "musique",
+     "musique",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "essaie",
+     "essayer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "travailler",
+     "travailler",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Quoi ? J'entends rien !",
+   "rd": "꾸아? 쟝땅 리앵!",
+   "ko": "뭐? 아무것도 안 들려!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "entends",
+     "entendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "entends",
+     "entendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Voilà, c'est ça, le problème !",
+   "rd": "부알라, 쎄 싸, 르 프로블렘!",
+   "ko": "그래, 바로 그게 문제라고!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "problème",
+     "problème",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "problème",
+     "problème",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Mais j'en ai besoin ! Sans musique, c'est pas une vie.",
+   "rd": "메 쟝 네 브주앵! 쌍 뮈지끄, 쎄 빠 쥔 비.",
+   "ko": "난 이게 있어야 해! 음악 없으면 사는 게 아니야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "besoin",
+     "besoin",
+     ""
+    ],
+    [
+     "musique",
+     "musique",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "vie",
+     "vie",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "besoin",
+     "besoin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "musique",
+     "musique",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "vie",
+     "vie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Et moi, j'ai besoin de finir ça avant demain.",
+   "rd": "에 무아, 줴 브주앵 드 피니르 싸 아방 드맹.",
+   "ko": "난 이걸 내일까지 끝내야 한다고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "besoin",
+     "besoin",
+     ""
+    ],
+    [
+     "finir",
+     "finir",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "besoin",
+     "besoin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "finir",
+     "finir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Ok, ok. Je mets moins fort.",
+   "rd": "오께, 오께. 쥬 메 무앵 포르.",
+   "ko": "알았어, 알았어. 소리 줄일게.",
+   "note": "fort = 세게, 크게",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "mets",
+     "mettre",
+     ""
+    ],
+    [
+     "moins",
+     "moins",
+     ""
+    ],
+    [
+     "fort",
+     "fort",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ok",
+     "ok",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "mets",
+     "mettre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Merci.",
+   "rd": "메르씨.",
+   "ko": "고마워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "C'est bon, là ?",
+   "rd": "쎄 봉, 라?",
+   "ko": "이제 됐어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Très bien. Attends… c'est quoi, cette musique ? J'aime bien !",
+   "rd": "뜨레 비앵. 아땅… 쎄 꾸아, 쎄뜨 뮈지끄? 쥄 비앵!",
+   "ko": "딱 좋아. 잠깐… 이 노래 뭐야? 좋은데!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "musique",
+     "musique",
+     ""
+    ],
+    [
+     "aime",
+     "aimer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "musique",
+     "musique",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "aime",
+     "aimer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Tu vois ! Viens écouter, tu finis après.",
+   "rd": "뛰 부아! 비앵 에꾸떼, 뛰 피니 아프레.",
+   "ko": "거봐! 와서 들어, 일은 이따 끝내.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "vois",
+     "voir",
+     ""
+    ],
+    [
+     "Viens",
+     "venir",
+     ""
+    ],
+    [
+     "écouter",
+     "écouter",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vois",
+     "voi",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "Viens",
+     "vien",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "écouter",
+     "écouter",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  }
+ ]
+}

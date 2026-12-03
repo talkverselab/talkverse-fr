@@ -1,0 +1,1058 @@
+{
+ "id": "l2_friends_03",
+ "region": "R2",
+ "island": "friends",
+ "kind": "shadow",
+ "title": "위고네 집에 갔더니 위고는 없고 어머니가 어릴 적 사진 이야기를 해 주신다",
+ "emoji": "🤝",
+ "scene": "위고네 집 거실",
+ "where": "위고네 집 거실",
+ "speakers": {
+  "A": "{name}",
+  "C": "Mère de Hugo"
+ },
+ "register": "polite",
+ "expressions": [
+  "comme d'habitude",
+  "je vous en prie",
+  "Il vous ressemble",
+  "Ça ne m'étonne pas"
+ ],
+ "keys": [
+  {
+   "fr": "comme d'habitude",
+   "turn": 2,
+   "ko": "늘 그렇듯이 — 자주 있는 일이라고 할 때"
+  },
+  {
+   "fr": "je vous en prie",
+   "turn": 4,
+   "ko": "천만에요, 어서요 — 사양하는 사람에게 공손히 권할 때"
+  },
+  {
+   "fr": "Il vous ressemble",
+   "turn": 7,
+   "ko": "그는 당신을 닮았어요 — ressembler à + 사람"
+  },
+  {
+   "fr": "Ça ne m'étonne pas",
+   "turn": 10,
+   "ko": "놀랍지도 않네요 — 그럴 줄 알았다고 할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour madame. Hugo est là ? On devait se voir à trois heures.",
+   "rd": "봉쥬르 마담. 위고 에 라? 옹 드베 쓰 부아르 아 트루아 죄르.",
+   "ko": "안녕하세요. 위고 있어요? 세 시에 보기로 했거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "madame",
+     "monsieur",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "devait",
+     "devoir",
+     ""
+    ],
+    [
+     "voir",
+     "voir",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "madame",
+     "monsieur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "devait",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "voir",
+     "voir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Ah, vous êtes {name} ! Hugo n'est pas encore rentré, comme d'habitude.",
+   "rd": "아, 부 제뜨 {name}! 위고 네 빠 장꼬르 랑트레, 꼼 다비뛰드.",
+   "ko": "아, {name} 씨군요! 위고는 아직 안 들어왔어요, 늘 그렇듯이.",
+   "note": "habitude = 습관",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "rentré",
+     "rentrer",
+     ""
+    ],
+    [
+     "habitude",
+     "habitude",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "êtes",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rentré",
+     "rentrer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "habitude",
+     "habitude",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Ah bon ?",
+   "rd": "아 봉?",
+   "ko": "아, 그래요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "bon",
+     "bon",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Mais entrez, je vous en prie ! On reçoit si peu ses amis, ici.",
+   "rd": "메 장트레, 쥬 부 장 프리! 옹 르쑤아 씨 뾔 쎄 자미, 이씨.",
+   "ko": "어서 들어와요! 우리 집엔 그 애 친구들이 통 안 와서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "entrez",
+     "entrer",
+     ""
+    ],
+    [
+     "prie",
+     "prie",
+     ""
+    ],
+    [
+     "reçoit",
+     "recevoir",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "amis",
+     "ami",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "entrez",
+     "entrer",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "prie",
+     "prie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "reçoit",
+     "recevoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ses",
+     "son",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "amis",
+     "ami",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Merci. Oh, ce gamin sur la photo, c'est lui ? Il avait quel âge ?",
+   "rd": "메르씨. 오, 쓰 가맹 쉬르 라 포또, 쎄 뤼? 일 라베 껠 라쥬?",
+   "ko": "감사합니다. 어, 사진 속 이 꼬마가 위고예요? 몇 살 때예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "gamin",
+     "gamin",
+     ""
+    ],
+    [
+     "photo",
+     "photo",
+     ""
+    ],
+    [
+     "âge",
+     "âge",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Oh",
+     "oh",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "gamin",
+     "gamin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "photo",
+     "photo",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "lui",
+     "luire",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "avait",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "quel",
+     "quel",
+     "DET",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "âge",
+     "âge",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Cinq ans. C'était l'été, à la ferme de mon père. Hugo est né dans ce village.",
+   "rd": "쌩 깡. 쎄떼 레떼, 아 라 페름 드 몽 뻬르. 위고 에 네 당 쓰 빌라쥬.",
+   "ko": "다섯 살요. 여름이었고, 우리 아버지 농장이에요. 위고는 그 마을에서 태어났어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ans",
+     "an",
+     ""
+    ],
+    [
+     "été",
+     "été",
+     ""
+    ],
+    [
+     "ferme",
+     "ferme",
+     ""
+    ],
+    [
+     "père",
+     "père",
+     ""
+    ],
+    [
+     "né",
+     "naître",
+     ""
+    ],
+    [
+     "village",
+     "village",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ans",
+     "an",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "été",
+     "été",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "ferme",
+     "ferme",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "père",
+     "père",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "né",
+     "naître",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "village",
+     "village",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Il vous ressemble beaucoup. Et il paraît très heureux.",
+   "rd": "일 부 르쌍블 보꾸. 에 일 빠레 트레 죄뢰.",
+   "ko": "어머니를 많이 닮았네요. 그리고 아주 행복해 보여요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ressemble",
+     "ressembler",
+     ""
+    ],
+    [
+     "beaucoup",
+     "beaucoup",
+     ""
+    ],
+    [
+     "paraît",
+     "paraître",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "heureux",
+     "heureux",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "ressemble",
+     "ressembler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "paraît",
+     "paraître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "heureux",
+     "heureux",
+     "ADJ",
+     "Gender=Masc"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Heureux ? Il venait de pousser sa sœur dans l'eau.",
+   "rd": "외뢰? 일 브네 드 뿌쎄 싸 쐬르 당 로.",
+   "ko": "행복요? 방금 자기 누나를 물에 밀어 넣은 참이었어요.",
+   "note": "eau = 물",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Heureux",
+     "heureux",
+     ""
+    ],
+    [
+     "venait",
+     "venir",
+     ""
+    ],
+    [
+     "pousser",
+     "pousser",
+     ""
+    ],
+    [
+     "sœur",
+     "sœur",
+     ""
+    ],
+    [
+     "eau",
+     "eau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Heureux",
+     "heureux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "venait",
+     "venir",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "pousser",
+     "pousser",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "sa",
+     "son",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "sœur",
+     "sœur",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "eau",
+     "eau",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Sérieux ? Il ne m'a jamais raconté ça.",
+   "rd": "쎄리외? 일 느 마 자메 라꽁떼 싸.",
+   "ko": "진짜요? 그런 얘긴 한 번도 안 했는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Sérieux",
+     "sérieux",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "jamais",
+     "jamais",
+     ""
+    ],
+    [
+     "raconté",
+     "raconter",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Sérieux",
+     "sérieux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "raconté",
+     "raconter",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ça",
+     "ça",
+     "ADJ",
+     "Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Ça ne m'étonne pas. Il n'en est pas très fier.",
+   "rd": "싸 느 메똔 빠. 일 낭 네 빠 트레 피에르.",
+   "ko": "놀랍지도 않네요. 별로 자랑스러운 일이 아니니까요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "étonne",
+     "étonner",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "fier",
+     "fier",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "étonne",
+     "étonner",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fier",
+     "fier",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Je peux prendre la photo en photo ? Juste pour moi.",
+   "rd": "쥬 뾔 프랑드르 라 포또 앙 포또? 쥐스뜨 뿌르 무아.",
+   "ko": "이 사진, 사진으로 찍어 가도 돼요? 저만 볼게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "prendre",
+     "prendre",
+     ""
+    ],
+    [
+     "photo",
+     "photo",
+     ""
+    ],
+    [
+     "Juste",
+     "juste",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "peux",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "prendre",
+     "prendre",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "photo",
+     "photo",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "photo",
+     "photo",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Bien sûr. Mais ce n'est pas moi qui vous l'ai montrée, d'accord ?",
+   "rd": "비앵 쉬르. 메 쓰 네 빠 무아 끼 부 레 몽트레, 다꼬르?",
+   "ko": "그럼요. 근데 내가 보여 준 건 아닌 걸로 해요, 알았죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Bien",
+     "bien",
+     ""
+    ],
+    [
+     "sûr",
+     "sûr",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "montrée",
+     "montrer",
+     ""
+    ],
+    [
+     "accord",
+     "accord",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "sûr",
+     "sûr",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "montrée",
+     "montrer",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

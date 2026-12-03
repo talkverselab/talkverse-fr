@@ -75,6 +75,9 @@ flutter:
     - assets/data/dialogues/R1/study/
     - assets/data/dialogues/R1/travel/
     - assets/data/dialogues/R1/work/
+    - assets/data/dialogues/R1/meet/
+    - assets/data/dialogues/R1/shop/
+    - assets/data/dialogues/R1/hobby/
     - assets/data/dialogues/R2/culture/
     - assets/data/dialogues/R2/friends/
     - assets/data/dialogues/R2/life/
@@ -82,6 +85,9 @@ flutter:
     - assets/data/dialogues/R2/study/
     - assets/data/dialogues/R2/travel/
     - assets/data/dialogues/R2/work/
+    - assets/data/dialogues/R2/meet/
+    - assets/data/dialogues/R2/shop/
+    - assets/data/dialogues/R2/hobby/
     - assets/data/dialogues/R3/culture/
     - assets/data/dialogues/R3/friends/
     - assets/data/dialogues/R3/life/
@@ -89,6 +95,9 @@ flutter:
     - assets/data/dialogues/R3/study/
     - assets/data/dialogues/R3/travel/
     - assets/data/dialogues/R3/work/
+    - assets/data/dialogues/R3/meet/
+    - assets/data/dialogues/R3/shop/
+    - assets/data/dialogues/R3/hobby/
     - assets/data/dialogues/R4/culture/
     - assets/data/dialogues/R4/friends/
     - assets/data/dialogues/R4/life/

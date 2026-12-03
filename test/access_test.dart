@@ -45,8 +45,12 @@ void main() {
     }
     final svc = DialogueService.instance;
     expect(svc.list(region: 'R0').every((d) => !Access.dialogueLocked(d)), isTrue);
-    expect(svc.list(region: 'R1').every((d) => !Access.dialogueLocked(d)), isTrue);
-    expect(svc.list(region: 'R2').every(Access.dialogueLocked), isTrue);
+    bool isNew(Dialogue d) => RegExp(r'^l\d_').hasMatch(d.id);
+    expect(svc.list(region: 'R1').where((d) => !isNew(d)).every((d) => !Access.dialogueLocked(d)), isTrue);
+    expect(svc.list(region: 'R2').where((d) => !isNew(d)).every(Access.dialogueLocked), isTrue);
+    // 새 회화: L1 40편 중 절반 · L2·L3 다섯 편씩 무료(사용자 2026-12-03)
+    int free(String r) => svc.list(region: r).where((d) => isNew(d) && !Access.dialogueLocked(d)).length;
+    expect([free('R1'), free('R2'), free('R3')], [20, 5, 5]);
     expect(Access.regionLocked('R1'), isFalse);
     expect(Access.regionLocked('R5'), isTrue);
     expect([0, 1, 2].map(Access.grammarStepLocked), [false, false, true]);

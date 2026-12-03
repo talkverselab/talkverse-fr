@@ -1,0 +1,675 @@
+{
+ "id": "l1_life_05",
+ "region": "R1",
+ "island": "life",
+ "kind": "shadow",
+ "title": "같이 살던 레아가 짐을 싸서 떠나는 아침",
+ "emoji": "🏠",
+ "scene": "같이 사는 집 현관",
+ "where": "같이 사는 집 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "expressions": [
+  "c'est le jour",
+  "sans toi",
+  "J'ai un peu peur",
+  "te faire des amis"
+ ],
+ "keys": [
+  {
+   "fr": "c'est le jour",
+   "turn": 1,
+   "ko": "드디어 그날이야 — 기다리던(걱정하던) 날이 왔을 때"
+  },
+  {
+   "fr": "sans toi",
+   "turn": 4,
+   "ko": "너 없이"
+  },
+  {
+   "fr": "J'ai un peu peur",
+   "turn": 5,
+   "ko": "좀 겁나 — 걱정을 조심스럽게 털어놓을 때"
+  },
+  {
+   "fr": "te faire des amis",
+   "turn": 6,
+   "ko": "친구를 사귀다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Voilà, c'est le jour. Je pars.",
+   "rd": "부알라, 쎄 르 쥬르. 쥬 빠르.",
+   "ko": "자, 드디어 그날이야. 나 간다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "jour",
+     "jour",
+     ""
+    ],
+    [
+     "pars",
+     "partir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "jour",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "pars",
+     "partir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Déjà ?",
+   "rd": "데쟈?",
+   "ko": "벌써?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Déjà",
+     "déjà",
+     ""
+    ]
+   ],
+   "morph_tags": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Oui. Le train est dans une heure.",
+   "rd": "위. 르 트랭 에 당 쥔 외르.",
+   "ko": "응. 기차가 한 시간 뒤야.",
+   "note": "train = 기차",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "train",
+     "train",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "train",
+     "train",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "La maison va être trop grande sans toi.",
+   "rd": "라 메종 바 에트르 트로 그랑드 쌍 뚜아.",
+   "ko": "너 없으면 집이 너무 넓겠다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "maison",
+     "maison",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "grande",
+     "grand",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "maison",
+     "maison",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "être",
+     "être",
+     "AUX",
+     "VerbForm=Inf"
+    ],
+    [
+     "grande",
+     "grand",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "C'est une nouvelle vie, tu sais. J'ai un peu peur.",
+   "rd": "쎄 뛴 누벨 비, 뛰 쎄. 줴 앵 뾔 뾔르.",
+   "ko": "완전히 새로 시작하는 거잖아. 좀 겁나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "nouvelle",
+     "nouveau",
+     ""
+    ],
+    [
+     "vie",
+     "vie",
+     ""
+    ],
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "peur",
+     "peur",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "nouvelle",
+     "nouveau",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "vie",
+     "vie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "sais",
+     "sai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "peur",
+     "peur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Toi, peur ? Tu vas te faire des amis le premier jour !",
+   "rd": "뚜아, 뾔르? 뛰 바 뜨 페르 데 자미 르 프르미에 쥬르!",
+   "ko": "네가 겁을 내? 넌 첫날부터 친구 생길 거야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "peur",
+     "peur",
+     ""
+    ],
+    [
+     "vas",
+     "aller",
+     ""
+    ],
+    [
+     "faire",
+     "faire",
+     ""
+    ],
+    [
+     "amis",
+     "ami",
+     ""
+    ],
+    [
+     "premier",
+     "premier",
+     ""
+    ],
+    [
+     "jour",
+     "jour",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Toi",
+     "toi",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "peur",
+     "peur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Tu",
+     "tu",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vas",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "faire",
+     "faire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "amis",
+     "ami",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "premier",
+     "premier",
+     "ADJ",
+     "Gender=Masc|NumType=Ord|Number=Sing"
+    ],
+    [
+     "jour",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Peut-être. Mais personne comme toi.",
+   "rd": "뾔떼트르. 메 뻬르쏜 꼼 뚜아.",
+   "ko": "그럴지도. 그래도 너 같은 사람은 없을 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "personne",
+     "personne",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "personne",
+     "personne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Bon. Et tu vas revenir me voir quand ?",
+   "rd": "봉. 에 뛰 바 르브니르 므 부아르 깡?",
+   "ko": "그래. 그럼 나 보러 언제 올 건데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "vas",
+     "aller",
+     ""
+    ],
+    [
+     "revenir",
+     "revenir",
+     ""
+    ],
+    [
+     "voir",
+     "voir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vas",
+     "aller",
+     "VERB",
+     "Tense=Past|VerbForm=Part"
+    ],
+    [
+     "revenir",
+     "revenir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "voir",
+     "voir",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Dans deux jours. J'ai encore tous mes trucs ici !",
+   "rd": "당 되 쥬르. 줴 앙꼬르 뚜 메 트뤼끄 이씨!",
+   "ko": "이틀 뒤에. 내 짐이 아직 다 여기 있거든!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "jours",
+     "jour",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "tous",
+     "tout",
+     ""
+    ],
+    [
+     "trucs",
+     "truc",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tous",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "mes",
+     "mon",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "trucs",
+     "truc",
+     "NOUN",
+     "Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Deux jours ? Bon, alors pars vite !",
+   "rd": "되 쥬르? 봉, 알로르 빠르 비뜨!",
+   "ko": "이틀? 됐어, 그럼 얼른 가!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "jours",
+     "jour",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "pars",
+     "partir",
+     ""
+    ],
+    [
+     "vite",
+     "vite",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "pars",
+     "par",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  }
+ ]
+}

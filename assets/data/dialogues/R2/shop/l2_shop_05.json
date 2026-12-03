@@ -1,0 +1,1013 @@
+{
+ "id": "l2_shop_05",
+ "region": "R2",
+ "island": "shop",
+ "kind": "shadow",
+ "title": "꽃집에서 부모님께 드릴 크리스마스 꽃을 사려는데 주인은 자꾸 사랑 이야기로 몰고 간다",
+ "emoji": "🛍️",
+ "scene": "꽃집",
+ "where": "꽃집",
+ "speakers": {
+  "A": "{name}",
+  "C": "Fleuriste"
+ },
+ "register": "polite",
+ "expressions": [
+  "Je peux vous aider",
+  "pas trop cher",
+  "Je les prends",
+  "Ça vous va",
+  "Je vous dois combien"
+ ],
+ "keys": [
+  {
+   "fr": "Je peux vous aider",
+   "turn": 1,
+   "ko": "도와드릴까요? — 가게에서 손님을 맞을 때"
+  },
+  {
+   "fr": "pas trop cher",
+   "turn": 2,
+   "ko": "너무 비싸지 않은 — 값을 정해 두고 찾을 때"
+  },
+  {
+   "fr": "Je les prends",
+   "turn": 6,
+   "ko": "이걸로 할게요 — 살 물건을 정했을 때"
+  },
+  {
+   "fr": "Ça vous va",
+   "turn": 10,
+   "ko": "이러면 괜찮으세요? — 상대 마음에 드는지 물을 때"
+  },
+  {
+   "fr": "Je vous dois combien",
+   "turn": 12,
+   "ko": "얼마 드리면 돼요? — 값을 치르려고 물을 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonjour ! Je peux vous aider ?",
+   "rd": "봉쥬르! 쥬 뾔 부 제데?",
+   "ko": "어서 오세요! 도와드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "aider",
+     "aider",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "peux",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "aider",
+     "aider",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonjour. Je cherche des fleurs pour Noël. Quelque chose de joli, mais pas trop cher.",
+   "rd": "봉쥬르. 쥬 셰르슈 데 플뢰르 뿌르 노엘. 껠끄 쇼즈 드 죨리, 메 빠 트로 셰르.",
+   "ko": "안녕하세요. 크리스마스에 줄 꽃을 찾는데요. 예쁘면서 너무 비싸지 않은 걸로요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "cherche",
+     "cherche",
+     ""
+    ],
+    [
+     "fleurs",
+     "fleur",
+     ""
+    ],
+    [
+     "chose",
+     "chose",
+     ""
+    ],
+    [
+     "joli",
+     "joli",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "cher",
+     "cher",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "cherche",
+     "cherche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fleurs",
+     "fleur",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "Quelque",
+     "quelque",
+     "DET",
+     "Definite=Ind|Number=Sing|PronType=Art"
+    ],
+    [
+     "chose",
+     "chose",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "joli",
+     "joli",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "cher",
+     "cher",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Pour Noël ? Alors des roses rouges ! L'amour à Noël, c'est tellement beau.",
+   "rd": "뿌르 노엘? 알로르 데 로즈 루쥬! 라무르 아 노엘, 쎄 뗄망 보.",
+   "ko": "크리스마스요? 그럼 빨간 장미죠! 크리스마스의 사랑, 얼마나 아름다워요.",
+   "note": "rose = 장미",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "roses",
+     "rose",
+     ""
+    ],
+    [
+     "rouges",
+     "rouge",
+     ""
+    ],
+    [
+     "amour",
+     "amour",
+     ""
+    ],
+    [
+     "tellement",
+     "tellement",
+     ""
+    ],
+    [
+     "beau",
+     "beau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "roses",
+     "rose",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "rouges",
+     "rouge",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "L'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "amour",
+     "amour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "beau",
+     "beau",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Pour mes parents.",
+   "rd": "뿌르 메 빠랑.",
+   "ko": "부모님 드릴 건데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "parents",
+     "parent",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "mes",
+     "mon",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "parents",
+     "parent",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Ah, pardon ! Alors plutôt ces fleurs blanches. Elles tiennent deux semaines.",
+   "rd": "아, 빠르동! 알로르 쁠뤼또 쎄 플뢰르 블랑슈. 엘 띠엔 되 쓰멘.",
+   "ko": "아, 죄송해요! 그럼 이 흰 꽃이 낫겠네요. 이 주일은 가요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "pardon",
+     "pardon",
+     ""
+    ],
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "plutôt",
+     "plutôt",
+     ""
+    ],
+    [
+     "fleurs",
+     "fleur",
+     ""
+    ],
+    [
+     "blanches",
+     "blanc",
+     ""
+    ],
+    [
+     "tiennent",
+     "tenir",
+     ""
+    ],
+    [
+     "semaines",
+     "semaine",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "pardon",
+     "pardon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ces",
+     "ce",
+     "DET",
+     "Number=Plur|PronType=Dem"
+    ],
+    [
+     "fleurs",
+     "fleur",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "blanches",
+     "blanc",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "Elles",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Plur|Person=3"
+    ],
+    [
+     "tiennent",
+     "tenir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "semaines",
+     "semaine",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Elles sont magnifiques. Je les prends.",
+   "rd": "엘 쏭 마니피끄. 쥬 레 프랑.",
+   "ko": "정말 예쁘네요. 이걸로 할게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "magnifiques",
+     "magnifique",
+     ""
+    ],
+    [
+     "prends",
+     "prendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elles",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Plur|Person=3"
+    ],
+    [
+     "sont",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "magnifiques",
+     "magnifique",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "prends",
+     "prend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Très bien. Et sur la carte, j'écris quoi ? Avec tout mon amour ?",
+   "rd": "트레 비앵. 에 쒸르 라 까르뜨, 졔크리 꾸아? 아베끄 뚜 모 나무르?",
+   "ko": "좋아요. 카드에는 뭐라고 쓸까요? 내 모든 사랑을 담아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "carte",
+     "carte",
+     ""
+    ],
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "amour",
+     "amour",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "carte",
+     "carte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "écris",
+     "écrire",
+     "PRON",
+     "Number=Plur|Person=1|Reflex=Yes"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "amour",
+     "amour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Non ! Juste joyeux Noël, s'il vous plaît.",
+   "rd": "농! 쥐스뜨 쥬아이외 노엘, 씰 부 쁠레.",
+   "ko": "아니요! 그냥 메리 크리스마스라고만 써 주세요.",
+   "note": "joyeux = 즐거운",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Juste",
+     "juste",
+     ""
+    ],
+    [
+     "joyeux",
+     "joyeux",
+     ""
+    ],
+    [
+     "plaît",
+     "plaire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "joyeux",
+     "joyeux",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "plaît",
+     "plaire",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Vraiment ? C'est un peu triste, pour des parents.",
+   "rd": "브레망? 쎄 땡 뾔 트리스뜨, 뿌르 데 빠랑.",
+   "ko": "정말요? 부모님께 드리는 건데 좀 쓸쓸하네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "triste",
+     "triste",
+     ""
+    ],
+    [
+     "parents",
+     "parent",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "triste",
+     "triste",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "parents",
+     "parent",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bon… Joyeux Noël, je vous aime. Ça vous va ?",
+   "rd": "봉… 쥬아이외 노엘, 쥬 부 젬. 싸 부 바?",
+   "ko": "그럼… 메리 크리스마스, 사랑해요. 이러면 됐어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "aime",
+     "aimer",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "aime",
+     "aimer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Parfait ! Ils vont être contents. Vous voyez, c'est quand même une histoire d'amour.",
+   "rd": "빠르페! 일 봉 떼트르 꽁땅. 부 부아예, 쎄 깡 멤 윈 니스뚜아르 다무르.",
+   "ko": "딱 좋아요! 기뻐하실 거예요. 보세요, 그래도 결국 사랑 이야기잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Parfait",
+     "parfait",
+     ""
+    ],
+    [
+     "vont",
+     "aller",
+     ""
+    ],
+    [
+     "contents",
+     "content",
+     ""
+    ],
+    [
+     "voyez",
+     "voir",
+     ""
+    ],
+    [
+     "quand",
+     "quand",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "histoire",
+     "histoire",
+     ""
+    ],
+    [
+     "amour",
+     "amour",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Parfait",
+     "parfaire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "Ils",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Plur|Person=3"
+    ],
+    [
+     "vont",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "être",
+     "être",
+     "AUX",
+     "VerbForm=Inf"
+    ],
+    [
+     "contents",
+     "content",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "voyez",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "histoire",
+     "histoire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "amour",
+     "amour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Si vous voulez. Je vous dois combien ?",
+   "rd": "씨 부 불레. 쥬 부 두아 꽁비앵?",
+   "ko": "그렇다고 해 두죠. 얼마 드리면 돼요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "voulez",
+     "vouloir",
+     ""
+    ],
+    [
+     "dois",
+     "devoir",
+     ""
+    ],
+    [
+     "combien",
+     "combien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "voulez",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "dois",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Vingt euros. Et la carte, c'est cadeau.",
+   "rd": "뱅 뙤로. 에 라 까르뜨, 쎄 까도.",
+   "ko": "이십 유로요. 카드는 그냥 드릴게요.",
+   "note": "cadeau = 선물, 공짜 · vingt = 스물",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "euros",
+     "euro",
+     ""
+    ],
+    [
+     "carte",
+     "carte",
+     ""
+    ],
+    [
+     "cadeau",
+     "cadeau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "euros",
+     "euro",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "carte",
+     "carte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cadeau",
+     "cadeau",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,589 @@
+{
+ "id": "l1_friends_05",
+ "region": "R1",
+ "island": "friends",
+ "kind": "shadow",
+ "title": "카페에서 까미유가 주문을 자꾸 바꾼다",
+ "emoji": "🤝",
+ "scene": "카페",
+ "where": "카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille",
+  "C": "Serveur"
+ },
+ "register": "casual",
+ "expressions": [
+  "s'il vous plaît",
+  "je voudrais",
+  "tout le temps",
+  "Tout ça pour ça"
+ ],
+ "keys": [
+  {
+   "fr": "s'il vous plaît",
+   "turn": 2,
+   "ko": "부탁합니다, ~ 주세요 — 가게에서 주문할 때 끝에 붙임"
+  },
+  {
+   "fr": "je voudrais",
+   "turn": 3,
+   "ko": "~로 할게요, ~ 주세요 — 공손하게 원하는 걸 말할 때"
+  },
+  {
+   "fr": "tout le temps",
+   "turn": 6,
+   "ko": "맨날, 계속 — 자꾸 되풀이될 때"
+  },
+  {
+   "fr": "Tout ça pour ça",
+   "turn": 9,
+   "ko": "그 난리를 치고 결국 이거야? — 돌고 돌아 제자리일 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonjour ! Qu'est-ce que vous prenez ?",
+   "rd": "봉쥬르! 께스 끄 부 프르네?",
+   "ko": "안녕하세요! 뭐 드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "prenez",
+     "prendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Qu'",
+     "que",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-ce",
+     "-ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "prenez",
+     "prendre",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonjour. Deux cafés, s'il vous plaît.",
+   "rd": "봉쥬르. 되 까페, 씰 부 쁠레.",
+   "ko": "안녕하세요. 커피 두 잔 주세요.",
+   "note": "café = 커피",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "cafés",
+     "café",
+     ""
+    ],
+    [
+     "plaît",
+     "plaire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "cafés",
+     "café",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "plaît",
+     "plaire",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Non, attends ! Moi, je voudrais un thé.",
+   "rd": "농, 아땅! 무아, 쥬 부드레 앵 떼.",
+   "ko": "아니, 잠깐! 난 차로 할래.",
+   "note": "thé = 차",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "attends",
+     "attend",
+     ""
+    ],
+    [
+     "voudrais",
+     "vouloir",
+     ""
+    ],
+    [
+     "thé",
+     "thé",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "attends",
+     "attend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "voudrais",
+     "vouloir",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "thé",
+     "thé",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Ok. Donc un café et un thé.",
+   "rd": "오께. 동끄 앵 까페 에 앵 떼.",
+   "ko": "알았어. 그럼 커피 하나, 차 하나요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Donc",
+     "donc",
+     ""
+    ],
+    [
+     "café",
+     "café",
+     ""
+    ],
+    [
+     "thé",
+     "thé",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ok",
+     "ok",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "café",
+     "café",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "thé",
+     "thé",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Ou alors… un petit café au lait ?",
+   "rd": "우 알로르… 앵 쁘띠 까페 오 레?",
+   "ko": "아니면… 카페오레 작은 거?",
+   "note": "lait = 우유",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "petit",
+     "petit",
+     ""
+    ],
+    [
+     "café",
+     "café",
+     ""
+    ],
+    [
+     "lait",
+     "lait",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "petit",
+     "petit",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "café",
+     "café",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "lait",
+     "lait",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Tu changes tout le temps ! Le monsieur attend.",
+   "rd": "뛰 샹쥬 뚜 르 땅! 르 므씨외 아땅.",
+   "ko": "너 계속 바꾸잖아! 이분 기다리셔.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "changes",
+     "change",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "temps",
+     "temps",
+     ""
+    ],
+    [
+     "monsieur",
+     "monsieur",
+     ""
+    ],
+    [
+     "attend",
+     "attendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "changes",
+     "change",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "temps",
+     "temps",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monsieur",
+     "monsieur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "attend",
+     "attendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Alors, deux cafés ?",
+   "rd": "알로르, 되 까페?",
+   "ko": "그럼, 커피 두 잔요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "cafés",
+     "café",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "cafés",
+     "café",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Oui, voilà, deux cafés. C'est très bien comme ça.",
+   "rd": "위, 부알라, 되 까페. 쎄 뜨레 비앵 꼼 싸.",
+   "ko": "네, 맞아요, 커피 두 잔요. 그게 딱 좋겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "voilà",
+     "voilà",
+     ""
+    ],
+    [
+     "cafés",
+     "café",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "voilà",
+     "voilà",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "cafés",
+     "café",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Tout ça pour ça !",
+   "rd": "뚜 싸 뿌르 싸!",
+   "ko": "그 난리를 치고 결국 그거야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Tout",
+     "tout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Et après, je prends un thé.",
+   "rd": "에 아프레, 쥬 프랑 앵 떼.",
+   "ko": "그리고 이따가 차도 마실 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "prends",
+     "prendre",
+     ""
+    ],
+    [
+     "thé",
+     "thé",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "prends",
+     "prend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "thé",
+     "thé",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

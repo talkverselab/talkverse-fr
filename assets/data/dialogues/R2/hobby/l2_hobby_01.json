@@ -1,0 +1,1016 @@
+{
+ "id": "l2_hobby_01",
+ "region": "R2",
+ "island": "hobby",
+ "kind": "shadow",
+ "title": "일요일 축구에서 크게 진 뒤, 경기 내내 소리만 지른 테오와 서로 탓한다",
+ "emoji": "🎨",
+ "scene": "동네 축구장 벤치",
+ "where": "동네 축구장 벤치",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "expressions": [
+  "en plus",
+  "J'ai mal au dos",
+  "en avaient marre",
+  "plus ou moins",
+  "Tu peux répéter"
+ ],
+ "keys": [
+  {
+   "fr": "en plus",
+   "turn": 1,
+   "ko": "게다가, 그것도 — 더 기막힌 점을 덧붙일 때"
+  },
+  {
+   "fr": "J'ai mal au dos",
+   "turn": 4,
+   "ko": "허리가 아파 — avoir mal à + 몸 부위"
+  },
+  {
+   "fr": "en avaient marre",
+   "turn": 6,
+   "ko": "지긋지긋해했어 — en avoir marre"
+  },
+  {
+   "fr": "plus ou moins",
+   "turn": 8,
+   "ko": "대충, 어느 정도는"
+  },
+  {
+   "fr": "Tu peux répéter",
+   "turn": 10,
+   "ko": "다시 말해 줄래? — 못 들었거나 믿기지 않을 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Bon sang, quatre à zéro ! Contre une équipe de gamins, en plus !",
+   "rd": "봉 쌍, 까트르 아 제로! 꽁트르 윈 에끼쁘 드 가맹, 앙 쁠뤼쓰!",
+   "ko": "아오, 사 대 영이라니! 그것도 꼬맹이들 팀한테!",
+   "note": "zéro = 영",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "sang",
+     "sang",
+     ""
+    ],
+    [
+     "zéro",
+     "zéro",
+     ""
+    ],
+    [
+     "équipe",
+     "équipe",
+     ""
+    ],
+    [
+     "gamins",
+     "gamin",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "sang",
+     "sang",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "zéro",
+     "zéro",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "équipe",
+     "équipe",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "gamins",
+     "gamin",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ils avaient presque notre âge, Théo.",
+   "rd": "일 자베 프레스끄 노트르 아쥬, 떼오.",
+   "ko": "걔네 우리랑 나이 거의 같았어, 테오.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "presque",
+     "presque",
+     ""
+    ],
+    [
+     "âge",
+     "âge",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ils",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Plur|Person=3"
+    ],
+    [
+     "avaient",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "notre",
+     "notre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "âge",
+     "âge",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Peut-être. Mais toi, sur la dernière balle, pourquoi t'as pas bougé ?",
+   "rd": "뾔 떼트르. 메 뚜아, 쉬르 라 데르니에르 발, 뿌르꾸아 따 빠 부제?",
+   "ko": "그럴지도. 근데 넌 마지막 공에 왜 꼼짝도 안 했어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "dernière",
+     "dernier",
+     ""
+    ],
+    [
+     "balle",
+     "balle",
+     ""
+    ],
+    [
+     "pourquoi",
+     "pourquoi",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "bougé",
+     "bouger",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "dernière",
+     "dernier",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Sing"
+    ],
+    [
+     "balle",
+     "balle",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "bougé",
+     "bouger",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "J'ai mal au dos depuis hier. Et toi, t'as crié pendant tout le match.",
+   "rd": "줴 말 오 도 드쀠 이에르. 에 뚜아, 따 크리에 빵당 뚜 르 마치.",
+   "ko": "어제부터 허리가 아파. 그러는 넌 경기 내내 소리만 질렀잖아.",
+   "note": "match = 경기",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "mal",
+     "mal",
+     ""
+    ],
+    [
+     "dos",
+     "dos",
+     ""
+    ],
+    [
+     "hier",
+     "hier",
+     ""
+    ],
+    [
+     "crié",
+     "crier",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "match",
+     "match",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dos",
+     "dos",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "as",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crié",
+     "crier",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "match",
+     "match",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Je crie pas, je donne mon avis à l'équipe.",
+   "rd": "쥬 크리 빠, 쥬 돈 모 나비 아 레끼쁘.",
+   "ko": "소리 지르는 거 아니야. 팀한테 내 의견을 주는 거지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "crie",
+     "crier",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "donne",
+     "donne",
+     ""
+    ],
+    [
+     "avis",
+     "avis",
+     ""
+    ],
+    [
+     "équipe",
+     "équipe",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crie",
+     "crier",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "donne",
+     "donne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "avis",
+     "avis",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "équipe",
+     "équipe",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Très fort, alors. Les gars en avaient marre.",
+   "rd": "트레 포르, 알로르. 레 가 앙 나베 마르.",
+   "ko": "그럼 아주 큰 소리로 주는 거네. 애들 다 질렸어.",
+   "note": "en avoir marre = 지긋지긋하다",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "fort",
+     "fort",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "gars",
+     "gars",
+     ""
+    ],
+    [
+     "marre",
+     "marre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "gars",
+     "gars",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "avaient",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "marre",
+     "marre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Ah ouais ? Qui a dit ça ?",
+   "rd": "아 웨? 끼 아 디 싸?",
+   "ko": "아, 그래? 누가 그래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ouais",
+     "ouais",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "ouais",
+     "ouai",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Qui",
+     "qui",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ça",
+     "ça",
+     "ADJ",
+     "Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Chacun, plus ou moins. On est juste trop lâches pour te le dire.",
+   "rd": "샤꾕, 쁠뤼 우 무앵. 옹 네 쥐스뜨 트로 라슈 뿌르 뜨 르 디르.",
+   "ko": "다들 조금씩은. 우리가 겁이 많아서 너한테 말을 못 했을 뿐이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "moins",
+     "moins",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "lâches",
+     "lâche",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "lâches",
+     "lâche",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "te",
+     "te",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Bon. C'est peut-être un peu ma faute aussi. Je suis pas fier de moi.",
+   "rd": "봉. 쎄 뾔 떼트르 앵 뾔 마 포뜨 오씨. 쥬 쉬 빠 피에르 드 무아.",
+   "ko": "그래. 내 잘못도 조금은 있겠지. 나도 내가 좀 부끄럽다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "peut-être",
+     "peut-être",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "faute",
+     "faute",
+     ""
+    ],
+    [
+     "aussi",
+     "aussi",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "fier",
+     "fier",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "faute",
+     "faute",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fier",
+     "fier",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Tu peux répéter ?",
+   "rd": "뛰 뾔 레뻬떼?",
+   "ko": "다시 말해 줄래?",
+   "note": "répéter = 되풀이해 말하다",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "répéter",
+     "répéter",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "peux",
+     "peu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "répéter",
+     "répéter",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Non. La prochaine fois, je crie plus, c'est promis.",
+   "rd": "농. 라 프로셴 푸아, 쥬 크리 쁠뤼, 쎄 프로미.",
+   "ko": "싫어. 다음번엔 소리 안 지를게, 약속해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "prochaine",
+     "prochain",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "crie",
+     "crier",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "promis",
+     "promettre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "prochaine",
+     "prochain",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crie",
+     "crier",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "promis",
+     "promettre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Et moi, je cours. Enfin, si mon dos le veut bien.",
+   "rd": "에 무아, 쥬 꾸르. 앙팽, 씨 몽 도 르 뵈 비앵.",
+   "ko": "난 뛸게. 뭐, 내 허리가 허락하면.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "cours",
+     "courir",
+     ""
+    ],
+    [
+     "Enfin",
+     "enfin",
+     ""
+    ],
+    [
+     "dos",
+     "dos",
+     ""
+    ],
+    [
+     "veut",
+     "vouloir",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "cours",
+     "courir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "dos",
+     "dos",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "veut",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Pareil pour ma grande bouche.",
+   "rd": "빠레이 뿌르 마 그랑드 부슈.",
+   "ko": "내 큰 입도 마찬가지야.",
+   "note": "bouche = 입",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "grande",
+     "grand",
+     ""
+    ],
+    [
+     "bouche",
+     "bouche",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "grande",
+     "grand",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "bouche",
+     "bouche",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

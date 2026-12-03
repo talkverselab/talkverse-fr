@@ -1,0 +1,1372 @@
+{
+ "id": "l3_hobby_05",
+ "region": "R3",
+ "island": "hobby",
+ "kind": "shadow",
+ "title": "등산 모임에 신청하러 갔는데 담당자가 겁을 너무 준다",
+ "emoji": "🎨",
+ "scene": "등산 동호회 사무실",
+ "where": "등산 동호회 사무실",
+ "speakers": {
+  "A": "{name}",
+  "C": "Responsable"
+ },
+ "register": "polite",
+ "expressions": [
+  "C'est bien vous",
+  "Je vois",
+  "il reste des places",
+  "je fais peur aux gens",
+  "Vous voulez la vérité",
+  "en cas de"
+ ],
+ "keys": [
+  {
+   "fr": "C'est bien vous",
+   "turn": 1,
+   "ko": "~가 맞으시죠? — bien 을 넣어 확인하는 물음"
+  },
+  {
+   "fr": "Je vois",
+   "turn": 4,
+   "ko": "알겠네요, 그렇군요 — 상황을 파악했을 때"
+  },
+  {
+   "fr": "il reste des places",
+   "turn": 7,
+   "ko": "자리가 남아 있다"
+  },
+  {
+   "fr": "je fais peur aux gens",
+   "turn": 10,
+   "ko": "내가 사람들을 겁준다 — faire peur à = ~를 무섭게 하다"
+  },
+  {
+   "fr": "Vous voulez la vérité",
+   "turn": 11,
+   "ko": "솔직히 말해도 돼요? — 듣기 싫을 말을 꺼내기 전에"
+  },
+  {
+   "fr": "en cas de",
+   "turn": 14,
+   "ko": "~의 경우에, ~가 생기면"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour, je souhaite m'inscrire à la sortie de dimanche. C'est bien vous, la responsable ?",
+   "rd": "봉쥬르, 쥬 쑤에뜨 맹스크리르 알 라 쏘르띠 드 디망슈. 쎄 비앵 부, 라 레스뽕싸블?",
+   "ko": "안녕하세요, 일요일 산행에 신청하고 싶은데요. 담당자분 맞으시죠?",
+   "note": "s'inscrire = 신청하다 · sortie = 나들이, 산행 · dimanche = 일요일",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "souhaite",
+     "souhaiter",
+     ""
+    ],
+    [
+     "inscrire",
+     "inscrire",
+     ""
+    ],
+    [
+     "sortie",
+     "sortie",
+     ""
+    ],
+    [
+     "dimanche",
+     "dimanche",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "responsable",
+     "responsable",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "souhaite",
+     "souhaiter",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "inscrire",
+     "inscrire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "sortie",
+     "sortie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "dimanche",
+     "dimanche",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "responsable",
+     "responsable",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "C'est moi. Vous avez déjà marché en montagne ?",
+   "rd": "쎄 무아. 부 자베 데쟈 마르셰 앙 몽따뉴?",
+   "ko": "접니다. 산은 걸어 보신 적 있어요?",
+   "note": "montagne = 산",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "marché",
+     "marcher",
+     ""
+    ],
+    [
+     "montagne",
+     "montagne",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "marché",
+     "marcher",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "montagne",
+     "montagn",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Un peu. Enfin… une fois, quand j'étais gosse.",
+   "rd": "앵 쁘. 앙팽… 윈 푸아, 깡 줴떼 고쓰.",
+   "ko": "조금요. 그러니까… 한 번이요, 꼬마 때.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "Enfin",
+     "enfin",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "gosse",
+     "gosse",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "étais",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "gosse",
+     "gosse",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Je vois. Dimanche, c'est vingt kilomètres. Départ à six heures, et on remonte par le nord.",
+   "rd": "쥬 부아. 디망슈, 쎄 뱅 낄로메트르. 데빠르 아 씨 죄르, 에 옹 르몽뜨 빠르 르 노르.",
+   "ko": "알겠습니다. 일요일은 이십 킬로미터예요. 여섯 시 출발이고, 북쪽 길로 다시 올라옵니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "vois",
+     "voir",
+     ""
+    ],
+    [
+     "Dimanche",
+     "dimanche",
+     ""
+    ],
+    [
+     "kilomètres",
+     "kilomètre",
+     ""
+    ],
+    [
+     "Départ",
+     "départ",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ],
+    [
+     "remonte",
+     "remonter",
+     ""
+    ],
+    [
+     "nord",
+     "nord",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vois",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Dimanche",
+     "dimanche",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "kilomètres",
+     "kilomètre",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Départ",
+     "départ",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "remonte",
+     "remonter",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "nord",
+     "nord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Vingt ?",
+   "rd": "뱅?",
+   "ko": "이십이요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Vingt. Il y a du danger par endroits, et le téléphone ne passe pas. Lorsque quelqu'un tombe, les secours mettent deux heures à arriver.",
+   "rd": "뱅. 일 리 아 뒤 당줴 빠르 앙드루아, 에 르 뗄레폰 느 빠쓰 빠. 로르스끄 껠꺙 똥브, 레 쓰꾸르 메뜨 되 죄르 아 아리베.",
+   "ko": "이십이요. 군데군데 위험한 곳이 있고 전화도 안 터져요. 누가 넘어지면 구조대가 오는 데 두 시간 걸리고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "danger",
+     "danger",
+     ""
+    ],
+    [
+     "endroits",
+     "endroit",
+     ""
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "passe",
+     "passer",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "tombe",
+     "tombe",
+     ""
+    ],
+    [
+     "secours",
+     "secours",
+     ""
+    ],
+    [
+     "mettent",
+     "mettre",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ],
+    [
+     "arriver",
+     "arriver",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "danger",
+     "danger",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "endroits",
+     "endroit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "passe",
+     "passer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "tombe",
+     "tombe",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "secours",
+     "secours",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "mettent",
+     "mettre",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "arriver",
+     "arriver",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Très bien. Et… il reste des places ?",
+   "rd": "트레 비앵. 에… 일 레스뜨 데 쁠라쓰?",
+   "ko": "그렇군요. 그런데… 자리는 남아 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "reste",
+     "reste",
+     ""
+    ],
+    [
+     "places",
+     "place",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "places",
+     "place",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "La liste est vide. Personne ne veut venir, je ne comprends pas pourquoi.",
+   "rd": "라 리스뜨 에 비드. 뻬르쏜 느 브 브니르, 쥬 느 꽁프랑 빠 뿌르꾸아.",
+   "ko": "명단이 비어 있어요. 아무도 안 오려고 하는데, 왜 그런지 모르겠네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "liste",
+     "liste",
+     ""
+    ],
+    [
+     "vide",
+     "vide",
+     ""
+    ],
+    [
+     "Personne",
+     "personne",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "veut",
+     "vouloir",
+     ""
+    ],
+    [
+     "venir",
+     "venir",
+     ""
+    ],
+    [
+     "comprends",
+     "comprendre",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "pourquoi",
+     "pourquoi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "liste",
+     "liste",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vide",
+     "vide",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "Personne",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "veut",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "venir",
+     "venir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "comprends",
+     "comprendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Vraiment, vous ne voyez pas ?",
+   "rd": "브레망, 부 느 부아예 빠?",
+   "ko": "정말 모르시겠어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "voyez",
+     "voir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "voyez",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Non. Le directeur dit que je fais peur aux gens. Vous trouvez, vous ?",
+   "rd": "농. 르 디렉뙤르 디 끄 쥬 페 뾔르 오 쟝. 부 트루베, 부?",
+   "ko": "네. 회장님은 제가 사람들을 겁준다고 하시는데요. 그렇게 보이세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "directeur",
+     "directeur",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "fais",
+     "faire",
+     ""
+    ],
+    [
+     "peur",
+     "peur",
+     ""
+    ],
+    [
+     "gens",
+     "gens",
+     ""
+    ],
+    [
+     "trouvez",
+     "trouver",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "directeur",
+     "directeur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fais",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "peur",
+     "peur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "gens",
+     "gens",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "trouvez",
+     "trouver",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Vous voulez la vérité ? Un peu, oui.",
+   "rd": "부 불레 라 베리떼? 앵 쁘, 위.",
+   "ko": "솔직히 말해도 돼요? 조금 그래요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "voulez",
+     "vouloir",
+     ""
+    ],
+    [
+     "vérité",
+     "vérité",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "voulez",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "vérité",
+     "vérité",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Bon. Alors disons dix kilomètres, départ à neuf heures, et on s'arrête pour déjeuner.",
+   "rd": "봉. 알로르 디종 디 낄로메트르, 데빠르 아 뇌 뵈르, 에 옹 싸레뜨 뿌르 데쥬네.",
+   "ko": "좋아요. 그럼 십 킬로미터, 아홉 시 출발, 중간에 점심 먹는 걸로 하죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "disons",
+     "dison",
+     ""
+    ],
+    [
+     "kilomètres",
+     "kilomètre",
+     ""
+    ],
+    [
+     "départ",
+     "départ",
+     ""
+    ],
+    [
+     "neuf",
+     "neuf",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ],
+    [
+     "arrête",
+     "arrêter",
+     ""
+    ],
+    [
+     "déjeuner",
+     "déjeuner",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "disons",
+     "dison",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "kilomètres",
+     "kilomètre",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "départ",
+     "départ",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "neuf",
+     "neuf",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "s'",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "arrête",
+     "arrêter",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "déjeuner",
+     "déjeuner",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Là, ça me va.",
+   "rd": "라, 싸 므 바.",
+   "ko": "그거라면 좋아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Là",
+     "là",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "fr": "Parfait. Votre nom ? Et un numéro personnel, en cas de problème.",
+   "rd": "빠르페. 보트르 농? 에 앵 뉘메로 뻬르쏘넬, 앙 까 드 프로블렘.",
+   "ko": "좋습니다. 성함이요? 그리고 문제가 생길 때를 대비해 개인 번호도요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Parfait",
+     "parfait",
+     ""
+    ],
+    [
+     "nom",
+     "nom",
+     ""
+    ],
+    [
+     "numéro",
+     "numéro",
+     ""
+    ],
+    [
+     "personnel",
+     "personnel",
+     ""
+    ],
+    [
+     "cas",
+     "cas",
+     ""
+    ],
+    [
+     "problème",
+     "problème",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Parfait",
+     "parfaire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "Votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "nom",
+     "nom",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "numéro",
+     "numéro",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "personnel",
+     "personnel",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "cas",
+     "cas",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "problème",
+     "problème",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "{name}. Mais on a dit qu'il n'y avait plus de danger, non ?",
+   "rd": "{name}. 메 옹 나 디 낄 니 아베 쁠뤼 드 당줴, 농?",
+   "ko": "{name}이에요. 근데 이제 위험한 건 없다고 한 거 아니었어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "danger",
+     "danger",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "avait",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "danger",
+     "danger",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "C",
+   "fr": "Presque plus. À dimanche !",
+   "rd": "프레스끄 쁠뤼. 아 디망슈!",
+   "ko": "거의 없어요. 일요일에 봬요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Presque",
+     "presque",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "dimanche",
+     "dimanche",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "dimanche",
+     "dimanche",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,707 @@
+{
+ "id": "l1_shop_05",
+ "region": "R1",
+ "island": "shop",
+ "kind": "shadow",
+ "title": "식당에서 배 안 고프다던 카미유가 내 피자를 절반이나 가져간다",
+ "emoji": "🛍️",
+ "scene": "식당",
+ "where": "식당",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille",
+  "C": "Serveur"
+ },
+ "register": "casual",
+ "expressions": [
+  "J'ai pas faim",
+  "Tu es sûre ?",
+  "Je te connais",
+  "d'un coup"
+ ],
+ "keys": [
+  {
+   "fr": "J'ai pas faim",
+   "turn": 3,
+   "ko": "나 배 안 고파 — 먹을 생각이 없을 때"
+  },
+  {
+   "fr": "Tu es sûre ?",
+   "turn": 4,
+   "ko": "확실해? — 상대(여자)에게 다시 확인할 때, 남자에게는 sûr"
+  },
+  {
+   "fr": "Je te connais",
+   "turn": 6,
+   "ko": "내가 널 알지 — 상대가 어떻게 나올지 뻔할 때"
+  },
+  {
+   "fr": "d'un coup",
+   "turn": 8,
+   "ko": "한 번에, 단숨에 — 나눠서가 아니라 한꺼번에"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Alors, vous prenez quoi, ce soir ?",
+   "rd": "알로르, 부 프르네 꾸아, 쓰 쑤아르?",
+   "ko": "자, 오늘 저녁은 뭘로 하시겠어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "prenez",
+     "prendre",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "prenez",
+     "prendre",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Pour moi, une pizza, s'il vous plaît.",
+   "rd": "뿌르 무아, 윈 삣자, 씰 부 쁠레.",
+   "ko": "저는 피자 하나 주세요.",
+   "note": "pizza = 피자",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "pizza",
+     "pizza",
+     ""
+    ],
+    [
+     "plaît",
+     "plaire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "pizza",
+     "pizza",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "plaît",
+     "plaire",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Moi, rien, merci. J'ai pas faim.",
+   "rd": "무아, 리앵, 메르씨. 줴 빠 팽.",
+   "ko": "전 괜찮아요. 배가 안 고파서요.",
+   "note": "faim = 배고픔",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "faim",
+     "faim",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "faim",
+     "faim",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Tu es sûre ?",
+   "rd": "뛰 에 쒸르?",
+   "ko": "진짜야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "sûre",
+     "sûre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "es",
+     "être",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "sûre",
+     "sûre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Sûre. Je prends juste un peu de ta pizza, après.",
+   "rd": "쒸르. 쥬 프랑 쥐스뜨 앵 쁘 드 따 삣자, 아프레.",
+   "ko": "진짜. 이따가 네 피자 조금만 먹을게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "prends",
+     "prendre",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "pizza",
+     "pizza",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "prends",
+     "prendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "ta",
+     "ton",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "pizza",
+     "pizza",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Je te connais. « Un peu », avec toi, c'est jamais un peu.",
+   "rd": "쥬 뜨 꼬네. 앵 쁘, 아베끄 뚜아, 쎄 쟈메 앵 쁘.",
+   "ko": "내가 널 알지. 네 '조금'은 조금인 적이 없어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "jamais",
+     "jamais",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "connais",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "«",
+     "«",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Mais non ! Juste pour voir si elle est bonne.",
+   "rd": "메 농! 쥐스뜨 뿌르 부아르 씨 엘 레 본.",
+   "ko": "아니야! 맛있는지 보기만 할 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Juste",
+     "juste",
+     ""
+    ],
+    [
+     "voir",
+     "voir",
+     ""
+    ],
+    [
+     "bonne",
+     "bon",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "voir",
+     "voir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "bonne",
+     "bon",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Tu vas arrêter ? T'as pris la moitié d'un coup !",
+   "rd": "뛰 바 아레떼? 따 프리 라 무아띠에 댕 꾸!",
+   "ko": "그만 안 해? 한 번에 절반을 가져갔잖아!",
+   "note": "moitié = 절반",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "arrêter",
+     "arrêter",
+     ""
+    ],
+    [
+     "pris",
+     "prendre",
+     ""
+    ],
+    [
+     "moitié",
+     "moitié",
+     ""
+    ],
+    [
+     "coup",
+     "coup",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vas",
+     "aller",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "arrêter",
+     "arrêter",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "pris",
+     "prendre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "moitié",
+     "moitié",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "coup",
+     "coup",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Elle est vraiment bonne. On en prend une autre ?",
+   "rd": "엘 레 브레망 본. 옹 낭 프랑 위 노트르?",
+   "ko": "진짜 맛있다. 하나 더 시킬까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "bonne",
+     "bon",
+     ""
+    ],
+    [
+     "prend",
+     "prendre",
+     ""
+    ],
+    [
+     "autre",
+     "autre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "bonne",
+     "bon",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "prend",
+     "prendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "autre",
+     "autre",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "OK. Mais l'autre, tu vas juste la regarder !",
+   "rd": "오께. 메 로트르, 뛰 바 쥐스뜨 라 르가르데!",
+   "ko": "좋아. 근데 그건 넌 구경만 해!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "vas",
+     "aller",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "regarder",
+     "regarder",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "OK",
+     "ok",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "autre",
+     "autre",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "tu",
+     "taire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "vas",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "regarder",
+     "regarder",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  }
+ ]
+}

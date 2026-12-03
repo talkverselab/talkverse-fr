@@ -1,0 +1,1017 @@
+{
+ "id": "l2_love_03",
+ "region": "R2",
+ "island": "love",
+ "kind": "shadow",
+ "title": "추운 밤, 카미유를 바래다주는데 카미유가 일부러 먼 길로 돈다",
+ "emoji": "💘",
+ "scene": "밤거리",
+ "where": "밤거리",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "J'ai du mal à",
+  "Et alors ?",
+  "pas du tout",
+  "en général",
+  "tout à l'heure"
+ ],
+ "keys": [
+  {
+   "fr": "J'ai du mal à",
+   "turn": 1,
+   "ko": "~하기가 힘들어 — avoir du mal à + 동사"
+  },
+  {
+   "fr": "Et alors ?",
+   "turn": 6,
+   "ko": "그래서 뭐? — 그게 무슨 문제냐고 받아칠 때"
+  },
+  {
+   "fr": "pas du tout",
+   "turn": 7,
+   "ko": "전혀 아니야"
+  },
+  {
+   "fr": "en général",
+   "turn": 7,
+   "ko": "보통은, 대체로"
+  },
+  {
+   "fr": "tout à l'heure",
+   "turn": 8,
+   "ko": "아까 (또는 이따가) — 같은 날의 조금 전이나 조금 뒤"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Qu'est-ce qu'il fait froid ! J'ai du mal à respirer.",
+   "rd": "께스 낄 페 프루아! 줴 뒤 말 아 레스삐레.",
+   "ko": "진짜 춥다! 숨쉬기도 힘들어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "froid",
+     "froid",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ],
+    [
+     "respirer",
+     "respirer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Qu'",
+     "que",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-ce",
+     "-ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "froid",
+     "froid",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mal",
+     "mal",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "respirer",
+     "respirer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Toi, t'as toujours froid. T'as qu'à me suivre, je connais un chemin.",
+   "rd": "뚜아, 따 뚜쥬르 프루아. 따 까 므 쉬브르, 쥬 꼬네 앵 슈맹.",
+   "ko": "넌 맨날 춥대. 나만 따라와. 내가 아는 길이 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "toujours",
+     "toujours",
+     ""
+    ],
+    [
+     "froid",
+     "froid",
+     ""
+    ],
+    [
+     "suivre",
+     "suivre",
+     ""
+    ],
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "chemin",
+     "chemin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "as",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "froid",
+     "froid",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "as",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "suivre",
+     "suivre",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "connais",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "chemin",
+     "chemin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Attends, c'est pas par là. Chez toi, on tourne à droite.",
+   "rd": "아땅, 쎄 빠 빠르 라. 셰 뚜아, 옹 뚜른 아 드루아뜨.",
+   "ko": "잠깐, 그쪽 아니잖아. 너희 집은 오른쪽으로 돌아야지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "tourne",
+     "tourne",
+     ""
+    ],
+    [
+     "droite",
+     "droite",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "là",
+     "là",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "tourne",
+     "tourne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin"
+    ],
+    [
+     "droite",
+     "droite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Je sais. Mais cette rue est plus jolie.",
+   "rd": "쥬 쎄. 메 쎄뜨 뤼 에 쁠뤼 졸리.",
+   "ko": "알아. 근데 이 길이 더 예뻐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "rue",
+     "rue",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "jolie",
+     "joli",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "rue",
+     "rue",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "jolie",
+     "joli",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Plus jolie et surtout plus longue. Presque le double.",
+   "rd": "쁠뤼 졸리 에 쉬르뚜 쁠뤼 롱그. 프레스끄 르 두블.",
+   "ko": "더 예쁘고, 무엇보다 더 길지. 거의 두 배야.",
+   "note": "le double = 두 배",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Plus",
+     "plus",
+     ""
+    ],
+    [
+     "jolie",
+     "joli",
+     ""
+    ],
+    [
+     "surtout",
+     "surtout",
+     ""
+    ],
+    [
+     "longue",
+     "long",
+     ""
+    ],
+    [
+     "Presque",
+     "presque",
+     ""
+    ],
+    [
+     "double",
+     "double",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "jolie",
+     "joli",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "longue",
+     "long",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "double",
+     "double",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Et alors ? Tu veux déjà rentrer ?",
+   "rd": "에 알로르? 뛰 뵈 데자 랑트레?",
+   "ko": "그래서 뭐? 벌써 집에 가고 싶어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "rentrer",
+     "rentrer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "veux",
+     "veux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "rentrer",
+     "rentrer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Non, pas du tout. J'aime me coucher tard, en général.",
+   "rd": "농, 빠 뒤 뚜. 젬 므 꾸셰 따르, 앙 제네랄.",
+   "ko": "아니, 전혀. 난 원래 늦게 자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "aime",
+     "aimer",
+     ""
+    ],
+    [
+     "coucher",
+     "coucher",
+     ""
+    ],
+    [
+     "tard",
+     "tard",
+     ""
+    ],
+    [
+     "général",
+     "général",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tout",
+     "tout",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "aime",
+     "aimer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "coucher",
+     "coucher",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "général",
+     "général",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Parfait. Parce que j'ai menti, tout à l'heure.",
+   "rd": "빠르페. 빠르쓰 끄 줴 망띠, 뚜 따 뢰르.",
+   "ko": "잘됐네. 왜냐면 나 아까 거짓말했거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Parfait",
+     "parfait",
+     ""
+    ],
+    [
+     "menti",
+     "mentir",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Parfait",
+     "parfaire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "menti",
+     "mentir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Menti ? Sur quoi ?",
+   "rd": "망띠? 쉬르 꾸아?",
+   "ko": "거짓말? 뭘?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "morph_tags": [
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Cette rue est pas plus jolie. Elle est simplement plus longue.",
+   "rd": "쎄뜨 뤼 에 빠 쁠뤼 졸리. 엘 레 쌩쁠르망 쁠뤼 롱그.",
+   "ko": "이 길, 더 예쁘지 않아. 그냥 더 길 뿐이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "rue",
+     "rue",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "jolie",
+     "joli",
+     ""
+    ],
+    [
+     "simplement",
+     "simplement",
+     ""
+    ],
+    [
+     "longue",
+     "long",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "rue",
+     "rue",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "jolie",
+     "joli",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "longue",
+     "long",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Ah. Donc tu voulais rester plus longtemps avec moi.",
+   "rd": "아. 동끄 뛰 불레 레스떼 쁠뤼 롱땅 아베끄 무아.",
+   "ko": "아. 그러니까 나랑 더 오래 있고 싶었던 거네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Donc",
+     "donc",
+     ""
+    ],
+    [
+     "voulais",
+     "vouloir",
+     ""
+    ],
+    [
+     "rester",
+     "rester",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "longtemps",
+     "longtemps",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "voulais",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "rester",
+     "rester",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "J'ai pas dit ça. C'est toi qui l'as dit.",
+   "rd": "줴 빠 디 싸. 쎄 뚜아 끼 라 디.",
+   "ko": "난 그런 말 안 했어. 네가 한 말이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ça",
+     "ça",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Alors on fait encore un tour ? J'ai plus froid du tout.",
+   "rd": "알로르 옹 페 앙꼬르 앵 뚜르? 줴 쁠뤼 프루아 뒤 뚜.",
+   "ko": "그럼 한 바퀴 더 돌까? 나 이제 하나도 안 추워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "tour",
+     "tour",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "froid",
+     "froid",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "tour",
+     "tour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "froid",
+     "froid",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tout",
+     "tout",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

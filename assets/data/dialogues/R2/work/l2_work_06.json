@@ -1,0 +1,1158 @@
+{
+ "id": "l2_work_06",
+ "region": "R2",
+ "island": "work",
+ "kind": "shadow",
+ "title": "역사 발표 전날, 테오는 자기가 맡은 대령의 편지를 아직 읽지도 않았다",
+ "emoji": "💼",
+ "scene": "학교 도서관",
+ "where": "학교 도서관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "expressions": [
+  "au moins",
+  "Pas encore",
+  "du coup",
+  "Ça fait une semaine que",
+  "Ça marche"
+ ],
+ "keys": [
+  {
+   "fr": "au moins",
+   "turn": 3,
+   "ko": "적어도 — 최소한 이것만은 했냐고 따질 때"
+  },
+  {
+   "fr": "Pas encore",
+   "turn": 4,
+   "ko": "아직 — 아직 안 했다고 할 때"
+  },
+  {
+   "fr": "du coup",
+   "turn": 8,
+   "ko": "그러면, 그러니까 — 앞말을 받아 결론을 말할 때"
+  },
+  {
+   "fr": "Ça fait une semaine que",
+   "turn": 9,
+   "ko": "~한 지 일주일 됐어 — 얼마나 오래됐는지 따질 때"
+  },
+  {
+   "fr": "Ça marche",
+   "turn": 12,
+   "ko": "그럼 됐지? 좋아 — 제안하거나 받아들일 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Théo, t'es prêt pour demain ? On parle de la guerre à dix heures.",
+   "rd": "떼오, 떼 프레 뿌르 드맹? 옹 빠를르 들 라 게르 아 디 죄르.",
+   "ko": "테오, 내일 준비됐어? 우리 열 시에 전쟁 발표야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "prêt",
+     "prêt",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "parle",
+     "parle",
+     ""
+    ],
+    [
+     "guerre",
+     "guerre",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "t'",
+     "te",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "es",
+     "être",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "prêt",
+     "prêt",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "parle",
+     "parle",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "guerre",
+     "guerre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Presque.",
+   "rd": "프레스끄.",
+   "ko": "거의.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Presque",
+     "presque",
+     ""
+    ]
+   ],
+   "morph_tags": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Presque ? Ta partie, c'est la lettre du colonel. Tu l'as lue, au moins ?",
+   "rd": "프레스끄? 따 빠르띠, 쎄 라 레트르 뒤 꼴로넬. 뛰 라 뤼, 오 무앵?",
+   "ko": "거의? 네 부분은 대령의 편지잖아. 읽기는 했어, 적어도?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Presque",
+     "presque",
+     ""
+    ],
+    [
+     "partie",
+     "partie",
+     ""
+    ],
+    [
+     "lettre",
+     "lettre",
+     ""
+    ],
+    [
+     "colonel",
+     "colonel",
+     ""
+    ],
+    [
+     "lue",
+     "lire",
+     ""
+    ],
+    [
+     "moins",
+     "moins",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ta",
+     "ton",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "partie",
+     "partie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "lettre",
+     "lettre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "colonel",
+     "colonel",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "as",
+     "as",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "lue",
+     "lire",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Pas encore. Mais je vais tout expliquer sans papier, c'est plus vivant.",
+   "rd": "빠 장꼬르. 메 쥬 베 뚜 떽스쁠리께 쌍 빠삐에, 쎄 쁠뤼 비방.",
+   "ko": "아직. 근데 난 종이 없이 다 설명할 거야, 그게 더 생생하잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "expliquer",
+     "expliquer",
+     ""
+    ],
+    [
+     "papier",
+     "papier",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "vivant",
+     "vivant",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "expliquer",
+     "expliquer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "papier",
+     "papier",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Sans papier ? Tu sais même pas pourquoi il écrit cette lettre !",
+   "rd": "쌍 빠삐에? 뛰 쎄 멤 빠 뿌르꾸아 일 레크리 쎗 레트르!",
+   "ko": "종이 없이? 넌 그 사람이 왜 그 편지를 쓰는지도 모르잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "papier",
+     "papier",
+     ""
+    ],
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "pourquoi",
+     "pourquoi",
+     ""
+    ],
+    [
+     "écrit",
+     "écrire",
+     ""
+    ],
+    [
+     "lettre",
+     "lettre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "papier",
+     "papier",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "écrit",
+     "écrire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "lettre",
+     "lettre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Si. Il écrit à sa femme parce que la guerre est bientôt finie.",
+   "rd": "씨. 일 레크리 아 싸 팜 빠르쓰 끄 라 게르 에 비앵또 피니.",
+   "ko": "알아. 전쟁이 곧 끝나니까 아내한테 쓰는 거지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "écrit",
+     "écrire",
+     ""
+    ],
+    [
+     "femme",
+     "femme",
+     ""
+    ],
+    [
+     "guerre",
+     "guerre",
+     ""
+    ],
+    [
+     "bientôt",
+     "bientôt",
+     ""
+    ],
+    [
+     "finie",
+     "finir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "écrit",
+     "écrire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sa",
+     "son",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "femme",
+     "femme",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "guerre",
+     "guerre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "finie",
+     "finir",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Non ! Il lui dit la vérité : il va pas rentrer.",
+   "rd": "농! 일 뤼이 디 라 베리떼, 일 바 빠 랑트레.",
+   "ko": "아니거든! 아내한테 사실대로 말하는 거야, 자긴 못 돌아간다고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "vérité",
+     "vérité",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "rentrer",
+     "rentrer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "lui",
+     "luire",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "vérité",
+     "vérité",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rentrer",
+     "rentrer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Ah ouais… C'est pas la même histoire, du coup.",
+   "rd": "아 웨… 쎄 빠 라 멤 이스뚜아르, 뒤 꾸.",
+   "ko": "아 그래… 그러면 얘기가 완전 다르네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ouais",
+     "ouais",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "histoire",
+     "histoire",
+     ""
+    ],
+    [
+     "coup",
+     "coup",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "ouais",
+     "ouai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "même",
+     "même",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "histoire",
+     "histoire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "coup",
+     "coup",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Ça fait une semaine que je t'ai tout envoyé !",
+   "rd": "싸 페 윈 쓰멘 끄 쥬 떼 뚜 땅부아예!",
+   "ko": "내가 너한테 다 보내 준 지 일주일이야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "semaine",
+     "semaine",
+     ""
+    ],
+    [
+     "envoyé",
+     "envoyer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "semaine",
+     "semaine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "envoyé",
+     "envoyer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Je sais. Je lis tout ce soir, promis.",
+   "rd": "쥬 쎄. 쥬 리 뚜 쓰 쑤아르, 프로미.",
+   "ko": "알아. 오늘 저녁에 다 읽을게, 약속.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "lis",
+     "lire",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "promis",
+     "promis",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "lis",
+     "lire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "promis",
+     "promis",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Ce soir, tu sors avec Hugo.",
+   "rd": "쓰 쑤아르, 뛰 쏘르 아벡 위고.",
+   "ko": "오늘 저녁엔 너 위고랑 나가잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "sors",
+     "sortir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "sors",
+     "sors",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Bon, alors tu fais ma partie, et moi je tiens la lettre. Ça marche ?",
+   "rd": "봉, 알로르 뛰 페 마 빠르띠, 에 무아 쥬 띠앵 라 레트르. 싸 마르슈?",
+   "ko": "좋아, 그럼 내 부분은 네가 하고, 난 편지를 들고 있을게. 됐지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "fais",
+     "faire",
+     ""
+    ],
+    [
+     "partie",
+     "partie",
+     ""
+    ],
+    [
+     "tiens",
+     "tenir",
+     ""
+    ],
+    [
+     "lettre",
+     "lettre",
+     ""
+    ],
+    [
+     "marche",
+     "marche",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tu",
+     "taire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "fais",
+     "fai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "partie",
+     "partie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "tiens",
+     "tenir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "lettre",
+     "lettre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Number=Sing|PronType=Dem"
+    ],
+    [
+     "marche",
+     "marche",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Tu tiens la lettre… D'accord. Mais dans le bon sens, s'il te plaît.",
+   "rd": "뛰 띠앵 라 레트르… 다꼬르. 메 당 르 봉 쌍스, 씰 뜨 쁠레.",
+   "ko": "편지를 들고 있겠다… 그래. 대신 거꾸로 들지나 마, 제발.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "tiens",
+     "tien",
+     ""
+    ],
+    [
+     "lettre",
+     "lettre",
+     ""
+    ],
+    [
+     "accord",
+     "accord",
+     ""
+    ],
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "sens",
+     "sens",
+     ""
+    ],
+    [
+     "plaît",
+     "plaire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "tiens",
+     "tien",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "lettre",
+     "lettre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "sens",
+     "sens",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "plaît",
+     "plaît",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

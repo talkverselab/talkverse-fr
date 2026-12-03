@@ -1,0 +1,1160 @@
+{
+ "id": "l2_shop_01",
+ "region": "R2",
+ "island": "shop",
+ "kind": "shadow",
+ "title": "식당에서 내가 시키지 않은 요리가 나왔다",
+ "emoji": "🛍️",
+ "scene": "식당",
+ "where": "식당",
+ "speakers": {
+  "A": "{name}",
+  "C": "Serveur"
+ },
+ "register": "polite",
+ "expressions": [
+  "Bon appétit",
+  "J'ai trop faim",
+  "a l'air",
+  "en fait",
+  "tout de suite"
+ ],
+ "keys": [
+  {
+   "fr": "Bon appétit",
+   "turn": 1,
+   "ko": "맛있게 드세요 — 음식을 내주거나 식사를 시작할 때"
+  },
+  {
+   "fr": "J'ai trop faim",
+   "turn": 8,
+   "ko": "너무 배고파요 — avoir faim(배고프다)을 세게 말할 때"
+  },
+  {
+   "fr": "a l'air",
+   "turn": 10,
+   "ko": "~해 보이다 — 겉으로 본 느낌을 말할 때(avoir l'air)"
+  },
+  {
+   "fr": "en fait",
+   "turn": 10,
+   "ko": "사실은, 생각해 보니 — 마음이나 말을 바꿀 때"
+  },
+  {
+   "fr": "tout de suite",
+   "turn": 13,
+   "ko": "바로, 지금 당장"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Et voilà pour vous, le poisson du jour. Bon appétit !",
+   "rd": "에 부알라 뿌르 부, 르 뿌아쏭 뒤 쥬르. 보 나뻬띠!",
+   "ko": "여기 나왔습니다, 오늘의 생선 요리예요. 맛있게 드세요!",
+   "note": "poisson = 생선",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "voilà",
+     "voilà",
+     ""
+    ],
+    [
+     "poisson",
+     "poisson",
+     ""
+    ],
+    [
+     "jour",
+     "jour",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "appétit",
+     "appétit",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "voilà",
+     "voilà",
+     "VERB",
+     "Mood=Ind|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2|PronType=Prs"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "poisson",
+     "poisson",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "jour",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "appétit",
+     "appétit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Pardon, mais je n'ai pas choisi le poisson. J'ai pris le poulet.",
+   "rd": "빠르동, 메 쥬 네 빠 슈아지 르 뿌아쏭. 줴 프리 르 뿔레.",
+   "ko": "죄송한데, 전 생선 안 시켰어요. 닭고기를 시켰는데요.",
+   "note": "poulet = 닭고기",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "choisi",
+     "choisir",
+     ""
+    ],
+    [
+     "poisson",
+     "poisson",
+     ""
+    ],
+    [
+     "pris",
+     "prendre",
+     ""
+    ],
+    [
+     "poulet",
+     "poulet",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "choisi",
+     "choisir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "poisson",
+     "poisson",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "pris",
+     "prendre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "poulet",
+     "poulet",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Ah bon ? Pourtant j'ai écrit poisson pour cette table.",
+   "rd": "아 봉? 뿌르땅 줴 에크리 뿌아쏭 뿌르 쎄뜨 따블.",
+   "ko": "그래요? 이 테이블은 생선이라고 적었는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "Pourtant",
+     "pourtant",
+     ""
+    ],
+    [
+     "écrit",
+     "écrire",
+     ""
+    ],
+    [
+     "poisson",
+     "poisson",
+     ""
+    ],
+    [
+     "table",
+     "table",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "écrit",
+     "écrire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "poisson",
+     "poisson",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "table",
+     "table",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Non, le poulet.",
+   "rd": "농, 르 뿔레.",
+   "ko": "아니요, 닭고기요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "poulet",
+     "poulet",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "poulet",
+     "poulet",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Oh, excusez-moi. C'est sûrement pour la dame à côté. Je vais le ramener.",
+   "rd": "오, 엑스뀌제 무아. 쎄 쒸르망 뿌르 라 담 아 꼬떼. 쥬 베 르 라므네.",
+   "ko": "아, 죄송합니다. 옆자리 부인 것인가 봐요. 다시 가져가겠습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "excusez",
+     "excuser",
+     ""
+    ],
+    [
+     "sûrement",
+     "sûrement",
+     ""
+    ],
+    [
+     "dame",
+     "dame",
+     ""
+    ],
+    [
+     "côté",
+     "côté",
+     ""
+    ],
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "ramener",
+     "ramener",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Oh",
+     "oh",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "excusez",
+     "excusez",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "dame",
+     "dame",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "ramener",
+     "ramener",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Attendez. Ça va prendre combien de temps, le poulet ?",
+   "rd": "아땅데. 싸 바 프랑드르 꽁비앵 드 땅, 르 뿔레?",
+   "ko": "잠깐만요. 닭고기는 얼마나 걸려요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "prendre",
+     "prendre",
+     ""
+    ],
+    [
+     "combien",
+     "combien",
+     ""
+    ],
+    [
+     "temps",
+     "temps",
+     ""
+    ],
+    [
+     "poulet",
+     "poulet",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "prendre",
+     "prendre",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "temps",
+     "temps",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "poulet",
+     "poulet",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Un bon quart d'heure. On a beaucoup de clients ce soir.",
+   "rd": "앵 봉 까르 되르. 오 나 보꾸 드 끌리앙 쓰 쑤아르.",
+   "ko": "십오 분은 족히 걸려요. 오늘 저녁에 손님이 많아서요.",
+   "note": "quart d'heure = 십오 분",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "quart",
+     "quart",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ],
+    [
+     "beaucoup",
+     "beaucoup",
+     ""
+    ],
+    [
+     "clients",
+     "client",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "quart",
+     "quart",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "clients",
+     "client",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Un quart d'heure ? J'ai trop faim, moi.",
+   "rd": "앵 까르 되르? 줴 트로 팽, 무아.",
+   "ko": "십오 분이요? 저 너무 배고픈데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "quart",
+     "quart",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "faim",
+     "faim",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "quart",
+     "quart",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "faim",
+     "faim",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Je comprends. Je peux vous offrir un verre pour attendre.",
+   "rd": "쥬 꽁프랑. 쥬 뾔 부 조프리르 앵 베르 뿌르 아땅드르.",
+   "ko": "이해합니다. 기다리시는 동안 음료 한 잔 서비스로 드릴게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "comprends",
+     "comprend",
+     ""
+    ],
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "offrir",
+     "offrir",
+     ""
+    ],
+    [
+     "verre",
+     "verre",
+     ""
+    ],
+    [
+     "attendre",
+     "attendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "comprends",
+     "comprend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "peux",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "offrir",
+     "offrir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "verre",
+     "verre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "attendre",
+     "attendre",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Non, laissez. Il a l'air très bon, ce poisson, en fait.",
+   "rd": "농, 레쎄. 일 라 레르 트레 봉, 쓰 뿌아쏭, 앙 페뜨.",
+   "ko": "아니, 그냥 두세요. 생각해 보니 이 생선 되게 맛있어 보이네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "laissez",
+     "laisser",
+     ""
+    ],
+    [
+     "air",
+     "air",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "poisson",
+     "poisson",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "air",
+     "air",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "poisson",
+     "poisson",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "fait",
+     "fait",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Vous le gardez, alors ? C'est un bon choix, vraiment.",
+   "rd": "부 르 가르데, 알로르? 쎄 땡 봉 슈아, 브레망.",
+   "ko": "그럼 그냥 드시겠어요? 잘 고르신 거예요, 정말로요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gardez",
+     "gardez",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "choix",
+     "choix",
+     ""
+    ],
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "gardez",
+     "gardez",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "choix",
+     "choix",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Je le garde. Mais le verre, je ne le refuse pas.",
+   "rd": "쥬 르 가르드. 메 르 베르, 쥬 느 르 르퓌즈 빠.",
+   "ko": "이걸로 할게요. 그래도 음료는 사양 안 할게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "garde",
+     "garde",
+     ""
+    ],
+    [
+     "verre",
+     "verre",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "refuse",
+     "refuser",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "garde",
+     "garde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "verre",
+     "verre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "refuse",
+     "refuser",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Très bien, je vous l'apporte tout de suite.",
+   "rd": "트레 비앵, 쥬 부 라뽀르뜨 뚜 드 쒸뜨.",
+   "ko": "알겠습니다, 바로 가져다드릴게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "apporte",
+     "apporte",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "suite",
+     "suite",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "apporte",
+     "apporte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "suite",
+     "suite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

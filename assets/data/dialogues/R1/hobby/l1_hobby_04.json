@@ -1,0 +1,723 @@
+{
+ "id": "l1_hobby_04",
+ "region": "R1",
+ "island": "hobby",
+ "kind": "shadow",
+ "title": "레아는 영화 보러 나가자 하고 나는 집에 있고 싶다",
+ "emoji": "🎨",
+ "scene": "레아의 집",
+ "where": "레아의 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "expressions": [
+  "je sais pas",
+  "sur quoi",
+  "à quelle heure",
+  "tu vas voir"
+ ],
+ "keys": [
+  {
+   "fr": "je sais pas",
+   "turn": 2,
+   "ko": "글쎄, 모르겠어 — 내키지 않을 때도 쓴다"
+  },
+  {
+   "fr": "sur quoi",
+   "turn": 4,
+   "ko": "뭐에 대한 거야? — 내용을 물을 때"
+  },
+  {
+   "fr": "à quelle heure",
+   "turn": 6,
+   "ko": "몇 시에"
+  },
+  {
+   "fr": "tu vas voir",
+   "turn": 9,
+   "ko": "두고 봐, 보면 알아"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "On sort ce soir ? J'ai trouvé un bon film !",
+   "rd": "옹 쏘르 쓰 쑤아르? 줴 트루베 앵 봉 필름!",
+   "ko": "오늘 저녁에 나갈까? 나 괜찮은 영화 찾았어!",
+   "note": "film = 영화",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "sort",
+     "sortir",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "trouvé",
+     "trouver",
+     ""
+    ],
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "sort",
+     "sortir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "trouvé",
+     "trouver",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "film",
+     "film",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ce soir ? Je sais pas… Je veux rester à la maison.",
+   "rd": "쓰 쑤아르? 쥬 쎄 빠… 쥬 뵈 레스떼 알 라 메종.",
+   "ko": "오늘 저녁? 글쎄… 난 집에 있고 싶은데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "rester",
+     "rester",
+     ""
+    ],
+    [
+     "maison",
+     "maison",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "veux",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rester",
+     "rester",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "maison",
+     "maison",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Encore ? Tu sors jamais !",
+   "rd": "앙꼬르? 뛰 쏘르 쟈메!",
+   "ko": "또? 넌 맨날 안 나가잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Encore",
+     "encore",
+     ""
+    ],
+    [
+     "sors",
+     "sortir",
+     ""
+    ],
+    [
+     "jamais",
+     "jamais",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "sors",
+     "sors",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Bon, bon. C'est un film sur quoi ?",
+   "rd": "봉, 봉. 쎄 땡 필름 쒸르 꾸아?",
+   "ko": "알았어, 알았어. 뭐에 대한 영화인데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "film",
+     "film",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Je sais pas. Mais les gens disent que c'est très beau.",
+   "rd": "쥬 쎄 빠. 메 레 쟝 디즈 끄 쎄 트레 보.",
+   "ko": "몰라. 근데 사람들이 엄청 아름답대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "gens",
+     "gens",
+     ""
+    ],
+    [
+     "disent",
+     "dire",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "beau",
+     "beau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "gens",
+     "gens",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "beau",
+     "beau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Les gens… Et c'est à quelle heure ?",
+   "rd": "레 쟝… 에 쎄 따 껠 뢰르?",
+   "ko": "사람들이라… 그래서 몇 시인데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "gens",
+     "gens",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "gens",
+     "gens",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "quelle",
+     "quel",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Int"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Dans une heure. Il faut partir vite !",
+   "rd": "당 쥔 외르. 일 포 빠르띠르 비뜨!",
+   "ko": "한 시간 뒤. 빨리 나가야 해!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "heure",
+     "heure",
+     ""
+    ],
+    [
+     "faut",
+     "falloir",
+     ""
+    ],
+    [
+     "partir",
+     "partir",
+     ""
+    ],
+    [
+     "vite",
+     "vite",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "faut",
+     "falloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "partir",
+     "partir",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Dans une heure ?",
+   "rd": "당 쥔 외르?",
+   "ko": "한 시간 뒤?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "heure",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Oui ! Viens, tu vas aimer, tu vas voir.",
+   "rd": "위! 비앵, 뛰 바 에메, 뛰 바 부아르.",
+   "ko": "응! 가자, 너도 좋아할 거야, 두고 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "vas",
+     "aller",
+     ""
+    ],
+    [
+     "aimer",
+     "aimer",
+     ""
+    ],
+    [
+     "voir",
+     "voir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "vas",
+     "va",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "aimer",
+     "aimer",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vas",
+     "aller",
+     "PRON",
+     "Number=Plur|Person=3"
+    ],
+    [
+     "voir",
+     "voir",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bon, ok. Mais demain, on reste à la maison !",
+   "rd": "봉, 오케. 메 드맹, 옹 레스뜨 알 라 메종!",
+   "ko": "그래, 알았어. 대신 내일은 집에 있는 거야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "reste",
+     "reste",
+     ""
+    ],
+    [
+     "maison",
+     "maison",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ok",
+     "ok",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "maison",
+     "maison",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

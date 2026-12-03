@@ -916,7 +916,10 @@
 "🔥 {0}일 연속": "🔥 {0} días seguidos",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Llevas {0} días sin fallar ni uno. ¡Genial!",
 "😊 다시 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Has vuelto. ¡Volver es lo mejor que podías hacer!",
-"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 ¡Has vuelto! Solo con volver ya lo has hecho muy bien."
+"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 ¡Has vuelto! Solo con volver ya lo has hecho muy bien.",
+"만남": "Encuentros",
+"쇼핑": "Compras",
+"취미": "Aficiones"
 },
 "t": {
 "Achievement: load 실패 {0}": "",

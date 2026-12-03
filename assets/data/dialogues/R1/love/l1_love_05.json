@@ -1,0 +1,588 @@
+{
+ "id": "l1_love_05",
+ "region": "R1",
+ "island": "love",
+ "kind": "shadow",
+ "title": "파티에서 눈길이 가는 키 큰 남자가 알고 보니 까미유의 오빠다",
+ "emoji": "💘",
+ "scene": "친구 집 파티",
+ "where": "친구 집 파티",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "comme ça",
+  "va lui parler",
+  "je sais pas quoi dire",
+  "c'est tout"
+ ],
+ "keys": [
+  {
+   "fr": "comme ça",
+   "turn": 1,
+   "ko": "그렇게, 그런 식으로"
+  },
+  {
+   "fr": "va lui parler",
+   "turn": 5,
+   "ko": "가서 말 걸어 봐 — 등을 떠밀 때"
+  },
+  {
+   "fr": "je sais pas quoi dire",
+   "turn": 6,
+   "ko": "무슨 말을 해야 할지 모르겠어"
+  },
+  {
+   "fr": "c'est tout",
+   "turn": 7,
+   "ko": "그게 다야, 그러면 돼"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Tu regardes qui, comme ça ?",
+   "rd": "뛰 르갸르드 끼, 꼼 싸?",
+   "ko": "누굴 그렇게 쳐다봐?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "regardes",
+     "regarde",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "regardes",
+     "regarde",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Personne… Bon, le grand, là, à la porte.",
+   "rd": "뻬르쏜… 봉, 르 그랑, 라, 알 라 뽀르뜨.",
+   "ko": "아무도 아니야… 그래, 저기 문 옆에 키 큰 사람.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Personne",
+     "personne",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "grand",
+     "grand",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "porte",
+     "porte",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Personne",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "grand",
+     "grand",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "porte",
+     "porte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Lui ? Vraiment ?",
+   "rd": "뤼이? 브레망?",
+   "ko": "쟤? 진짜로?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Vraiment",
+     "vraiment",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Lui",
+     "luire",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Oui. Il est très beau. Mais il parle avec beaucoup de gens.",
+   "rd": "위. 일 레 트레 보. 메 일 빠를르 아벡 보꾸 드 쟝.",
+   "ko": "응. 엄청 잘생겼어. 근데 사람들이랑 계속 얘기 중이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "beau",
+     "beau",
+     ""
+    ],
+    [
+     "parle",
+     "parler",
+     ""
+    ],
+    [
+     "beaucoup",
+     "beaucoup",
+     ""
+    ],
+    [
+     "gens",
+     "gens",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "beau",
+     "beau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "parle",
+     "parler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "gens",
+     "gens",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Va lui parler ! Y a moins de gens maintenant.",
+   "rd": "바 뤼이 빠를레! 야 무앵 드 쟝 맹뜨낭.",
+   "ko": "가서 말 걸어 봐! 지금은 사람이 좀 빠졌어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Va",
+     "aller",
+     ""
+    ],
+    [
+     "parler",
+     "parler",
+     ""
+    ],
+    [
+     "moins",
+     "moins",
+     ""
+    ],
+    [
+     "gens",
+     "gens",
+     ""
+    ],
+    [
+     "maintenant",
+     "maintenant",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "parler",
+     "parler",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "Y",
+     "y",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "de",
+     "de",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "gens",
+     "gens",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Non, non. Je sais pas quoi dire.",
+   "rd": "농, 농. 쥬 쎄 빠 꾸아 디르.",
+   "ko": "아니, 아니야. 무슨 말을 해야 할지 모르겠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Tu dis salut, c'est tout.",
+   "rd": "뛰 디 쌀뤼, 쎄 뚜.",
+   "ko": "안녕 한마디면 돼.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "tout",
+     "tout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "salut",
+     "salut",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Et toi, tu le connais ?",
+   "rd": "에 뚜아, 뛰 르 꼬네?",
+   "ko": "근데 너, 쟤 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "connais",
+     "connaître",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "toi",
+     "toi",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tu",
+     "taire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "connais",
+     "connai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Un peu, oui. C'est mon frère.",
+   "rd": "앵 뾔, 위. 쎄 몽 프레르.",
+   "ko": "조금, 응. 우리 오빠야.",
+   "note": "frère = 남자 형제",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "frère",
+     "frère",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "frère",
+     "frère",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Ton frère ? Et tu me le dis maintenant ?",
+   "rd": "똥 프레르? 에 뛰 므 르 디 맹뜨낭?",
+   "ko": "너희 오빠? 그걸 이제 말해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "frère",
+     "frère",
+     ""
+    ],
+    [
+     "maintenant",
+     "maintenant",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "frère",
+     "frère",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ]
+   ]
+  }
+ ]
+}

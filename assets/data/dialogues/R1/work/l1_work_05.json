@@ -1,0 +1,659 @@
+{
+ "id": "l1_work_05",
+ "region": "R1",
+ "island": "work",
+ "kind": "shadow",
+ "title": "컴퓨터가 안 켜져 전산 담당자를 불렀는데 선이 빠져 있었다",
+ "emoji": "💼",
+ "scene": "사무실",
+ "where": "사무실",
+ "speakers": {
+  "A": "{name}",
+  "C": "Technicien"
+ },
+ "register": "polite",
+ "expressions": [
+  "je vous écoute",
+  "tout le monde",
+  "quelque chose",
+  "ça arrive"
+ ],
+ "keys": [
+  {
+   "fr": "je vous écoute",
+   "turn": 2,
+   "ko": "말씀하세요 — 가게·사무실에서 용건을 들을 때"
+  },
+  {
+   "fr": "tout le monde",
+   "turn": 5,
+   "ko": "모두, 다들"
+  },
+  {
+   "fr": "quelque chose",
+   "turn": 6,
+   "ko": "무언가, 뭐 하나"
+  },
+  {
+   "fr": "ça arrive",
+   "turn": 10,
+   "ko": "그럴 수 있죠, 흔한 일이에요 — 실수한 사람을 달랠 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour monsieur. J'ai un petit problème.",
+   "rd": "봉쥬르 므씨외. 줴 앵 쁘띠 프로블렘.",
+   "ko": "안녕하세요. 작은 문제가 하나 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "monsieur",
+     "monsieur",
+     ""
+    ],
+    [
+     "petit",
+     "petit",
+     ""
+    ],
+    [
+     "problème",
+     "problème",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "monsieur",
+     "monsieur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "petit",
+     "petit",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "problème",
+     "problème",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Je vous écoute.",
+   "rd": "쥬 부 제꾸뜨.",
+   "ko": "말씀하세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "écoute",
+     "écoute",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "écoute",
+     "écoute",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Mon ordinateur ne marche plus. J'ai tout essayé, c'est fou !",
+   "rd": "모 노르디나뙤르 느 마르슈 쁠뤼. 줴 뚜 떼쎄예, 쎄 푸!",
+   "ko": "컴퓨터가 안 돼요. 다 해 봤는데, 미치겠어요!",
+   "note": "ordinateur = 컴퓨터 · marcher = 작동하다",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "ordinateur",
+     "ordinateur",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "marche",
+     "marche",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "essayé",
+     "essayer",
+     ""
+    ],
+    [
+     "fou",
+     "fou",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "ordinateur",
+     "ordinateur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "marche",
+     "marche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "essayé",
+     "essayer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fou",
+     "fou",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Tout, vraiment ?",
+   "rd": "뚜, 브레망?",
+   "ko": "정말 다요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Tout",
+     "tout",
+     ""
+    ],
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ]
+   ],
+   "morph_tags": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Oui ! J'ai même demandé à tout le monde ici.",
+   "rd": "위! 줴 멤 드망데 아 뚜 르 몽드 이씨.",
+   "ko": "네! 여기 사람들한테 다 물어보기까지 했어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "demandé",
+     "demander",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Oui",
+     "oui",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "demandé",
+     "demander",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Je peux regarder quelque chose, s'il vous plaît ?",
+   "rd": "쥬 뾔 르가르데 껠끄 쇼즈, 씰 부 쁠레?",
+   "ko": "뭐 하나만 봐도 될까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "regarder",
+     "regarder",
+     ""
+    ],
+    [
+     "chose",
+     "chose",
+     ""
+    ],
+    [
+     "plaît",
+     "plaire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "peux",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "regarder",
+     "regarder",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "quelque",
+     "quelque",
+     "DET",
+     "Definite=Ind|Number=Sing|PronType=Art"
+    ],
+    [
+     "chose",
+     "chose",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "plaît",
+     "plaire",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Bien sûr.",
+   "rd": "비앵 쒸르.",
+   "ko": "그럼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bien",
+     "bien",
+     ""
+    ],
+    [
+     "sûr",
+     "sûr",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "sûr",
+     "sûr",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Voilà. Ça, vous devez le mettre là.",
+   "rd": "부알라. 싸, 부 드베 르 메트르 라.",
+   "ko": "됐습니다. 이 선은 저기 꽂으셔야죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "devez",
+     "devoir",
+     ""
+    ],
+    [
+     "mettre",
+     "mettre",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "devez",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "mettre",
+     "mettre",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Non… C'est tout ?",
+   "rd": "농… 쎄 뚜?",
+   "ko": "아니… 그게 다예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "tout",
+     "tout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Ce n'est rien. Ça arrive à tout le monde… ou presque.",
+   "rd": "쓰 네 리앵. 싸 아리브 아 뚜 르 몽드… 우 프레스끄.",
+   "ko": "괜찮습니다. 누구나 그래요… 거의 누구나요.",
+   "note": "presque = 거의",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "arrive",
+     "arriver",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "presque",
+     "presque",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ce",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "arrive",
+     "arriver",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

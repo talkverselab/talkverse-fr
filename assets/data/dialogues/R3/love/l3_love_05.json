@@ -1,0 +1,1360 @@
+{
+ "id": "l3_love_05",
+ "region": "R3",
+ "island": "love",
+ "kind": "shadow",
+ "title": "와인을 잘 아는 척하던 두 사람이 첫 데이트에서 서로 들통난다",
+ "emoji": "💘",
+ "scene": "와인 바",
+ "where": "와인 바",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "t'en penses quoi",
+  "J'y connais rien",
+  "avoir l'air",
+  "En vrai",
+  "ça veut dire quoi",
+  "Aucune idée"
+ ],
+ "keys": [
+  {
+   "fr": "t'en penses quoi",
+   "turn": 1,
+   "ko": "넌 어떻게 생각해? — 의견을 물을 때"
+  },
+  {
+   "fr": "J'y connais rien",
+   "turn": 8,
+   "ko": "난 그쪽은 하나도 몰라 — s'y connaître = 잘 알다"
+  },
+  {
+   "fr": "avoir l'air",
+   "turn": 10,
+   "ko": "~해 보이다 — avoir l'air bête = 바보 같아 보이다"
+  },
+  {
+   "fr": "En vrai",
+   "turn": 11,
+   "ko": "사실은, 솔직히는"
+  },
+  {
+   "fr": "ça veut dire quoi",
+   "turn": 12,
+   "ko": "그게 무슨 뜻이야?"
+  },
+  {
+   "fr": "Aucune idée",
+   "turn": 13,
+   "ko": "전혀 모르겠어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Alors, ce vin, t'en penses quoi ?",
+   "rd": "알로르, 쓰 뱅, 땅 빵쓰 꾸아?",
+   "ko": "자, 이 와인 어떤 것 같아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "vin",
+     "vin",
+     ""
+    ],
+    [
+     "penses",
+     "pense",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "vin",
+     "vin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "penses",
+     "pense",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Il est… vif. Avec une petite note de fruits rouges en fin de bouche.",
+   "rd": "일 레… 비프. 아벡 윈 쁘띠뜨 노뜨 드 프뤼 루쥬 앙 팽 드 부슈.",
+   "ko": "음… 산뜻하네. 끝맛에 붉은 과일 향이 살짝 돌고.",
+   "note": "fruit = 과일",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "vif",
+     "vif",
+     ""
+    ],
+    [
+     "petite",
+     "petit",
+     ""
+    ],
+    [
+     "note",
+     "note",
+     ""
+    ],
+    [
+     "fruits",
+     "fruit",
+     ""
+    ],
+    [
+     "rouges",
+     "rouge",
+     ""
+    ],
+    [
+     "fin",
+     "fin",
+     ""
+    ],
+    [
+     "bouche",
+     "bouche",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "petite",
+     "petit",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "note",
+     "note",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "fruits",
+     "fruit",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "rouges",
+     "rouge",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "fin",
+     "fin",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "bouche",
+     "bouche",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "C'est exact. Moi, je le trouve un peu vert, mais excellent quand même.",
+   "rd": "쎄 떼그작뜨. 무아, 쥬 르 트루브 앵 쁘 베르, 메 엑쎌랑 깡 멤.",
+   "ko": "맞아. 난 좀 덜 익은 느낌인데, 그래도 훌륭해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "exact",
+     "exact",
+     ""
+    ],
+    [
+     "trouve",
+     "trouver",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "excellent",
+     "excellent",
+     ""
+    ],
+    [
+     "quand",
+     "quand",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "exact",
+     "exact",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "trouve",
+     "trouver",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Un peu vert, oui. Exactement.",
+   "rd": "앵 쁘 베르, 위. 에그작뜨망.",
+   "ko": "좀 덜 익었지, 응. 정확해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "vert",
+     "vert",
+     ""
+    ],
+    [
+     "Exactement",
+     "exactement",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vert",
+     "vert",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "{name}, c'est du blanc.",
+   "rd": "{name}, 쎄 뒤 블랑.",
+   "ko": "{name}, 이거 화이트 와인이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "blanc",
+     "blanc",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "blanc",
+     "blanc",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Je sais bien que c'est du blanc ! Les fruits rouges, c'était une image.",
+   "rd": "쥬 쎄 비앵 끄 쎄 뒤 블랑! 레 프뤼 루쥬, 쎄떼 뛴 이마쥬.",
+   "ko": "화이트인 거 나도 알아! 붉은 과일은 비유였어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "blanc",
+     "blanc",
+     ""
+    ],
+    [
+     "fruits",
+     "fruit",
+     ""
+    ],
+    [
+     "rouges",
+     "rouge",
+     ""
+    ],
+    [
+     "image",
+     "image",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "blanc",
+     "blanc",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "fruits",
+     "fruit",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "rouges",
+     "rouge",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "image",
+     "image",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Et ta manière de tenir le verre ? On dirait qu'il va t'attaquer.",
+   "rd": "에 따 마니에르 드 뜨니르 르 베르? 옹 디레 낄 바 따따께.",
+   "ko": "그리고 잔 잡는 그 방식은 뭐야? 잔이 널 공격하기라도 할 것 같네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "manière",
+     "manière",
+     ""
+    ],
+    [
+     "tenir",
+     "tenir",
+     ""
+    ],
+    [
+     "verre",
+     "verre",
+     ""
+    ],
+    [
+     "dirait",
+     "dire",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "attaquer",
+     "attaquer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ta",
+     "ton",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "manière",
+     "manière",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "tenir",
+     "tenir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "verre",
+     "verre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "dirait",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "attaquer",
+     "attaquer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Bon, ça va. J'y connais rien. J'ai lu trois lignes sur mon téléphone avant de venir.",
+   "rd": "봉, 싸 바. 지 꼬네 리앵. 줴 뤼 트루아 리뉴 쒸르 몽 뗄레폰 아방 드 브니르.",
+   "ko": "그래, 알았어. 나 와인 하나도 몰라. 오기 전에 휴대폰으로 세 줄 읽은 게 다야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "lignes",
+     "ligne",
+     ""
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     ""
+    ],
+    [
+     "venir",
+     "venir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "connais",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "lignes",
+     "ligne",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "venir",
+     "venir",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Sérieux ?",
+   "rd": "쎄리으?",
+   "ko": "진짜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "T'as dit que t'adorais le vin ! Je voulais pas avoir l'air bête.",
+   "rd": "따 디 끄 따도레 르 뱅! 쥬 불레 빠 아부아르 레르 베뜨.",
+   "ko": "네가 와인 엄청 좋아한다며! 바보 같아 보이기 싫었단 말이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "adorais",
+     "adorer",
+     ""
+    ],
+    [
+     "vin",
+     "vin",
+     ""
+    ],
+    [
+     "voulais",
+     "vouloir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "air",
+     "air",
+     ""
+    ],
+    [
+     "bête",
+     "bête",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "adorais",
+     "adorer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vin",
+     "vin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "voulais",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "avoir",
+     "avoir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "air",
+     "air",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bête",
+     "bête",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Moi ? J'ai dit ça pour faire bien. En vrai, j'y connais rien non plus.",
+   "rd": "무아? 줴 디 싸 뿌르 페르 비앵. 앙 브레, 지 꼬네 리앵 농 쁠뤼.",
+   "ko": "나? 그건 있어 보이려고 한 말이야. 사실 나도 하나도 몰라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "faire",
+     "faire",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "vrai",
+     "vrai",
+     ""
+    ],
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "faire",
+     "faire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "connais",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Mais alors… « un peu vert », ça veut dire quoi ?",
+   "rd": "메 잘로르… \"앵 쁘 베르\", 싸 브 디르 꾸아?",
+   "ko": "그럼… \"좀 덜 익었다\"는 건 무슨 뜻이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "vert",
+     "vert",
+     ""
+    ],
+    [
+     "veut",
+     "vouloir",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vert",
+     "vert",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "veut",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Aucune idée. Je l'ai entendu dans un film.",
+   "rd": "오뀐 이데. 쥬 레 앙땅뒤 당 쟁 필름.",
+   "ko": "전혀 몰라. 영화에서 들었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "idée",
+     "idée",
+     ""
+    ],
+    [
+     "entendu",
+     "entendre",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Aucune",
+     "aucun",
+     "DET",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "idée",
+     "idée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "entendu",
+     "entendre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "film",
+     "film",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "On est terribles, tous les deux.",
+   "rd": "옹 네 떼리블, 뚜 레 되.",
+   "ko": "우리 둘 다 진짜 못 말린다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "terribles",
+     "terrible",
+     ""
+    ],
+    [
+     "tous",
+     "tout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "terribles",
+     "terrible",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "tous",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "deux",
+     "deux",
+     "PRON",
+     "NumType=Card"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Un sacré rendez-vous, ouais. Bon, on prend quoi, maintenant ? Moi, j'ai rêvé d'un thé toute la soirée.",
+   "rd": "앵 싸크레 랑데부, 웨. 봉, 옹 프랑 꾸아, 맹뜨낭? 무아, 줴 레베 댕 떼 뚜뜨 라 쑤아레.",
+   "ko": "대단한 데이트네, 진짜. 자, 이제 뭐 마실까? 난 저녁 내내 차 한 잔이 간절했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sacré",
+     "sacré",
+     ""
+    ],
+    [
+     "rendez-vous",
+     "rendez-vous",
+     ""
+    ],
+    [
+     "ouais",
+     "ouais",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "prend",
+     "prendre",
+     ""
+    ],
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "maintenant",
+     "maintenant",
+     ""
+    ],
+    [
+     "rêvé",
+     "rêver",
+     ""
+    ],
+    [
+     "thé",
+     "thé",
+     ""
+    ],
+    [
+     "toute",
+     "tout",
+     ""
+    ],
+    [
+     "soirée",
+     "soirée",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "sacré",
+     "sacrer",
+     "ADJ",
+     "NumType=Ord|Number=Sing"
+    ],
+    [
+     "rendez-vous",
+     "rendez-vous",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ouais",
+     "ouai",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "prend",
+     "prendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rêvé",
+     "rêver",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "thé",
+     "thé",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "toute",
+     "tout",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "soirée",
+     "soirée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

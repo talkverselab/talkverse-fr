@@ -1,0 +1,986 @@
+{
+ "id": "l2_meet_02",
+ "region": "R2",
+ "island": "meet",
+ "kind": "shadow",
+ "title": "밤늦게 옆집 이웃이 시끄럽다며 문을 두드린다",
+ "emoji": "👋",
+ "scene": "아파트 현관문 앞",
+ "where": "아파트 현관문 앞",
+ "speakers": {
+  "A": "{name}",
+  "C": "Voisine"
+ },
+ "register": "polite",
+ "expressions": [
+  "Excusez-moi de",
+  "on dirait",
+  "d'en haut",
+  "Ce n'est pas grave",
+  "Ça marche"
+ ],
+ "keys": [
+  {
+   "fr": "Excusez-moi de",
+   "turn": 1,
+   "ko": "~해서 죄송합니다 — 실례되는 일을 하면서 먼저 사과할 때"
+  },
+  {
+   "fr": "on dirait",
+   "turn": 5,
+   "ko": "~인 것 같다 — 보이거나 들리는 대로 짐작할 때"
+  },
+  {
+   "fr": "d'en haut",
+   "turn": 8,
+   "ko": "위에서, 위층에서 — 소리나 물건이 온 곳을 말할 때"
+  },
+  {
+   "fr": "Ce n'est pas grave",
+   "turn": 10,
+   "ko": "괜찮습니다 — 상대의 사과를 받아 줄 때"
+  },
+  {
+   "fr": "Ça marche",
+   "turn": 12,
+   "ko": "좋아요, 그렇게 해요 — 제안을 받아들일 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonsoir. Excusez-moi de frapper si tard, je suis votre voisine d'à côté.",
+   "rd": "봉수아르. 엑스뀌제 무아 드 프라뻬 씨 따르, 쥬 쒸 보트르 부아진 다 꼬떼.",
+   "ko": "안녕하세요. 늦은 시간에 문 두드려서 죄송해요, 옆집 사람이에요.",
+   "note": "voisine = 이웃(여자)",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Excusez",
+     "excuser",
+     ""
+    ],
+    [
+     "frapper",
+     "frapper",
+     ""
+    ],
+    [
+     "si",
+     "si",
+     ""
+    ],
+    [
+     "tard",
+     "tard",
+     ""
+    ],
+    [
+     "voisine",
+     "voisin",
+     ""
+    ],
+    [
+     "côté",
+     "côté",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "frapper",
+     "frapper",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "voisine",
+     "voisin",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonsoir, madame. Il y a un problème ?",
+   "rd": "봉수아르, 마담. 일 리 아 앵 프로블렘?",
+   "ko": "안녕하세요. 무슨 문제 있나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "madame",
+     "monsieur",
+     ""
+    ],
+    [
+     "problème",
+     "problème",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "madame",
+     "monsieur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "problème",
+     "problème",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Oui, le bruit. Ça va durer encore longtemps ? Mon mari se lève très tôt demain.",
+   "rd": "위, 르 브뤼. 싸 바 뒤레 앙꼬르 롱땅? 몽 마리 쓰 레브 트레 또 드맹.",
+   "ko": "네, 소음이요. 아직 한참 더 걸리나요? 남편이 내일 아주 일찍 일어나야 해서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "bruit",
+     "bruit",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "durer",
+     "durer",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "longtemps",
+     "longtemps",
+     ""
+    ],
+    [
+     "mari",
+     "mari",
+     ""
+    ],
+    [
+     "lève",
+     "lever",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "tôt",
+     "tôt",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bruit",
+     "bruit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "durer",
+     "durer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "Mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "mari",
+     "mari",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "lève",
+     "lever",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Le bruit ? Mais je ne fais rien, je lis seulement.",
+   "rd": "르 브뤼? 메 쥬 느 페 리앵, 쥬 리 쐴르망.",
+   "ko": "소음이요? 전 아무것도 안 하는데요, 책만 읽고 있어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "bruit",
+     "bruit",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "fais",
+     "faire",
+     ""
+    ],
+    [
+     "lis",
+     "lire",
+     ""
+    ],
+    [
+     "seulement",
+     "seulement",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bruit",
+     "bruit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fais",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "lis",
+     "lire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Ah bon ? Pourtant ça vient de votre mur. On dirait qu'on bouge une table.",
+   "rd": "아 봉? 뿌르땅 싸 비앵 드 보트르 뮈르. 옹 디레 꽁 부쥬 윈 따블.",
+   "ko": "그래요? 그런데 그쪽 벽에서 나는데요. 꼭 탁자를 옮기는 소리 같아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "Pourtant",
+     "pourtant",
+     ""
+    ],
+    [
+     "vient",
+     "venir",
+     ""
+    ],
+    [
+     "mur",
+     "mur",
+     ""
+    ],
+    [
+     "dirait",
+     "dire",
+     ""
+    ],
+    [
+     "bouge",
+     "bouger",
+     ""
+    ],
+    [
+     "table",
+     "table",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "vient",
+     "venir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "mur",
+     "mur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "dirait",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "bouge",
+     "bouger",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "table",
+     "table",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Attendez… Écoutez. Vous entendez, là ?",
+   "rd": "아땅데… 에꾸떼. 부 장땅데, 라?",
+   "ko": "잠깐만요… 들어 보세요. 지금 들리세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "entendez",
+     "entendre",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "entendez",
+     "entendre",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Ah oui. Encore !",
+   "rd": "아 위. 앙꼬르!",
+   "ko": "아, 네. 또 나네요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Encore",
+     "encore",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Ça vient d'en haut, pas de chez moi. Moi aussi, ça me réveille la nuit.",
+   "rd": "싸 비앵 당 오, 빠 드 셰 무아. 무아 오씨, 싸 므 레베이 라 뉘.",
+   "ko": "위층에서 나는 거예요, 저희 집이 아니라. 저도 밤에 저 소리에 깨요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "vient",
+     "venir",
+     ""
+    ],
+    [
+     "haut",
+     "haut",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "aussi",
+     "aussi",
+     ""
+    ],
+    [
+     "réveille",
+     "réveiller",
+     ""
+    ],
+    [
+     "nuit",
+     "nuit",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vient",
+     "venir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "haut",
+     "haut",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "réveille",
+     "réveiller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "nuit",
+     "nuit",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Oh, je suis vraiment désolée. Je me suis trompée de porte, alors.",
+   "rd": "오, 쥬 쒸 브레망 데졸레. 쥬 므 쒸 트롱뻬 드 뽀르뜨, 알로르.",
+   "ko": "아, 정말 죄송해요. 제가 문을 잘못 찾았네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "désolée",
+     "désoler",
+     ""
+    ],
+    [
+     "trompée",
+     "tromper",
+     ""
+    ],
+    [
+     "porte",
+     "porte",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Oh",
+     "oh",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "désolée",
+     "désoler",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "porte",
+     "porte",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Ce n'est pas grave. On monte lui dire ensemble ?",
+   "rd": "쓰 네 빠 그라브. 옹 몽뜨 뤼 디르 앙쌍블?",
+   "ko": "괜찮아요. 같이 올라가서 말할까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "grave",
+     "grave",
+     ""
+    ],
+    [
+     "monte",
+     "monte",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ],
+    [
+     "ensemble",
+     "ensemble",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ce",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "grave",
+     "grave",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "monte",
+     "monte",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin"
+    ],
+    [
+     "lui",
+     "luire",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ensemble",
+     "ensemble",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Maintenant ? Bon, d'accord. Mais c'est vous qui frappez.",
+   "rd": "맹뜨낭? 봉, 다꼬르. 메 쎄 부 끼 프라뻬.",
+   "ko": "지금요? 음, 좋아요. 대신 문은 그쪽이 두드리세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Maintenant",
+     "maintenant",
+     ""
+    ],
+    [
+     "accord",
+     "accord",
+     ""
+    ],
+    [
+     "frappez",
+     "frapper",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Ça marche. Et vous, vous parlez.",
+   "rd": "싸 마르슈. 에 부, 부 빠를레.",
+   "ko": "좋아요. 말은 그쪽이 하시고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "marche",
+     "marche",
+     ""
+    ],
+    [
+     "parlez",
+     "parler",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "marche",
+     "march",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "parlez",
+     "parler",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  }
+ ]
+}

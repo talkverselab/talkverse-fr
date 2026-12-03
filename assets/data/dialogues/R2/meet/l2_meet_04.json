@@ -1,0 +1,976 @@
+{
+ "id": "l2_meet_04",
+ "region": "R2",
+ "island": "meet",
+ "kind": "shadow",
+ "title": "미술관에서 여왕 그림을 아는 척 설명했는데 상대가 그곳 해설사다",
+ "emoji": "👋",
+ "scene": "미술관",
+ "where": "미술관",
+ "speakers": {
+  "A": "{name}",
+  "C": "Dame"
+ },
+ "register": "polite",
+ "expressions": [
+  "vous ne trouvez pas",
+  "à mon avis",
+  "Pas du tout",
+  "Quelle honte",
+  "Mais non"
+ ],
+ "keys": [
+  {
+   "fr": "vous ne trouvez pas",
+   "turn": 1,
+   "ko": "그렇지 않아요? — 내 생각에 맞장구를 구할 때"
+  },
+  {
+   "fr": "à mon avis",
+   "turn": 6,
+   "ko": "제 생각에는 — 확실하지 않은 내 의견을 말할 때"
+  },
+  {
+   "fr": "Pas du tout",
+   "turn": 8,
+   "ko": "전혀 아니에요 — 세게 아니라고 할 때"
+  },
+  {
+   "fr": "Quelle honte",
+   "turn": 10,
+   "ko": "아, 창피해 — 부끄러운 일을 들켰을 때"
+  },
+  {
+   "fr": "Mais non",
+   "turn": 11,
+   "ko": "아니에요, 괜찮아요 — 상대를 달래며 아니라고 할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Elle est magnifique, cette reine, vous ne trouvez pas ?",
+   "rd": "엘 레 마니피끄, 쎗뜨 렌, 부 느 트루베 빠?",
+   "ko": "이 여왕, 참 아름답죠, 안 그래요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "magnifique",
+     "magnifique",
+     ""
+    ],
+    [
+     "reine",
+     "reine",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "trouvez",
+     "trouver",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "magnifique",
+     "magnifique",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "reine",
+     "reine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "trouvez",
+     "trouver",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui. Vous connaissez son histoire ?",
+   "rd": "위. 부 꼬네쎄 쏘 니스뚜아르?",
+   "ko": "네. 이 여왕 이야기 아세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "connaissez",
+     "connaître",
+     ""
+    ],
+    [
+     "histoire",
+     "histoire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "connaissez",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "son",
+     "son",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "histoire",
+     "histoire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Un peu. Et vous ?",
+   "rd": "앵 뾔. 에 부?",
+   "ko": "조금요. 그쪽은요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "peu",
+     "peu",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Bien sûr ! C'est une reine très triste, que son peuple n'a jamais aimée.",
+   "rd": "비앵 쒸르! 쎄 뛴 렌 트레 트리스뜨, 끄 쏭 뾔쁠 나 쟈메 에메.",
+   "ko": "그럼요! 아주 슬픈 여왕이에요, 백성들한테 한 번도 사랑받지 못했거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Bien",
+     "bien",
+     ""
+    ],
+    [
+     "sûr",
+     "sûr",
+     ""
+    ],
+    [
+     "reine",
+     "reine",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "triste",
+     "triste",
+     ""
+    ],
+    [
+     "peuple",
+     "peuple",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "jamais",
+     "jamais",
+     ""
+    ],
+    [
+     "aimée",
+     "aimer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "sûr",
+     "sûr",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "reine",
+     "reine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "triste",
+     "triste",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "son",
+     "son",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "peuple",
+     "peuple",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "aimée",
+     "aimer",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Ah bon ? Et les fleurs blanches, dans sa main ?",
+   "rd": "아 봉? 에 레 플뢰르 블랑슈, 당 싸 맹?",
+   "ko": "그래요? 그럼 손에 든 흰 꽃은요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "fleurs",
+     "fleur",
+     ""
+    ],
+    [
+     "blanches",
+     "blanc",
+     ""
+    ],
+    [
+     "main",
+     "main",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "fleurs",
+     "fleur",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "blanches",
+     "blanc",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "sa",
+     "son",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "main",
+     "main",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Euh… un cadeau du roi, à mon avis. Pour lui demander pardon.",
+   "rd": "으… 앵 까도 뒤 루아, 아 모 나비. 뿌르 뤼 드망데 빠르동.",
+   "ko": "어… 제 생각엔 왕이 준 선물이에요. 용서를 구하려고요.",
+   "note": "cadeau = 선물",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Euh",
+     "euh",
+     ""
+    ],
+    [
+     "cadeau",
+     "cadeau",
+     ""
+    ],
+    [
+     "roi",
+     "roi",
+     ""
+    ],
+    [
+     "avis",
+     "avis",
+     ""
+    ],
+    [
+     "demander",
+     "demander",
+     ""
+    ],
+    [
+     "pardon",
+     "pardon",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Euh",
+     "euh",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "cadeau",
+     "cadeau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "roi",
+     "roi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "avis",
+     "avis",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "lui",
+     "luire",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "demander",
+     "demander",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "pardon",
+     "pardon",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Intéressant. Vous inventez tout, n'est-ce pas ?",
+   "rd": "앵떼레쌍. 부 쟁방떼 뚜, 네 쓰 빠?",
+   "ko": "재미있네요. 전부 지어내시는 거죠, 그렇죠?",
+   "note": "inventer = 지어내다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Intéressant",
+     "intéressant",
+     ""
+    ],
+    [
+     "inventez",
+     "inventer",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Intéressant",
+     "intéressant",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "inventez",
+     "inventer",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-ce",
+     "-ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Pas du tout ! Enfin… un petit peu. Comment vous le savez ?",
+   "rd": "빠 뒤 뚜! 앙팽… 앵 쁘띠 뾔. 꼬망 부 르 싸베?",
+   "ko": "전혀요! 음… 아주 조금요. 어떻게 아셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "Enfin",
+     "enfin",
+     ""
+    ],
+    [
+     "petit",
+     "petit",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "Comment",
+     "comment",
+     ""
+    ],
+    [
+     "savez",
+     "savoir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tout",
+     "tout",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "petit",
+     "petit",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "savez",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Je travaille ici. Je raconte son histoire au public tous les jours.",
+   "rd": "쥬 트라바이 이씨. 쥬 라꽁뜨 쏘 니스뚜아르 오 쀠블리끄 뚜 레 쥬르.",
+   "ko": "저 여기서 일해요. 날마다 관람객들한테 이 여왕 이야기를 해 주거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "travaille",
+     "travailler",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "raconte",
+     "raconter",
+     ""
+    ],
+    [
+     "histoire",
+     "histoire",
+     ""
+    ],
+    [
+     "public",
+     "public",
+     ""
+    ],
+    [
+     "tous",
+     "tout",
+     ""
+    ],
+    [
+     "jours",
+     "jour",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "travaille",
+     "travailler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "raconte",
+     "raconter",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "son",
+     "son",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "histoire",
+     "histoire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "public",
+     "public",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tous",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Quelle honte !",
+   "rd": "껠 옹뜨!",
+   "ko": "아, 창피해라!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Quelle",
+     "quell",
+     ""
+    ],
+    [
+     "honte",
+     "honte",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Quelle",
+     "quell",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "honte",
+     "honte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Mais non ! Votre histoire est plutôt jolie. La vraie est moins belle.",
+   "rd": "메 농! 보트르 이스뚜아르 에 쁠뤼또 죨리. 라 브레 에 무앵 벨.",
+   "ko": "아니에요! 손님 이야기가 꽤 예쁜걸요. 진짜 이야기는 그만큼 곱지 않아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "histoire",
+     "histoire",
+     ""
+    ],
+    [
+     "plutôt",
+     "plutôt",
+     ""
+    ],
+    [
+     "jolie",
+     "joli",
+     ""
+    ],
+    [
+     "vraie",
+     "vraie",
+     ""
+    ],
+    [
+     "moins",
+     "moins",
+     ""
+    ],
+    [
+     "belle",
+     "bel",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "histoire",
+     "histoire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "jolie",
+     "joli",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "vraie",
+     "vraie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "belle",
+     "bel",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Alors gardez la mienne pour le public de demain !",
+   "rd": "알로르 가르데 라 미엔 뿌르 르 쀠블리끄 드 드맹!",
+   "ko": "그럼 내일 관람객들한테는 제 걸로 해 주세요!",
+   "note": "la mienne = 내 것",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "gardez",
+     "garder",
+     ""
+    ],
+    [
+     "mienne",
+     "mienne",
+     ""
+    ],
+    [
+     "public",
+     "public",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "gardez",
+     "garder",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mienne",
+     "mienne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "public",
+     "public",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

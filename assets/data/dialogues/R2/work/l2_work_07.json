@@ -1,0 +1,1100 @@
+{
+ "id": "l2_work_07",
+ "region": "R2",
+ "island": "work",
+ "kind": "shadow",
+ "title": "영화관 아르바이트 중 경보가 울리는데, 손님 한 분이 결말을 봐야 한다며 안 나간다",
+ "emoji": "💼",
+ "scene": "영화관 상영관",
+ "where": "영화관 상영관",
+ "speakers": {
+  "A": "{name}",
+  "C": "Cliente"
+ },
+ "register": "polite",
+ "expressions": [
+  "c'est pour votre sécurité",
+  "Il reste dix minutes",
+  "Je n'ai pas le droit de",
+  "je vous suis"
+ ],
+ "keys": [
+  {
+   "fr": "c'est pour votre sécurité",
+   "turn": 3,
+   "ko": "손님 안전을 위해서예요 — 따라 달라고 정중히 설득할 때"
+  },
+  {
+   "fr": "Il reste dix minutes",
+   "turn": 6,
+   "ko": "십 분 남았어요 — 얼마가 남았는지 말할 때"
+  },
+  {
+   "fr": "Je n'ai pas le droit de",
+   "turn": 9,
+   "ko": "저는 ~하면 안 돼요 — 규칙상 못 한다고 할 때"
+  },
+  {
+   "fr": "je vous suis",
+   "turn": 12,
+   "ko": "따라갈게요 — 상대가 가자는 대로 따라나설 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Madame, excusez-moi. Il faut sortir de la salle, s'il vous plaît.",
+   "rd": "마담, 엑스뀌제 무아. 일 포 쏘르띠르 들 라 쌀, 씰 부 쁠레.",
+   "ko": "손님, 죄송합니다. 상영관에서 나가 주셔야 해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Madame",
+     "monsieur",
+     ""
+    ],
+    [
+     "excusez",
+     "excuser",
+     ""
+    ],
+    [
+     "faut",
+     "falloir",
+     ""
+    ],
+    [
+     "sortir",
+     "sortir",
+     ""
+    ],
+    [
+     "salle",
+     "salle",
+     ""
+    ],
+    [
+     "plaît",
+     "plaire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Madame",
+     "monsieur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "excusez",
+     "excusez",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "faut",
+     "falloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sortir",
+     "sortir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "salle",
+     "salle",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "plaît",
+     "plaire",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Maintenant ? Mais le film n'est pas fini !",
+   "rd": "맹뜨낭? 메 르 필름 네 빠 피니!",
+   "ko": "지금요? 영화가 아직 안 끝났잖아요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Maintenant",
+     "maintenant",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "fini",
+     "finir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "film",
+     "film",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fini",
+     "finir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Je sais. Mais ça sonne partout, c'est pour votre sécurité.",
+   "rd": "쥬 쎄. 메 싸 쏜 빠르뚜, 쎄 뿌르 보트르 쎄뀌리떼.",
+   "ko": "압니다. 그런데 건물 전체에 경보가 울려서요, 손님 안전을 위해서예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "sonne",
+     "sonn",
+     ""
+    ],
+    [
+     "partout",
+     "partout",
+     ""
+    ],
+    [
+     "sécurité",
+     "sécurité",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "sonne",
+     "sonn",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "sécurité",
+     "sécurité",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Ça sonne ? Je croyais que c'était dans le film.",
+   "rd": "싸 쏜? 쥬 크루아예 끄 쎄떼 당 르 필름.",
+   "ko": "울린다고요? 영화 속 소리인 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "sonne",
+     "sonn",
+     ""
+    ],
+    [
+     "croyais",
+     "croire",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "sonne",
+     "sonn",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "croyais",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "film",
+     "film",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Non, madame. Tout le monde est déjà descendu.",
+   "rd": "농, 마담. 뚜 르 몽드 에 데쟈 데쌍뒤.",
+   "ko": "아닙니다, 손님. 다들 벌써 내려가셨어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "madame",
+     "monsieur",
+     ""
+    ],
+    [
+     "Tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "descendu",
+     "descendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "madame",
+     "monsieur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "descendu",
+     "descendre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Il reste dix minutes ! Je veux savoir qui a tué le mari.",
+   "rd": "일 레스뜨 디 미뉘뜨! 쥬 뵈 싸부아르 끼 아 뛰에 르 마리.",
+   "ko": "십 분 남았다고요! 누가 남편을 죽였는지 알아야겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "reste",
+     "reste",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "savoir",
+     "savoir",
+     ""
+    ],
+    [
+     "tué",
+     "tuer",
+     ""
+    ],
+    [
+     "mari",
+     "mari",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "minutes",
+     "minute",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "veux",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "savoir",
+     "savoir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tué",
+     "tuer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "mari",
+     "mari",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Descendez d'abord, sinon l'agent de sécurité va venir vous chercher.",
+   "rd": "데쌍데 다보르, 씨농 라쟝 드 쎄뀌리떼 바 브니르 부 셰르셰.",
+   "ko": "일단 내려가세요, 안 그러면 보안 요원이 모시러 올 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Descendez",
+     "descendre",
+     ""
+    ],
+    [
+     "abord",
+     "abord",
+     ""
+    ],
+    [
+     "sinon",
+     "sinon",
+     ""
+    ],
+    [
+     "agent",
+     "agent",
+     ""
+    ],
+    [
+     "sécurité",
+     "sécurité",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "venir",
+     "venir",
+     ""
+    ],
+    [
+     "chercher",
+     "chercher",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Descendez",
+     "descendre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "agent",
+     "agent",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "sécurité",
+     "sécurité",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "venir",
+     "venir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2|Reflex=Yes"
+    ],
+    [
+     "chercher",
+     "chercher",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Dites-moi la fin, alors. Vous la connaissez, non ?",
+   "rd": "딧 무아 라 팽, 알로르. 부 라 꼬네쎄, 농?",
+   "ko": "그럼 결말을 말해 줘요. 알고 있죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "fin",
+     "fin",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "connaissez",
+     "connaissez",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fin",
+     "fin",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "connaissez",
+     "connaissez",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Je n'ai pas le droit de la raconter.",
+   "rd": "쥬 네 빠 르 드루아 들 라 라꽁떼.",
+   "ko": "저는 그걸 말씀드리면 안 돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "droit",
+     "droit",
+     ""
+    ],
+    [
+     "raconter",
+     "raconter",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "droit",
+     "droit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "raconter",
+     "raconter",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Alors je reste.",
+   "rd": "알로르 쥬 레스뜨.",
+   "ko": "그럼 난 안 나가요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "reste",
+     "reste",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Bon… C'est sa sœur. Voilà. On descend, maintenant ?",
+   "rd": "봉… 쎄 싸 쐬르. 부알라. 옹 데쌍, 맹뜨낭?",
+   "ko": "하… 여동생이에요. 됐죠. 이제 내려가실까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "sœur",
+     "sœur",
+     ""
+    ],
+    [
+     "descend",
+     "descendre",
+     ""
+    ],
+    [
+     "maintenant",
+     "maintenant",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sa",
+     "son",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "sœur",
+     "sœur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "descend",
+     "descendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Sa sœur ? Je le savais ! Bon, je vous suis.",
+   "rd": "싸 쐬르? 쥬 르 싸베! 봉, 쥬 부 쒸이.",
+   "ko": "여동생? 그럴 줄 알았어! 좋아요, 따라갈게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "sœur",
+     "sœur",
+     ""
+    ],
+    [
+     "savais",
+     "savai",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Sa",
+     "son",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "sœur",
+     "sœur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "savais",
+     "savai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Merci. Et revenez demain, vous êtes la bienvenue pour les dix dernières minutes.",
+   "rd": "메르씨. 에 르브네 드맹, 부 젯 라 비앵브뉘 뿌르 레 디 데르니에르 미뉘뜨.",
+   "ko": "감사합니다. 내일 또 오세요, 마지막 십 분은 언제든 환영입니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "revenez",
+     "revenir",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "bienvenue",
+     "bienvenue",
+     ""
+    ],
+    [
+     "dernières",
+     "dernier",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "revenez",
+     "revenir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "êtes",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "bienvenue",
+     "bienvenue",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "dernières",
+     "dernier",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Plur"
+    ],
+    [
+     "minutes",
+     "minute",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  }
+ ]
+}

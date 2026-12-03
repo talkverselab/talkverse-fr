@@ -1,0 +1,1169 @@
+{
+ "id": "l2_love_06",
+ "region": "R2",
+ "island": "love",
+ "kind": "shadow",
+ "title": "테오가 처음으로 저녁을 차려 준다는데 부엌에서 우는 소리가 난다",
+ "emoji": "💘",
+ "scene": "테오네 집, 부엌 문 앞",
+ "where": "테오네 집, 부엌 문 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "expressions": [
+  "Ça fait une heure que",
+  "d'en face",
+  "au cas où",
+  "te faire plaisir",
+  "Pas du tout"
+ ],
+ "keys": [
+  {
+   "fr": "Ça fait une heure que",
+   "turn": 3,
+   "ko": "~한 지 한 시간째야 — ça fait + 시간 + que"
+  },
+  {
+   "fr": "d'en face",
+   "turn": 7,
+   "ko": "맞은편의 — le restaurant d'en face: 길 건너 식당"
+  },
+  {
+   "fr": "au cas où",
+   "turn": 8,
+   "ko": "혹시 몰라서 — 만일을 대비할 때"
+  },
+  {
+   "fr": "te faire plaisir",
+   "turn": 10,
+   "ko": "너를 기쁘게 해 주다 — faire plaisir à"
+  },
+  {
+   "fr": "Pas du tout",
+   "turn": 11,
+   "ko": "전혀 아니야 — 세게 아니라고 할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Théo ? Tu pleures ?",
+   "rd": "떼오? 뛰 쁠뢰르?",
+   "ko": "테오? 너 울어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "pleures",
+     "pleure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "pleures",
+     "pleure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Non ! Je suis en train de couper des oignons. Reste pas là, c'est une surprise !",
+   "rd": "농! 쥬 쉬 장 트랭 드 꾸뻬 데 조뇽. 레스뜨 빠 라, 쎄 뛴 쉬르프리즈!",
+   "ko": "아니! 양파 써는 중이야. 거기 있지 마, 깜짝 선물이란 말이야!",
+   "note": "oignon = 양파",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "train",
+     "train",
+     ""
+    ],
+    [
+     "couper",
+     "couper",
+     ""
+    ],
+    [
+     "oignons",
+     "oignon",
+     ""
+    ],
+    [
+     "Reste",
+     "reste",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "surprise",
+     "surprise",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "train",
+     "train",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "couper",
+     "couper",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "oignons",
+     "oignon",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "Reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "surprise",
+     "surprise",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Ça fait une heure que tu prépares cette surprise. T'es sûr que ça va ?",
+   "rd": "싸 페 윈 뇌르 끄 뛰 프레빠르 쎄뜨 쉬르프리즈. 떼 쉬르 끄 싸 바?",
+   "ko": "그 깜짝 선물 준비한 지 한 시간째야. 정말 괜찮은 거 맞아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ],
+    [
+     "prépares",
+     "préparer",
+     ""
+    ],
+    [
+     "surprise",
+     "surprise",
+     ""
+    ],
+    [
+     "sûr",
+     "sûr",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "tu",
+     "taire",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "surprise",
+     "surprise",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "sûr",
+     "sûr",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Tout va très bien. J'ai tout appris hier soir, sur mon téléphone.",
+   "rd": "뚜 바 트레 비앵. 줴 뚜 따프리 이에르 쑤아르, 쉬르 몽 뗄레폰.",
+   "ko": "아주 잘되고 있어. 어젯밤에 휴대폰으로 다 배웠거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "appris",
+     "apprendre",
+     ""
+    ],
+    [
+     "hier",
+     "hier",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tout",
+     "tout",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "appris",
+     "apprendre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Et la grosse boîte cachée derrière la porte, c'est quoi ?",
+   "rd": "에 라 그로쓰 부아뜨 까셰 데리에르 라 뽀르뜨, 쎄 꾸아?",
+   "ko": "그럼 문 뒤에 숨겨 놓은 저 큰 상자는 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "grosse",
+     "gros",
+     ""
+    ],
+    [
+     "boîte",
+     "boîte",
+     ""
+    ],
+    [
+     "cachée",
+     "cacher",
+     ""
+    ],
+    [
+     "porte",
+     "porte",
+     ""
+    ],
+    [
+     "quoi",
+     "quoi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "grosse",
+     "gros",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "boîte",
+     "boîte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "cachée",
+     "cacher",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "porte",
+     "porte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Quelle boîte ?",
+   "rd": "껠 부아뜨?",
+   "ko": "무슨 상자?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Quelle",
+     "quell",
+     ""
+    ],
+    [
+     "boîte",
+     "boîte",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Quelle",
+     "quell",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "boîte",
+     "boîte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Celle-là. Avec le nom du restaurant d'en face écrit dessus.",
+   "rd": "쎌 라. 아베끄 르 농 뒤 레스또랑 당 파쓰 에크리 드쒸.",
+   "ko": "저거. 길 건너 식당 이름이 쓰여 있는 거.",
+   "note": "restaurant = 식당",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "-là",
+     "-là",
+     ""
+    ],
+    [
+     "nom",
+     "nom",
+     ""
+    ],
+    [
+     "restaurant",
+     "restaurant",
+     ""
+    ],
+    [
+     "face",
+     "face",
+     ""
+    ],
+    [
+     "écrit",
+     "écrire",
+     ""
+    ],
+    [
+     "dessus",
+     "dessus",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Celle",
+     "celui",
+     "PRON",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "nom",
+     "nom",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "restaurant",
+     "restaurant",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "face",
+     "face",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "écrit",
+     "écrire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "dessus",
+     "dessus",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Bon, ça va. J'ai tout brûlé, deux fois. Alors j'ai commandé, au cas où.",
+   "rd": "봉, 싸 바. 줴 뚜 브륄레, 되 푸아. 알로르 줴 꼬망데, 오 까 우.",
+   "ko": "그래, 됐어. 다 태웠어, 두 번이나. 그래서 혹시 몰라서 시켜 놨어.",
+   "note": "commander = 주문하다",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "brûlé",
+     "brûler",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "commandé",
+     "commander",
+     ""
+    ],
+    [
+     "cas",
+     "cas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "brûlé",
+     "brûler",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "commandé",
+     "commander",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "cas",
+     "cas",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "où",
+     "où",
+     "PRON",
+     "PronType=Rel"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "T'as fait tout ça pour moi ? C'est trop gentil.",
+   "rd": "따 페 뚜 싸 뿌르 무아? 쎄 트로 쟝띠.",
+   "ko": "이걸 다 나 때문에 한 거야? 너무 다정하다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "gentil",
+     "gentil",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "gentil",
+     "gentil",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Je voulais te faire plaisir. C'est pas terrible, non ?",
+   "rd": "쥬 불레 뜨 페르 쁠레지르. 쎄 빠 떼리블, 농?",
+   "ko": "널 기쁘게 해 주고 싶었는데. 별로지, 그치?",
+   "note": "pas terrible = 별로다",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "voulais",
+     "vouloir",
+     ""
+    ],
+    [
+     "faire",
+     "faire",
+     ""
+    ],
+    [
+     "plaisir",
+     "plaisir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "terrible",
+     "terrible",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "voulais",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "faire",
+     "faire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "plaisir",
+     "plaisir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "terrible",
+     "terrible",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Pas du tout. Tu as pleuré pour moi devant des oignons, c'est beau.",
+   "rd": "빠 뒤 뚜. 뛰 아 쁠뢰레 뿌르 무아 드방 데 조뇽, 쎄 보.",
+   "ko": "전혀. 날 위해 양파 앞에서 울어 줬잖아, 멋있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "pleuré",
+     "pleurer",
+     ""
+    ],
+    [
+     "oignons",
+     "oignon",
+     ""
+    ],
+    [
+     "beau",
+     "beau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tout",
+     "tout",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "as",
+     "as",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "pleuré",
+     "pleurer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "oignons",
+     "oignon",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "beau",
+     "beau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Alors on mange ce qui est dans la boîte, et on dit que c'est moi ?",
+   "rd": "알로르 옹 망쥬 쓰 끼 에 당 라 부아뜨, 에 옹 디 끄 쎄 무아?",
+   "ko": "그럼 상자에 든 걸 먹고, 내가 한 걸로 칠까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "mange",
+     "manger",
+     ""
+    ],
+    [
+     "boîte",
+     "boîte",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "mange",
+     "manger",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "boîte",
+     "boîte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Avec plaisir, chef.",
+   "rd": "아베끄 쁠레지르, 셰프.",
+   "ko": "기꺼이요, 셰프.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "plaisir",
+     "plaisir",
+     ""
+    ],
+    [
+     "chef",
+     "chef",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "plaisir",
+     "plaisir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "chef",
+     "chef",
+     "NOUN",
+     "Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

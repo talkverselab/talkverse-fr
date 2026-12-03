@@ -1,0 +1,975 @@
+{
+ "id": "l2_life_05",
+ "region": "R2",
+ "island": "life",
+ "kind": "shadow",
+ "title": "카미유 부모님 차로 운전을 배우는데 가르치는 카미유가 나보다 더 겁을 낸다",
+ "emoji": "🏠",
+ "scene": "동네 길, 차 안",
+ "where": "동네 길, 차 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "Comme ça",
+  "Reste tranquille",
+  "pas si mal",
+  "Je dis plus rien",
+  "T'as de la chance"
+ ],
+ "keys": [
+  {
+   "fr": "Comme ça",
+   "turn": 2,
+   "ko": "이렇게? — 맞게 하고 있는지 물을 때"
+  },
+  {
+   "fr": "Reste tranquille",
+   "turn": 6,
+   "ko": "가만히 좀 있어, 진정해 — 호들갑 떠는 사람을 가라앉힐 때"
+  },
+  {
+   "fr": "pas si mal",
+   "turn": 6,
+   "ko": "그렇게 나쁘진 않게, 꽤 괜찮게 — 생각보다 잘한다고 할 때"
+  },
+  {
+   "fr": "Je dis plus rien",
+   "turn": 9,
+   "ko": "이제 아무 말 안 할게 — 입을 다물겠다고 할 때"
+  },
+  {
+   "fr": "T'as de la chance",
+   "turn": 12,
+   "ko": "너 운 좋은 줄 알아 — 봐주는 거라고 생색낼 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Bon. Tu tiens bien le volant, et tu pars tout doucement.",
+   "rd": "봉. 뛰 띠앵 비앵 르 볼랑, 에 뛰 빠르 뚜 두쓰망.",
+   "ko": "자. 핸들 꽉 잡고, 아주 천천히 출발해.",
+   "note": "volant = 운전대",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "tiens",
+     "tenir",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "volant",
+     "volant",
+     ""
+    ],
+    [
+     "pars",
+     "partir",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "doucement",
+     "doucement",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "tiens",
+     "tenir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "volant",
+     "volant",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "pars",
+     "par",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Comme ça ?",
+   "rd": "꼼 싸?",
+   "ko": "이렇게?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [],
+   "morph_tags": [
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Attention ! La voiture blanche !",
+   "rd": "아땅씨옹! 라 부아뛰르 블랑슈!",
+   "ko": "조심해! 흰 차!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Attention",
+     "attention",
+     ""
+    ],
+    [
+     "voiture",
+     "voiture",
+     ""
+    ],
+    [
+     "blanche",
+     "blanc",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Attention",
+     "attention",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "voiture",
+     "voiture",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "blanche",
+     "blanc",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Je l'ai vue, Camille. Elle est très loin.",
+   "rd": "쥬 레 뷔, 까미유. 엘 레 트레 루앵.",
+   "ko": "봤어, 카미유. 엄청 멀리 있잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "vue",
+     "vue",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "loin",
+     "loin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vue",
+     "vue",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Pardon. C'est la voiture de mes parents. S'il lui arrive quelque chose, je suis morte.",
+   "rd": "빠르동. 쎄 라 부아뛰르 드 메 빠랑. 씰 뤼 아리브 껠끄 쇼즈, 쥬 쒸 모르뜨.",
+   "ko": "미안. 이거 우리 부모님 차잖아. 무슨 일 생기면 나 죽어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "voiture",
+     "voiture",
+     ""
+    ],
+    [
+     "parents",
+     "parent",
+     ""
+    ],
+    [
+     "arrive",
+     "arriver",
+     ""
+    ],
+    [
+     "chose",
+     "chose",
+     ""
+    ],
+    [
+     "morte",
+     "mourir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "voiture",
+     "voiture",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "mes",
+     "mon",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "parents",
+     "parent",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "lui",
+     "luire",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "arrive",
+     "arriver",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "quelque",
+     "quelque",
+     "DET",
+     "Definite=Ind|Number=Sing|PronType=Art"
+    ],
+    [
+     "chose",
+     "chose",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "morte",
+     "mourir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Reste tranquille. Je conduis pas si mal, non ?",
+   "rd": "레스뜨 트랑낄. 쥬 꽁뒤 빠 씨 말, 농?",
+   "ko": "가만히 좀 있어. 나 운전 꽤 괜찮게 하잖아, 안 그래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "tranquille",
+     "tranquille",
+     ""
+    ],
+    [
+     "conduis",
+     "conduire",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tranquille",
+     "tranquille",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "conduis",
+     "conduire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mal",
+     "mal",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Non, c'est vrai… Attention, attention, le feu !",
+   "rd": "농, 쎄 브레… 아땅씨옹, 아땅씨옹, 르 푀!",
+   "ko": "응, 그건 그래… 조심, 조심, 신호등!",
+   "note": "feu = 신호등",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "vrai",
+     "vrai",
+     ""
+    ],
+    [
+     "Attention",
+     "attention",
+     ""
+    ],
+    [
+     "feu",
+     "feu",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Attention",
+     "attention",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "attention",
+     "attention",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "feu",
+     "feu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Il est vert ! Si tu cries encore, j'arrête la voiture et on va marcher.",
+   "rd": "일 레 베르! 씨 뛰 크리 앙꼬르, 쟈렛뜨 라 부아뛰르 에 옹 바 마르셰.",
+   "ko": "초록불이잖아! 한 번만 더 소리 지르면 차 세우고 걸어간다.",
+   "note": "vert = 초록",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "vert",
+     "vert",
+     ""
+    ],
+    [
+     "cries",
+     "crie",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "arrête",
+     "arrêter",
+     ""
+    ],
+    [
+     "voiture",
+     "voiture",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "marcher",
+     "marcher",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vert",
+     "vert",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "cries",
+     "crie",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "arrête",
+     "arrêter",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "voiture",
+     "voiture",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "marcher",
+     "marcher",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "D'accord, d'accord. Je dis plus rien. Promis.",
+   "rd": "다꼬르, 다꼬르. 쥬 디 쁠뤼 리앵. 프로미.",
+   "ko": "알았어, 알았어. 이제 아무 말 안 할게. 약속.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "accord",
+     "accord",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "Promis",
+     "promettre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "Promis",
+     "promettre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Merci. Alors, je vais où maintenant ?",
+   "rd": "메르씨. 알로르, 쥬 베 우 맹뜨낭?",
+   "ko": "고마워. 그럼 이제 어디로 가?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "maintenant",
+     "maintenant",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "où",
+     "où",
+     "PRON",
+     "PronType=Rel"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "À droite. Non, à gauche ! Trop tard. Bon, on retourne là-bas et on reprend.",
+   "rd": "아 드루아뜨. 농, 아 고슈! 트로 따르. 봉, 옹 르뚜르느 라 바 에 옹 르프랑.",
+   "ko": "오른쪽. 아니, 왼쪽! 늦었네. 그래, 저기로 돌아가서 다시 하자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "droite",
+     "droite",
+     ""
+    ],
+    [
+     "gauche",
+     "gauche",
+     ""
+    ],
+    [
+     "Trop",
+     "trop",
+     ""
+    ],
+    [
+     "tard",
+     "tard",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "retourne",
+     "retourne",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "bas",
+     "bas",
+     ""
+    ],
+    [
+     "reprend",
+     "reprendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "droite",
+     "droite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "gauche",
+     "gauche",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "retourne",
+     "retourne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-",
+     "-",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bas",
+     "bas",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "reprend",
+     "reprendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Tu sais quoi ? T'as de la chance que je t'aime bien.",
+   "rd": "뛰 쎄 꾸아? 따 드 라 샹쓰 끄 쥬 뗌 비앵.",
+   "ko": "있잖아, 내가 널 좋아하니까 참는 줄 알아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "as",
+     "as",
+     ""
+    ],
+    [
+     "chance",
+     "chance",
+     ""
+    ],
+    [
+     "aime",
+     "aimer",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "as",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "chance",
+     "chance",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "aime",
+     "aimer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  }
+ ]
+}

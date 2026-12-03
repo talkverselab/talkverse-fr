@@ -1,0 +1,1486 @@
+{
+ "id": "l3_life_04",
+ "region": "R3",
+ "island": "life",
+ "kind": "shadow",
+ "title": "레아와 거실 벽을 칠하다가 페인트가 절반에서 떨어진다",
+ "emoji": "🏠",
+ "scene": "새로 이사한 집 거실",
+ "where": "새로 이사한 집 거실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "expressions": [
+  "je voyais plutôt",
+  "On commence par où ?",
+  "Fais attention à",
+  "de travers",
+  "on dirait que",
+  "fait exprès",
+  "Tu trouves ?"
+ ],
+ "keys": [
+  {
+   "fr": "je voyais plutôt",
+   "turn": 3,
+   "ko": "난 오히려 …쪽을 생각했는데 — 다른 의견을 부드럽게 낼 때"
+  },
+  {
+   "fr": "On commence par où ?",
+   "turn": 5,
+   "ko": "어디부터 시작해?"
+  },
+  {
+   "fr": "Fais attention à",
+   "turn": 6,
+   "ko": "…를 조심해"
+  },
+  {
+   "fr": "de travers",
+   "turn": 7,
+   "ko": "삐뚤게, 비스듬히"
+  },
+  {
+   "fr": "on dirait que",
+   "turn": 13,
+   "ko": "…인 것 같다, 꼭 …처럼 보인다"
+  },
+  {
+   "fr": "fait exprès",
+   "turn": 13,
+   "ko": "일부러 한"
+  },
+  {
+   "fr": "Tu trouves ?",
+   "turn": 14,
+   "ko": "그렇게 생각해? — 상대의 평가를 되물을 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Alors, t'as choisi la couleur pour le mur ?",
+   "rd": "알로르, 따 슈아지 라 꿀뢰르 뿌르 르 뮈르?",
+   "ko": "그래서, 벽 색깔은 골랐어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "choisi",
+     "choisir",
+     ""
+    ],
+    [
+     "couleur",
+     "couleur",
+     ""
+    ],
+    [
+     "mur",
+     "mur",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "as",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "choisi",
+     "choisir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "couleur",
+     "couleur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "mur",
+     "mur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, la voilà. Un vert très clair, c'est calme.",
+   "rd": "위, 라 부알라. 앵 베르 트레 끌레르, 쎄 깔므.",
+   "ko": "응, 이거야. 아주 연한 초록, 차분하잖아.",
+   "note": "vert = 초록",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "voilà",
+     "voilà",
+     ""
+    ],
+    [
+     "vert",
+     "vert",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "clair",
+     "clair",
+     ""
+    ],
+    [
+     "calme",
+     "calme",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "voilà",
+     "voilà",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vert",
+     "vert",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "clair",
+     "clair",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "calme",
+     "calme",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Du vert ? Moi, je voyais plutôt un jaune soleil. Il faut créer de la joie !",
+   "rd": "뒤 베르? 무아, 쥬 부아예 쁠뤼또 앵 죤 쏠레이. 일 포 크레에 들 라 쥬아!",
+   "ko": "초록? 난 오히려 햇살 같은 노랑을 생각했는데. 집이 좀 신나야지!",
+   "note": "jaune = 노랑",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "vert",
+     "vert",
+     ""
+    ],
+    [
+     "voyais",
+     "voir",
+     ""
+    ],
+    [
+     "plutôt",
+     "plutôt",
+     ""
+    ],
+    [
+     "jaune",
+     "jaune",
+     ""
+    ],
+    [
+     "soleil",
+     "soleil",
+     ""
+    ],
+    [
+     "faut",
+     "falloir",
+     ""
+    ],
+    [
+     "créer",
+     "créer",
+     ""
+    ],
+    [
+     "joie",
+     "joie",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vert",
+     "vert",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "voyais",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "jaune",
+     "jaune",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "soleil",
+     "soleil",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "faut",
+     "falloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "créer",
+     "créer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "joie",
+     "joie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Léa, c'est chez moi. Je veux pas me réveiller dans un citron.",
+   "rd": "레아, 쎄 셰 무아. 쥬 뵈 빠 므 레베이에 당 장 씨트롱.",
+   "ko": "레아, 여긴 내 집이야. 레몬 속에서 눈뜨고 싶진 않아.",
+   "note": "citron = 레몬",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "réveiller",
+     "réveiller",
+     ""
+    ],
+    [
+     "citron",
+     "citron",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "veux",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "réveiller",
+     "réveiller",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "citron",
+     "citron",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Bon, bon. On commence par où ?",
+   "rd": "봉, 봉. 옹 꼬망쓰 빠르 우?",
+   "ko": "알았어, 알았어. 어디부터 시작해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "commence",
+     "commencer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "commence",
+     "commencer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "où",
+     "où",
+     "PRON",
+     "PronType=Rel"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Par le haut. Fais attention à la prise, là, faut pas mettre de peinture dessus.",
+   "rd": "빠르 르 오. 페 아땅씨옹 알 라 프리즈, 라, 포 빠 메트르 드 뺑뛰르 드쒸.",
+   "ko": "위에서부터. 거기 콘센트 조심해, 페인트 묻히면 안 돼.",
+   "note": "prise = 콘센트 · peinture = 페인트",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "haut",
+     "haut",
+     ""
+    ],
+    [
+     "attention",
+     "attention",
+     ""
+    ],
+    [
+     "prise",
+     "prise",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "faut",
+     "falloir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "mettre",
+     "mettre",
+     ""
+    ],
+    [
+     "peinture",
+     "peinture",
+     ""
+    ],
+    [
+     "dessus",
+     "dessus",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "haut",
+     "haut",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "attention",
+     "attention",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "prise",
+     "prise",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "faut",
+     "falloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mettre",
+     "mettre",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "peinture",
+     "peintur",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "dessus",
+     "dessus",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Oui chef. Dis, ta table, c'est toi qui l'as construite ? Elle est un peu de travers, non ?",
+   "rd": "위 셰프. 디, 따 따블, 쎄 뚜아 끼 라 꽁스트뤼뜨? 엘 레 땅 뾔 드 트라베르, 농?",
+   "ko": "네, 대장. 근데 저 탁자, 네가 만든 거야? 좀 삐뚤지 않아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "chef",
+     "chef",
+     ""
+    ],
+    [
+     "table",
+     "table",
+     ""
+    ],
+    [
+     "construite",
+     "construire",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "travers",
+     "travers",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "chef",
+     "chef",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "ta",
+     "ton",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "table",
+     "table",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "construite",
+     "construire",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "travers",
+     "travers",
+     "NOUN",
+     "Gender=Masc"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Elle est pas de travers. C'est le mur qui est pas droit.",
+   "rd": "엘 레 빠 드 트라베르. 쎄 르 뮈르 끼 에 빠 드루아.",
+   "ko": "삐뚤지 않아. 벽이 반듯하지 않은 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "travers",
+     "travers",
+     ""
+    ],
+    [
+     "mur",
+     "mur",
+     ""
+    ],
+    [
+     "droit",
+     "droit",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "de",
+     "de",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "travers",
+     "travers",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "mur",
+     "mur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "droit",
+     "droit",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Bien sûr.",
+   "rd": "비앵 쒸르.",
+   "ko": "그럼, 그렇겠지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bien",
+     "bien",
+     ""
+    ],
+    [
+     "sûr",
+     "sûr",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "sûr",
+     "sûr",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Attends, pourquoi tu continues pas ?",
+   "rd": "아땅, 뿌르꾸아 뛰 꽁띠뉘 빠?",
+   "ko": "잠깐, 왜 계속 안 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Attends",
+     "attend",
+     ""
+    ],
+    [
+     "pourquoi",
+     "pourquoi",
+     ""
+    ],
+    [
+     "continues",
+     "continu",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Attends",
+     "attend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "tu",
+     "tu",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "continues",
+     "continu",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Ben, y a plus rien. Et on a fait que la moitié du mur.",
+   "rd": "뱅, 야 쁠뤼 리앵. 에 오 나 페 끄 라 무아띠에 뒤 뮈르.",
+   "ko": "음, 다 떨어졌어. 근데 벽은 절반밖에 못 칠했고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "moitié",
+     "moitié",
+     ""
+    ],
+    [
+     "mur",
+     "mur",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "moitié",
+     "moitié",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "mur",
+     "mur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "J'en ai pris un seul. Je pensais que ça suffirait.",
+   "rd": "쟝 네 프리 앵 쐴. 쥬 빵쎄 끄 싸 쒸피레.",
+   "ko": "한 통만 샀거든. 그거면 될 줄 알았지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pris",
+     "prendre",
+     ""
+    ],
+    [
+     "seul",
+     "seul",
+     ""
+    ],
+    [
+     "pensais",
+     "penser",
+     ""
+    ],
+    [
+     "suffirait",
+     "suffire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "pris",
+     "prendre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "seul",
+     "seul",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "pensais",
+     "penser",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "suffirait",
+     "suffire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "C'était un peu court. Mais regarde, moitié vert, moitié blanc… C'est merveilleux, on dirait que c'est fait exprès !",
+   "rd": "쎄떼 땡 뾔 꾸르. 메 르가르드, 무아띠에 베르, 무아띠에 블랑… 쎄 메르베이외, 옹 디레 끄 쎄 페 엑쓰프레!",
+   "ko": "좀 모자랐네. 근데 봐, 반은 초록, 반은 하양… 너무 멋져, 꼭 일부러 한 것 같아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "",
+   "lemmas": [
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "court",
+     "court",
+     ""
+    ],
+    [
+     "regarde",
+     "regarder",
+     ""
+    ],
+    [
+     "moitié",
+     "moitié",
+     ""
+    ],
+    [
+     "blanc",
+     "blanc",
+     ""
+    ],
+    [
+     "merveilleux",
+     "merveilleux",
+     ""
+    ],
+    [
+     "dirait",
+     "dire",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "exprès",
+     "exprès",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "court",
+     "court",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "regarde",
+     "regarder",
+     "VERB",
+     "Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "moitié",
+     "moitié",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "moitié",
+     "moitier",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "blanc",
+     "blanc",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "dirait",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Tu trouves ?",
+   "rd": "뛰 트루브?",
+   "ko": "그렇게 생각해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "trouves",
+     "trouve",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "trouves",
+     "trouve",
+     "NOUN",
+     "Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Oui ! Tu viens de créer un style. Les gens donnent beaucoup d'argent pour ça.",
+   "rd": "위! 뛰 비앵 드 크레에 앵 스띨. 레 쟝 돈 보꾸 다르쟝 뿌르 싸.",
+   "ko": "응! 네가 방금 스타일 하나를 만든 거야. 사람들은 이런 거에 돈 많이 내.",
+   "note": "style = 스타일",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "viens",
+     "venir",
+     ""
+    ],
+    [
+     "créer",
+     "créer",
+     ""
+    ],
+    [
+     "style",
+     "style",
+     ""
+    ],
+    [
+     "gens",
+     "gens",
+     ""
+    ],
+    [
+     "donnent",
+     "donner",
+     ""
+    ],
+    [
+     "beaucoup",
+     "beaucoup",
+     ""
+    ],
+    [
+     "argent",
+     "argent",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "viens",
+     "vien",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "créer",
+     "créer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "style",
+     "style",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "gens",
+     "gens",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "donnent",
+     "donner",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "argent",
+     "argent",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Bon. On dit à tout le monde que c'était voulu.",
+   "rd": "봉. 옹 디 아 뚜 르 몽드 끄 쎄떼 불뤼.",
+   "ko": "좋아. 다들한테는 일부러 그런 거라고 하자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "voulu",
+     "vouloir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "que",
+     "que",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "voulu",
+     "vouloir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  }
+ ]
+}

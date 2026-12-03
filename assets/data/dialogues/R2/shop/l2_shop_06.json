@@ -1,0 +1,1126 @@
+{
+ "id": "l2_shop_06",
+ "region": "R2",
+ "island": "shop",
+ "kind": "shadow",
+ "title": "이사 전날 은행 계좌를 닫으러 갔는데 시스템이 또 멈춰 있다",
+ "emoji": "🛍️",
+ "scene": "은행 창구",
+ "where": "은행 창구",
+ "speakers": {
+  "A": "{name}",
+  "C": "Employé"
+ },
+ "register": "polite",
+ "expressions": [
+  "c'est tout",
+  "c'est fait",
+  "ça ne va pas être possible",
+  "je fais comment",
+  "dès que"
+ ],
+ "keys": [
+  {
+   "fr": "c'est tout",
+   "turn": 3,
+   "ko": "그게 다예요 — 다른 까닭은 없다고 할 때"
+  },
+  {
+   "fr": "c'est fait",
+   "turn": 5,
+   "ko": "다 했어요 — 시킨 일을 끝냈을 때"
+  },
+  {
+   "fr": "ça ne va pas être possible",
+   "turn": 6,
+   "ko": "그건 어렵겠는데요 — 정중하게 안 된다고 할 때"
+  },
+  {
+   "fr": "je fais comment",
+   "turn": 9,
+   "ko": "저는 어떡하라고요? — 방법이 없어 답답할 때"
+  },
+  {
+   "fr": "dès que",
+   "turn": 10,
+   "ko": "~하자마자 — 어떤 일이 되는 바로 그때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour. Je voudrais fermer mon compte, s'il vous plaît.",
+   "rd": "봉쥬르. 쥬 부드레 페르메 몽 꽁뜨, 씰 부 쁠레.",
+   "ko": "안녕하세요. 계좌를 닫고 싶은데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "voudrais",
+     "vouloir",
+     ""
+    ],
+    [
+     "fermer",
+     "fermer",
+     ""
+    ],
+    [
+     "compte",
+     "compte",
+     ""
+    ],
+    [
+     "plaît",
+     "plaire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "voudrais",
+     "vouloir",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fermer",
+     "fermer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "compte",
+     "compte",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "plaît",
+     "plaire",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Fermer votre compte ? Il y a un problème avec nous ?",
+   "rd": "페르메 보트르 꽁뜨? 일 리 아 앵 프로블렘 아베끄 누?",
+   "ko": "계좌를 닫으신다고요? 저희한테 무슨 문제라도 있으셨나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Fermer",
+     "fermer",
+     ""
+    ],
+    [
+     "compte",
+     "compte",
+     ""
+    ],
+    [
+     "problème",
+     "problème",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Fermer",
+     "fermer",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "compte",
+     "compte",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "problème",
+     "problème",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "nous",
+     "nous",
+     "PRON",
+     "Number=Plur|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Non, non. Je change de ville, c'est tout.",
+   "rd": "농, 농. 쥬 샹쥬 드 빌, 쎄 뚜.",
+   "ko": "아니에요. 다른 도시로 이사 가서요, 그게 다예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "change",
+     "change",
+     ""
+    ],
+    [
+     "ville",
+     "ville",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "change",
+     "change",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ville",
+     "ville",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Je vois. Alors remplissez ceci, et je prépare votre dossier.",
+   "rd": "쥬 부아. 알로르 랑쁠리쎄 쓰씨, 에 쥬 프레빠르 보트르 도씨에.",
+   "ko": "그렇군요. 그럼 이걸 써 주세요, 제가 서류를 준비하겠습니다.",
+   "note": "remplir = 채우다, 써넣다",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "vois",
+     "voir",
+     ""
+    ],
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "remplissez",
+     "remplir",
+     ""
+    ],
+    [
+     "prépare",
+     "préparer",
+     ""
+    ],
+    [
+     "dossier",
+     "dossier",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vois",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "remplissez",
+     "remplir",
+     "VERB",
+     "Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ceci",
+     "ceci",
+     "PRON",
+     "Number=Sing|PronType=Dem"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "prépare",
+     "préparer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "dossier",
+     "dossier",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Voilà, c'est fait. On peut tout terminer aujourd'hui ?",
+   "rd": "부알라, 쎄 페. 옹 뾔 뚜 떼르미네 오쥬르뒤?",
+   "ko": "여기요, 다 썼어요. 오늘 다 끝낼 수 있죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "terminer",
+     "terminer",
+     ""
+    ],
+    [
+     "aujourd'hui",
+     "aujourd'hui",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "peut",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "terminer",
+     "terminer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Ah… ça ne va pas être possible. Le système ne veut plus marcher depuis ce matin.",
+   "rd": "아… 싸 느 바 빠 제트르 뽀씨블. 르 씨스뗌 느 뵈 쁠뤼 마르셰 드쀠 쓰 마땡.",
+   "ko": "아… 그건 어렵겠는데요. 오늘 아침부터 시스템이 통 돌아가질 않아서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "possible",
+     "possible",
+     ""
+    ],
+    [
+     "système",
+     "système",
+     ""
+    ],
+    [
+     "veut",
+     "vouloir",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "marcher",
+     "marcher",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "être",
+     "être",
+     "AUX",
+     "VerbForm=Inf"
+    ],
+    [
+     "possible",
+     "possible",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "système",
+     "système",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "veut",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "marcher",
+     "marcher",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Encore ? La semaine dernière aussi !",
+   "rd": "앙꼬르? 라 쓰멘 데르니에르 오씨!",
+   "ko": "또요? 지난주에도 그랬잖아요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Encore",
+     "encore",
+     ""
+    ],
+    [
+     "semaine",
+     "semaine",
+     ""
+    ],
+    [
+     "dernière",
+     "dernier",
+     ""
+    ],
+    [
+     "aussi",
+     "aussi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "semaine",
+     "semaine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "dernière",
+     "dernier",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Je sais, je suis désolé. Sans lui, je ne peux même pas utiliser mon ordinateur.",
+   "rd": "쥬 쎄, 쥬 쒸 데졸레. 쌍 뤼, 쥬 느 뾔 멤 빠 위띨리제 모 노르디나뙤르.",
+   "ko": "압니다, 죄송해요. 시스템이 없으면 제 컴퓨터도 못 쓰거든요.",
+   "note": "ordinateur = 컴퓨터",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "désolé",
+     "désolé",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "utiliser",
+     "utiliser",
+     ""
+    ],
+    [
+     "ordinateur",
+     "ordinateur",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "désolé",
+     "désolé",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "lui",
+     "luire",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "peux",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "utiliser",
+     "utiliser",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "ordinateur",
+     "ordinateur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Et je fais comment, moi ? Je pars demain matin.",
+   "rd": "에 쥬 페 꼬망, 무아? 쥬 빠르 드맹 마땡.",
+   "ko": "그럼 저는 어떡해요? 내일 아침에 떠나는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "fais",
+     "faire",
+     ""
+    ],
+    [
+     "comment",
+     "comment",
+     ""
+    ],
+    [
+     "pars",
+     "partir",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fais",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "pars",
+     "partir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Laissez-moi le dossier. Je termine tout dès que ça reprend, et je vous appelle.",
+   "rd": "레쎄 무아 르 도씨에. 쥬 떼르민 뚜 데 끄 싸 르프랑, 에 쥬 부 자뻴.",
+   "ko": "서류는 두고 가세요. 다시 돌아가자마자 제가 다 끝내고 전화드리겠습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "dossier",
+     "dossier",
+     ""
+    ],
+    [
+     "termine",
+     "terminer",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "reprend",
+     "reprendre",
+     ""
+    ],
+    [
+     "appelle",
+     "appeler",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "dossier",
+     "dossier",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "termine",
+     "terminer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "reprend",
+     "reprendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "appelle",
+     "appeler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "C'est promis ?",
+   "rd": "쎄 프로미?",
+   "ko": "약속하시는 거죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "promis",
+     "promettre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "promis",
+     "promettre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Promis. Et si vous revenez un jour, on vous ouvre un nouveau compte tout de suite !",
+   "rd": "프로미. 에 씨 부 르브네 앵 쥬르, 옹 부 주브르 앵 누보 꽁뜨 뚜 드 쒸뜨!",
+   "ko": "약속드립니다. 언젠가 돌아오시면 새 계좌는 바로 열어 드릴게요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "revenez",
+     "revenir",
+     ""
+    ],
+    [
+     "jour",
+     "jour",
+     ""
+    ],
+    [
+     "ouvre",
+     "ouvrir",
+     ""
+    ],
+    [
+     "nouveau",
+     "nouveau",
+     ""
+    ],
+    [
+     "compte",
+     "compte",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "suite",
+     "suite",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "revenez",
+     "revenir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "jour",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "ouvre",
+     "ouvrir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "nouveau",
+     "nouveau",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "compte",
+     "compte",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "suite",
+     "suite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Avec ce système ? Je vais réfléchir.",
+   "rd": "아베끄 쓰 씨스뗌? 쥬 베 레플레쉬르.",
+   "ko": "이 시스템으로요? 생각 좀 해 볼게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "système",
+     "système",
+     ""
+    ],
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "réfléchir",
+     "réfléchir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "système",
+     "système",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "réfléchir",
+     "réfléchir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  }
+ ]
+}

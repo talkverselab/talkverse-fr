@@ -1,0 +1,544 @@
+{
+ "id": "l1_hobby_01",
+ "region": "R1",
+ "island": "hobby",
+ "kind": "shadow",
+ "title": "위고 방에서 음악 소리가 커서 말이 안 들린다",
+ "emoji": "🎨",
+ "scene": "위고의 방",
+ "where": "위고의 방",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "expressions": [
+  "c'est quoi",
+  "moins fort",
+  "mon truc",
+  "tu vois"
+ ],
+ "keys": [
+  {
+   "fr": "c'est quoi",
+   "turn": 1,
+   "ko": "이게 뭐야? — 낯선 것을 보고 물을 때"
+  },
+  {
+   "fr": "moins fort",
+   "turn": 5,
+   "ko": "덜 크게, 소리 좀 줄여서"
+  },
+  {
+   "fr": "mon truc",
+   "turn": 6,
+   "ko": "내 취향, 내가 좋아하는 것"
+  },
+  {
+   "fr": "tu vois",
+   "turn": 9,
+   "ko": "거봐, 봤지? — 내 말이 맞았을 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Hugo ! C'est quoi, cette musique ?",
+   "rd": "위고! 쎄 꾸아, 쎗 뮈지끄?",
+   "ko": "위고! 이 음악 뭐야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "musique",
+     "musique",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "musique",
+     "musique",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "C'est bien, non ? J'écoute ça tout le temps.",
+   "rd": "쎄 비앵, 농? 줴꾸뜨 싸 뚜 르 땅.",
+   "ko": "좋지 않아? 난 맨날 이거 들어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "écoute",
+     "écoute",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "temps",
+     "temps",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "écoute",
+     "écoute",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "ça",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "temps",
+     "temps",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Bien ? J'entends rien quand tu parles !",
+   "rd": "비앵? 쟝땅 리앵 깡 뛰 빠를르!",
+   "ko": "좋다고? 네가 말하는 게 하나도 안 들려!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Bien",
+     "bien",
+     ""
+    ],
+    [
+     "entends",
+     "entendre",
+     ""
+    ],
+    [
+     "parles",
+     "parle",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "entends",
+     "entendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "tu",
+     "tu",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "parles",
+     "parle",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Quoi ?",
+   "rd": "꾸아?",
+   "ko": "뭐라고?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [],
+   "morph_tags": [
+    [
+     "Quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Moins fort, Hugo !",
+   "rd": "무앵 포르, 위고!",
+   "ko": "소리 좀 줄여, 위고!",
+   "note": "fort = (소리가) 큰",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Moins",
+     "moins",
+     ""
+    ],
+    [
+     "fort",
+     "fort",
+     ""
+    ]
+   ],
+   "morph_tags": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Voilà. Moi, mon truc, c'est ça. Et le tien ?",
+   "rd": "부알라. 무아, 몽 트뤽, 쎄 싸. 에 르 띠앵?",
+   "ko": "됐지. 난 이런 게 취향이야. 넌?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "truc",
+     "truc",
+     ""
+    ],
+    [
+     "tien",
+     "tien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "truc",
+     "truc",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "tien",
+     "tien",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Moi, j'aime la musique de ma mère. Écoute.",
+   "rd": "무아, 쥄 라 뮈지끄 드 마 메르. 에꾸뜨.",
+   "ko": "난 우리 엄마가 듣는 음악이 좋아. 들어 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "aime",
+     "aimer",
+     ""
+    ],
+    [
+     "musique",
+     "musique",
+     ""
+    ],
+    [
+     "mère",
+     "mère",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "aime",
+     "aimer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "musique",
+     "musique",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "mère",
+     "mère",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Mais… je connais ça ! Ma mère aime ça aussi !",
+   "rd": "메… 쥬 꼬네 싸! 마 메르 엠 싸 오씨!",
+   "ko": "어… 나 이거 알아! 우리 엄마도 이거 좋아해!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "mère",
+     "mère",
+     ""
+    ],
+    [
+     "aime",
+     "aimer",
+     ""
+    ],
+    [
+     "aussi",
+     "aussi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "connais",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "ça",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "Ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "mère",
+     "mère",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "aime",
+     "aimer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Tu vois ? Et là, tu m'entends bien !",
+   "rd": "뛰 부아? 에 라, 뛰 망땅 비앵!",
+   "ko": "거봐. 그리고 이제 내 말도 잘 들리잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "vois",
+     "voir",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "entends",
+     "entendre",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vois",
+     "voi",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "entends",
+     "entendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  }
+ ]
+}

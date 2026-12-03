@@ -1,0 +1,1024 @@
+{
+ "id": "l2_life_02",
+ "region": "R2",
+ "island": "life",
+ "kind": "shadow",
+ "title": "병원에 데려다주러 온 까미유의 전화에 잠이 깼는데 예약은 내일이다",
+ "emoji": "🏠",
+ "scene": "전화 통화 — 내 방과 집 앞",
+ "where": "전화 통화 — 내 방과 집 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "T'es où",
+  "Bouge-toi",
+  "J'arrive",
+  "pour rien",
+  "Tu me dois bien ça"
+ ],
+ "keys": [
+  {
+   "fr": "T'es où",
+   "turn": 1,
+   "ko": "어디야? — 전화로 상대가 있는 곳을 물을 때"
+  },
+  {
+   "fr": "Bouge-toi",
+   "turn": 5,
+   "ko": "빨리 움직여, 서둘러 — 꾸물대는 친구를 재촉할 때"
+  },
+  {
+   "fr": "J'arrive",
+   "turn": 6,
+   "ko": "지금 가 — 곧 간다고 할 때"
+  },
+  {
+   "fr": "pour rien",
+   "turn": 11,
+   "ko": "괜히, 헛되이 — 한 일이 쓸모없었을 때"
+  },
+  {
+   "fr": "Tu me dois bien ça",
+   "turn": 13,
+   "ko": "그 정도는 해 줘야지 — 받을 만하다고 당당히 말할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Allô ? T'es où ? Je suis en bas depuis dix minutes !",
+   "rd": "알로? 떼 우? 쥬 쒸 앙 바 드쀠 디 미뉘뜨!",
+   "ko": "여보세요? 어디야? 나 십 분째 밑에 있어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "bas",
+     "bas",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "où",
+     "où",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "bas",
+     "bas",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "minutes",
+     "minute",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Hein ? En bas ?",
+   "rd": "앵? 앙 바?",
+   "ko": "응? 밑에?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "bas",
+     "bas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "bas",
+     "bas",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Ton rendez-vous chez le docteur ! Je dois t'emmener, t'as oublié ?",
+   "rd": "똥 랑데부 셰 르 독뙤르! 쥬 두아 땅므네, 따 우블리에?",
+   "ko": "너 병원 예약 있잖아! 내가 데려다주기로 했는데, 잊었어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Ton",
+     "ton",
+     ""
+    ],
+    [
+     "docteur",
+     "docteur",
+     ""
+    ],
+    [
+     "dois",
+     "devoir",
+     ""
+    ],
+    [
+     "emmener",
+     "emmener",
+     ""
+    ],
+    [
+     "oublié",
+     "oublier",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "docteur",
+     "docteur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "dois",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "emmener",
+     "emmener",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "oublié",
+     "oublier",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Oh non. Je dormais encore, tu viens de me réveiller.",
+   "rd": "오 농. 쥬 도르메 앙꼬르, 뛰 비앵 드 므 레베예.",
+   "ko": "아, 이런. 나 아직 자고 있었어, 네 전화에 방금 깼어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "dormais",
+     "dormir",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "viens",
+     "venir",
+     ""
+    ],
+    [
+     "réveiller",
+     "réveiller",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Oh",
+     "oh",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "dormais",
+     "dormir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "viens",
+     "vien",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "réveiller",
+     "réveiller",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Sérieux ? Bouge-toi, on doit être là-bas à neuf heures !",
+   "rd": "쎄리외? 부쥬 뚜아, 옹 두아 에트르 라 바 아 뇌 뵈르!",
+   "ko": "진짜? 빨리 움직여, 아홉 시까지 가야 돼!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Sérieux",
+     "sérieux",
+     ""
+    ],
+    [
+     "Bouge",
+     "bouge",
+     ""
+    ],
+    [
+     "doit",
+     "devoir",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "bas",
+     "bas",
+     ""
+    ],
+    [
+     "neuf",
+     "neuf",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Sérieux",
+     "sérieux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "Bouge",
+     "bouge",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "-",
+     "-",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "toi",
+     "toi",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "doit",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "être",
+     "être",
+     "AUX",
+     "VerbForm=Inf"
+    ],
+    [
+     "-",
+     "-",
+     "PRON",
+     "Number=Plur|Person=2|Reflex=Yes"
+    ],
+    [
+     "bas",
+     "bas",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "neuf",
+     "neuf",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "J'arrive, je descends te rejoindre. Aïe, ma jambe…",
+   "rd": "쟈리브, 쥬 데쌍 뜨 르쥬앵드르. 아이, 마 쟝브…",
+   "ko": "지금 가, 금방 내려갈게. 아야, 내 다리…",
+   "note": "descendre = 내려가다",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "arrive",
+     "arriver",
+     ""
+    ],
+    [
+     "descends",
+     "descend",
+     ""
+    ],
+    [
+     "rejoindre",
+     "rejoindre",
+     ""
+    ],
+    [
+     "Aïe",
+     "aïe",
+     ""
+    ],
+    [
+     "jambe",
+     "jambe",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "arrive",
+     "arriver",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "descends",
+     "descend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "rejoindre",
+     "rejoindre",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "jambe",
+     "jambe",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Justement, c'est pour ta jambe qu'on y va. Allez, je t'attends.",
+   "rd": "쥐스뜨망, 쎄 뿌르 따 쟝브 꽁 니 바. 알레, 쥬 따땅.",
+   "ko": "그러니까, 그 다리 때문에 가는 거잖아. 얼른, 기다릴게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Justement",
+     "justement",
+     ""
+    ],
+    [
+     "jambe",
+     "jambe",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "attends",
+     "attend",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ta",
+     "ton",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "jambe",
+     "jambe",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "qu'",
+     "que",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Allez",
+     "aller",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "attends",
+     "attend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Attends. Je regarde un truc sur mon téléphone.",
+   "rd": "아땅. 쥬 르가르드 앵 트뤽 쒸르 몽 뗄레폰.",
+   "ko": "잠깐. 휴대폰으로 뭐 좀 확인할게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Attends",
+     "attend",
+     ""
+    ],
+    [
+     "regarde",
+     "regarder",
+     ""
+    ],
+    [
+     "truc",
+     "truc",
+     ""
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Attends",
+     "attend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "regarde",
+     "regarder",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "truc",
+     "truc",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Quoi encore ? Y a déjà du monde sur la route !",
+   "rd": "꾸아 앙꼬르? 이 아 데쟈 뒤 몽드 쒸르 라 루뜨!",
+   "ko": "또 뭔데? 도로에 벌써 차 많다고!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "route",
+     "route",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "Y",
+     "y",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "route",
+     "route",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Camille… Le rendez-vous, c'est demain. Pas aujourd'hui.",
+   "rd": "까미유… 르 랑데부, 쎄 드맹. 빠 오쥬르뒤.",
+   "ko": "까미유… 예약, 내일이야. 오늘이 아니라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "rendez-vous",
+     "rendez-vous",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "aujourd'hui",
+     "aujourd'hui",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "rendez-vous",
+     "rendez-vous",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Quoi ? Je me suis levée tôt pour rien ?",
+   "rd": "꾸아? 쥬 므 쒸 르베 또 뿌르 리앵?",
+   "ko": "뭐? 나 괜히 일찍 일어난 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "levée",
+     "lever",
+     ""
+    ],
+    [
+     "tôt",
+     "tôt",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "levée",
+     "lever",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Pas pour rien. Puisque t'es là, monte. Je fais du café.",
+   "rd": "빠 뿌르 리앵. 쀠스끄 떼 라, 몽뜨. 쥬 페 뒤 까페.",
+   "ko": "괜히는 아니지. 온 김에 올라와. 커피 내릴게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "monte",
+     "mont",
+     ""
+    ],
+    [
+     "fais",
+     "faire",
+     ""
+    ],
+    [
+     "café",
+     "café",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "monte",
+     "mont",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fais",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "café",
+     "café",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Avec des croissants. Tu me dois bien ça.",
+   "rd": "아베끄 데 크루아쌍. 뛰 므 두아 비앵 싸.",
+   "ko": "크루아상도 같이. 그 정도는 해 줘야지.",
+   "note": "croissant = 크루아상",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "croissants",
+     "croissant",
+     ""
+    ],
+    [
+     "dois",
+     "devoir",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "croissants",
+     "croissant",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "dois",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  }
+ ]
+}

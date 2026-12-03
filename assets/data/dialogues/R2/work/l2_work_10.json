@@ -1,0 +1,1025 @@
+{
+ "id": "l2_work_10",
+ "region": "R2",
+ "island": "work",
+ "kind": "shadow",
+ "title": "학교 연극 연습, 여왕 역 레아가 장미를 건네지 않고 자꾸 던진다",
+ "emoji": "💼",
+ "scene": "학교 강당",
+ "where": "학교 강당",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "expressions": [
+  "comme ça",
+  "on s'en fiche",
+  "on reprend",
+  "C'est rien",
+  "par cœur"
+ ],
+ "keys": [
+  {
+   "fr": "comme ça",
+   "turn": 6,
+   "ko": "이렇게 — 손짓으로 보여 주며 말할 때"
+  },
+  {
+   "fr": "on s'en fiche",
+   "turn": 7,
+   "ko": "그게 뭐가 중요해, 알 게 뭐야 — 친한 사이에서 쓰는 말"
+  },
+  {
+   "fr": "on reprend",
+   "turn": 9,
+   "ko": "다시 가자 — 연습을 처음부터 다시 할 때"
+  },
+  {
+   "fr": "C'est rien",
+   "turn": 11,
+   "ko": "별거 아니야 — 다친 사람을 달랠 때"
+  },
+  {
+   "fr": "par cœur",
+   "turn": 13,
+   "ko": "외워서, 줄줄 — 안 보고도 다 알 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bienvenue, Majesté ! Tout le monde vous attend dans la grande salle.",
+   "rd": "비앵브뉘, 마줴스떼! 뚜 르 몽드 부 자땅 당 라 그랑드 쌀.",
+   "ko": "어서 오십시오, 폐하! 모두가 큰 홀에서 기다리고 있습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "attend",
+     "attendre",
+     ""
+    ],
+    [
+     "grande",
+     "grand",
+     ""
+    ],
+    [
+     "salle",
+     "salle",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "attend",
+     "attendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "grande",
+     "grand",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "salle",
+     "salle",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Merci. Prenez cette rose !",
+   "rd": "메르씨. 프르네 쎗 로즈!",
+   "ko": "고맙소. 이 장미를 받으시오!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Prenez",
+     "prendre",
+     ""
+    ],
+    [
+     "rose",
+     "rose",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Prenez",
+     "prendre",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "rose",
+     "rose",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Aïe ! Léa, tu me la lances pas à la tête ! Tu me la donnes.",
+   "rd": "아이! 레아, 뛰 므 라 랑쓰 빠 알 라 뗏! 뛰 므 라 돈.",
+   "ko": "아야! 레아, 내 머리에 던지는 게 아니야! 건네주는 거라고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Aïe",
+     "aïe",
+     ""
+    ],
+    [
+     "lances",
+     "lance",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "tête",
+     "tête",
+     ""
+    ],
+    [
+     "donnes",
+     "donne",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Aïe",
+     "aïe",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Léa",
+     "léa",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "lances",
+     "lance",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "tête",
+     "tête",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "donnes",
+     "donne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Une reine lance ce qu'elle veut.",
+   "rd": "윈 렌 랑쓰 쓰 껠 뵈.",
+   "ko": "여왕은 던지고 싶은 걸 던지는 법이야.",
+   "note": "reine = 여왕",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "reine",
+     "reine",
+     ""
+    ],
+    [
+     "lance",
+     "lance",
+     ""
+    ],
+    [
+     "veut",
+     "vouloir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "reine",
+     "reine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "lance",
+     "lance",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "qu'",
+     "que",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "veut",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Non. Dans le texte, tu dois descendre vers moi et me la donner doucement.",
+   "rd": "농. 당 르 떽스뜨, 뛰 두아 데쌍드르 베르 무아 에 므 라 도네 두쓰망.",
+   "ko": "아니야. 대본에서는 네가 내 쪽으로 내려와서 살며시 건네줘야 해.",
+   "note": "texte = 대본, 글",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "texte",
+     "texte",
+     ""
+    ],
+    [
+     "dois",
+     "devoir",
+     ""
+    ],
+    [
+     "descendre",
+     "descendre",
+     ""
+    ],
+    [
+     "donner",
+     "donner",
+     ""
+    ],
+    [
+     "doucement",
+     "doucement",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "texte",
+     "texte",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "dois",
+     "doi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "descendre",
+     "descendre",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "la",
+     "le",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "donner",
+     "donner",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "C'est moins drôle. Et mes cheveux, je les mets comme ça ou comme ça ?",
+   "rd": "쎄 무앵 드롤. 에 메 슈뵈, 쥬 레 메 꼼 싸 우 꼼 싸?",
+   "ko": "그건 재미없는데. 그리고 내 머리, 이렇게 할까 이렇게 할까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "moins",
+     "moins",
+     ""
+    ],
+    [
+     "drôle",
+     "drôle",
+     ""
+    ],
+    [
+     "cheveux",
+     "cheveu",
+     ""
+    ],
+    [
+     "mets",
+     "mettre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mes",
+     "mon",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "cheveux",
+     "cheveu",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "mets",
+     "mets",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Tes cheveux, on s'en fiche ! On joue dans une semaine et tu sais pas ton texte.",
+   "rd": "떼 슈뵈, 옹 쌍 피슈! 옹 쥬 당 쥔 쓰멘 에 뛰 쎄 빠 똥 떽스뜨.",
+   "ko": "네 머리가 뭐가 중요해! 공연이 일주일 뒤인데 넌 대사도 모르잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "cheveux",
+     "cheveux",
+     ""
+    ],
+    [
+     "fiche",
+     "fich",
+     ""
+    ],
+    [
+     "joue",
+     "joue",
+     ""
+    ],
+    [
+     "semaine",
+     "semaine",
+     ""
+    ],
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "texte",
+     "texte",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "cheveux",
+     "cheveux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "s'",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "fiche",
+     "fich",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "joue",
+     "joue",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "semaine",
+     "semaine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "tu",
+     "taire",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ton",
+     "ton",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "texte",
+     "text",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Je le sais. Presque.",
+   "rd": "쥬 르 쎄. 프레스끄.",
+   "ko": "알아. 거의.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "Presque",
+     "presque",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "sais",
+     "sai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Presque. Bon, on reprend. Bienvenue, Majesté !",
+   "rd": "프레스끄. 봉, 옹 르프랑. 비앵브뉘, 마줴스떼!",
+   "ko": "거의라. 자, 다시 가자. 어서 오십시오, 폐하!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Presque",
+     "presque",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "reprend",
+     "reprendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "reprend",
+     "reprendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Merci. Prenez cette rose… Aïe ! Je me suis blessée avec !",
+   "rd": "메르씨. 프르네 쎗 로즈… 아이! 쥬 므 쒸이 블레쎄 아벡!",
+   "ko": "고맙소. 이 장미를 받으시… 아야! 나 이거에 찔렸어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Prenez",
+     "prendre",
+     ""
+    ],
+    [
+     "rose",
+     "rose",
+     ""
+    ],
+    [
+     "Aïe",
+     "aïe",
+     ""
+    ],
+    [
+     "blessée",
+     "blesser",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Prenez",
+     "prendre",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "rose",
+     "rose",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Aïe",
+     "aïe",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "blessée",
+     "blesser",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Montre. C'est rien, mademoiselle la reine. Y a même pas de sang.",
+   "rd": "몽트르. 쎄 리앵, 마드무아젤 라 렌. 야 멤 빠 드 쌍.",
+   "ko": "어디 봐. 별거 아니네요, 여왕 아가씨. 피도 안 나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mademoiselle",
+     "mademoiselle",
+     ""
+    ],
+    [
+     "reine",
+     "reine",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "sang",
+     "sang",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "mademoiselle",
+     "mademoiselle",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "reine",
+     "reine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Y",
+     "y",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "de",
+     "de",
+     "DET",
+     "Definite=Ind|Number=Sing|PronType=Art"
+    ],
+    [
+     "sang",
+     "sang",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Pas mademoiselle. Majesté.",
+   "rd": "빠 마드무아젤. 마줴스떼.",
+   "ko": "아가씨 말고. 폐하.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "mademoiselle",
+     "mademoiselle",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "mademoiselle",
+     "mademoisell",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Ah, ça, tu le sais par cœur.",
+   "rd": "아, 싸, 뛰 르 쎄 빠르 꾀르.",
+   "ko": "아, 그건 또 줄줄 외우네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "tu",
+     "taire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "sais",
+     "sai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

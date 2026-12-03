@@ -1,0 +1,952 @@
+{
+ "id": "l2_work_01",
+ "region": "R2",
+ "island": "work",
+ "kind": "shadow",
+ "title": "금요일 저녁 여섯 시, 팀장이 월요일까지 할 일을 던지고 갔다",
+ "emoji": "💼",
+ "scene": "사무실",
+ "where": "사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "expressions": [
+  "vient de",
+  "Justement",
+  "T'as envie de quoi",
+  "C'est quoi le rapport",
+  "Ça marche"
+ ],
+ "keys": [
+  {
+   "fr": "vient de",
+   "turn": 2,
+   "ko": "방금 ~했다 — 조금 전에 일어난 일을 말할 때"
+  },
+  {
+   "fr": "Justement",
+   "turn": 5,
+   "ko": "안 그래도, 마침 — 상대 말이 내 생각과 딱 맞아떨어질 때"
+  },
+  {
+   "fr": "T'as envie de quoi",
+   "turn": 6,
+   "ko": "뭘 원하는데? — 속셈을 떠볼 때"
+  },
+  {
+   "fr": "C'est quoi le rapport",
+   "turn": 8,
+   "ko": "그게 무슨 상관인데? — 앞뒤가 안 이어질 때"
+  },
+  {
+   "fr": "Ça marche",
+   "turn": 11,
+   "ko": "좋아, 그렇게 하자 — 제안을 받아들일 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Tu fais quoi encore au bureau ? Il est six heures !",
+   "rd": "뛰 페 꾸아 앙꼬르 오 뷔로? 일 레 씨 죄르!",
+   "ko": "아직도 사무실에서 뭐 해? 여섯 시야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "fais",
+     "faire",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "bureau",
+     "bureau",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "fais",
+     "fai",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "bureau",
+     "bureau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Le chef vient de me donner un nouveau projet. Il le veut pour lundi matin.",
+   "rd": "르 셰프 비앵 드 므 도네 앵 누보 프로졔. 일 르 뵈 뿌르 랭디 마땡.",
+   "ko": "팀장이 방금 새 프로젝트를 줬어. 월요일 아침까지 달래.",
+   "note": "lundi = 월요일",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "chef",
+     "chef",
+     ""
+    ],
+    [
+     "vient",
+     "venir",
+     ""
+    ],
+    [
+     "donner",
+     "donner",
+     ""
+    ],
+    [
+     "nouveau",
+     "nouveau",
+     ""
+    ],
+    [
+     "projet",
+     "projet",
+     ""
+    ],
+    [
+     "veut",
+     "vouloir",
+     ""
+    ],
+    [
+     "lundi",
+     "lundi",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "chef",
+     "chef",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vient",
+     "venir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "donner",
+     "donner",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "nouveau",
+     "nouveau",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "projet",
+     "projet",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "veut",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "lundi",
+     "lundi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Sérieux ?",
+   "rd": "쎄리외?",
+   "ko": "진짜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Ouais. Tout faire en deux jours, c'est complètement impossible.",
+   "rd": "웨. 뚜 페르 앙 되 쥬르, 쎄 꽁쁠레뜨망 앵뽀씨블.",
+   "ko": "응. 이틀 만에 다 하라니, 완전 불가능이지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Tout",
+     "tout",
+     ""
+    ],
+    [
+     "faire",
+     "faire",
+     ""
+    ],
+    [
+     "jours",
+     "jour",
+     ""
+    ],
+    [
+     "complètement",
+     "complètement",
+     ""
+    ],
+    [
+     "impossible",
+     "impossible",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "faire",
+     "faire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "impossible",
+     "impossible",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Justement, j'ai une idée. Je reste avec toi ce soir, et on finit ça à deux.",
+   "rd": "쥐스뜨망, 졔 윈 이데. 쥬 레스뜨 아베끄 뚜아 쓰 쑤아르, 에 옹 피니 싸 아 되.",
+   "ko": "안 그래도 생각이 있어. 오늘 저녁에 내가 같이 남을게, 둘이서 끝내자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Justement",
+     "justement",
+     ""
+    ],
+    [
+     "idée",
+     "idée",
+     ""
+    ],
+    [
+     "reste",
+     "reste",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "finit",
+     "finir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "idée",
+     "idée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "toi",
+     "toi",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "finit",
+     "finir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "deux",
+     "deux",
+     "PRON",
+     "NumType=Card"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Toi ? Tu détestes rester tard. T'as envie de quoi, au juste ?",
+   "rd": "뚜아? 뛰 데떼스뜨 레스떼 따르. 따 앙비 드 꾸아, 오 쥐스뜨?",
+   "ko": "네가? 너 늦게 남는 거 질색이잖아. 정확히 뭘 바라는 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "détestes",
+     "déteste",
+     ""
+    ],
+    [
+     "rester",
+     "rester",
+     ""
+    ],
+    [
+     "tard",
+     "tard",
+     ""
+    ],
+    [
+     "envie",
+     "envie",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Toi",
+     "toi",
+     "PRON",
+     "Number=Sing|Person=2|PronType=Prs"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "détestes",
+     "déteste",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "rester",
+     "rester",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "as",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "envie",
+     "envie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "De rien ! Bon… samedi, ma sœur se marie.",
+   "rd": "드 리앵! 봉… 쌈디, 마 쐬르 쓰 마리.",
+   "ko": "아무것도! 그게… 토요일에 우리 누나가 결혼해.",
+   "note": "samedi = 토요일",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "samedi",
+     "samedi",
+     ""
+    ],
+    [
+     "sœur",
+     "sœur",
+     ""
+    ],
+    [
+     "marie",
+     "marier",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "samedi",
+     "samedi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "sœur",
+     "sœur",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "marie",
+     "marier",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Et alors ? C'est quoi le rapport ?",
+   "rd": "에 알로르? 쎄 꾸아 르 라뽀르?",
+   "ko": "그래서? 그게 무슨 상관인데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "rapport",
+     "rapport",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "rapport",
+     "rapport",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Et lundi, après le mariage, je serai pas en état de travailler. Tu prends mes appels ?",
+   "rd": "에 랭디, 아프레 르 마리아쥬, 쥬 쓰레 빠 앙 네따 드 트라바이에. 뛰 프랑 메 자뻴?",
+   "ko": "결혼식 끝나고 월요일엔 내가 일할 상태가 아닐 거거든. 내 전화 좀 받아 줄래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "lundi",
+     "lundi",
+     ""
+    ],
+    [
+     "mariage",
+     "mariage",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "état",
+     "état",
+     ""
+    ],
+    [
+     "travailler",
+     "travailler",
+     ""
+    ],
+    [
+     "prends",
+     "prendre",
+     ""
+    ],
+    [
+     "appels",
+     "appel",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "lundi",
+     "lundi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "mariage",
+     "mariage",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "serai",
+     "être",
+     "AUX",
+     "Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "état",
+     "état",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "travailler",
+     "travailler",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "prends",
+     "prend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "mes",
+     "mon",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "appels",
+     "appel",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Je comprends mieux ! OK, mais c'est toi qui vas payer le dîner.",
+   "rd": "쥬 꽁프랑 미외! 오께, 메 쎄 뚜아 끼 바 뻬이에 르 디네.",
+   "ko": "이제야 알겠네! 좋아, 대신 저녁은 네가 사.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "comprends",
+     "comprend",
+     ""
+    ],
+    [
+     "mieux",
+     "mieux",
+     ""
+    ],
+    [
+     "payer",
+     "payer",
+     ""
+    ],
+    [
+     "dîner",
+     "dîner",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "comprends",
+     "comprend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "OK",
+     "ok",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "vas",
+     "aller",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "payer",
+     "payer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "dîner",
+     "dîner",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Ça marche. Allez, au boulot !",
+   "rd": "싸 마르슈. 알레, 오 불로!",
+   "ko": "좋아. 자, 일하자!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "marche",
+     "marche",
+     ""
+    ],
+    [
+     "Allez",
+     "aller",
+     ""
+    ],
+    [
+     "boulot",
+     "boulot",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "marche",
+     "march",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "Allez",
+     "aller",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "boulot",
+     "boulot",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

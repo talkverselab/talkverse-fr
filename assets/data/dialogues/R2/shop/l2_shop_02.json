@@ -1,0 +1,1014 @@
+{
+ "id": "l2_shop_02",
+ "region": "R2",
+ "island": "shop",
+ "kind": "shadow",
+ "title": "옷가게에서 까미유가 내가 고른 재킷을 혹평한다",
+ "emoji": "🛍️",
+ "scene": "옷가게 거울 앞",
+ "where": "옷가게 거울 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "me va bien",
+  "Vas-y",
+  "Ça fait jeune",
+  "c'est toi qui choisis",
+  "Tu vois"
+ ],
+ "keys": [
+  {
+   "fr": "me va bien",
+   "turn": 1,
+   "ko": "나한테 잘 어울리다 — 옷이 어울리는지 말할 때(aller bien à)"
+  },
+  {
+   "fr": "Vas-y",
+   "turn": 3,
+   "ko": "해 봐, 말해 봐 — 상대에게 어서 하라고 할 때"
+  },
+  {
+   "fr": "Ça fait jeune",
+   "turn": 7,
+   "ko": "젊어 보인다 — ça fait + 형용사로 주는 느낌을 말할 때"
+  },
+  {
+   "fr": "c'est toi qui choisis",
+   "turn": 10,
+   "ko": "네가 정하는 거지 — 결정을 상대에게 넘길 때"
+  },
+  {
+   "fr": "Tu vois",
+   "turn": 12,
+   "ko": "거봐 — 내 말이 맞았을 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Alors, cette veste ? Elle me va bien, non ?",
+   "rd": "알로르, 쎄뜨 베스뜨? 엘 므 바 비앵, 농?",
+   "ko": "어때, 이 재킷? 나한테 잘 어울리지?",
+   "note": "veste = 재킷",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "veste",
+     "veste",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "veste",
+     "veste",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Euh… Tu veux vraiment mon avis ?",
+   "rd": "으… 뛰 뵈 브레망 모 나비?",
+   "ko": "어… 진짜 내 의견이 듣고 싶어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Euh",
+     "euh",
+     ""
+    ],
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "avis",
+     "avis",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Euh",
+     "euh",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "veux",
+     "veux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "avis",
+     "avis",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Vas-y.",
+   "rd": "바 지.",
+   "ko": "말해 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Enlève-la. Tout de suite. Elle a une forme bizarre, on dirait un sac.",
+   "rd": "앙레브 라. 뚜 드 쒸뜨. 엘 아 윈 포름 비자르, 옹 디레 앵 싹.",
+   "ko": "벗어. 지금 당장. 모양이 이상해, 꼭 자루 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Tout",
+     "tout",
+     ""
+    ],
+    [
+     "suite",
+     "suite",
+     ""
+    ],
+    [
+     "forme",
+     "forme",
+     ""
+    ],
+    [
+     "bizarre",
+     "bizarre",
+     ""
+    ],
+    [
+     "dirait",
+     "dire",
+     ""
+    ],
+    [
+     "sac",
+     "sac",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "suite",
+     "suite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "forme",
+     "forme",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "bizarre",
+     "bizarre",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "dirait",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "sac",
+     "sac",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "T'es dure ! Moi je la trouve géniale.",
+   "rd": "떼 뒤르! 무아 쥬 라 트루브 제니알.",
+   "ko": "너무하네! 난 완전 멋지다고 생각하는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "T'",
+     "te",
+     ""
+    ],
+    [
+     "dure",
+     "dure",
+     ""
+    ],
+    [
+     "trouve",
+     "trouve",
+     ""
+    ],
+    [
+     "géniale",
+     "génial",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "dure",
+     "dure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "trouve",
+     "trouve",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "géniale",
+     "génial",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Et la couleur, c'est encore pire. Tu vas vraiment porter ça au bureau ?",
+   "rd": "에 라 꿀뢰르, 쎄 땅꼬르 삐르. 뛰 바 브레망 뽀르떼 싸 오 뷔로?",
+   "ko": "색은 더 심각해. 진짜 그걸 회사에 입고 갈 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "couleur",
+     "couleur",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "pire",
+     "pire",
+     ""
+    ],
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "porter",
+     "porter",
+     ""
+    ],
+    [
+     "bureau",
+     "bureau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "couleur",
+     "couleur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "pire",
+     "pire",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "vas",
+     "aller",
+     "DET",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "porter",
+     "porter",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "bureau",
+     "bureau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Pourquoi pas ? Ça fait jeune.",
+   "rd": "뿌르꾸아 빠? 싸 페 죈.",
+   "ko": "왜 안 돼? 젊어 보이잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pourquoi",
+     "pourquoi",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "jeune",
+     "jeune",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "jeune",
+     "jeune",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Ça fait surtout peur. Mon conseil, prends la noire, elle est plus simple.",
+   "rd": "싸 페 쒸르뚜 뾔르. 몽 꽁쎄이, 프랑 라 누아르, 엘 레 쁠뤼 쌩쁠.",
+   "ko": "무서워 보이는 게 더 커. 내 조언은, 검은 걸로 해, 그게 더 무난해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "surtout",
+     "surtout",
+     ""
+    ],
+    [
+     "peur",
+     "peur",
+     ""
+    ],
+    [
+     "conseil",
+     "conseil",
+     ""
+    ],
+    [
+     "prends",
+     "prendre",
+     ""
+    ],
+    [
+     "noire",
+     "noire",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "simple",
+     "simple",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "peur",
+     "peur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "conseil",
+     "conseil",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "prends",
+     "prend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "noire",
+     "noire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "simple",
+     "simple",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "La noire, tout le monde a la même. J'ai décidé, je prends celle-là.",
+   "rd": "라 누아르, 뚤 르 몽드 아 라 멤. 줴 데씨데, 쥬 프랑 쎌 라.",
+   "ko": "검은 건 다들 똑같은 거 입잖아. 결정했어, 이걸로 살래.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "noire",
+     "noire",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "décidé",
+     "décider",
+     ""
+    ],
+    [
+     "prends",
+     "prendre",
+     ""
+    ],
+    [
+     "-là",
+     "-là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "noire",
+     "noire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "même",
+     "même",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "décidé",
+     "décider",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "prends",
+     "prend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "celle",
+     "celui",
+     "PRON",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Bon, c'est toi qui choisis. Mais je marche pas à côté de toi.",
+   "rd": "봉, 쎄 뚜아 끼 슈아지. 메 쥬 마르슈 빠 아 꼬떼 드 뚜아.",
+   "ko": "그래, 네가 정하는 거지. 대신 난 네 옆에서 안 걸어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "choisis",
+     "choisir",
+     ""
+    ],
+    [
+     "marche",
+     "marche",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "côté",
+     "côté",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "toi",
+     "toi",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "choisis",
+     "choisir",
+     "VERB",
+     "Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "marche",
+     "marche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Attends, je regarde le prix… Ah oui, quand même.",
+   "rd": "아땅, 쥬 르가르드 르 프리… 아 위, 깡 멤.",
+   "ko": "잠깐, 가격 좀 보고… 아, 이건 좀 심하네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "",
+   "lemmas": [
+    [
+     "Attends",
+     "attend",
+     ""
+    ],
+    [
+     "regarde",
+     "regarder",
+     ""
+    ],
+    [
+     "prix",
+     "prix",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Attends",
+     "attend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "regarde",
+     "regarder",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "prix",
+     "prix",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Ah",
+     "ah",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Tu vois. Même le prix est d'accord avec moi.",
+   "rd": "뛰 부아. 멤 르 프리 에 다꼬르 아베끄 무아.",
+   "ko": "거봐. 가격까지 내 편이잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "vois",
+     "voir",
+     ""
+    ],
+    [
+     "Même",
+     "même",
+     ""
+    ],
+    [
+     "prix",
+     "prix",
+     ""
+    ],
+    [
+     "accord",
+     "accord",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vois",
+     "voi",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "prix",
+     "prix",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "id": "l1_meet_01",
+ "region": "R1",
+ "island": "meet",
+ "kind": "shadow",
+ "title": "파티에서 처음 만난 카미유가 내 이름을 자꾸 잊어버린다",
+ "emoji": "👋",
+ "scene": "친구 집 파티",
+ "where": "친구 집 파티",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "On se connaît",
+  "Moi, c'est",
+  "C'est quoi ton nom, déjà ?",
+  "Pas de problème"
+ ],
+ "keys": [
+  {
+   "fr": "On se connaît",
+   "turn": 1,
+   "ko": "우리 아는 사이지? — 본 적 있는 것 같은 사람에게 말 걸 때"
+  },
+  {
+   "fr": "Moi, c'est",
+   "turn": 2,
+   "ko": "난 ~야 — 이름을 가볍게 댈 때"
+  },
+  {
+   "fr": "C'est quoi ton nom, déjà ?",
+   "turn": 5,
+   "ko": "이름이 뭐였더라? — 들었는데 잊어버려서 다시 물을 때"
+  },
+  {
+   "fr": "Pas de problème",
+   "turn": 8,
+   "ko": "괜찮아, 문제없어 — 사과를 받아 줄 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Salut ! On se connaît, non ?",
+   "rd": "쌀뤼! 옹 쓰 꼬네, 농?",
+   "ko": "안녕! 우리 아는 사이지, 맞지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "connaît",
+     "connaître",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "connaît",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Non, je crois pas. Moi, c'est {name}.",
+   "rd": "농, 쥬 크루아 빠. 무아, 쎄 {name}.",
+   "ko": "아니, 아닌 것 같은데. 난 {name}야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "crois",
+     "croire",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crois",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "X.",
+     "x.",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Moi, c'est Camille. Tu connais du monde ici ?",
+   "rd": "무아, 쎄 까미유. 뛰 꼬네 뒤 몽드 이씨?",
+   "ko": "난 카미유. 여기 아는 사람 좀 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "connais",
+     "connai",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Personne. Mon seul ami ici parle avec tout le monde.",
+   "rd": "뻬르쏜. 몽 쐴라미 이씨 빠를르 아베끄 뚜 르 몽드.",
+   "ko": "아무도. 하나 있는 친구는 여기저기 얘기하느라 바빠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Personne",
+     "personne",
+     ""
+    ],
+    [
+     "seul",
+     "seul",
+     ""
+    ],
+    [
+     "ami",
+     "ami",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "parle",
+     "parl",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Personne",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "seul",
+     "seul",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ami",
+     "ami",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "parle",
+     "parl",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Alors reste avec moi ! C'est quoi ton nom, déjà ?",
+   "rd": "알로르 레스뜨 아베끄 무아! 쎄 꾸아 똥 농, 데쟈?",
+   "ko": "그럼 나랑 있어! 근데 이름이 뭐였더라?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "reste",
+     "reste",
+     ""
+    ],
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "nom",
+     "nom",
+     ""
+    ],
+    [
+     "déjà",
+     "déjà",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ton",
+     "ton",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "nom",
+     "nom",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "{name}. Je te l'ai déjà dit !",
+   "rd": "{name}. 쥬 뜨 레 데쟈 디!",
+   "ko": "{name}. 아까 말했잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "X.",
+     "x.",
+     "PRON",
+     "Number=Sing|PronType=Dem"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "te",
+     "te",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Désolée ! J'ai vraiment un problème avec les noms.",
+   "rd": "데졸레! 줴 브레망 앵 프로블렘 아베끄 레 농.",
+   "ko": "미안! 내가 이름을 진짜 못 외워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Désolée",
+     "désolée",
+     ""
+    ],
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "problème",
+     "problème",
+     ""
+    ],
+    [
+     "noms",
+     "nom",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Désolée",
+     "désolée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "problème",
+     "problème",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "noms",
+     "nom",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Pas de problème, Chloé.",
+   "rd": "빠 드 프로블렘, 끌로에.",
+   "ko": "괜찮아, 클로에.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "problème",
+     "problème",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "problème",
+     "problème",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Quoi ? Moi, c'est Camille !",
+   "rd": "꾸아? 무아, 쎄 까미유!",
+   "ko": "뭐? 나 카미유거든!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "morph_tags": [
+    [
+     "Quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Je sais. Maintenant, tu comprends.",
+   "rd": "쥬 쎄. 맹뜨낭, 뛰 꽁프랑.",
+   "ko": "알아. 이제 내 기분 알겠지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "Maintenant",
+     "maintenant",
+     ""
+    ],
+    [
+     "comprends",
+     "comprend",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "comprends",
+     "comprend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  }
+ ]
+}

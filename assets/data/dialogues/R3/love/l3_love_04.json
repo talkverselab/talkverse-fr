@@ -1,0 +1,1330 @@
+{
+ "id": "l3_love_04",
+ "region": "R3",
+ "island": "love",
+ "kind": "shadow",
+ "title": "사흘째 답장이 없던 위고에게 따졌더니 못 보낸 메시지가 열두 개 나온다",
+ "emoji": "💘",
+ "scene": "카페 앞 길",
+ "where": "카페 앞 길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "expressions": [
+  "Bien sûr que",
+  "C'est tout le contraire",
+  "du coup",
+  "n'importe quoi",
+  "Fais voir",
+  "T'es pas possible"
+ ],
+ "keys": [
+  {
+   "fr": "Bien sûr que",
+   "turn": 2,
+   "ko": "당연히 ~지 — 상대의 의심을 강하게 부정할 때"
+  },
+  {
+   "fr": "C'est tout le contraire",
+   "turn": 8,
+   "ko": "완전히 그 반대야"
+  },
+  {
+   "fr": "du coup",
+   "turn": 8,
+   "ko": "그래서, 그 바람에 — 앞말의 결과를 말할 때"
+  },
+  {
+   "fr": "n'importe quoi",
+   "turn": 8,
+   "ko": "아무렇게나, 엉망으로 — faire n'importe quoi = 바보짓을 하다"
+  },
+  {
+   "fr": "Fais voir",
+   "turn": 11,
+   "ko": "어디 봐, 보여 줘"
+  },
+  {
+   "fr": "T'es pas possible",
+   "turn": 13,
+   "ko": "너 진짜 못 말린다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Hugo, trois jours sans réponse. Trois jours ! J'existe encore pour toi ?",
+   "rd": "위고, 트루아 쥬르 쌍 레뽕쓰. 트루아 쥬르! 줵지스뜨 앙꼬르 뿌르 뚜아?",
+   "ko": "위고, 사흘 동안 답이 없었어. 사흘! 너한테 나 아직 있는 사람이긴 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "jours",
+     "jour",
+     ""
+    ],
+    [
+     "réponse",
+     "réponse",
+     ""
+    ],
+    [
+     "existe",
+     "exister",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "réponse",
+     "réponse",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "existe",
+     "exister",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Bien sûr que t'existes. C'est juste… compliqué.",
+   "rd": "비앵 쒸르 끄 떽지스뜨. 쎄 쥐스뜨… 꽁쁠리께.",
+   "ko": "당연히 있지. 그냥… 좀 복잡해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Bien",
+     "bien",
+     ""
+    ],
+    [
+     "sûr",
+     "sûr",
+     ""
+    ],
+    [
+     "existes",
+     "exister",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "compliqué",
+     "compliqué",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "sûr",
+     "sûr",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "existes",
+     "exister",
+     "VERB",
+     "Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "compliqué",
+     "compliquer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Compliqué ?",
+   "rd": "꽁쁠리께?",
+   "ko": "복잡해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Compliqué",
+     "compliqué",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Compliqué",
+     "compliquer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Ouais. Chaque fois que je voulais t'écrire, mon cerveau s'arrêtait. Je trouvais rien d'assez bien.",
+   "rd": "웨. 샤끄 푸아 끄 쥬 불레 떼크리르, 몽 쎄르보 싸레떼. 쥬 트루베 리앵 다쎄 비앵.",
+   "ko": "응. 너한테 뭘 쓰려고만 하면 머리가 멈췄어. 마음에 드는 말이 하나도 안 떠오르더라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "voulais",
+     "vouloir",
+     ""
+    ],
+    [
+     "t'",
+     "te",
+     ""
+    ],
+    [
+     "écrire",
+     "écrire",
+     ""
+    ],
+    [
+     "cerveau",
+     "cerveau",
+     ""
+    ],
+    [
+     "arrêtait",
+     "arrêter",
+     ""
+    ],
+    [
+     "trouvais",
+     "trouver",
+     ""
+    ],
+    [
+     "assez",
+     "assez",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Chaque",
+     "chaque",
+     "DET",
+     "Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "voulais",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "écrire",
+     "écrir",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "cerveau",
+     "cerveau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "s'",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "arrêtait",
+     "arrêter",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "trouvais",
+     "trouver",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Donc t'as rien envoyé du tout. Bravo, excellente idée.",
+   "rd": "동끄 따 리앵 앙부아예 뒤 뚜. 브라보, 엑쎌랑뜨 이데.",
+   "ko": "그래서 아예 아무것도 안 보냈다. 와, 훌륭한 생각이네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Donc",
+     "donc",
+     ""
+    ],
+    [
+     "as",
+     "as",
+     ""
+    ],
+    [
+     "envoyé",
+     "envoyer",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "excellente",
+     "excellent",
+     ""
+    ],
+    [
+     "idée",
+     "idée",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "as",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "envoyé",
+     "envoyer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "tout",
+     "tout",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "excellente",
+     "excellent",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "idée",
+     "idée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Je sais, c'est nul.",
+   "rd": "쥬 쎄, 쎄 뉠.",
+   "ko": "알아, 한심하지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "nul",
+     "nul",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "nul",
+     "nul",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Moi, j'ai cru que t'avais perdu tout intérêt. J'allais abandonner, tu sais.",
+   "rd": "무아, 줴 크뤼 끄 따베 뻬르뒤 뚜 땡떼레. 쟐레 아방도네, 뛰 쎄.",
+   "ko": "난 네가 관심이 다 식은 줄 알았어. 포기하려고 했다고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "cru",
+     "croire",
+     ""
+    ],
+    [
+     "perdu",
+     "perdre",
+     ""
+    ],
+    [
+     "intérêt",
+     "intérêt",
+     ""
+    ],
+    [
+     "allais",
+     "aller",
+     ""
+    ],
+    [
+     "abandonner",
+     "abandonner",
+     ""
+    ],
+    [
+     "sais",
+     "savoir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cru",
+     "croire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "avais",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "perdu",
+     "perdre",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "intérêt",
+     "intérêt",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "allais",
+     "aller",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "abandonner",
+     "abandonner",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "sais",
+     "sai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Abandonner ? Non ! C'est tout le contraire. Tu me plais trop, et du coup je fais n'importe quoi.",
+   "rd": "아방도네? 농! 쎄 뚜 르 꽁트레르. 뛰 므 쁠레 트로, 에 뒤 꾸 쥬 페 냉뽀르뜨 꾸아.",
+   "ko": "포기? 안 돼! 완전 반대야. 네가 너무 좋아서, 그 바람에 내가 바보짓만 하는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Abandonner",
+     "abandonner",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "contraire",
+     "contraire",
+     ""
+    ],
+    [
+     "plais",
+     "plaire",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "coup",
+     "coup",
+     ""
+    ],
+    [
+     "fais",
+     "faire",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "importe",
+     "importer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Abandonner",
+     "abandonner",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "contraire",
+     "contraire",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "plais",
+     "plaire",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "coup",
+     "coup",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fais",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "importe",
+     "importer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "C'est vrai ?",
+   "rd": "쎄 브레?",
+   "ko": "정말?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "vrai",
+     "vrai",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Regarde, j'ai douze messages jamais envoyés. Celui-ci, je l'ai écrit à trois heures du matin.",
+   "rd": "르가르드, 줴 두즈 메싸쥬 쟈메 앙부아예. 쓸뤼 씨, 쥬 레 에크리 아 트루아 죄르 뒤 마땡.",
+   "ko": "봐, 못 보낸 메시지가 열두 개야. 이건 새벽 세 시에 쓴 거고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Regarde",
+     "regarde",
+     ""
+    ],
+    [
+     "messages",
+     "message",
+     ""
+    ],
+    [
+     "jamais",
+     "jamais",
+     ""
+    ],
+    [
+     "envoyés",
+     "envoyé",
+     ""
+    ],
+    [
+     "ci",
+     "ci",
+     ""
+    ],
+    [
+     "écrit",
+     "écrire",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Regarde",
+     "regarde",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "messages",
+     "message",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "envoyés",
+     "envoyé",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "-",
+     "-",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ci",
+     "ci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "écrit",
+     "écrire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Fais voir… « Tu dors ? » C'est ça, ton grand message ?",
+   "rd": "페 부아르… \"뛰 도르?\" 쎄 싸, 똥 그랑 메싸쥬?",
+   "ko": "어디 봐… \"자?\" 이게 그 대단한 메시지야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "voir",
+     "voir",
+     ""
+    ],
+    [
+     "dors",
+     "dormir",
+     ""
+    ],
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "grand",
+     "grand",
+     ""
+    ],
+    [
+     "message",
+     "message",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "voir",
+     "voir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "ton",
+     "ton",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "grand",
+     "grand",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "message",
+     "message",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "J'ai mis une heure à l'écrire !",
+   "rd": "줴 미 윈 뇌르 아 레크리르!",
+   "ko": "그거 쓰는 데 한 시간 걸렸어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "mis",
+     "mettre",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ],
+    [
+     "écrire",
+     "écrire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mis",
+     "mettre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "écrire",
+     "écrire",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "T'es pas possible. Bon, la prochaine fois, envoie-le. Même nul.",
+   "rd": "떼 빠 뽀씨블. 봉, 라 프로셴 푸아, 앙부아 르. 멤 뉠.",
+   "ko": "진짜 못 말려. 됐고, 다음엔 그냥 보내. 한심해도.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "possible",
+     "possible",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "prochaine",
+     "prochain",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "envoie",
+     "envoyer",
+     ""
+    ],
+    [
+     "Même",
+     "même",
+     ""
+    ],
+    [
+     "nul",
+     "nul",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "es",
+     "être",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "possible",
+     "possible",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "prochaine",
+     "prochain",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "envoie",
+     "envoyer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-",
+     "-",
+     "PRON",
+     "Number=Sing|PronType=Dem"
+    ],
+    [
+     "nul",
+     "nul",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "Promis. Attends, je t'en envoie un tout de suite. Voilà : « Tu dors ? »",
+   "rd": "프로미. 아땅, 쥬 땅 앙부아 앵 뚜 드 쒸뜨. 부알라, \"뛰 도르?\"",
+   "ko": "약속. 잠깐, 지금 바로 하나 보낼게. 자, \"자?\"",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Promis",
+     "promettre",
+     ""
+    ],
+    [
+     "Attends",
+     "attend",
+     ""
+    ],
+    [
+     "envoie",
+     "envoyer",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "suite",
+     "suite",
+     ""
+    ],
+    [
+     "dors",
+     "dormir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Promis",
+     "promettre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "Attends",
+     "attend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "envoie",
+     "envoyer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "tout",
+     "tout",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "suite",
+     "suite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "«",
+     "«",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Non. Et toi, t'es bête.",
+   "rd": "농. 에 뚜아, 떼 베뜨.",
+   "ko": "아니. 그리고 넌 바보야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "bête",
+     "bête",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "bête",
+     "bête",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

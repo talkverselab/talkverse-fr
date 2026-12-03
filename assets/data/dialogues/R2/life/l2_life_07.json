@@ -1,0 +1,990 @@
+{
+ "id": "l2_life_07",
+ "region": "R2",
+ "island": "life",
+ "kind": "shadow",
+ "title": "건물 관리인이 내가 계단에 흘린 서류철을 찾아 줬는데 안에 든 내 소설까지 읽은 눈치다",
+ "emoji": "🏠",
+ "scene": "건물 현관",
+ "where": "건물 현관",
+ "speakers": {
+  "A": "{name}",
+  "C": "Gardien"
+ },
+ "register": "polite",
+ "expressions": [
+  "Ceci est à vous",
+  "Vous avez de la chance",
+  "C'est normal",
+  "Pas encore",
+  "faites attention à"
+ ],
+ "keys": [
+  {
+   "fr": "Ceci est à vous",
+   "turn": 1,
+   "ko": "이거 그쪽 거죠 — 주운 물건의 주인을 확인할 때"
+  },
+  {
+   "fr": "Vous avez de la chance",
+   "turn": 3,
+   "ko": "운이 좋으셨어요 — 큰일 날 뻔했다고 할 때"
+  },
+  {
+   "fr": "C'est normal",
+   "turn": 5,
+   "ko": "당연한걸요 — 고맙다는 말에 별것 아니라고 답할 때"
+  },
+  {
+   "fr": "Pas encore",
+   "turn": 10,
+   "ko": "아직은요 — 아직 안 된 일을 말할 때"
+  },
+  {
+   "fr": "faites attention à",
+   "turn": 11,
+   "ko": "~을 조심하세요, 잘 챙기세요 — 조심하라고 당부할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Excusez-moi ! Ceci est à vous, je crois.",
+   "rd": "엑스뀌제 무아! 쓰씨 에 따 부, 쥬 크루아.",
+   "ko": "저기요! 이거 그쪽 거 같은데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "crois",
+     "croire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "Ceci",
+     "ceci",
+     "PRON",
+     "Number=Sing|PronType=Dem"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2|PronType=Prs"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crois",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Mon dossier ! Je le cherche depuis ce matin. Vous l'avez trouvé où ?",
+   "rd": "몽 도씨에! 쥬 르 셰르슈 드쀠 쓰 마땡. 부 라베 트루베 우?",
+   "ko": "제 서류철! 아침부터 찾고 있었어요. 어디서 찾으셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "dossier",
+     "dossier",
+     ""
+    ],
+    [
+     "cherche",
+     "cherche",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ],
+    [
+     "trouvé",
+     "trouver",
+     ""
+    ],
+    [
+     "où",
+     "où",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "dossier",
+     "dossier",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "cherche",
+     "cherche",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "avez",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "trouvé",
+     "trouver",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Dans l'escalier. Vous avez de la chance, les poubelles partent à midi.",
+   "rd": "당 레스깔리에. 부 자베 드 라 샹쓰, 레 뿌벨 빠르뜨 아 미디.",
+   "ko": "계단에서요. 운이 좋으셨어요, 쓰레기는 열두 시에 나가거든요.",
+   "note": "escalier = 계단 · poubelle = 쓰레기통",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "escalier",
+     "escalier",
+     ""
+    ],
+    [
+     "chance",
+     "chance",
+     ""
+    ],
+    [
+     "poubelles",
+     "poubelle",
+     ""
+    ],
+    [
+     "partent",
+     "partir",
+     ""
+    ],
+    [
+     "midi",
+     "midi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "escalier",
+     "escalier",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "chance",
+     "chance",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "poubelles",
+     "poubelle",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "partent",
+     "partir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "midi",
+     "midi",
+     "NOUN",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Merci beaucoup. Je suis vraiment content.",
+   "rd": "메르씨 보꾸. 쥬 쒸 브레망 꽁땅.",
+   "ko": "정말 감사합니다. 진짜 다행이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "beaucoup",
+     "beaucoup",
+     ""
+    ],
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "content",
+     "content",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "C'est normal. Et bravo pour votre histoire. Le début est très bien.",
+   "rd": "쎄 노르말. 에 브라보 뿌르 보트르 이스뚜아르. 르 데뷔 에 트레 비앵.",
+   "ko": "당연한걸요. 그리고 쓰신 이야기 좋던데요. 첫머리가 아주 좋아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "normal",
+     "normal",
+     ""
+    ],
+    [
+     "histoire",
+     "histoire",
+     ""
+    ],
+    [
+     "début",
+     "début",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "normal",
+     "normal",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "histoire",
+     "histoire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "début",
+     "début",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Vous avez lu ?",
+   "rd": "부 자베 뤼?",
+   "ko": "읽으셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Juste une page ! Enfin, deux ou trois. Pour trouver votre nom.",
+   "rd": "쥐스뜨 윈 빠쥬! 앙팽, 되 주 트루아. 뿌르 트루베 보트르 농.",
+   "ko": "딱 한 쪽만요! 음, 두세 쪽. 이름을 찾으려고요.",
+   "note": "page = 쪽",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Juste",
+     "juste",
+     ""
+    ],
+    [
+     "page",
+     "page",
+     ""
+    ],
+    [
+     "Enfin",
+     "enfin",
+     ""
+    ],
+    [
+     "trouver",
+     "trouver",
+     ""
+    ],
+    [
+     "nom",
+     "nom",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "page",
+     "page",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "trouver",
+     "trouver",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "nom",
+     "nom",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Mon nom est écrit dessus, en grand.",
+   "rd": "몽 농 에 떼크리 드쒸, 앙 그랑.",
+   "ko": "제 이름은 겉에 크게 쓰여 있는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "nom",
+     "nom",
+     ""
+    ],
+    [
+     "écrit",
+     "écrire",
+     ""
+    ],
+    [
+     "grand",
+     "grand",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "nom",
+     "nom",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "écrit",
+     "écrire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "grand",
+     "grand",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Ah oui, tiens. Mais dites-moi, le capitaine, il retourne chez sa femme à la fin ?",
+   "rd": "아 위, 띠앵. 메 딧뜨 무아, 르 까삐뗀, 일 르뚜르느 셰 싸 팜 아 라 팽?",
+   "ko": "아, 그러네요. 그런데 말이에요, 그 선장은 끝에 아내한테 돌아가나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "tiens",
+     "tien",
+     ""
+    ],
+    [
+     "dites",
+     "dire",
+     ""
+    ],
+    [
+     "capitaine",
+     "capitaine",
+     ""
+    ],
+    [
+     "retourne",
+     "retourne",
+     ""
+    ],
+    [
+     "femme",
+     "femme",
+     ""
+    ],
+    [
+     "fin",
+     "fin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tiens",
+     "tien",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "dites",
+     "dire",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "capitaine",
+     "capitaine",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "retourne",
+     "retourne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sa",
+     "son",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "femme",
+     "femme",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fin",
+     "fin",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Pas encore décidé. Je n'ai pas terminé.",
+   "rd": "빠 장꼬르 데씨데. 쥬 네 빠 떼르미네.",
+   "ko": "아직 못 정했어요. 다 못 썼거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "décidé",
+     "décider",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "terminé",
+     "terminer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "décidé",
+     "décider",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "terminé",
+     "terminer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Alors faites attention à ce dossier. Moi, je veux connaître la fin.",
+   "rd": "알로르 펫뜨 아땅씨옹 아 쓰 도씨에. 무아, 쥬 뵈 꼬네트르 라 팽.",
+   "ko": "그럼 이 서류철 잘 챙기세요. 저는 결말이 알고 싶으니까요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "faites",
+     "fait",
+     ""
+    ],
+    [
+     "attention",
+     "attention",
+     ""
+    ],
+    [
+     "dossier",
+     "dossier",
+     ""
+    ],
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "connaître",
+     "connaître",
+     ""
+    ],
+    [
+     "fin",
+     "fin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "faites",
+     "fait",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "attention",
+     "attention",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "dossier",
+     "dossier",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "veux",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "connaître",
+     "connaître",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fin",
+     "fin",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Promis. La prochaine fois, je le laisse devant votre porte.",
+   "rd": "프로미. 라 프로셴 푸아, 쥬 르 레쓰 드방 보트르 뽀르뜨.",
+   "ko": "약속할게요. 다음에는 관리인님 문 앞에 두고 갈게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Promis",
+     "promettre",
+     ""
+    ],
+    [
+     "prochaine",
+     "prochain",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "laisse",
+     "laisse",
+     ""
+    ],
+    [
+     "porte",
+     "porte",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Promis",
+     "promettre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "prochaine",
+     "prochain",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "laisse",
+     "laisse",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "porte",
+     "porte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

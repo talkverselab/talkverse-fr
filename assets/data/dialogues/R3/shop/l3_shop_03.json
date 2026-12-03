@@ -1,0 +1,1477 @@
+{
+ "id": "l3_shop_03",
+ "region": "R3",
+ "island": "shop",
+ "kind": "shadow",
+ "title": "화장품 가게에서 손 크림을 사려는데 점원이 자꾸 비싼 것만 권한다",
+ "emoji": "🛍️",
+ "scene": "화장품 가게",
+ "where": "화장품 가게",
+ "speakers": {
+  "A": "{name}",
+  "C": "Vendeuse"
+ },
+ "register": "polite",
+ "expressions": [
+  "en ce moment",
+  "C'est combien",
+  "Je ne suis pas si riche",
+  "profitez-en",
+  "Comme vous voulez",
+  "quand même",
+  "C'est offert"
+ ],
+ "keys": [
+  {
+   "fr": "en ce moment",
+   "turn": 2,
+   "ko": "요즘, 지금은"
+  },
+  {
+   "fr": "C'est combien",
+   "turn": 6,
+   "ko": "얼마예요?"
+  },
+  {
+   "fr": "Je ne suis pas si riche",
+   "turn": 8,
+   "ko": "저 그렇게 부자 아니에요 — 너무 비쌀 때 하는 농담"
+  },
+  {
+   "fr": "profitez-en",
+   "turn": 9,
+   "ko": "이 기회를 놓치지 마세요 — 좋은 조건을 권할 때"
+  },
+  {
+   "fr": "Comme vous voulez",
+   "turn": 13,
+   "ko": "원하시는 대로 하세요"
+  },
+  {
+   "fr": "quand même",
+   "turn": 13,
+   "ko": "그래도, 그렇긴 해도"
+  },
+  {
+   "fr": "C'est offert",
+   "turn": 13,
+   "ko": "공짜예요, 서비스예요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonjour ! Vous cherchez quelque chose ?",
+   "rd": "봉쥬르! 부 셰르셰 껠끄 쇼즈?",
+   "ko": "안녕하세요! 찾으시는 거 있으세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "cherchez",
+     "chercher",
+     ""
+    ],
+    [
+     "chose",
+     "chose",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "cherchez",
+     "chercher",
+     "VERB",
+     "Tense=Pres|VerbForm=Part"
+    ],
+    [
+     "quelque",
+     "quelque",
+     "DET",
+     "Definite=Ind|Number=Sing|PronType=Art"
+    ],
+    [
+     "chose",
+     "chose",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonjour. Oui, une crème pour les mains. J'ai la peau très sèche en ce moment.",
+   "rd": "봉쥬르. 위, 윈 크렘 뿌르 레 맹. 줴 라 뽀 트레 쎄슈 앙 쓰 모망.",
+   "ko": "안녕하세요. 네, 손에 바를 크림이요. 요즘 피부가 너무 건조해서요.",
+   "note": "crème = 크림 · sec(sèche) = 건조한",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "crème",
+     "crème",
+     ""
+    ],
+    [
+     "mains",
+     "main",
+     ""
+    ],
+    [
+     "peau",
+     "peau",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "sèche",
+     "sec",
+     ""
+    ],
+    [
+     "moment",
+     "moment",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "crème",
+     "crème",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "mains",
+     "main",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "peau",
+     "peau",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "sèche",
+     "sec",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "moment",
+     "moment",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Montrez-moi. Ah oui, surtout au bout des doigts. C'est le froid.",
+   "rd": "몽트레 무아. 아 위, 쒸르뚜 오 부 데 두아. 쎄 르 프루아.",
+   "ko": "어디 봐요. 아, 그러네요, 특히 손가락 끝이요. 추워서 그래요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "surtout",
+     "surtout",
+     ""
+    ],
+    [
+     "bout",
+     "bout",
+     ""
+    ],
+    [
+     "doigts",
+     "doigt",
+     ""
+    ],
+    [
+     "froid",
+     "froid",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Ah",
+     "ah",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bout",
+     "bout",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "doigts",
+     "doigt",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "froid",
+     "froid",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "C'est ça. Vous avez quelque chose de simple ?",
+   "rd": "쎄 싸. 부 자베 껠끄 쇼즈 드 쌩쁠르?",
+   "ko": "맞아요. 그냥 무난한 걸로 있을까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "chose",
+     "chose",
+     ""
+    ],
+    [
+     "simple",
+     "simple",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "quelque",
+     "quelque",
+     "DET",
+     "Definite=Ind|Number=Sing|PronType=Art"
+    ],
+    [
+     "chose",
+     "chose",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "simple",
+     "simple",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "J'ai mieux que simple. Celle-ci est très riche, et elle sent la rose. Vos mains ont mérité ça.",
+   "rd": "줴 미외 끄 쌩쁠르. 쎌 씨 에 트레 리슈, 에 엘 쌍 라 로즈. 보 맹 옹 메리떼 싸.",
+   "ko": "무난한 것보다 좋은 게 있어요. 이건 아주 진하고 장미 향이 나요. 손님 손은 이 정도 대접은 받아야죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "mieux",
+     "mieux",
+     ""
+    ],
+    [
+     "que",
+     "que",
+     ""
+    ],
+    [
+     "simple",
+     "simple",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "riche",
+     "riche",
+     ""
+    ],
+    [
+     "sent",
+     "sentir",
+     ""
+    ],
+    [
+     "rose",
+     "rose",
+     ""
+    ],
+    [
+     "mains",
+     "main",
+     ""
+    ],
+    [
+     "mérité",
+     "mériter",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "simple",
+     "simple",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "Celle",
+     "celui",
+     "PRON",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "-",
+     "-",
+     "PRON",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "ci",
+     "ci",
+     "PRON",
+     "Gender=Masc|Number=Plur|PronType=Dem"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "riche",
+     "riche",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "sent",
+     "sentir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "rose",
+     "rose",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Vos",
+     "votre",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "mains",
+     "main",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "ont",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mérité",
+     "mériter",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Elle est jolie. C'est combien ?",
+   "rd": "엘 레 죨리. 쎄 꽁비앵?",
+   "ko": "예쁘네요. 얼마예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "jolie",
+     "joli",
+     ""
+    ],
+    [
+     "combien",
+     "combien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "jolie",
+     "joli",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Cent euros.",
+   "rd": "쌍 뙤로.",
+   "ko": "백 유로예요.",
+   "note": "euro = 유로",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "euros",
+     "euro",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "euros",
+     "euro",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Cent euros ? Pour mes doigts ? Je ne suis pas si riche !",
+   "rd": "쌍 뙤로? 뿌르 메 두아? 쥬 느 쒸 빠 씨 리슈!",
+   "ko": "백 유로요? 손가락에 바르는 건데요? 저 그렇게 부자 아니에요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "euros",
+     "euro",
+     ""
+    ],
+    [
+     "doigts",
+     "doigt",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "riche",
+     "riche",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "euros",
+     "euro",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "mes",
+     "mon",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "doigts",
+     "doigt",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "riche",
+     "riche",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Je comprends. Alors prenez celui-ci, pour le bain. Il est à moitié prix cette semaine, profitez-en.",
+   "rd": "쥬 꽁프랑. 알로르 프르네 쓸뤼 씨, 뿌르 르 뱅. 일 레 따 무아띠에 프리 쎗 스멘, 프로피떼 장.",
+   "ko": "이해해요. 그럼 이걸로 하세요, 목욕할 때 쓰는 거예요. 이번 주에 반값이니까 이 기회에 사세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "comprends",
+     "comprend",
+     ""
+    ],
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "prenez",
+     "prendre",
+     ""
+    ],
+    [
+     "bain",
+     "bain",
+     ""
+    ],
+    [
+     "moitié",
+     "moitié",
+     ""
+    ],
+    [
+     "prix",
+     "prix",
+     ""
+    ],
+    [
+     "semaine",
+     "semaine",
+     ""
+    ],
+    [
+     "profitez",
+     "profiter",
+     ""
+    ],
+    [
+     "-en",
+     "-en",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "comprends",
+     "comprend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "prenez",
+     "prendre",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "celui-ci",
+     "celui-ci",
+     "PRON",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bain",
+     "bain",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moitié",
+     "moitié",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "prix",
+     "prix",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "semaine",
+     "semaine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "profitez",
+     "profiter",
+     "VERB",
+     "Tense=Pres|VerbForm=Part"
+    ],
+    [
+     "-en",
+     "-en",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Mais je cherche une crème, pas un bain. Et celle-là, tout en bas ?",
+   "rd": "메 쥬 셰르슈 윈 크렘, 빠 앵 뱅. 에 쎌 라, 뚜 땅 바?",
+   "ko": "근데 저는 크림을 찾는 거지 목욕용품이 아니에요. 저기 맨 아래 있는 건요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "cherche",
+     "cherche",
+     ""
+    ],
+    [
+     "crème",
+     "crème",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "bain",
+     "bain",
+     ""
+    ],
+    [
+     "-là",
+     "-là",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "bas",
+     "bas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "cherche",
+     "cherche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "crème",
+     "crème",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bain",
+     "bain",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "celle",
+     "celui",
+     "PRON",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "bas",
+     "bas",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Celle-là ? C'est la plus simple. Elle marche bien, mais elle ne sent rien.",
+   "rd": "쎌 라? 쎄 라 쁠뤼 쌩쁠르. 엘 마르슈 비앵, 메 엘 느 쌍 리앵.",
+   "ko": "저거요? 제일 기본이에요. 효과는 좋은데 향이 전혀 없어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "simple",
+     "simple",
+     ""
+    ],
+    [
+     "marche",
+     "marche",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "sent",
+     "sentir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Celle",
+     "celui",
+     "PRON",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "simple",
+     "simple",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "marche",
+     "marche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "sent",
+     "sentir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Parfait. Mes mains n'ont pas besoin de sentir la rose.",
+   "rd": "빠르페. 메 맹 농 빠 브주앵 드 쌍띠르 라 로즈.",
+   "ko": "딱 좋네요. 제 손에서 장미 향이 날 필요는 없으니까요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Parfait",
+     "parfait",
+     ""
+    ],
+    [
+     "mains",
+     "main",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "besoin",
+     "besoin",
+     ""
+    ],
+    [
+     "sentir",
+     "sentir",
+     ""
+    ],
+    [
+     "rose",
+     "rose",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Parfait",
+     "parfaire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "Mes",
+     "mon",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "mains",
+     "main",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "ont",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "besoin",
+     "besoin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "sentir",
+     "sentir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "rose",
+     "rose",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Comme vous voulez. Mais essayez quand même la première, juste un peu. C'est offert.",
+   "rd": "꼼 부 불레. 메 에쎄예 깡 멤 라 프르미에르, 쥐스뜨 앵 쁘. 쎄 또페르.",
+   "ko": "원하시는 대로 하세요. 그래도 처음 것도 조금만 발라 보세요. 이건 그냥 드리는 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "voulez",
+     "vouloir",
+     ""
+    ],
+    [
+     "essayez",
+     "essayer",
+     ""
+    ],
+    [
+     "quand",
+     "quand",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "première",
+     "premier",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "offert",
+     "offrir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "voulez",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "essayez",
+     "essayer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "première",
+     "premier",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "offert",
+     "offrir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Bon... C'est vrai qu'elle est douce.",
+   "rd": "봉… 쎄 브레 껠 레 두쓰.",
+   "ko": "음… 정말 부드럽긴 하네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "vrai",
+     "vrai",
+     ""
+    ],
+    [
+     "douce",
+     "doux",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "douce",
+     "doux",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "fr": "Vous voyez ! Alors, laquelle je vous mets ?",
+   "rd": "부 부아예! 알로르, 라껠 쥬 부 메?",
+   "ko": "거봐요! 자, 어느 걸로 드릴까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "voyez",
+     "voir",
+     ""
+    ],
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "mets",
+     "mettre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "voyez",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "laquelle",
+     "lequel",
+     "PRON",
+     "Gender=Fem|Number=Sing|PronType=Rel"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "mets",
+     "mets",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "La simple. Mais je reviens demain, pour essayer encore un peu.",
+   "rd": "라 쌩쁠르. 메 쥬 르비앵 드맹, 뿌르 에쎄예 앙꼬르 앵 쁘.",
+   "ko": "기본으로 주세요. 대신 내일 또 올게요, 조금 더 발라 보러요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "simple",
+     "simple",
+     ""
+    ],
+    [
+     "reviens",
+     "revenir",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "essayer",
+     "essayer",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "simple",
+     "simple",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "reviens",
+     "revenir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "essayer",
+     "essayer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ]
+   ]
+  }
+ ]
+}

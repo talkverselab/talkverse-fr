@@ -1,54 +1,121 @@
 lemma,reading,count,example
-attend,,23,Attends ! Bouge pas.
+attend,,65,Attends ! Bouge pas.
+reste,,34,Je reste. Et toi ?
+as,,19,Merci ! Tu as cours de quoi ?
+regarde,,16,"Tu regardes qui, comme ça ?"
+cherche,,16,"Non ? Désolée ! Je cherche un ami, et il est comme toi."
+donne,,13,Alors donne-lui rien. Mais dans un beau papier !
+comprend,,12,"Tu comprends tout, toi ?"
+-là,,9,Ça va. Tu mets celui-là.
+écoute,,8,"C'est bien, non ? J'écoute ça tout le temps."
 c’,,8,"Merci… euh, mon programme, c’est quarante degrés ?"
-reste,,7,Je reste. Et toi ?
+bouge,,7,Attends ! Bouge pas.
+parle,,7,Bien ? J'entends rien quand tu parles !
 stp,,7,"Vas-y, envoie une photo stp."
 l’,,7,"Ah ouais, t’as mis l’essorage trop fort."
+bel,,6,Ouais ! La musique est trop belle.
+laisse,,6,Parce que tu les laisses toujours là. Viens voir.
+mienne,,6,Je lave tes affaires avec les miennes.
+arrête,,6,"Arrête, tu sais pas mentir. J'ai vu plusieurs messages par erreur."
+promis,,6,"Encore dix minutes. Si y a rien, on fait demi-tour, promis."
+quell,,6,Quelle vue !
+monte,,6,Ce n'est pas grave. On monte lui dire ensemble ?
+change,,5,Tu changes le nom tout le temps !
+fait,,5,"Très bien. Pour la semaine prochaine, vous me faites une recherche sur ce film."
+marié,,5,"Je comprends. Vous êtes du côté de la mariée, non ?"
+avai,,5,"Je te l'avais dit ! Même avec ton nez, tu le sens."
 t’,,5,Euh… t’aurais de la monnaie ? J’ai plus de pièces.
-avai,,4,"Tu rigoles ? Il était en morceaux, je l'avais monté hier !"
+désoler,,4,"T'es pas désolée ! Bon, on fait un autre jeu ?"
+paie,,4,"Bon, ça va. Mais c'est toi qui paies !"
+parl,,4,Personne. Mon seul ami ici parle avec tout le monde.
+abord,,4,"Surtout le soldat. Dans ce cours, on vérifie d'abord, on parle après."
+jure,,4,"Je te jure, j'ai cru que c'était aujourd'hui."
 amende,,4,Trois mois. L'amende est de cinquante centimes par jour.
-as,,3,Merci ! Tu as cours de quoi ?
 robot,,3,T'as vu le film de robots ?
+lave,,3,Je lave tes affaires avec les miennes.
 chaussette,,3,"Oh, une chaussette rouge aussi..."
-regarde,,3,"Oh ! C'est le même, regarde !"
+appelle,,3,"Et toi, tu l'appelles ?"
 parapluie,,3,"Voilà, prends mon parapluie."
+retourne,,3,"Allez, tu la retournes !"
+désolée,,3,Désolée ! J'ai vraiment un problème avec les noms.
+croissant,,3,"Bonjour ! Je voudrais un croissant, s'il vous plaît."
+sûre,,3,Tu es sûre ?
 nickel,,3,"Voilà, quai treize ! Nickel !"
 cappuccino,,3,Mon cappuccino est prêt ?
+manque,,3,"Laissez-moi réfléchir. Quarante-cinq ? Il manque une pièce, là, regardez."
+tire,,3,"Bon, c'est simple. Tu tires sur les vaisseaux rouges, pas sur les bleus."
+rigole,,3,"Je rigole ! Je la fais maintenant. Mais toi, tu sors les poubelles."
 mdr,,3,Mdr trop con.
 rhume,,3,"Merci, je crois que c'est juste un rhume."
+restaurant,,3,Celle-là. Avec le nom du restaurant d'en face écrit dessus.
+racont,,3,"La suite, je la raconte seulement autour d'un café."
+ta,,3,"Je voulais voir ta tête. Ça fait plaisir, t'as presque pleuré."
+joue,,3,Salut ! Tu joues avec notre groupe ? Il nous manque quelqu'un.
+occupe,,3,"Ça arrive. Restez là, je m'en occupe."
+pop,,3,"Allez, je t'offre le pop-corn. Un grand, pour me faire pardonner."
 fichier,,3,"Ouais, ça marche. Je t'envoie le fichier."
-jure,,3,"Je te jure, j'ai cru que c'était aujourd'hui."
+cheveux,,3,"Un peu ? Y a des cheveux partout ! Et la porte reste ouverte, elle ferme pas."
+sonn,,3,"Je sais. Mais ça sonne partout, c'est pour votre sécurité."
+bienvenue,,3,"Merci. Et revenez demain, vous êtes la bienvenue pour les dix dernières minutes."
+fiche,,3,Tu te fiches de moi ? Je te crois plus du tout.
 prochaine,,3,"D'accord, mais la prochaine tu vérifies avant. Trop con."
 capture,,3,Vos billets s'il vous plaît. Pas de capture d'écran.
 j’,,3,"Tiens, prends. J’en ai trop de toute façon."
 réclamation,,3,Bon… on paie et on fait une réclamation après ?
 délai,,3,Bien sûr. On parle du devis et du délai de livraison.
 yaourt,,3,{name} ! T’as encore mangé mon yaourt !
-comprend,,2,"Tu comprends tout, toi ?"
 crêp,,2,Tiens ! Ma crêpe.
 chocolatine,,2,Chocolatine ? C'est quoi ça ?
--là,,2,Ça va. Tu mets celui-là.
-bel,,2,Ouais ! La musique est trop belle.
-lave,,2,Je lave tes affaires avec les miennes.
-mienne,,2,Je lave tes affaires avec les miennes.
+descend,,2,Tu descends là-bas ?
+perd,,2,Encore ? Tu le perds tout le temps !
 file,,2,La file est énorme...
+dépêche,,2,"Non, chacun prend un bord. Et dépêche-toi, je dois rendre le camion dans une heure."
+savai,,2,"Surtout, fais comme si tu savais rien, samedi."
+prie,,2,"Mais entrez, je vous en prie ! On reçoit si peu ses amis, ici."
+étonner,,2,Ça ne m'étonne pas. Il n'en est pas très fier.
 brûle,,2,Mdr Hugo brûle tout.
 disai,,2,Tu disais ça à Camille ?
 stylé,,2,"Grand et drôle, stylé."
+vaisselle,,2,"Théo, la vaisselle est là depuis trois jours. Y a plus rien de propre."
+bosse,,2,"Mais je bosse tôt en ce moment, c'est dur !"
+poubelle,,2,"Je rigole ! Je la fais maintenant. Mais toi, tu sors les poubelles."
+crie,,2,"Tu cries sur la télé toute la sainte journée. Elle t'entend pas, tu sais."
+dort,,2,"Non, non. On réveille pas un chat qui dort."
+demande,,2,"Bon, bon. Je le prends avec moi. Mais tu lui demandes pardon."
+préfère,,2,"Ouais, deux idées. Le marché du matin, ou le bord de l'eau. Tu préfères lequel ?"
+moqu,,2,Te moque pas. J'étais vraiment pas bien.
+tourne,,2,"Attends, c'est pas par là. Chez toi, on tourne à droite."
+pose,,2,Alors je pose le journal entre nous. On peut le lire à deux.
+oignon,,2,"Non ! Je suis en train de couper des oignons. Reste pas là, c'est une surprise !"
+vraie,,2,Mais non ! Votre histoire est plutôt jolie. La vraie est moins belle.
+prévien,,2,"Camille. Et je parle beaucoup, je te préviens."
+trouve,,2,T'es dure ! Moi je la trouve géniale.
+noire,,2,"Ça fait surtout peur. Mon conseil, prends la noire, elle est plus simple."
 slide,,2,T'as fini les slides pour demain ?
+mouiller,,2,"Hugo, il est mouillé, ton bois. Il était sous les arbres ?"
 réservation,,2,"Attends, ils trouvent pas ma réservation."
-cherche,,2,T'es où exactement ? Je te cherche.
 sticker,,2,"Rouge, avec un sticker bleu qui est gros."
+jette,,2,"Évidemment, c'est toujours moi ! Bon, jette un œil dans ton sac, pour voir."
+connaissez,,2,"Dites-moi la fin, alors. Vous la connaissez, non ?"
+lance,,2,"Aïe ! Léa, tu me la lances pas à la tête ! Tu me la donnes."
 entretien,,2,En fait non. C'est un entretien dans un autre resto.
+baisse,,2,"Bien sûr. On baisse tout de suite, je vous le promets."
+promet,,2,"Bien sûr. On baisse tout de suite, je vous le promets."
+approche,,2,"Après, c'est promis. Tiens, la prof approche. Souris un peu !"
+inscrire,,2,Parce que tu t'es inscrit à cette course. C'est toi qui as eu l'idée !
+rend,,2,"C'était une blague ! Dix kilomètres, tu te rends compte ? J'ai pas couru depuis dix ans."
+respir,,2,"Allez, respire. On part ensemble, on arrive ensemble. Et si on survit, je t'offre le déjeuner."
+faut,,2,Tu m'as dit de rien dire. Faut savoir.
+carton,,2,"T'as dit que t'avais beaucoup de cartons, non ? J'ai pris le plus grand."
+essence,,2,"Mais non. Ah… en fait, c'est juste qu'il y a plus d'essence."
+ci,,2,"Regarde, j'ai douze messages jamais envoyés. Celui-ci, je l'ai écrit à trois heures du matin."
 tutoyer,,2,On se tutoie alors ?
+patronne,,2,"Dites, je peux vous poser une question ? Il paraît que la patronne est terrible."
 emprunter,,2,On peut emprunter vos notes ? Nous travaillons mal.
 valider,,2,Attendez. Ces billets ne sont pas valides.
-fait,,2,Vous faites vos premiers cappuccinos aujourd'hui.
-occupe,,2,"T'inquiète, je m'en occupe."
 minuscule,,2,"Attends, c'est ça le camion ? Il est minuscule !"
 vienne,,2,"D'accord, alors je veux que tu viennes m'aider."
 vérifie,,2,"D'accord, mais la prochaine tu vérifies avant. Trop con."
-monte,,2,"Super, on y monte après ?"
 imprimer,,2,"Si tu l'avais vérifié, on n'aurait pas imprimé ça."
 écran,,2,Vos billets s'il vous plaît. Pas de capture d'écran.
 chargeur,,2,"T'inquiète, on demande un chargeur à l'accueil."
@@ -65,57 +132,127 @@ alarme,,2,T'es sûr ? J'ai peur de l'alarme.
 sous-titre,,1,Je comprends pas sans sous-titres.
 aime,,1,Ouais. Tu aimes les chiens ?
 chocolatin,,1,Un pain au chocolat ? On dit chocolatine !
-change,,1,Tu changes le nom tout le temps !
-bouge,,1,Attends ! Bouge pas.
-descend,,1,Tu descends là-bas ?
+fini,,1,"Oui, ça ! Je l'ai pas encore fini."
 tienne,,1,Tiens. T'as perdu la tienne ?
 tourn,,1,"Attends, ça tourne pas."
 éternue,,1,Attends... tu éternues ?
-retourne,,1,"Allez, tu la retournes !"
+perdu,,1,Et… perdu ! Désolée.
+rentre,,1,"Ton papa et moi, on s'inquiète ! Tu rentres quand ?"
 farine,,1,"Voilà, de la farine sur toi."
+théo,,1,Je crois pas. Je connais aucun Théo.
+croître,,1,Très bien. C'est mon dernier croissant.
 travaille,,1,"Tu travailles grave, Léa ?"
+parti,,1,Le dernier train est déjà parti.
 appuie,,1,"Non, appuie doucement."
+pouss,,1,"Bon, ça va. Je pousse, et toi tu regardes ?"
+pousse,,1,"Les deux. Allez, on pousse, et ensuite tu me paies une pizza."
+faisai,,1,"J'ai vu, oui. Tu faisais un drôle de bruit avec ton nez."
+fatiguer,,1,"Moi ? Je suis fatiguée, c'est tout."
+détest,,1,Je te déteste.
+surveillai,,1,"Gros, blanc, avec les yeux bleus. C'est le chien d'un ami, je le surveillais."
 chelou,,1,"Ouais, chelou non ?"
 ouf,,1,"Merde, c'est ouf."
+vendez,,1,Vous le vendez combien ?
+compris,,1,"Rouges, compris. Et le gros, juste en face ?"
+manette,,1,Donne-moi cette manette.
+surveille,,1,"Tu surveilles la porte. Sans toi, n'importe qui entre chez le roi !"
+avant-hier,,1,T'as dit ça hier. Et avant-hier aussi.
+étein,,1,"Déjà ? Attends, j'éteins. C'était mieux ainsi."
+écout,,1,Non mais écoute-le ! Le président dit encore que tout va bien !
+mange,,1,"Tranquille ? Le système est mauvais, le peuple est fatigué, et toi, tu manges !"
+drap,,1,"J'ai mis des draps blancs ce matin. Regarde, il y a des poils partout dessus !"
+dégage,,1,"Bon. Allez, dégage, le chat ! Va dans le salon."
 ciné,,1,"Je suis au ciné, désolé."
 coule,,1,J'ai le nez qui coule aussi. Tu dis ça stp.
 médoc,,1,"Bref, elle a ri et m'a donné les médocs."
+préférai,,1,Sérieux ? Je pensais que tu préférais le marché.
+prête,,1,"Alors tu me prêtes ta veste. C'est normal, non ?"
+tai,,1,Ça dépend. Tu te tais pendant le baiser ?
+pleure,,1,Théo ? Tu pleures ?
+ennuyer,,1,Pas à tout le monde. Vous aviez l'air de vous ennuyer devant ce tableau.
 ptdr,,1,Genre c'est le chat du voisin ptdr.
 endormi,,1,"Pardon, je me suis endormie."
+-moi,,1,"Bon, excuse-moi. Du coup, tu connais qui ici ?"
+cherchai,,1,"Pardon, je cherchais un type avec un sac rouge."
+espace,,1,"Une mission dans l'espace. Moi, je suis le capitaine, donc c'est moi qui donne les ordres."
+gardez,,1,"Vous le gardez, alors ? C'est un bon choix, vraiment."
+apporte,,1,"Très bien, je vous l'apporte tout de suite."
+dure,,1,T'es dure ! Moi je la trouve géniale.
+cassé,,1,"Attendez… Regardez ce bout, là. Il était déjà cassé avant, ce verre."
+men,,1,"Hugo. Tu mens très mal, tu sais."
+ador,,1,Promis. Je te dis juste que le public adore la dernière scène.
+vole,,1,Quoi ? Je dis pas que c'est le capitaine qui vole l'arme !
+oup,,1,"Oups. Mais attends, c'est pas le plus important. Il y a aussi sa sœur qui…"
 révis,,1,On révise ensemble ?
 garde-le,,1,Ça marche. Mais garde-les pour moi.
+certaine,,1,T'en es certaine ?
+petit-déjeuner,,1,"Dans ce cas, voici la clé. Permettez-moi de vous offrir le petit-déjeuner."
+saute,,1,On saute.
+repose,,1,"Tant pis pour le feu. On mange froid et on se repose, d'accord ?"
+rest,,1,"Un peu ? Y a des cheveux partout ! Et la porte reste ouverte, elle ferme pas."
+dormi,,1,"Trop facile. Et demain, tu vas dire que t'as mal dormi."
 nice,,1,Je suis à Nice ! L'hôtel est trop stylé.
 styler,,1,Je suis à Nice ! L'hôtel est trop stylé.
 checker,,1,"Ouais, super facile. Je vais checker."
 ramène,,1,"Ouais, maintenant je te ramène chez moi ?"
-restaurant,,1,En fait non. C'est un entretien dans un autre resto.
+déteste,,1,"Toi ? Tu détestes rester tard. T'as envie de quoi, au juste ?"
+traîne,,1,"Tu jettes tout ce qui traîne ! Hier, t'as jeté mon café."
+changeon,,1,Très bien. Changeons de sujet : votre point faible ?
+ferai,,1,Sérieux ? Tu ferais ça pour moi ?
+fich,,1,"Tes cheveux, on s'en fiche ! On joue dans une semaine et tu sais pas ton texte."
 jur,,1,"Vas-y, je te jure. C'est important."
-cheveux,,1,Nos cheveux ! Vous avez tout coupé !
+remet,,1,"Ah bon ? Attendez, je vous la remets ! Vous voulez entrer cinq minutes ? Il reste de la bière."
+hiver,,1,"Tu sais très bien. Ceux que je t'ai passés cet hiver, pour payer ta chambre."
+commence,,1,"Allez, viens ! Le cours de danse commence dans cinq minutes."
+briller,,1,"Oui, mais c'était pour briller, moi ! Pas pour te regarder."
+rappell,,1,"{name}, rappelle-moi pourquoi on est debout à sept heures un dimanche."
+abandonne,,1,Tu jures ? Tu m'abandonnes pas au troisième kilomètre ?
+recommence,,1,"T'es un danger, toi. Bon, on recommence, et cette fois tu touches à rien."
+sortie,,1,"Bonjour, je souhaite m'inscrire à la sortie de dimanche. C'est bien vous, la responsable ?"
+dison,,1,"Bon. Alors disons dix kilomètres, départ à neuf heures, et on s'arrête pour déjeuner."
+garer,,1,Et t'es garé complètement de travers. Personne peut passer.
+riz,,1,Du riz avec du poulet. J'ai passé une heure dans la cuisine hier soir.
+citron,,1,"Léa, c'est chez moi. Je veux pas me réveiller dans un citron."
+continu,,1,"Attends, pourquoi tu continues pas ?"
+chante,,1,"Pas vraiment. C'est à propos de la cour. Tous les matins, vers six heures, quelqu'un chante."
+gentiment,,1,"Vous savez qui c'est ? J'aimerais prendre contact avec lui, gentiment. Il faut que ça cesse."
+demie,,1,Sept heures et demie ?
+exagérer,,1,N'exagérez pas.
 blanche,,1,Quoi ? Nos blanches sont roses maintenant !
 roser,,1,Quoi ? Nos blanches sont roses maintenant !
 mélanger,,1,"Tant pis, c'est tout mélangé."
+boude,,1,Jamais de la vie. J'adore ta tête quand tu boudes.
+envoyé,,1,"Regarde, j'ai douze messages jamais envoyés. Celui-ci, je l'ai écrit à trois heures du matin."
+pense,,1,"Alors, ce vin, t'en penses quoi ?"
 chauder,,1,"D'accord, mais elles sont chaudes."
+amie,,1,"Moi, je suis avec une amie de la mariée. Je ne connais presque personne ici."
+aille,,1,"Arrête, c'est pas drôle. Il faut que j'y aille, le cours a probablement commencé."
+entend,,1,"Tous les soirs, très tard, j'entends un bruit bizarre. Quelqu'un qui parle tout seul, pendant une heure."
+attendez,,1,Merci. Attendez... Il y a une trace étrange sur celui-ci.
+-en,,1,"Je comprends. Alors prenez celui-ci, pour le bain. Il est à moitié prix cette semaine, profitez-en."
+arriv,,1,"Au bar... Bon, ça me va. Mon ami arrive, il va me tenir compagnie."
+essaie,,1,"Non, et toi non plus. Essaie de te calmer. Respire."
+froide,,1,"Ta main est toute froide, {name}."
+roue,,1,"Tu sais changer une roue, au moins ?"
 couron,,1,"Oui, courons ! Le train part."
 quai,,1,Voilà le quai treize. Nous courons vite.
+ser,,1,"Ouais, hier, c'est fini. Moi, sans café, je sers à rien le matin."
+quitte,,1,"{name}, j'ai un truc à te dire. Je quitte mon boulot."
+adore,,1,"Camille, tu adores manger. C'est pas pareil."
+souvenez,,1,"Et vous vous en souvenez ! Alors, qu'est-ce que ça veut dire ?"
 mousse,,1,Bien sûr. Vous mettez la mousse après.
 silencieux,,1,"J'avoue, franchement c'était silencieux."
-étonner,,1,Ça m'étonnerait que tu aies entendu ça.
 aie,,1,Ça m'étonnerait que tu aies entendu ça.
 parlant,,1,Il aurait fallu que ce soit parlant.
 assied,,1,"Allez, assieds-toi, ça me fait plaisir que tu sois là."
-parl,,1,"Non, c'est la salle dont tout le monde parle. Celle où on y voyait un sens."
-pose,,1,Tu veux qu'on se pose dessus pour comprendre ?
-mouiller,,1,Oui ! Et cette veste mouillée. Il est possible qu'il l'ait mouillée exprès.
 œuvre,,1,Ah ! Donc la veste aussi ? Il y en a marre des œuvres.
 négocie,,1,Trop belle. Tu veux que je te la négocie ?
 vingt-huit,,1,"Avant que vous partiez, je peux faire vingt-huit ?"
-rigole,,1,"Tu rigoles ? Il était en morceaux, je l'avais monté hier !"
 colis,,1,"Excusez-moi, je viens récupérer le colis s'il vous plaît."
 entrez,,1,"Ah, je vous l'ai gardé avec plaisir ! Entrez."
 livreur,,1,"Le livreur a sonné pendant que vous étiez sorti. J'attendais, je pensais que c'était le mien."
 étiez,,1,"Le livreur a sonné pendant que vous étiez sorti. J'attendais, je pensais que c'était le mien."
 attendai,,1,"Le livreur a sonné pendant que vous étiez sorti. J'attendais, je pensais que c'était le mien."
-désoler,,1,"Oui, je suis désolée que vous l'appreniez comme ça. Je l'ai essayé."
 inattendu,,1,"Oh là là, trop inattendu !"
 pourvoir,,1,Il a dit pourvu qu'il ne soit pas déçu... c'est le chaos !
 donnez,,1,Vous me le donnez maintenant ? Il le sait déjà !
@@ -125,7 +262,6 @@ devai,,1,Sérieux ? Tu devais juste les lui cacher !
 subjonctif,,1,"Vas-y, on s'entraîne au subjonctif ?"
 détendu,,1,J'aimerais que tu sois plus détendu.
 invite,,1,Il faudrait que tu m'invites avant que je perde la tête.
-parle,,1,Sérieux ? Tu parles de samedi ?
 draguer,,1,"Tu me dragues avec la grammaire, hein ?"
 grammaire,,1,"Tu me dragues avec la grammaire, hein ?"
 envoie,,1,"D'accord, tu me l'envoies le fichier ?"
@@ -136,11 +272,8 @@ ascenseur,,1,Mais elle est au dernier étage et l'ascenseur ne marche plus. Chao
 saler,,1,"Franchement, elle est un peu salée."
 embauche,,1,Intéressant. On se tutoie si je t'embauche ?
 servie,,1,Ah. On l'aurait servie telle quelle sinon.
-quell,,1,Ah. On l'aurait servie telle quelle sinon.
 embauché,,1,"Pas de problème. Tu es embauché, bienvenue."
-bienvenue,,1,"Pas de problème. Tu es embauché, bienvenue."
 imprim,,1,"Pas de problème. Vas-y, imprime."
-faut,,1,"Attends, il en faut combien exactement ? Cinquante ou..."
 débranche,,1,"Je sais pas, à moins qu'on la débranche..."
 démission,,1,C'est la lettre de démission du directeur... chaos !
 reparle,,1,"Bon, rangez tout. On en reparle après."
@@ -150,7 +283,6 @@ revente,,1,"T'inquiète, j'ai le billet de revente."
 chanteur,,1,"La chanteuse est trop forte, j'espère le rappel."
 rappel,,1,"La chanteuse est trop forte, j'espère le rappel."
 éteint,,1,C'est pas vrai ! Le mien est sur le tel éteint et le tien c'est une capture.
-demande,,1,"T'inquiète, on demande un chargeur à l'accueil."
 valable,,1,Les captures ne sont pas valables. Filez ou partez.
 allez,,1,"Allez à l'accueil, ils ont peut-être un chargeur."
 fraisier,,1,"Oui, un fraisier pour un anniversaire."
@@ -183,17 +315,14 @@ aurai,,1,Euh… t’aurais de la monnaie ? J’ai plus de pièces.
 laine,,1,"Ouais, pour la laine c’est mieux. Ça rétrécit sinon."
 rétrécir,,1,"Ouais, pour la laine c’est mieux. Ça rétrécit sinon."
 essorage,,1,"Ah ouais, t’as mis l’essorage trop fort."
-jette,,1,Tant pis… je les jette. T’as du linge à toi aussi ?
 sèche,,1,"Ouais, une chemise. Le sèche-linge est libre ?"
 ose,,1,Depuis un mois j’ose pas te parler. Mais là… t’es vraiment mignon.
 cote,,1,La cote est au rayon histoire. Mais il est en retard.
 centime,,1,Trois mois. L'amende est de cinquante centimes par jour.
 introuvable,,1,"Pardon, c'est introuvable alors ? Je peux réserver ?"
-rend,,1,Désolée... je le rends tout de suite.
 calculer,,1,Bien. L'amende sera calculée au moment de rendre.
 appli,,1,T’as pas le billet sur l’appli ?
 chai,,1,"Non, chais pas… je l’ai imprimé normalement."
-essence,,1,"D'accord, celle-là, essence."
 manuelle,,1,Manuelle ? T'es sûr ?
 caution,,1,"Oui, caution de cinq cents, carte bancaire."
 permis,,1,"Pas de problème, j'ai mon permis. Appris sur la voiture de mon grand-père."
@@ -217,5 +346,4 @@ horaire,,1,"Oui. Période d'essai de deux mois, horaires flexibles."
 flexible,,1,"Oui. Période d'essai de deux mois, horaires flexibles."
 intranet,,1,Vingt-cinq jours. Ticket-restaurant aussi. Mot de passe pour l'intranet.
 coincé,,1,"Vas-y, passe. Oh non, t'es coincé !"
-sonn,,1,"L'alarme sonne ! Attendez, je coupe."
 stagiaire,,1,"Désolée, le badge des stagiaires… j'ai oublié."

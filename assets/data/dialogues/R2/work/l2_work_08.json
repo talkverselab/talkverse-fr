@@ -1,0 +1,886 @@
+{
+ "id": "l2_work_08",
+ "region": "R2",
+ "island": "work",
+ "kind": "shadow",
+ "title": "점심시간, 새 법 뉴스를 꺼낸 카미유와 또 정치 얘기로 붙을 뻔한다",
+ "emoji": "💼",
+ "scene": "회사 휴게실",
+ "where": "회사 휴게실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "Tu m'as traitée d'enfant",
+  "C'est pas pareil",
+  "pour ou contre",
+  "Pour une fois",
+  "Je te donne ma parole"
+ ],
+ "keys": [
+  {
+   "fr": "Tu m'as traitée d'enfant",
+   "turn": 5,
+   "ko": "네가 나를 애 취급했잖아 — 상대가 나를 뭐라고 불렀는지 따질 때"
+  },
+  {
+   "fr": "C'est pas pareil",
+   "turn": 6,
+   "ko": "그건 다르지 — 같은 얘기가 아니라고 받아칠 때"
+  },
+  {
+   "fr": "pour ou contre",
+   "turn": 7,
+   "ko": "찬성이야 반대야 — 어느 쪽인지 물을 때"
+  },
+  {
+   "fr": "Pour une fois",
+   "turn": 10,
+   "ko": "웬일로, 이번만은 — 드문 일이라고 놀랄 때"
+  },
+  {
+   "fr": "Je te donne ma parole",
+   "turn": 12,
+   "ko": "내가 약속할게 — 꼭 그렇게 된다고 장담할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "T'as vu la nouvelle loi ? Franchement, c'est bête.",
+   "rd": "따 뷔 라 누벨 루아? 프랑슈망, 쎄 벳.",
+   "ko": "새로 나온 법 봤어? 솔직히 바보 같아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "vu",
+     "voir",
+     ""
+    ],
+    [
+     "nouvelle",
+     "nouveau",
+     ""
+    ],
+    [
+     "loi",
+     "loi",
+     ""
+    ],
+    [
+     "Franchement",
+     "franchement",
+     ""
+    ],
+    [
+     "bête",
+     "bête",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vu",
+     "voir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "nouvelle",
+     "nouveau",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "loi",
+     "loi",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "bête",
+     "bête",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ah non. On parle pas de politique au travail.",
+   "rd": "아 농. 옹 빠를르 빠 드 뽈리띠끄 오 트라바이.",
+   "ko": "아, 안 돼. 회사에서 정치 얘기는 안 하기로 했잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "parle",
+     "parler",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "politique",
+     "politique",
+     ""
+    ],
+    [
+     "travail",
+     "travail",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "parle",
+     "parler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "politique",
+     "politique",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "travail",
+     "travail",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Pourquoi ? On est libres de discuter, non ?",
+   "rd": "뿌르꾸아? 오 네 리브르 드 디스뀌떼, 농?",
+   "ko": "왜? 얘기하는 건 우리 자유잖아, 아니야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Pourquoi",
+     "pourquoi",
+     ""
+    ],
+    [
+     "libres",
+     "libre",
+     ""
+    ],
+    [
+     "discuter",
+     "discuter",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "libres",
+     "libre",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "discuter",
+     "discuter",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Parce que la dernière fois, tu m'as plus parlé pendant deux jours.",
+   "rd": "빠르쓰 끄 라 데르니에르 푸아, 뛰 마 쁠뤼 빠를레 빵당 되 쥬르.",
+   "ko": "지난번에 네가 이틀 동안 나한테 말도 안 했으니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "dernière",
+     "dernier",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "parlé",
+     "parler",
+     ""
+    ],
+    [
+     "jours",
+     "jour",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "dernière",
+     "dernier",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "parlé",
+     "parler",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Normal. Tu m'as traitée d'enfant !",
+   "rd": "노르말. 뛰 마 트레떼 당팡!",
+   "ko": "당연하지. 네가 나를 애 취급했잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "traitée",
+     "traiter",
+     ""
+    ],
+    [
+     "enfant",
+     "enfant",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "traitée",
+     "traiter",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "enfant",
+     "enfant",
+     "NOUN",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "J'ai dit que t'écoutais pas. C'est pas pareil.",
+   "rd": "줴 디 끄 떼꾸떼 빠. 쎄 빠 빠레이.",
+   "ko": "난 네가 안 듣는다고 했지. 그건 다르지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "écoutais",
+     "écouter",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "pareil",
+     "pareil",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "écoutais",
+     "écouter",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "pareil",
+     "pareil",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Je t'écoute, là. Vas-y, dis-moi la vérité : t'es pour ou contre ?",
+   "rd": "쥬 떼꾸뜨, 라. 바 지, 디 무아 라 베리떼, 떼 뿌르 우 꽁트르?",
+   "ko": "지금 듣고 있잖아. 자, 솔직히 말해 봐. 찬성이야 반대야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "écoute",
+     "écoute",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "Vas",
+     "aller",
+     ""
+    ],
+    [
+     "dis",
+     "dire",
+     ""
+    ],
+    [
+     "vérité",
+     "vérité",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "écoute",
+     "écoute",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-",
+     "-",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "vérité",
+     "vérité",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Contre.",
+   "rd": "꽁트르.",
+   "ko": "반대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Sérieux ? Moi aussi !",
+   "rd": "쎄리외? 무아 오씨!",
+   "ko": "진짜? 나도!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Sérieux",
+     "sérieux",
+     ""
+    ],
+    [
+     "aussi",
+     "aussi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Sérieux",
+     "sérieux",
+     "ADJ",
+     "Gender=Masc"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Attends… On est d'accord ? Pour une fois ?",
+   "rd": "아땅… 오 네 다꼬르? 뿌르 윈 푸아?",
+   "ko": "잠깐… 우리 의견이 같아? 웬일로?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Attends",
+     "attend",
+     ""
+    ],
+    [
+     "accord",
+     "accord",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Attends",
+     "attend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Ouais. C'est un peu triste, non ? J'avais plein de choses à te dire.",
+   "rd": "웨. 쎄 땅 뾔 트리스뜨, 농? 쟈베 쁠랭 드 쇼즈 아 뜨 디르.",
+   "ko": "응. 좀 허무하지 않아? 너한테 할 말 잔뜩 준비했는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "triste",
+     "triste",
+     ""
+    ],
+    [
+     "plein",
+     "plein",
+     ""
+    ],
+    [
+     "choses",
+     "chose",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "triste",
+     "triste",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "avais",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "plein",
+     "plein",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "choses",
+     "chose",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "te",
+     "te",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "T'inquiète. Je te donne ma parole : demain, on sera pas d'accord.",
+   "rd": "땡끼에뜨. 쥬 뜨 돈 마 빠롤, 드맹, 옹 쓰라 빠 다꼬르.",
+   "ko": "걱정 마. 내가 약속할게, 내일은 또 안 맞을 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "T'",
+     "te",
+     ""
+    ],
+    [
+     "inquiète",
+     "inquiet",
+     ""
+    ],
+    [
+     "donne",
+     "donne",
+     ""
+    ],
+    [
+     "parole",
+     "parole",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "accord",
+     "accord",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "inquiète",
+     "inquiet",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "donne",
+     "donne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "parole",
+     "parole",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "sera",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin"
+    ],
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

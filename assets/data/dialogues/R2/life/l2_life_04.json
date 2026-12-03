@@ -1,0 +1,1050 @@
+{
+ "id": "l2_life_04",
+ "region": "R2",
+ "island": "life",
+ "kind": "shadow",
+ "title": "저녁 뉴스에서 대통령이 말하는 내내 테오가 텔레비전에 대고 소리를 질러서 밥을 못 먹겠다",
+ "emoji": "🏠",
+ "scene": "거실",
+ "where": "거실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "expressions": [
+  "être tranquille",
+  "toute la sainte journée",
+  "Voilà",
+  "Y a quoi à manger"
+ ],
+ "keys": [
+  {
+   "fr": "être tranquille",
+   "turn": 2,
+   "ko": "조용히 있다, 방해받지 않다 — 가만히 좀 두라고 할 때"
+  },
+  {
+   "fr": "toute la sainte journée",
+   "turn": 6,
+   "ko": "하루 온종일 — 지겹도록 종일 그런다고 투덜댈 때"
+  },
+  {
+   "fr": "Voilà",
+   "turn": 10,
+   "ko": "거봐, 그것 봐 — 내 말이 맞았다고 짚을 때"
+  },
+  {
+   "fr": "Y a quoi à manger",
+   "turn": 11,
+   "ko": "먹을 거 뭐 있어? — 집에서 끼니를 물을 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Non mais écoute-le ! Le président dit encore que tout va bien !",
+   "rd": "농 메 에꾸뜨 르! 르 프레지당 디 앙꼬르 끄 뚜 바 비앵!",
+   "ko": "아니, 저 말 좀 들어 봐! 대통령이 또 다 잘되고 있대!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "écoute",
+     "écout",
+     ""
+    ],
+    [
+     "président",
+     "président",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "écoute",
+     "écout",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "président",
+     "président",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Théo, je mange. Je voudrais juste être tranquille.",
+   "rd": "떼오, 쥬 망쥬. 쥬 부드레 쥐스뜨 에트르 트랑낄.",
+   "ko": "테오, 나 밥 먹잖아. 그냥 조용히 좀 있고 싶어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "mange",
+     "manger",
+     ""
+    ],
+    [
+     "voudrais",
+     "vouloir",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "tranquille",
+     "tranquille",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "mange",
+     "manger",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "voudrais",
+     "vouloir",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "être",
+     "être",
+     "AUX",
+     "VerbForm=Inf"
+    ],
+    [
+     "tranquille",
+     "tranquille",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Tranquille ? Le système est mauvais, le peuple est fatigué, et toi, tu manges !",
+   "rd": "트랑낄? 르 씨스뗌 에 모베, 르 뾔쁠 에 파띠게, 에 뚜아, 뛰 망쥬!",
+   "ko": "조용히? 제도는 엉망이고 국민은 지쳤는데, 넌 밥이 넘어가냐!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Tranquille",
+     "tranquille",
+     ""
+    ],
+    [
+     "système",
+     "système",
+     ""
+    ],
+    [
+     "mauvais",
+     "mauvais",
+     ""
+    ],
+    [
+     "peuple",
+     "peuple",
+     ""
+    ],
+    [
+     "fatigué",
+     "fatigué",
+     ""
+    ],
+    [
+     "manges",
+     "mange",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tranquille",
+     "tranquille",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "système",
+     "système",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mauvais",
+     "mauver",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "peuple",
+     "peuple",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fatigué",
+     "fatiguer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "toi",
+     "toi",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "manges",
+     "mange",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "J'ai faim.",
+   "rd": "졔 팽.",
+   "ko": "배고프니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "faim",
+     "faim",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "faim",
+     "faim",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "T'as entendu ses propos sur le travail ? C'est pas humain !",
+   "rd": "따 앙땅뒤 쎄 프로뽀 쒸르 르 트라바이? 쎄 빠 쥐맹!",
+   "ko": "일자리에 대해 한 말 들었어? 사람이 할 소리가 아니야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "entendu",
+     "entendre",
+     ""
+    ],
+    [
+     "propos",
+     "propos",
+     ""
+    ],
+    [
+     "travail",
+     "travail",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "humain",
+     "humain",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "entendu",
+     "entendre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ses",
+     "son",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "propos",
+     "propos",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "travail",
+     "travail",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "humain",
+     "humain",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Tu cries sur la télé toute la sainte journée. Elle t'entend pas, tu sais.",
+   "rd": "뛰 크리 쒸르 라 뗄레 뚯뜨 라 쌩뜨 쥬르네. 엘 땅땅 빠, 뛰 쎄.",
+   "ko": "넌 하루 온종일 텔레비전에 대고 소리 지르잖아. 걔는 네 말 못 들어, 알지?",
+   "note": "télé = 텔레비전",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "cries",
+     "crie",
+     ""
+    ],
+    [
+     "télé",
+     "télé",
+     ""
+    ],
+    [
+     "toute",
+     "tout",
+     ""
+    ],
+    [
+     "sainte",
+     "saint",
+     ""
+    ],
+    [
+     "journée",
+     "journée",
+     ""
+    ],
+    [
+     "entend",
+     "entendre",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "sais",
+     "savoir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "cries",
+     "crie",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "télé",
+     "télé",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "toute",
+     "tout",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "sainte",
+     "saint",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "journée",
+     "journé",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "entend",
+     "entendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sais",
+     "sai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Je crie pas, je donne mon avis. C'est important, la politique.",
+   "rd": "쥬 크리 빠, 쥬 돈 모 나비. 쎄 땡뽀르땅, 라 뽈리띠끄.",
+   "ko": "소리 지르는 게 아니라 내 의견을 말하는 거야. 정치는 중요하다고.",
+   "note": "politique = 정치",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "crie",
+     "crier",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "donne",
+     "donne",
+     ""
+    ],
+    [
+     "avis",
+     "avis",
+     ""
+    ],
+    [
+     "important",
+     "important",
+     ""
+    ],
+    [
+     "politique",
+     "politique",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crie",
+     "crier",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "donne",
+     "donne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "avis",
+     "avis",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "important",
+     "important",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "politique",
+     "politique",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "D'accord. Et t'as voté, la dernière fois ?",
+   "rd": "다꼬르. 에 따 보떼, 라 데르니에르 푸아?",
+   "ko": "알았어. 그럼 지난번에 투표는 했어?",
+   "note": "voter = 투표하다",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "accord",
+     "accord",
+     ""
+    ],
+    [
+     "voté",
+     "voter",
+     ""
+    ],
+    [
+     "dernière",
+     "dernier",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "voté",
+     "voter",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "dernière",
+     "dernier",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Euh… non. Ce jour-là, j'ai dormi jusqu'à midi.",
+   "rd": "으… 농. 쓰 쥬르 라, 졔 도르미 쥐스까 미디.",
+   "ko": "어… 아니. 그날은 낮 열두 시까지 잤어.",
+   "note": "midi = 낮 열두 시",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Euh",
+     "euh",
+     ""
+    ],
+    [
+     "jour",
+     "jour",
+     ""
+    ],
+    [
+     "-là",
+     "-là",
+     ""
+    ],
+    [
+     "dormi",
+     "dormir",
+     ""
+    ],
+    [
+     "midi",
+     "midi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Euh",
+     "euh",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "jour",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dormi",
+     "dormir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "midi",
+     "midi",
+     "NOUN",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Voilà. Alors arrête la télé et viens manger.",
+   "rd": "부알라. 알로르 아렛뜨 라 뗄레 에 비앵 망졔.",
+   "ko": "거봐. 그러니까 텔레비전 끄고 와서 밥 먹어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "arrête",
+     "arrêter",
+     ""
+    ],
+    [
+     "télé",
+     "télé",
+     ""
+    ],
+    [
+     "viens",
+     "venir",
+     ""
+    ],
+    [
+     "manger",
+     "manger",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "arrête",
+     "arrêter",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "télé",
+     "télé",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "viens",
+     "vien",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "manger",
+     "manger",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Bon… Y a quoi à manger ?",
+   "rd": "봉… 이 아 꾸아 아 망졔?",
+   "ko": "알았어… 먹을 거 뭐 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "manger",
+     "manger",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "manger",
+     "manger",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Des pâtes. Et c'est pas la faute du président.",
+   "rd": "데 빠뜨. 에 쎄 빠 라 포뜨 뒤 프레지당.",
+   "ko": "파스타. 그리고 이건 대통령 탓 아니다.",
+   "note": "pâtes = 파스타",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "pâtes",
+     "pâte",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "faute",
+     "faute",
+     ""
+    ],
+    [
+     "président",
+     "président",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "pâtes",
+     "pâte",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "faute",
+     "faute",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "président",
+     "président",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

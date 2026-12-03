@@ -1,0 +1,622 @@
+{
+ "id": "l1_love_04",
+ "region": "R1",
+ "island": "love",
+ "kind": "shadow",
+ "title": "데이트가 끝났는데 위고가 집 앞에서 안 간다",
+ "emoji": "💘",
+ "scene": "집 앞, 밤",
+ "where": "집 앞, 밤",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "expressions": [
+  "merci pour",
+  "et alors",
+  "on se revoit quand",
+  "bonne nuit"
+ ],
+ "keys": [
+  {
+   "fr": "merci pour",
+   "turn": 1,
+   "ko": "~ 고마워 — 무엇이 고마운지 붙여 말할 때"
+  },
+  {
+   "fr": "et alors",
+   "turn": 4,
+   "ko": "그래서 뭐? — 그게 무슨 상관이냐고 받아칠 때"
+  },
+  {
+   "fr": "on se revoit quand",
+   "turn": 6,
+   "ko": "우리 언제 또 봐? — 다음 약속을 잡고 싶을 때"
+  },
+  {
+   "fr": "bonne nuit",
+   "turn": 8,
+   "ko": "잘 자 — 밤에 헤어질 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Voilà, c'est chez moi. Merci pour ce soir.",
+   "rd": "부알라, 쎄 셰 무아. 메르씨 뿌르 쓰 쑤아르.",
+   "ko": "다 왔다, 여기가 우리 집이야. 오늘 저녁 고마웠어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "soir",
+     "soir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Déjà ? On est arrivés trop vite.",
+   "rd": "데쟈? 옹 네 따리베 트로 비뜨.",
+   "ko": "벌써? 너무 빨리 와 버렸네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "arrivés",
+     "arriver",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "vite",
+     "vite",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "arrivés",
+     "arriver",
+     "VERB",
+     "Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Hugo, t'as vu l'heure ?",
+   "rd": "위고, 따 뷔 뢰르?",
+   "ko": "위고, 지금 몇 신지 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "vu",
+     "voir",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vu",
+     "voir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Et alors ? La nuit est belle. On reste encore un peu ?",
+   "rd": "에 알로르? 라 뉘이 에 벨. 옹 레스뜨 앙꼬르 앵 뾔?",
+   "ko": "그래서 뭐? 밤이 예쁘잖아. 조금만 더 있을까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "nuit",
+     "nuit",
+     ""
+    ],
+    [
+     "belle",
+     "bel",
+     ""
+    ],
+    [
+     "reste",
+     "reste",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "nuit",
+     "nuit",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "belle",
+     "bel",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Non, je dois rentrer. Je travaille demain.",
+   "rd": "농, 쥬 두아 랑트레. 쥬 트라바유 드맹.",
+   "ko": "안 돼, 들어가야 해. 나 내일 일해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "dois",
+     "devoir",
+     ""
+    ],
+    [
+     "rentrer",
+     "rentrer",
+     ""
+    ],
+    [
+     "travaille",
+     "travailler",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "dois",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rentrer",
+     "rentrer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "travaille",
+     "travailler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Bon… On se revoit quand ?",
+   "rd": "봉… 옹 쓰 르부아 깡?",
+   "ko": "알았어… 우리 언제 또 봐?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "revoit",
+     "revoir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "revoit",
+     "revoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Demain soir, peut-être ?",
+   "rd": "드맹 쑤아르, 뾔떼트르?",
+   "ko": "내일 저녁쯤?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "peut-être",
+     "peut-être",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Demain soir, très bien. Bonne nuit, alors.",
+   "rd": "드맹 쑤아르, 트레 비앵. 본 뉘이, 알로르.",
+   "ko": "내일 저녁, 아주 좋아. 그럼 잘 자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "Bonne",
+     "bon",
+     ""
+    ],
+    [
+     "nuit",
+     "nuit",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Bonne",
+     "bon",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "nuit",
+     "nuit",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Bonne nuit… Hugo, tu pars pas ?",
+   "rd": "본 뉘이… 위고, 뛰 빠르 빠?",
+   "ko": "잘 자… 위고, 너 안 가?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Bonne",
+     "bon",
+     ""
+    ],
+    [
+     "nuit",
+     "nuit",
+     ""
+    ],
+    [
+     "pars",
+     "partir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bonne",
+     "bon",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "nuit",
+     "nuit",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "pars",
+     "par",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Si, si. Je veux juste te voir entrer.",
+   "rd": "씨, 씨. 쥬 뵈 쥐스뜨 뜨 부아르 앙트레.",
+   "ko": "가, 가. 너 들어가는 것만 보고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "voir",
+     "voir",
+     ""
+    ],
+    [
+     "entrer",
+     "entrer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "veux",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "voir",
+     "voir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "entrer",
+     "entrer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  }
+ ]
+}

@@ -32,9 +32,20 @@ class Access {
 
   /// 회화 편이 무료인가 — 무료 단계 목록에 있으면. 서버 목록이 없으면 R0·R1.
   static bool dialogueFree(Dialogue d) {
+    final m = _newId.firstMatch(d.id);
+    if (m != null) return newDialogueFree(m.group(1)!, m.group(2)!, int.parse(m.group(3)!));
     final p = _plan;
     if (p == null) return d.region == 'R0' || d.region == 'R1';
     return p.stages.any((s) => s.free && s.dialogueIds.contains(d.id));
+  }
+
+  /// 새 회화(id `l<단계>_<주제>_<번호>`)의 무료 범위 — 사용자 2026-12-03: L1 절반 · L2~L4 다섯 편씩.
+  /// L1 = 주제마다 1·2번 + 네 주제의 3번(20편), L2·L3 = 다섯 주제의 1번.
+  static final _newId = RegExp(r'^l([1-4])_([a-z]+)_(\d+)$');
+  static const _five = {'meet', 'friends', 'love', 'life', 'travel'};
+  static bool newDialogueFree(String level, String topic, int n) {
+    if (level == '1') return n <= 2 || (n == 3 && const {'meet', 'friends', 'love', 'life'}.contains(topic));
+    return n == 1 && _five.contains(topic);
   }
 
   static bool dialogueLocked(Dialogue d) => !premium && !dialogueFree(d);

@@ -1,0 +1,1243 @@
+{
+ "id": "l3_love_03",
+ "region": "R3",
+ "island": "love",
+ "kind": "shadow",
+ "title": "친구 결혼식에서 신부 쪽 증인과 처음 말을 섞다가 말을 놓게 된다",
+ "emoji": "💘",
+ "scene": "결혼식장 테라스",
+ "where": "결혼식장 테라스",
+ "speakers": {
+  "A": "{name}",
+  "C": "Témoin"
+ },
+ "register": "polite",
+ "expressions": [
+  "pas du tout",
+  "Moi non plus",
+  "au contraire",
+  "quand même",
+  "je vous préviens",
+  "se dire tu"
+ ],
+ "keys": [
+  {
+   "fr": "pas du tout",
+   "turn": 2,
+   "ko": "전혀요 — 강하게 아니라고 할 때"
+  },
+  {
+   "fr": "Moi non plus",
+   "turn": 3,
+   "ko": "저도 아니에요 — 부정문에 맞장구칠 때(긍정이면 moi aussi)"
+  },
+  {
+   "fr": "au contraire",
+   "turn": 9,
+   "ko": "오히려요, 그 반대예요"
+  },
+  {
+   "fr": "quand même",
+   "turn": 11,
+   "ko": "그래도, 어쨌든"
+  },
+  {
+   "fr": "je vous préviens",
+   "turn": 14,
+   "ko": "미리 말해 두는데요 — 경고하거나 양해를 구할 때"
+  },
+  {
+   "fr": "se dire tu",
+   "turn": 16,
+   "ko": "말을 놓다, 서로 tu 로 부르다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Excusez-moi, vous fumez ?",
+   "rd": "엑스뀌제 무아, 부 퓌메?",
+   "ko": "실례지만, 담배 피우세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "fumez",
+     "fumer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "fumez",
+     "fumer",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Non, pas du tout.",
+   "rd": "농, 빠 뒤 뚜.",
+   "ko": "아니요, 전혀요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tout",
+     "tout",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Moi non plus. Je cherchais juste une raison de sortir de la salle. Il fait trop chaud, là-dedans.",
+   "rd": "무아 농 쁠뤼. 쥬 셰르셰 쥐스뜨 윈 레종 드 쏘르띠르 들 라 쌀. 일 페 트로 쇼, 라 드당.",
+   "ko": "저도 안 피워요. 그냥 홀에서 나올 핑계를 찾고 있었어요. 안이 너무 더워서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "cherchais",
+     "chercher",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "raison",
+     "raison",
+     ""
+    ],
+    [
+     "sortir",
+     "sortir",
+     ""
+    ],
+    [
+     "salle",
+     "salle",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Moi",
+     "moi",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "cherchais",
+     "chercher",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "raison",
+     "raison",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "sortir",
+     "sortir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "salle",
+     "salle",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Je comprends. Vous êtes du côté de la mariée, non ?",
+   "rd": "쥬 꽁프랑. 부 제뜨 뒤 꼬떼 들 라 마리에, 농?",
+   "ko": "그러게요. 신부 쪽 손님이시죠?",
+   "note": "la mariée = 신부, le marié = 신랑",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "comprends",
+     "comprend",
+     ""
+    ],
+    [
+     "côté",
+     "côté",
+     ""
+    ],
+    [
+     "mariée",
+     "marié",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "comprends",
+     "comprend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "êtes",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mariée",
+     "marié",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "C'est exact. Je suis son témoin. Et vous, le témoin du marié ? Vous avez pleuré pendant tout le discours, non ?",
+   "rd": "쎄 떼그작뜨. 쥬 쒸 쏭 떼무앵. 에 부, 르 떼무앵 뒤 마리에? 부 자베 쁠뢰레 빵당 뚜 르 디스꾸르, 농?",
+   "ko": "맞아요. 신부 증인이에요. 그쪽은 신랑 증인이시죠? 축사 내내 우셨잖아요, 맞죠?",
+   "note": "discours = 연설, 축사",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "exact",
+     "exact",
+     ""
+    ],
+    [
+     "témoin",
+     "témoin",
+     ""
+    ],
+    [
+     "marié",
+     "marié",
+     ""
+    ],
+    [
+     "pleuré",
+     "pleurer",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "discours",
+     "discours",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "exact",
+     "exact",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "son",
+     "son",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "témoin",
+     "témoin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "témoin",
+     "témoin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "marié",
+     "marié",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "pleuré",
+     "pleurer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "discours",
+     "discours",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Ça s'est vu tant que ça ?",
+   "rd": "싸 쎄 뷔 땅 끄 싸?",
+   "ko": "그렇게 티가 났어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "vu",
+     "voir",
+     ""
+    ],
+    [
+     "tant",
+     "tant",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "s'",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vu",
+     "voir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Un peu, oui.",
+   "rd": "앵 쁘, 위.",
+   "ko": "네, 조금요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "peu",
+     "peu",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Ne riez pas. C'était très beau, ce qu'ils se sont dit.",
+   "rd": "느 리에 빠. 쎄떼 트레 보, 쓰 낄 쓰 쏭 디.",
+   "ko": "웃지 마세요. 두 사람이 서로 한 말이 정말 아름다웠잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Ne",
+     "ne",
+     ""
+    ],
+    [
+     "riez",
+     "rire",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "beau",
+     "beau",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "riez",
+     "rire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "beau",
+     "beau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "qu'",
+     "que",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "ils",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Plur|Person=3"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "sont",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Je ne ris pas, au contraire. Quand j'étais petite, je rêvais d'un mariage comme ça, avec un prince et tout.",
+   "rd": "쥬 느 리 빠, 오 꽁트레르. 깡 줴떼 쁘띠뜨, 쥬 레베 댕 마리아쥬 꼼 싸, 아벡 앵 프랭쓰 에 뚜.",
+   "ko": "안 웃어요, 오히려요. 어릴 땐 저도 이런 결혼식을 꿈꿨거든요, 왕자님도 나오고 그런.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "ris",
+     "rire",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "contraire",
+     "contraire",
+     ""
+    ],
+    [
+     "petite",
+     "petit",
+     ""
+    ],
+    [
+     "rêvais",
+     "rêver",
+     ""
+    ],
+    [
+     "mariage",
+     "mariage",
+     ""
+    ],
+    [
+     "prince",
+     "prince",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ris",
+     "rire",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "contraire",
+     "contraire",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "étais",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=2|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "petite",
+     "petit",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "rêvais",
+     "rêver",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "mariage",
+     "mariage",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "prince",
+     "prince",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Et maintenant ?",
+   "rd": "에 맹뜨낭?",
+   "ko": "지금은요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "maintenant",
+     "maintenant",
+     ""
+    ]
+   ],
+   "morph_tags": []
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Maintenant, je cherche juste quelqu'un qui danse mal, mais qui danse quand même.",
+   "rd": "맹뜨낭, 쥬 셰르슈 쥐스뜨 껠꺙 끼 당쓰 말, 메 끼 당쓰 깡 멤.",
+   "ko": "지금은 그냥 춤은 못 춰도 그래도 추는 사람을 찾아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Maintenant",
+     "maintenant",
+     ""
+    ],
+    [
+     "cherche",
+     "cherche",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "danse",
+     "danse",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "cherche",
+     "cherche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "danse",
+     "danse",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "danse",
+     "danse",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "C'est peut-être une question personnelle, mais… vous êtes venue seule ?",
+   "rd": "쎄 쁘떼트르 윈 께스띠옹 뻬르쏘넬, 메… 부 제뜨 브뉘 쐴?",
+   "ko": "개인적인 질문일지도 모르지만… 혼자 오셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "peut-être",
+     "peut-être",
+     ""
+    ],
+    [
+     "question",
+     "question",
+     ""
+    ],
+    [
+     "personnelle",
+     "personnel",
+     ""
+    ],
+    [
+     "venue",
+     "venir",
+     ""
+    ],
+    [
+     "seule",
+     "seul",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "question",
+     "question",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "personnelle",
+     "personnel",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "êtes",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "venue",
+     "venir",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "seule",
+     "seul",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Oui. Et vous ?",
+   "rd": "위. 에 부?",
+   "ko": "네. 그쪽은요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Pareil. Et je danse très mal, je vous préviens.",
+   "rd": "빠레이. 에 쥬 당쓰 트레 말, 쥬 부 프레비앵.",
+   "ko": "저도요. 그리고 미리 말해 두는데, 저 춤 정말 못 춰요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "danse",
+     "danse",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ],
+    [
+     "préviens",
+     "prévien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "danse",
+     "danse",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "préviens",
+     "prévien",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "fr": "Parfait. Alors levez votre coupe : aux témoins qui pleurent !",
+   "rd": "빠르페. 알로르 르베 보트르 꾸쁘, 오 떼무앵 끼 쁠뢰르!",
+   "ko": "완벽하네요. 그럼 잔 드세요. 우는 증인들을 위하여!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Parfait",
+     "parfait",
+     ""
+    ],
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "levez",
+     "lever",
+     ""
+    ],
+    [
+     "coupe",
+     "coupe",
+     ""
+    ],
+    [
+     "témoins",
+     "témoin",
+     ""
+    ],
+    [
+     "pleurent",
+     "pleurer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Parfait",
+     "parfaire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "levez",
+     "lever",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "coupe",
+     "coupe",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "témoins",
+     "témoin",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Aux témoins qui dansent mal. On peut se dire tu, non ?",
+   "rd": "오 떼무앵 끼 당쓰 말. 옹 쁘 쓰 디르 뛰, 농?",
+   "ko": "춤 못 추는 증인들을 위하여. 우리 말 놓아도 되죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "témoins",
+     "témoin",
+     ""
+    ],
+    [
+     "dansent",
+     "danser",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ],
+    [
+     "peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "témoins",
+     "témoin",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "dansent",
+     "danser",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mal",
+     "mal",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "peut",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "tu",
+     "taire",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1464 @@
+{
+ "id": "l3_shop_04",
+ "region": "R3",
+ "island": "shop",
+ "kind": "shadow",
+ "title": "노래하는 바에서 위고가 몰래 내 이름을 노래 순서에 올려놓았다",
+ "emoji": "🛍️",
+ "scene": "노래방 바",
+ "where": "노래방 바",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "expressions": [
+  "ça me va",
+  "Rien de grave",
+  "C'est foutu",
+  "mourir de honte",
+  "Trop tard",
+  "La preuve"
+ ],
+ "keys": [
+  {
+   "fr": "ça me va",
+   "turn": 2,
+   "ko": "난 괜찮아, 그 정도면 좋아"
+  },
+  {
+   "fr": "Rien de grave",
+   "turn": 5,
+   "ko": "별일 아니야 — 상대가 걱정할 때 달래는 말"
+  },
+  {
+   "fr": "C'est foutu",
+   "turn": 10,
+   "ko": "망했다, 이제 끝났다(친한 사이에서)"
+  },
+  {
+   "fr": "mourir de honte",
+   "turn": 10,
+   "ko": "창피해 죽겠다"
+  },
+  {
+   "fr": "Trop tard",
+   "turn": 11,
+   "ko": "이미 늦었어"
+  },
+  {
+   "fr": "La preuve",
+   "turn": 13,
+   "ko": "그 증거로 — 방금 한 말을 뒷받침할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Alors, il est pas génial, ce bar ? Ici, tout le monde peut chanter.",
+   "rd": "알로르, 일 레 빠 제니알, 쓰 바르? 이씨, 뚜 르 몽드 쁘 샹떼.",
+   "ko": "어때, 이 바 끝내주지 않아? 여기선 누구나 노래할 수 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "génial",
+     "génial",
+     ""
+    ],
+    [
+     "bar",
+     "bar",
+     ""
+    ],
+    [
+     "Ici",
+     "ici",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "chanter",
+     "chanter",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "génial",
+     "génial",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "bar",
+     "bar",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "peut",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "chanter",
+     "chanter",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "C'est sympa, ouais. Tant que c'est les autres, moi, ça me va.",
+   "rd": "쎄 쌩빠, 웨. 땅 끄 쎄 레 조트르, 무아, 싸 므 바.",
+   "ko": "응, 괜찮네. 남들이 부르는 거라면 난 좋아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sympa",
+     "sympa",
+     ""
+    ],
+    [
+     "ouais",
+     "ouais",
+     ""
+    ],
+    [
+     "Tant",
+     "tant",
+     ""
+    ],
+    [
+     "autres",
+     "autre",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sympa",
+     "sympa",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ouais",
+     "ouai",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "autres",
+     "autre",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Justement... J'ai une petite surprise pour toi.",
+   "rd": "쥐스뜨망… 줴 윈 쁘띠뜨 쒸르프리즈 뿌르 뚜아.",
+   "ko": "안 그래도… 너한테 줄 작은 깜짝 선물이 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "petite",
+     "petit",
+     ""
+    ],
+    [
+     "surprise",
+     "surprise",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "petite",
+     "petit",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "surprise",
+     "surprise",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Hugo. Qu'est-ce que t'as fait ?",
+   "rd": "위고. 께스 끄 따 페?",
+   "ko": "위고. 너 무슨 짓 했어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "fait",
+     "faire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Qu'",
+     "que",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-ce",
+     "-ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Rien de grave ! J'ai juste mis ton nom sur la liste. C'est à toi dans trois chansons.",
+   "rd": "리앵 드 그라브! 줴 쥐스뜨 미 똥 농 쒸르 라 리스뜨. 쎄 따 뚜아 당 트루아 샹쏭.",
+   "ko": "별거 아니야! 그냥 네 이름을 순서표에 적었어. 세 곡 뒤에 네 차례야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "grave",
+     "grave",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "mis",
+     "mettre",
+     ""
+    ],
+    [
+     "nom",
+     "nom",
+     ""
+    ],
+    [
+     "liste",
+     "liste",
+     ""
+    ],
+    [
+     "chansons",
+     "chanson",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "grave",
+     "grave",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mis",
+     "mettre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ton",
+     "ton",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "nom",
+     "nom",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "liste",
+     "liste",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "chansons",
+     "chanson",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Quoi ?",
+   "rd": "꾸아?",
+   "ko": "뭐?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [],
+   "morph_tags": [
+    [
+     "Quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Tu m'as dit que tu chantais dans ton bain !",
+   "rd": "뛰 마 디 끄 뛰 샹떼 당 똥 뱅!",
+   "ko": "너 욕조에서 노래한다고 했잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "chantais",
+     "chanter",
+     ""
+    ],
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "bain",
+     "bain",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tu",
+     "tu",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "chantais",
+     "chanter",
+     "VERB",
+     "Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ton",
+     "ton",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bain",
+     "bain",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Dans mon bain, oui ! La porte fermée, sans personne ! Pas devant cent personnes !",
+   "rd": "당 몽 뱅, 위! 라 뽀르뜨 페르메, 쌍 뻬르쏜! 빠 드방 쌍 뻬르쏜!",
+   "ko": "욕조에서는 그렇지! 문 닫고, 아무도 없을 때! 백 명 앞에서가 아니라!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "bain",
+     "bain",
+     ""
+    ],
+    [
+     "porte",
+     "porte",
+     ""
+    ],
+    [
+     "fermée",
+     "fermé",
+     ""
+    ],
+    [
+     "personne",
+     "personne",
+     ""
+    ],
+    [
+     "Pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "bain",
+     "bain",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "porte",
+     "porte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "fermée",
+     "fermé",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "personne",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "personnes",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Ils sont même pas cent. Et tu chantes mieux que le dernier, je te jure.",
+   "rd": "일 쏭 멤 빠 쌍. 에 뛰 샹뜨 미외 끄 르 데르니에, 쥬 뜨 쥐르.",
+   "ko": "백 명도 안 돼. 그리고 네가 방금 부른 사람보다 잘해, 진짜로.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "mieux",
+     "mieux",
+     ""
+    ],
+    [
+     "dernier",
+     "dernier",
+     ""
+    ],
+    [
+     "jure",
+     "jurer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ils",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Plur|Person=3"
+    ],
+    [
+     "sont",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "dernier",
+     "dernier",
+     "ADJ",
+     "Gender=Masc|NumType=Ord|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "jure",
+     "jurer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "C'est foutu, je vais mourir de honte. Par pitié, va enlever mon nom.",
+   "rd": "쎄 푸뛰, 쥬 베 무리르 드 옹뜨. 빠르 삐띠에, 바 앙르베 몽 농.",
+   "ko": "망했다, 창피해서 죽을 거야. 제발 가서 내 이름 좀 지워.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "foutu",
+     "foutu",
+     ""
+    ],
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "mourir",
+     "mourir",
+     ""
+    ],
+    [
+     "honte",
+     "honte",
+     ""
+    ],
+    [
+     "pitié",
+     "pitié",
+     ""
+    ],
+    [
+     "enlever",
+     "enlever",
+     ""
+    ],
+    [
+     "nom",
+     "nom",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "foutu",
+     "foutu",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mourir",
+     "mourir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "honte",
+     "honte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "pitié",
+     "pitié",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "enlever",
+     "enlever",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "nom",
+     "nom",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Trop tard, le patron a déjà lu la liste.",
+   "rd": "트로 따르, 르 빠트롱 아 데쟈 뤼 라 리스뜨.",
+   "ko": "이미 늦었어, 사장님이 벌써 순서표를 읽었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Trop",
+     "trop",
+     ""
+    ],
+    [
+     "tard",
+     "tard",
+     ""
+    ],
+    [
+     "patron",
+     "patron",
+     ""
+    ],
+    [
+     "déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "liste",
+     "liste",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "patron",
+     "patron",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "liste",
+     "liste",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "T'es mon pire ennemi, tu le sais, ça ?",
+   "rd": "떼 몽 삐르 엔미, 뛸 르 쎄, 싸?",
+   "ko": "넌 내 최악의 원수야, 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "pire",
+     "pire",
+     ""
+    ],
+    [
+     "ennemi",
+     "ennemi",
+     ""
+    ],
+    [
+     "sais",
+     "savoir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "es",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "pire",
+     "pire",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ennemi",
+     "ennemi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "sais",
+     "sai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Mais non, je suis ton meilleur ami. La preuve : je monte avec toi, et on va partager le micro.",
+   "rd": "메 농, 쥬 쒸 똥 메이외르 아미. 라 프뢰브, 쥬 몽뜨 아벡 뚜아, 에 옹 바 빠르따제 르 미크로.",
+   "ko": "아니지, 난 네 제일 친한 친구야. 그 증거로 나도 같이 올라가서 마이크를 나눠 쓸게.",
+   "note": "micro = 마이크",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "meilleur",
+     "meilleur",
+     ""
+    ],
+    [
+     "ami",
+     "ami",
+     ""
+    ],
+    [
+     "preuve",
+     "preuve",
+     ""
+    ],
+    [
+     "monte",
+     "monte",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "partager",
+     "partager",
+     ""
+    ],
+    [
+     "micro",
+     "micro",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ton",
+     "ton",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "meilleur",
+     "meilleur",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ami",
+     "ami",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "preuve",
+     "preuve",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "monte",
+     "monte",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "partager",
+     "partager",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "micro",
+     "micro",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Toi ? Tu connais même pas les paroles.",
+   "rd": "뚜아? 뛰 꼬네 멤 빠 레 빠롤.",
+   "ko": "네가? 넌 가사도 모르잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "paroles",
+     "parole",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Toi",
+     "toi",
+     "PRON",
+     "Number=Sing|Person=2|PronType=Prs"
+    ],
+    [
+     "connais",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "paroles",
+     "parole",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Justement. À côté de moi, tout le monde va t'adorer.",
+   "rd": "쥐스뜨망. 아 꼬떼 드 무아, 뚜 르 몽드 바 따도레.",
+   "ko": "바로 그거야. 내 옆에 서면 다들 널 좋아하게 될걸.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "côté",
+     "côté",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "adorer",
+     "adorer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "adorer",
+     "adorer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Bon. Une chanson, une seule. Et c'est toi qui paies les verres.",
+   "rd": "봉. 윈 샹쏭, 윈 쐴. 에 쎄 뚜아 끼 뻬 레 베르.",
+   "ko": "좋아. 한 곡, 딱 한 곡만이야. 그리고 술값은 네가 내.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "chanson",
+     "chanson",
+     ""
+    ],
+    [
+     "seule",
+     "seul",
+     ""
+    ],
+    [
+     "paies",
+     "paie",
+     ""
+    ],
+    [
+     "verres",
+     "verre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "chanson",
+     "chanson",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "seule",
+     "seul",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "toi",
+     "toi",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "paies",
+     "paie",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "verres",
+     "verre",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  }
+ ]
+}

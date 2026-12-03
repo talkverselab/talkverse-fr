@@ -1,0 +1,609 @@
+{
+ "id": "l1_hobby_03",
+ "region": "R1",
+ "island": "hobby",
+ "kind": "shadow",
+ "title": "까미유랑 게임을 하는데 계속 져서 약이 오른다",
+ "emoji": "🎨",
+ "scene": "집 거실",
+ "where": "집 거실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "et voilà",
+  "je comprends rien à",
+  "encore une fois",
+  "si tu veux"
+ ],
+ "keys": [
+  {
+   "fr": "et voilà",
+   "turn": 1,
+   "ko": "자, 끝! — 일이 딱 끝났을 때"
+  },
+  {
+   "fr": "je comprends rien à",
+   "turn": 2,
+   "ko": "~은 하나도 모르겠어"
+  },
+  {
+   "fr": "encore une fois",
+   "turn": 4,
+   "ko": "한 번 더"
+  },
+  {
+   "fr": "si tu veux",
+   "turn": 9,
+   "ko": "네가 원하면, 그러든가 — 상대 뜻에 맡길 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Et voilà ! T'as encore perdu !",
+   "rd": "에 부알라! 따 앙꼬르 뻬르뒤!",
+   "ko": "자, 끝! 너 또 졌어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "voilà",
+     "voilà",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "perdu",
+     "perdre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "voilà",
+     "voilà",
+     "VERB",
+     "Mood=Ind|VerbForm=Fin"
+    ],
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "perdu",
+     "perdre",
+     "ADJ",
+     "Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Non… Je comprends rien à ce jeu !",
+   "rd": "농… 쥬 꽁프랑 리앵 아 쓰 죄!",
+   "ko": "아 진짜… 이 게임 하나도 모르겠어!",
+   "note": "jeu = 게임, 놀이",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "comprends",
+     "comprendre",
+     ""
+    ],
+    [
+     "jeu",
+     "jeu",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "comprends",
+     "comprendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "jeu",
+     "jeu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "On arrête ?",
+   "rd": "옹 나레뜨?",
+   "ko": "그만할까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "arrête",
+     "arrêter",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "arrête",
+     "arrêter",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Jamais ! Encore une fois.",
+   "rd": "쟈메! 앙꼬르 윈 푸아.",
+   "ko": "절대 안 해! 한 번 더.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Jamais",
+     "jamais",
+     ""
+    ],
+    [
+     "Encore",
+     "encore",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Jamais",
+     "jamai",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Tu dis ça depuis une heure.",
+   "rd": "뛰 디 싸 드쀠이 윈 외르.",
+   "ko": "너 그 말 한 시간째 하고 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "heure",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Cette fois, tu vas perdre. Tu vas voir !",
+   "rd": "쎗 푸아, 뛰 바 뻬르드르. 뛰 바 부아르!",
+   "ko": "이번엔 네가 질 거야. 두고 봐!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "perdre",
+     "perdre",
+     ""
+    ],
+    [
+     "voir",
+     "voir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "vas",
+     "aller",
+     "PRON",
+     "Number=Plur|Person=3"
+    ],
+    [
+     "perdre",
+     "perdre",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "vas",
+     "aller",
+     "PRON",
+     "Number=Plur|Person=3"
+    ],
+    [
+     "voir",
+     "voir",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Et… perdu ! Désolée.",
+   "rd": "에… 뻬르뒤! 데졸레.",
+   "ko": "자… 졌네! 미안.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "perdu",
+     "perdu",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "perdu",
+     "perdu",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "T'es pas désolée ! Bon, on fait un autre jeu ?",
+   "rd": "떼 빠 데졸레! 봉, 옹 페 앵 노트르 죄?",
+   "ko": "미안하긴 뭐가 미안해! 됐어, 다른 게임 할까?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "désolée",
+     "désoler",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "autre",
+     "autre",
+     ""
+    ],
+    [
+     "jeu",
+     "jeu",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "es",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "désolée",
+     "désoler",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "autre",
+     "autre",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "jeu",
+     "jeu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Si tu veux. Mais tu vas encore perdre.",
+   "rd": "씨 뛰 뵈. 메 뛰 바 앙꼬르 뻬르드르.",
+   "ko": "그러든가. 근데 너 또 질걸.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "vas",
+     "aller",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "perdre",
+     "perdre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tu",
+     "tu",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Int"
+    ],
+    [
+     "veux",
+     "veu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tu",
+     "taire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "vas",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "perdre",
+     "perdre",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bon. Alors on va juste écouter de la musique.",
+   "rd": "봉. 알로르 옹 바 쥐스뜨 에꾸떼 들 라 뮈지끄.",
+   "ko": "그래. 그럼 그냥 음악이나 듣자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "écouter",
+     "écouter",
+     ""
+    ],
+    [
+     "musique",
+     "musique",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "écouter",
+     "écouter",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "musique",
+     "musique",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

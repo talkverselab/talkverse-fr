@@ -1,0 +1,1054 @@
+{
+ "id": "l2_travel_04",
+ "region": "R2",
+ "island": "travel",
+ "kind": "shadow",
+ "title": "옛 성 관람 중 왕의 침대에 슬쩍 앉았다가 안내원에게 들켰다",
+ "emoji": "✈️",
+ "scene": "옛 성, 왕의 방",
+ "where": "옛 성, 왕의 방",
+ "speakers": {
+  "A": "{name}",
+  "C": "Guide"
+ },
+ "register": "polite",
+ "expressions": [
+  "en bon état",
+  "jour et nuit",
+  "vous faites quoi, là",
+  "Pour cette fois",
+  "avait le droit de"
+ ],
+ "keys": [
+  {
+   "fr": "en bon état",
+   "turn": 2,
+   "ko": "상태가 좋은 — 오래됐는데도 멀쩡할 때"
+  },
+  {
+   "fr": "jour et nuit",
+   "turn": 3,
+   "ko": "밤낮으로 — 쉬지 않고 늘"
+  },
+  {
+   "fr": "vous faites quoi, là",
+   "turn": 5,
+   "ko": "지금 뭐 하시는 거예요? — 눈앞의 행동에 놀라 물을 때"
+  },
+  {
+   "fr": "Pour cette fois",
+   "turn": 11,
+   "ko": "이번 한 번만은 — 봐주면서 선을 그을 때"
+  },
+  {
+   "fr": "avait le droit de",
+   "turn": 12,
+   "ko": "~해도 됐다 — 허락된 일이었는지 말할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Voici la chambre du roi. Ce lit est très vieux, il a quatre cents ans.",
+   "rd": "부아씨 라 샹브르 뒤 루아. 쓰 리 에 트레 비외, 일 라 까트르 쌍 장.",
+   "ko": "여기가 왕의 방입니다. 이 침대는 아주 오래돼서 사백 년이나 됐어요.",
+   "note": "cent = 백",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Voici",
+     "voici",
+     ""
+    ],
+    [
+     "chambre",
+     "chambre",
+     ""
+    ],
+    [
+     "roi",
+     "roi",
+     ""
+    ],
+    [
+     "lit",
+     "lit",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "vieux",
+     "vieux",
+     ""
+    ],
+    [
+     "cents",
+     "cent",
+     ""
+    ],
+    [
+     "ans",
+     "an",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Voici",
+     "voici",
+     "VERB",
+     "Mood=Ind|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "chambre",
+     "chambre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "roi",
+     "roi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "lit",
+     "lit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vieux",
+     "vieux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cents",
+     "cent",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "ans",
+     "an",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Incroyable. Il est encore en bon état.",
+   "rd": "앵크루아야블. 일 레 땅꼬르 앙 보 네따.",
+   "ko": "대단하네요. 아직도 상태가 좋아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Incroyable",
+     "incroyable",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "état",
+     "état",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Incroyable",
+     "incroyable",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "état",
+     "état",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Oui, car il faut le protéger jour et nuit.",
+   "rd": "위, 까르 일 포 르 프로떼졔 쥬르 에 뉘.",
+   "ko": "네, 밤낮으로 지키고 있으니까요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "faut",
+     "falloir",
+     ""
+    ],
+    [
+     "protéger",
+     "protéger",
+     ""
+    ],
+    [
+     "jour",
+     "jour",
+     ""
+    ],
+    [
+     "nuit",
+     "nuit",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "faut",
+     "falloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "protéger",
+     "protéger",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "jour",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "nuit",
+     "nuit",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Le roi dormait vraiment ici ?",
+   "rd": "르 루아 도르메 브레망 이씨?",
+   "ko": "왕이 정말 여기서 잤나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "roi",
+     "roi",
+     ""
+    ],
+    [
+     "dormait",
+     "dormir",
+     ""
+    ],
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "roi",
+     "roi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "dormait",
+     "dormir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Oui, avec quatre gardes autour de lui. Excusez-moi… vous faites quoi, là ?",
+   "rd": "위, 아베끄 까트르 가르드 오뚜르 드 뤼. 엑스뀌제 무아… 부 페뜨 꾸아, 라?",
+   "ko": "네, 호위병 넷이 둘러싼 채로요. 저기요… 지금 뭐 하시는 거예요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gardes",
+     "garde",
+     ""
+    ],
+    [
+     "autour",
+     "autour",
+     ""
+    ],
+    [
+     "Excusez",
+     "excuser",
+     ""
+    ],
+    [
+     "faites",
+     "fait",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "gardes",
+     "garde",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "lui",
+     "luire",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+    ],
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "faites",
+     "fait",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Rel"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Rien ! Je m'assieds juste un instant.",
+   "rd": "리앵! 쥬 마씨에 쥐스뜨 앵 냉스땅.",
+   "ko": "아무것도요! 그냥 잠깐 앉은 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "assieds",
+     "asseoir",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "instant",
+     "instant",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "assieds",
+     "asseoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "instant",
+     "instant",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Sur le lit du roi ? Levez-vous, s'il vous plaît. C'est absolument interdit.",
+   "rd": "쒸르 르 리 뒤 루아? 르베 부, 씰 부 쁠레. 쎄 땁쏠뤼망 앵떼르디.",
+   "ko": "왕의 침대에요? 일어나 주세요. 절대 금지입니다.",
+   "note": "interdit = 금지된",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "lit",
+     "lit",
+     ""
+    ],
+    [
+     "roi",
+     "roi",
+     ""
+    ],
+    [
+     "Levez",
+     "lever",
+     ""
+    ],
+    [
+     "plaît",
+     "plaire",
+     ""
+    ],
+    [
+     "absolument",
+     "absolument",
+     ""
+    ],
+    [
+     "interdit",
+     "interdire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "lit",
+     "lit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "roi",
+     "roi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Levez",
+     "lever",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-vous",
+     "vous",
+     "PRON",
+     "NumType=Card"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "plaît",
+     "plaît",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "interdit",
+     "interdire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Pardon, pardon !",
+   "rd": "빠르동, 빠르동!",
+   "ko": "죄송해요, 죄송해요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pardon",
+     "pardon",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "pardon",
+     "pardon",
+     "ADJ",
+     "Gender=Masc"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Il y a un papier, juste devant vous.",
+   "rd": "일 리 아 앵 빠삐에, 쥐스뜨 드방 부.",
+   "ko": "바로 앞에 안내문이 붙어 있잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "papier",
+     "papier",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "papier",
+     "papier",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Je l'ai vu… mais trop tard.",
+   "rd": "쥬 레 뷔… 메 트로 따르.",
+   "ko": "봤어요… 너무 늦게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "vu",
+     "voir",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "tard",
+     "tard",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vu",
+     "voir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Bon. Pour cette fois, je n'appelle pas le garde. Mais la visite continue debout, Votre Majesté.",
+   "rd": "봉. 뿌르 쎗 푸아, 쥬 나뻴 빠 르 가르드. 메 라 비지뜨 꽁띠뉘 드부, 보트르 마졔스떼.",
+   "ko": "좋아요. 이번만은 경비를 안 부르겠습니다. 대신 관람은 서서 계속하시죠, 폐하.",
+   "note": "debout = 서서",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "appelle",
+     "appeler",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "garde",
+     "garde",
+     ""
+    ],
+    [
+     "visite",
+     "visite",
+     ""
+    ],
+    [
+     "continue",
+     "continuer",
+     ""
+    ],
+    [
+     "debout",
+     "debout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "appelle",
+     "appeler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "garde",
+     "garde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "visite",
+     "visite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "continue",
+     "continuer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "debout",
+     "debout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Très drôle. Et le roi, il avait le droit de s'asseoir, lui ?",
+   "rd": "트레 드롤. 에 르 루아, 일 라베 르 드루아 드 싸쑤아르, 뤼?",
+   "ko": "재밌네요. 그럼 왕은요, 왕은 앉아도 됐나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "roi",
+     "roi",
+     ""
+    ],
+    [
+     "droit",
+     "droit",
+     ""
+    ],
+    [
+     "asseoir",
+     "asseoir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "drôle",
+     "drôle",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "roi",
+     "roi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "avait",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "droit",
+     "droit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "s'",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "asseoir",
+     "asseoir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "lui",
+     "luire",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Évidemment. Ici, c'était lui le chef.",
+   "rd": "에비다망. 이씨, 쎄떼 뤼 르 셰프.",
+   "ko": "당연하죠. 여기선 그분이 대장이었으니까요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Évidemment",
+     "évidemment",
+     ""
+    ],
+    [
+     "Ici",
+     "ici",
+     ""
+    ],
+    [
+     "chef",
+     "chef",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "lui",
+     "luire",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "chef",
+     "chef",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

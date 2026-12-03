@@ -1,0 +1,1250 @@
+{
+ "id": "l3_work_01",
+ "region": "R3",
+ "island": "work",
+ "kind": "shadow",
+ "title": "아침 아홉 시도 안 됐는데 사무실 커피 머신이 또 안 나온다",
+ "emoji": "💼",
+ "scene": "사무실 탕비실",
+ "where": "사무실 탕비실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "expressions": [
+  "marche plus",
+  "On se calme",
+  "je sers à rien",
+  "au lieu de",
+  "Dis donc",
+  "C'est dingue",
+  "c'est reparti"
+ ],
+ "keys": [
+  {
+   "fr": "marche plus",
+   "turn": 1,
+   "ko": "이제 안 돼, 고장 났어 — 기계가 멈췄을 때"
+  },
+  {
+   "fr": "On se calme",
+   "turn": 2,
+   "ko": "진정하자, 워워 — 흥분한 사람을 달랠 때"
+  },
+  {
+   "fr": "je sers à rien",
+   "turn": 5,
+   "ko": "난 아무 쓸모가 없어 — 제구실을 못 한다고 투덜댈 때"
+  },
+  {
+   "fr": "au lieu de",
+   "turn": 7,
+   "ko": "~하는 대신에 — 그러지 말고 이걸 하라고 할 때"
+  },
+  {
+   "fr": "Dis donc",
+   "turn": 8,
+   "ko": "야, 근데 말이야 — 뭔가 눈에 띄어 말을 꺼낼 때"
+  },
+  {
+   "fr": "C'est dingue",
+   "turn": 11,
+   "ko": "말도 안 돼, 미쳤네 — 어이없거나 놀랐을 때"
+  },
+  {
+   "fr": "c'est reparti",
+   "turn": 12,
+   "ko": "다시 된다, 다시 시작이야 — 멈췄던 게 다시 움직일 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "La machine à café marche plus. Encore !",
+   "rd": "라 마신 아 까페 마르슈 쁠뤼. 앙꼬르!",
+   "ko": "커피 머신 안 돼. 또야!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "machine",
+     "machine",
+     ""
+    ],
+    [
+     "café",
+     "café",
+     ""
+    ],
+    [
+     "marche",
+     "marche",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "Encore",
+     "encore",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "machine",
+     "machine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "café",
+     "café",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "marche",
+     "marche",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "On se calme, il est même pas neuf heures. T'as essayé combien de fois ?",
+   "rd": "옹 스 깔므, 일 레 멤 빠 뇌 뵈르. 따 에쎄예 꽁비앵 드 푸아?",
+   "ko": "진정해, 아직 아홉 시도 안 됐어. 몇 번 해 봤는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "calme",
+     "calme",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "neuf",
+     "neuf",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ],
+    [
+     "essayé",
+     "essayer",
+     ""
+    ],
+    [
+     "combien",
+     "combien",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "calme",
+     "calme",
+     "VERB",
+     "Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "neuf",
+     "neuf",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "essayé",
+     "essayer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Trois fois. J'ai répété exactement ce que tu m'as montré hier, et y a rien qui sort.",
+   "rd": "트루아 푸아. 줴 레뻬떼 에그작뜨망 스 끄 뛰 마 몽트레 이에르, 에 야 리앵 끼 쏘르.",
+   "ko": "세 번. 어제 네가 보여 준 그대로 똑같이 했는데 아무것도 안 나와.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "répété",
+     "répéter",
+     ""
+    ],
+    [
+     "exactement",
+     "exactement",
+     ""
+    ],
+    [
+     "montré",
+     "montrer",
+     ""
+    ],
+    [
+     "hier",
+     "hier",
+     ""
+    ],
+    [
+     "sort",
+     "sortir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "répété",
+     "répéter",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "que",
+     "que",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "tu",
+     "tu",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "montré",
+     "montrer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "sort",
+     "sortir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Bizarre. Hier, elle marchait très bien.",
+   "rd": "비자르. 이에르, 엘 마르셰 트레 비앵.",
+   "ko": "이상하네. 어제는 잘만 됐는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Hier",
+     "hier",
+     ""
+    ],
+    [
+     "marchait",
+     "marcher",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "marchait",
+     "marcher",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Ouais, hier, c'est fini. Moi, sans café, je sers à rien le matin.",
+   "rd": "우에, 이에르, 쎄 피니. 무아, 쌍 까페, 쥬 쎄르 아 리앵 르 마땡.",
+   "ko": "그래, 어제는 어제고. 난 커피 없으면 아침엔 아무 쓸모가 없단 말이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "hier",
+     "hier",
+     ""
+    ],
+    [
+     "fini",
+     "finir",
+     ""
+    ],
+    [
+     "café",
+     "café",
+     ""
+    ],
+    [
+     "sers",
+     "ser",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fini",
+     "finir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "café",
+     "café",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sers",
+     "ser",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Seulement le matin ? Je croyais que c'était toute la journée.",
+   "rd": "쇨망 르 마땡? 쥬 크루아예 끄 쎄떼 뚜뜨 라 주르네.",
+   "ko": "아침에만? 난 하루 종일 그런 줄 알았는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Seulement",
+     "seulement",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ],
+    [
+     "croyais",
+     "croire",
+     ""
+    ],
+    [
+     "toute",
+     "tout",
+     ""
+    ],
+    [
+     "journée",
+     "journée",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "croyais",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "toute",
+     "tout",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "journée",
+     "journée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Très drôle. Tu peux trouver une solution, au lieu de rire ?",
+   "rd": "트레 드롤. 뛰 뾔 트루베 윈 쏠뤼씨옹, 오 리외 드 리르?",
+   "ko": "참 웃기네. 웃지만 말고 해결책 좀 찾아 줄래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "trouver",
+     "trouver",
+     ""
+    ],
+    [
+     "solution",
+     "solution",
+     ""
+    ],
+    [
+     "lieu",
+     "lieu",
+     ""
+    ],
+    [
+     "rire",
+     "rire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "drôle",
+     "drôle",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "peux",
+     "peu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "trouver",
+     "trouver",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "solution",
+     "solution",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "lieu",
+     "lieu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "rire",
+     "rire",
+     "NOUN",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Fais voir. Dis donc, t'as rien remarqué derrière ?",
+   "rd": "페 부아르. 디 동, 따 리앵 르마르께 데리에르?",
+   "ko": "어디 봐. 야, 근데 뒤쪽에 뭐 못 봤어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "voir",
+     "voir",
+     ""
+    ],
+    [
+     "donc",
+     "donc",
+     ""
+    ],
+    [
+     "as",
+     "as",
+     ""
+    ],
+    [
+     "remarqué",
+     "remarquer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "voir",
+     "voir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "as",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "remarqué",
+     "remarquer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Derrière ? Non, pourquoi ?",
+   "rd": "데리에르? 농, 뿌르꾸아?",
+   "ko": "뒤쪽? 아니, 왜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Derrière",
+     "derrière",
+     ""
+    ],
+    [
+     "pourquoi",
+     "pourquoi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Derrière",
+     "derrière",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Regarde. La prise est par terre. Quelqu'un l'a enlevée pour son téléphone.",
+   "rd": "르가르드. 라 프리즈 에 빠르 떼르. 껠꽹 라 앙르베 뿌르 쏭 뗄레폰.",
+   "ko": "봐. 플러그가 바닥에 떨어져 있잖아. 누가 자기 휴대폰 꽂으려고 뽑아 놨네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "prise",
+     "prise",
+     ""
+    ],
+    [
+     "terre",
+     "terre",
+     ""
+    ],
+    [
+     "enlevée",
+     "enlever",
+     ""
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Regarde",
+     "regarder",
+     "DET",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "prise",
+     "prise",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "terre",
+     "terre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Quelqu'",
+     "quelque",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "un",
+     "un",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "enlevée",
+     "enlever",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "son",
+     "son",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Sérieux ? C'est dingue, ça. J'allais appeler le chef pour ça !",
+   "rd": "쎄리외? 쎄 댕그, 싸. 잘레 아쁠레 르 셰프 뿌르 싸!",
+   "ko": "진짜? 말도 안 돼. 이것 때문에 팀장님 부를 뻔했잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Sérieux",
+     "sérieux",
+     ""
+    ],
+    [
+     "dingue",
+     "dingue",
+     ""
+    ],
+    [
+     "allais",
+     "aller",
+     ""
+    ],
+    [
+     "appeler",
+     "appeler",
+     ""
+    ],
+    [
+     "chef",
+     "chef",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Sérieux",
+     "sérieux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dingue",
+     "dingue",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "allais",
+     "aller",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "appeler",
+     "appeler",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "chef",
+     "chef",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Voilà, c'est reparti. Deux secondes et t'as ton café.",
+   "rd": "부알라, 쎄 르빠르띠. 되 스공드 에 따 똥 까페.",
+   "ko": "자, 다시 된다. 이 초만 기다리면 네 커피 나와.",
+   "note": "repartir = 다시 움직이다",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "reparti",
+     "repartir",
+     ""
+    ],
+    [
+     "secondes",
+     "seconde",
+     ""
+    ],
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "café",
+     "café",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "reparti",
+     "repartir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "secondes",
+     "seconde",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ton",
+     "ton",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "café",
+     "café",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Merci. Tu dis rien aux autres, promis ?",
+   "rd": "메르씨. 뛰 디 리앵 오 조트르, 프로미?",
+   "ko": "고마워. 다른 사람들한테는 말 안 하는 거다, 약속?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "autres",
+     "autre",
+     ""
+    ],
+    [
+     "promis",
+     "promettre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "autres",
+     "autre",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "promis",
+     "promettre",
+     "VERB",
+     "Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "Trop tard, je l'ai déjà écrit à toute l'équipe. Avec une photo.",
+   "rd": "트로 따르, 쥬 레 데자 에크리 아 뚜뜨 레끼쁘. 아베끄 윈 포또.",
+   "ko": "늦었어, 벌써 팀 전체한테 써서 보냈어. 사진도 같이.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Trop",
+     "trop",
+     ""
+    ],
+    [
+     "tard",
+     "tard",
+     ""
+    ],
+    [
+     "déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "écrit",
+     "écrire",
+     ""
+    ],
+    [
+     "toute",
+     "tout",
+     ""
+    ],
+    [
+     "équipe",
+     "équipe",
+     ""
+    ],
+    [
+     "photo",
+     "photo",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "écrit",
+     "écrire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "toute",
+     "tout",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "équipe",
+     "équipe",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "photo",
+     "photo",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

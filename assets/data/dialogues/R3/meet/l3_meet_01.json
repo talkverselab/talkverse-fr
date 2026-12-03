@@ -1,0 +1,1397 @@
+{
+ "id": "l3_meet_01",
+ "region": "R3",
+ "island": "meet",
+ "kind": "shadow",
+ "title": "결혼식 피로연에서 노래하는 아저씨 흉을 봤는데 옆자리 사람이 그 아들이다",
+ "emoji": "👋",
+ "scene": "결혼식 피로연장",
+ "where": "결혼식 피로연장",
+ "speakers": {
+  "A": "{name}",
+  "C": "Invité"
+ },
+ "register": "polite",
+ "expressions": [
+  "Ce n'est pas grave",
+  "de suite",
+  "Par pitié",
+  "Il chante faux",
+  "on en a marre",
+  "Il en reste"
+ ],
+ "keys": [
+  {
+   "fr": "Ce n'est pas grave",
+   "turn": 5,
+   "ko": "괜찮아요, 별일 아니에요 — 상대를 안심시킬 때"
+  },
+  {
+   "fr": "de suite",
+   "turn": 6,
+   "ko": "연달아, 잇따라 — 같은 일이 쉬지 않고 이어질 때"
+  },
+  {
+   "fr": "Par pitié",
+   "turn": 8,
+   "ko": "제발 좀 — 더는 못 참겠다고 사정할 때"
+  },
+  {
+   "fr": "Il chante faux",
+   "turn": 8,
+   "ko": "음이 안 맞게 노래한다 — 노래를 못한다는 말"
+  },
+  {
+   "fr": "on en a marre",
+   "turn": 13,
+   "ko": "우리도 지긋지긋하다 — 참을 만큼 참았을 때"
+  },
+  {
+   "fr": "Il en reste",
+   "turn": 15,
+   "ko": "(그중에) ~개가 남았다"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonsoir ! Cette place est libre ?",
+   "rd": "봉수아르! 쎗 쁠라스 에 리브르?",
+   "ko": "안녕하세요! 여기 자리 비었나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Bonsoir",
+     "bonsoir",
+     ""
+    ],
+    [
+     "place",
+     "place",
+     ""
+    ],
+    [
+     "libre",
+     "libre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bonsoir",
+     "bonsoir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "Cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "place",
+     "place",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "libre",
+     "libre",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, oui, asseyez-vous. Vous êtes de quel côté, vous ?",
+   "rd": "위, 위, 아쎄예 부. 부 젯 드 껠 꼬떼, 부?",
+   "ko": "네, 네, 앉으세요. 그쪽은 어느 쪽 손님이세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "côté",
+     "côté",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "êtes",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "quel",
+     "quel",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Int"
+    ],
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Du côté du marié. C'est mon cousin. Et vous ?",
+   "rd": "뒤 꼬떼 뒤 마리에. 쎄 몽 꾸쟁. 에 부?",
+   "ko": "신랑 쪽이요. 제 사촌이거든요. 그쪽은요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "côté",
+     "côté",
+     ""
+    ],
+    [
+     "marié",
+     "marié",
+     ""
+    ],
+    [
+     "cousin",
+     "cousin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "marié",
+     "marié",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "cousin",
+     "cousin",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Moi, je suis avec une amie de la mariée. Je ne connais presque personne ici.",
+   "rd": "무아, 쥬 쒸 아벡 윈 아미 들 라 마리에. 쥬 느 꼬네 프레스끄 뻬르쏜 이씨.",
+   "ko": "저는 신부 친구를 따라왔어요. 여기 아는 사람이 거의 없네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "amie",
+     "amie",
+     ""
+    ],
+    [
+     "mariée",
+     "marié",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "presque",
+     "presque",
+     ""
+    ],
+    [
+     "personne",
+     "personne",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "amie",
+     "amie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mariée",
+     "marié",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "connais",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "personne",
+     "personne",
+     "VERB",
+     "Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Ce n'est pas grave, tout le monde est gentil ici. Enfin, presque.",
+   "rd": "쓰 네 빠 그라브, 뚜 르 몽드 에 쟝띠 이씨. 앙팽, 프레스끄.",
+   "ko": "괜찮아요, 여기 다들 좋은 사람들이에요. 뭐, 거의요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "grave",
+     "grave",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "gentil",
+     "gentil",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "Enfin",
+     "enfin",
+     ""
+    ],
+    [
+     "presque",
+     "presque",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ce",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "grave",
+     "grave",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "gentil",
+     "gentil",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Dites, vous savez qui chante, là ? Ça fait trois chansons de suite.",
+   "rd": "디뜨, 부 싸베 끼 샹뜨, 라? 싸 페 트루아 샹쏭 드 쒸뜨.",
+   "ko": "저기, 지금 노래하는 분 누군지 아세요? 벌써 세 곡째 연달아 부르시는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "savez",
+     "savoir",
+     ""
+    ],
+    [
+     "chante",
+     "chant",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "chansons",
+     "chanson",
+     ""
+    ],
+    [
+     "suite",
+     "suite",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "savez",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "chante",
+     "chant",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "chansons",
+     "chanson",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "suite",
+     "suite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Ah, lui... Pourquoi ?",
+   "rd": "아, 뤼… 뿌르꾸아?",
+   "ko": "아, 저분요… 왜요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Pourquoi",
+     "pourquoi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "lui",
+     "luire",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Par pitié, il faut que quelqu'un l'arrête ! Il chante faux, et il recommence à chaque fois.",
+   "rd": "빠르 삐띠에, 일 포 끄 껠꺵 라렛! 일 샹뜨 포, 에 일 르꼬망쓰 아 샤끄 푸아.",
+   "ko": "제발 누가 좀 말려야 해요! 음도 안 맞는데 끝나면 또 시작하시잖아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "pitié",
+     "pitié",
+     ""
+    ],
+    [
+     "faut",
+     "falloir",
+     ""
+    ],
+    [
+     "arrête",
+     "arrête",
+     ""
+    ],
+    [
+     "faux",
+     "faux",
+     ""
+    ],
+    [
+     "recommence",
+     "recommencer",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "pitié",
+     "pitié",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "faut",
+     "falloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "arrête",
+     "arrête",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "faux",
+     "faux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "recommence",
+     "recommencer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "chaque",
+     "chaque",
+     "DET",
+     "Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "C'est mon père.",
+   "rd": "쎄 몽 뻬르.",
+   "ko": "저희 아버지예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "père",
+     "père",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "père",
+     "père",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Pardon ?",
+   "rd": "빠르동?",
+   "ko": "네?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "L'oncle du marié. Il a épousé ma mère il y a longtemps, et depuis, il chante à tous les mariages.",
+   "rd": "롱끌 뒤 마리에. 일 라 에뿌제 마 메르 일 리 아 롱땅, 에 드쀠, 일 샹뜨 아 뚜 레 마리아쥬.",
+   "ko": "신랑의 삼촌이요. 오래전에 저희 어머니랑 결혼하셨는데, 그 뒤로 결혼식마다 노래를 하세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "oncle",
+     "oncle",
+     ""
+    ],
+    [
+     "marié",
+     "marié",
+     ""
+    ],
+    [
+     "épousé",
+     "épouser",
+     ""
+    ],
+    [
+     "mère",
+     "mère",
+     ""
+    ],
+    [
+     "longtemps",
+     "longtemps",
+     ""
+    ],
+    [
+     "depuis",
+     "depuis",
+     ""
+    ],
+    [
+     "chante",
+     "cher",
+     ""
+    ],
+    [
+     "tous",
+     "tout",
+     ""
+    ],
+    [
+     "mariages",
+     "mariage",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "L'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "oncle",
+     "oncle",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "marié",
+     "marié",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "épousé",
+     "épouser",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "mère",
+     "mère",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "chante",
+     "cher",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tous",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "mariages",
+     "mariage",
+     "NOUN",
+     "Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Oh non... Excusez-moi, je ne savais pas !",
+   "rd": "오 농… 엑스뀌제 무아, 쥬 느 싸베 빠!",
+   "ko": "아이고… 죄송해요, 몰랐어요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "savais",
+     "savoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Oh",
+     "oh",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "savais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Ne vous excusez pas, vous avez raison. Dans la famille, on en a marre aussi. Mais regardez sa joie quand il chante !",
+   "rd": "느 부 젝스뀌제 빠, 부 자베 레종. 당 라 파미유, 옹 낭 나 마르 오씨. 메 르가르데 싸 쥬아 깡 띨 샹뜨!",
+   "ko": "사과하지 마세요, 맞는 말인데요. 저희 가족도 지긋지긋해해요. 그래도 노래할 때 저 기뻐하시는 것 좀 보세요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Ne",
+     "ne",
+     ""
+    ],
+    [
+     "excusez",
+     "excuser",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "raison",
+     "raison",
+     ""
+    ],
+    [
+     "famille",
+     "famille",
+     ""
+    ],
+    [
+     "marre",
+     "marre",
+     ""
+    ],
+    [
+     "aussi",
+     "aussi",
+     ""
+    ],
+    [
+     "regardez",
+     "regarder",
+     ""
+    ],
+    [
+     "joie",
+     "joie",
+     ""
+    ],
+    [
+     "chante",
+     "cher",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "excusez",
+     "excuser",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "raison",
+     "raison",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "famille",
+     "famille",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "marre",
+     "marre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "regardez",
+     "regarder",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "sa",
+     "son",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "joie",
+     "joie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "chante",
+     "cher",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "C'est vrai, il est heureux, ça se voit. Bon, il a mérité une dernière chanson, non ?",
+   "rd": "쎄 브레, 일 레 뙤뢰, 싸 쓰 부아. 봉, 일 라 메리떼 윈 데르니에르 샹쏭, 농?",
+   "ko": "정말 행복하신 게 보이네요. 뭐, 마지막으로 한 곡쯤은 더 부르셔도 되겠어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "vrai",
+     "vrai",
+     ""
+    ],
+    [
+     "heureux",
+     "heureux",
+     ""
+    ],
+    [
+     "voit",
+     "voir",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "mérité",
+     "mériter",
+     ""
+    ],
+    [
+     "dernière",
+     "dernier",
+     ""
+    ],
+    [
+     "chanson",
+     "chanson",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "heureux",
+     "heureux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "voit",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mérité",
+     "mériter",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "dernière",
+     "dernier",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Sing"
+    ],
+    [
+     "chanson",
+     "chanson",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "fr": "Parfait, parce qu'il vient de prendre la liste. Il en reste sept, je crois.",
+   "rd": "빠르페, 빠르쓰 낄 비앵 드 프랑드르 라 리스뜨. 일 랑 레스뜨 쎗, 쥬 크루아.",
+   "ko": "잘됐네요, 방금 곡 목록을 집어 드셨거든요. 일곱 곡 남은 것 같아요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Parfait",
+     "parfait",
+     ""
+    ],
+    [
+     "vient",
+     "venir",
+     ""
+    ],
+    [
+     "prendre",
+     "prendre",
+     ""
+    ],
+    [
+     "liste",
+     "liste",
+     ""
+    ],
+    [
+     "reste",
+     "reste",
+     ""
+    ],
+    [
+     "crois",
+     "croire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Parfait",
+     "parfaire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vient",
+     "venir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "prendre",
+     "prendre",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "liste",
+     "liste",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crois",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Encore sept ?",
+   "rd": "앙꼬르 쎗?",
+   "ko": "일곱 곡이나 더요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Encore",
+     "encore",
+     ""
+    ]
+   ],
+   "morph_tags": []
+  }
+ ]
+}

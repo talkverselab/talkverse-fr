@@ -1,0 +1,1036 @@
+{
+ "id": "l2_work_04",
+ "region": "R2",
+ "island": "work",
+ "kind": "shadow",
+ "title": "면접에서 약점을 묻자 너무 솔직하게 대답해 버렸다",
+ "emoji": "💼",
+ "scene": "회사 면접실",
+ "where": "회사 면접실",
+ "speakers": {
+  "A": "{name}",
+  "C": "Recruteur"
+ },
+ "register": "polite",
+ "expressions": [
+  "J'ai envie de",
+  "Je suppose que",
+  "la bonne réponse",
+  "Au moins",
+  "capable d'"
+ ],
+ "keys": [
+  {
+   "fr": "J'ai envie de",
+   "turn": 2,
+   "ko": "~하고 싶어요 — 마음이 끌리는 것을 말할 때"
+  },
+  {
+   "fr": "Je suppose que",
+   "turn": 6,
+   "ko": "아마 ~인 것 같아요 — 확신 없이 조심스레 답할 때"
+  },
+  {
+   "fr": "la bonne réponse",
+   "turn": 8,
+   "ko": "정답, 맞는 대답"
+  },
+  {
+   "fr": "Au moins",
+   "turn": 9,
+   "ko": "적어도 — 나쁜 가운데 좋은 점 하나를 짚을 때"
+  },
+  {
+   "fr": "capable d'",
+   "turn": 11,
+   "ko": "~할 수 있는 — 해낼 힘이나 각오가 있는지 물을 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Asseyez-vous. Voici ma première question : pourquoi voulez-vous ce poste ?",
+   "rd": "아쎄이에 부. 부아씨 마 프르미에르 께스띠옹, 뿌르꾸아 불레 부 쓰 뽀스뜨?",
+   "ko": "앉으세요. 첫 질문입니다. 왜 이 자리를 원하시죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Voici",
+     "voici",
+     ""
+    ],
+    [
+     "première",
+     "premier",
+     ""
+    ],
+    [
+     "question",
+     "question",
+     ""
+    ],
+    [
+     "pourquoi",
+     "pourquoi",
+     ""
+    ],
+    [
+     "voulez",
+     "vouloir",
+     ""
+    ],
+    [
+     "poste",
+     "poste",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "Voici",
+     "voici",
+     "VERB",
+     "Mood=Ind|VerbForm=Fin"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "première",
+     "premier",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Sing"
+    ],
+    [
+     "question",
+     "question",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "voulez",
+     "vouloir",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "poste",
+     "poste",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "J'ai envie de quelque chose de différent. Je fais le même boulot depuis quatre ans.",
+   "rd": "졔 앙비 드 껠끄 쇼즈 드 디페랑. 쥬 페 르 멤 불로 드쀠 까트랑.",
+   "ko": "뭔가 다른 걸 해 보고 싶어서요. 사 년째 똑같은 일을 하고 있거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "envie",
+     "envie",
+     ""
+    ],
+    [
+     "chose",
+     "chose",
+     ""
+    ],
+    [
+     "différent",
+     "différent",
+     ""
+    ],
+    [
+     "fais",
+     "faire",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "boulot",
+     "boulot",
+     ""
+    ],
+    [
+     "ans",
+     "an",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "envie",
+     "envier",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "quelque",
+     "quelque",
+     "DET",
+     "Definite=Ind|Number=Sing|PronType=Art"
+    ],
+    [
+     "chose",
+     "chose",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "différent",
+     "différent",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fais",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "même",
+     "même",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "boulot",
+     "boulot",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ans",
+     "an",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Je vois. Et quelle est votre plus grande force ?",
+   "rd": "쥬 부아. 에 껠 레 보트르 쁠뤼 그랑드 포르쓰?",
+   "ko": "그렇군요. 그럼 가장 큰 강점은 뭔가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "vois",
+     "voir",
+     ""
+    ],
+    [
+     "quelle",
+     "quell",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "grande",
+     "grand",
+     ""
+    ],
+    [
+     "force",
+     "force",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vois",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "quelle",
+     "quell",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "grande",
+     "grand",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "force",
+     "force",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Je reste calme, même dans une situation difficile.",
+   "rd": "쥬 레스뜨 깔므, 멤 당 쥔 씨뛰아씨옹 디피씰.",
+   "ko": "어려운 상황에서도 침착함을 잃지 않습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "reste",
+     "reste",
+     ""
+    ],
+    [
+     "calme",
+     "calme",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "situation",
+     "situation",
+     ""
+    ],
+    [
+     "difficile",
+     "difficile",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "calme",
+     "calme",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "situation",
+     "situation",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "difficile",
+     "difficile",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Très bien. Changeons de sujet : votre point faible ?",
+   "rd": "트레 비앵. 샹죵 드 쒸졔, 보트르 뿌앵 페블?",
+   "ko": "좋습니다. 주제를 바꿔 보죠. 약점은요?",
+   "note": "point faible = 약점",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "Changeons",
+     "changeon",
+     ""
+    ],
+    [
+     "sujet",
+     "sujet",
+     ""
+    ],
+    [
+     "point",
+     "point",
+     ""
+    ],
+    [
+     "faible",
+     "faible",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Changeons",
+     "changeon",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "sujet",
+     "sujet",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "point",
+     "point",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "faible",
+     "faible",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Je suppose que… je déteste me lever tôt.",
+   "rd": "쥬 쒸뽀즈 끄… 쥬 데떼스뜨 므 르베 또.",
+   "ko": "아마도… 일찍 일어나는 걸 정말 싫어합니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "suppose",
+     "supposer",
+     ""
+    ],
+    [
+     "déteste",
+     "détester",
+     ""
+    ],
+    [
+     "lever",
+     "lever",
+     ""
+    ],
+    [
+     "tôt",
+     "tôt",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suppose",
+     "supposer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "déteste",
+     "détester",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "lever",
+     "lever",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Pardon ?",
+   "rd": "빠르동?",
+   "ko": "네?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Excusez-moi, ce n'était pas la bonne réponse. Je peux la changer ?",
+   "rd": "엑스뀌제 무아, 쓰 네떼 빠 라 본 레뽕쓰. 쥬 뾔 라 샹졔?",
+   "ko": "죄송합니다, 좋은 대답이 아니었네요. 바꿔도 될까요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "bonne",
+     "bon",
+     ""
+    ],
+    [
+     "réponse",
+     "réponse",
+     ""
+    ],
+    [
+     "peux",
+     "pouvoir",
+     ""
+    ],
+    [
+     "changer",
+     "changer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "ce",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "bonne",
+     "bon",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "réponse",
+     "réponse",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "peux",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "changer",
+     "changer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Au moins, vous êtes honnête. Mais ici, on commence à six heures.",
+   "rd": "오 무앵, 부 제뜨 오네뜨. 메 이씨, 옹 꼬망쓰 아 씨 죄르.",
+   "ko": "적어도 솔직하시네요. 그런데 여긴 여섯 시에 시작합니다.",
+   "note": "honnête = 솔직한",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "moins",
+     "moins",
+     ""
+    ],
+    [
+     "honnête",
+     "honnête",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "commence",
+     "commencer",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "êtes",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "honnête",
+     "honnête",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "commence",
+     "commencer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Six heures ? Du matin ?",
+   "rd": "씨 죄르? 뒤 마땡?",
+   "ko": "여섯 시요? 아침요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "heures",
+     "heure",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Du matin. Vous êtes toujours capable d'accepter le poste ?",
+   "rd": "뒤 마땡. 부 제뜨 뚜쥬르 까빠블 닥쎕떼 르 뽀스뜨?",
+   "ko": "아침요. 그래도 이 자리를 받아들일 수 있겠어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "matin",
+     "matin",
+     ""
+    ],
+    [
+     "toujours",
+     "toujours",
+     ""
+    ],
+    [
+     "capable",
+     "capable",
+     ""
+    ],
+    [
+     "accepter",
+     "accepter",
+     ""
+    ],
+    [
+     "poste",
+     "poste",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "êtes",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "capable",
+     "capable",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "accepter",
+     "accepter",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "poste",
+     "poste",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Absolument. Avec assez d'argent, je me lève à l'heure que vous voulez.",
+   "rd": "압쏠뤼망. 아벡 아쎄 다르쟝, 쥬 므 레브 아 뢰르 끄 부 불레.",
+   "ko": "물론이죠. 돈만 충분하면 원하시는 시간에 일어나겠습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Absolument",
+     "absolument",
+     ""
+    ],
+    [
+     "assez",
+     "assez",
+     ""
+    ],
+    [
+     "argent",
+     "argent",
+     ""
+    ],
+    [
+     "lève",
+     "lever",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ],
+    [
+     "voulez",
+     "vouloir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "argent",
+     "argent",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "lève",
+     "lever",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "voulez",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Bonne réponse, cette fois.",
+   "rd": "본 레뽕쓰, 쎗 푸아.",
+   "ko": "이번엔 좋은 대답이네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bonne",
+     "bon",
+     ""
+    ],
+    [
+     "réponse",
+     "réponse",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bonne",
+     "bon",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "réponse",
+     "réponse",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

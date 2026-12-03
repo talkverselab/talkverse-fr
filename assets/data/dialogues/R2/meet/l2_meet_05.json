@@ -1,0 +1,978 @@
+{
+ "id": "l2_meet_05",
+ "region": "R2",
+ "island": "meet",
+ "kind": "shadow",
+ "title": "보드게임 모임 첫날, 처음 본 테오가 규칙도 모르면서 대장 노릇을 한다",
+ "emoji": "👋",
+ "scene": "보드게임 카페",
+ "where": "보드게임 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "expressions": [
+  "Avec plaisir",
+  "au moins",
+  "pas vraiment",
+  "grâce à moi",
+  "c'est ta faute"
+ ],
+ "keys": [
+  {
+   "fr": "Avec plaisir",
+   "turn": 2,
+   "ko": "좋지, 기꺼이 — 권유를 반갑게 받을 때"
+  },
+  {
+   "fr": "au moins",
+   "turn": 6,
+   "ko": "적어도, 설마 ~는 — 가장 기본은 되어 있는지 따질 때"
+  },
+  {
+   "fr": "pas vraiment",
+   "turn": 7,
+   "ko": "딱히, 별로 — 부드럽게 아니라고 할 때"
+  },
+  {
+   "fr": "grâce à moi",
+   "turn": 11,
+   "ko": "내 덕분에 — 잘된 까닭이 나라고 할 때"
+  },
+  {
+   "fr": "c'est ta faute",
+   "turn": 12,
+   "ko": "네 탓이야 — 잘못된 까닭이 상대라고 할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Salut ! Tu joues avec notre groupe ? Il nous manque quelqu'un.",
+   "rd": "쌀뤼! 뛰 쥬 아베끄 노트르 그루쁘? 일 누 망끄 껠깽.",
+   "ko": "안녕! 우리 팀이랑 같이 할래? 한 명이 모자라거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "joues",
+     "joue",
+     ""
+    ],
+    [
+     "groupe",
+     "groupe",
+     ""
+    ],
+    [
+     "manque",
+     "manque",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "joues",
+     "joue",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "notre",
+     "notre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "groupe",
+     "groupe",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "nous",
+     "nous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "manque",
+     "manque",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Avec plaisir. C'est quoi, le jeu ?",
+   "rd": "아베끄 쁠레지르. 쎄 꾸아, 르 죄?",
+   "ko": "좋지. 무슨 게임인데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "plaisir",
+     "plaisir",
+     ""
+    ],
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "jeu",
+     "jeu",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "plaisir",
+     "plaisir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "jeu",
+     "jeu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Une mission dans l'espace. Moi, je suis le capitaine, donc c'est moi qui donne les ordres.",
+   "rd": "윈 미씨옹 당 레스빠쓰. 무아, 쥬 쒸 르 까삐뗀, 동끄 쎄 무아 끼 돈 레 조르드르.",
+   "ko": "우주에서 임무를 하는 거야. 내가 선장이니까 명령은 내가 내려.",
+   "note": "espace = 우주",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "mission",
+     "mission",
+     ""
+    ],
+    [
+     "espace",
+     "espace",
+     ""
+    ],
+    [
+     "capitaine",
+     "capitaine",
+     ""
+    ],
+    [
+     "donc",
+     "donc",
+     ""
+    ],
+    [
+     "donne",
+     "donne",
+     ""
+    ],
+    [
+     "ordres",
+     "ordre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mission",
+     "mission",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "espace",
+     "espace",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "capitaine",
+     "capitaine",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "donne",
+     "donne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "ordres",
+     "ordre",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "D'accord, capitaine. Et moi, je fais quoi ?",
+   "rd": "다꼬르, 까삐뗀. 에 무아, 쥬 페 꾸아?",
+   "ko": "알겠습니다, 선장님. 그럼 난 뭐 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "accord",
+     "accord",
+     ""
+    ],
+    [
+     "capitaine",
+     "capitaine",
+     ""
+    ],
+    [
+     "fais",
+     "faire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "capitaine",
+     "capitaine",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fais",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Toi, tu gardes cette arme et tu attends mes ordres.",
+   "rd": "뚜아, 뛰 가르드 쎗 따름 에 뛰 아땅 메 조르드르.",
+   "ko": "넌 이 무기를 들고 내 명령을 기다려.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "gardes",
+     "garde",
+     ""
+    ],
+    [
+     "arme",
+     "arme",
+     ""
+    ],
+    [
+     "attends",
+     "attend",
+     ""
+    ],
+    [
+     "ordres",
+     "ordre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "gardes",
+     "garde",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "arme",
+     "arme",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "attends",
+     "attend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "mes",
+     "mon",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "ordres",
+     "ordre",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Attends. Tu connais les règles, au moins ?",
+   "rd": "아땅. 뛰 꼬네 레 레글, 오 무앵?",
+   "ko": "잠깐. 너 규칙은 알긴 아는 거지?",
+   "note": "règle = 규칙",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Attends",
+     "attend",
+     ""
+    ],
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "règles",
+     "règle",
+     ""
+    ],
+    [
+     "moins",
+     "moins",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Attends",
+     "attend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "connais",
+     "connai",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "règles",
+     "règle",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Euh… pas vraiment. C'est la première fois que je joue.",
+   "rd": "으… 빠 브레망. 쎄 라 프르미에르 푸아 끄 쥬 쥬.",
+   "ko": "어… 딱히. 나 오늘 처음 해 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Euh",
+     "euh",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "première",
+     "premier",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "joue",
+     "joue",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Euh",
+     "euh",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "première",
+     "premier",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "joue",
+     "joue",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Sérieux ?",
+   "rd": "쎄리외?",
+   "ko": "진짜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Ben oui ! Un bon capitaine n'a pas besoin de tout savoir.",
+   "rd": "뱅 위! 앵 봉 까삐뗀 나 빠 브주앵 드 뚜 싸부아르.",
+   "ko": "그럼! 좋은 선장이 다 알아야 하는 건 아니잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "capitaine",
+     "capitaine",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "besoin",
+     "besoin",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "savoir",
+     "savoir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "capitaine",
+     "capitaine",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "besoin",
+     "besoin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "savoir",
+     "savoir",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Et tu veux mener le groupe ? Donne-moi ça, je lis les règles.",
+   "rd": "에 뛰 뵈 므네 르 그루쁘? 돈 무아 싸, 쥬 리 레 레글.",
+   "ko": "그러면서 팀을 이끌겠다고? 이리 줘 봐, 규칙은 내가 읽을게.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "mener",
+     "mener",
+     ""
+    ],
+    [
+     "groupe",
+     "groupe",
+     ""
+    ],
+    [
+     "lis",
+     "lire",
+     ""
+    ],
+    [
+     "règles",
+     "règle",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "veux",
+     "veux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "mener",
+     "mener",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "groupe",
+     "groupe",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "lis",
+     "lire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "règles",
+     "règle",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Bon, d'accord. Mais si on réussit la mission, c'est grâce à moi.",
+   "rd": "봉, 다꼬르. 메 씨 옹 레위씨 라 미씨옹, 쎄 그라쓰 아 무아.",
+   "ko": "그래, 알았어. 근데 임무에 성공하면 그건 내 덕이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "accord",
+     "accord",
+     ""
+    ],
+    [
+     "réussit",
+     "réussir",
+     ""
+    ],
+    [
+     "mission",
+     "mission",
+     ""
+    ],
+    [
+     "grâce",
+     "grâce",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "réussit",
+     "réussir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mission",
+     "mission",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "grâce",
+     "grâce",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Et si on perd, c'est ta faute, capitaine.",
+   "rd": "에 씨 옹 뻬르, 쎄 따 포뜨, 까삐뗀.",
+   "ko": "그리고 지면 네 탓이고요, 선장님.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "perd",
+     "perdre",
+     ""
+    ],
+    [
+     "faute",
+     "faute",
+     ""
+    ],
+    [
+     "capitaine",
+     "capitaine",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "perd",
+     "perdre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "faute",
+     "faute",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "capitaine",
+     "capitaine",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

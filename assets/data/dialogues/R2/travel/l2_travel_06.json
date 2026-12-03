@@ -1,0 +1,947 @@
+{
+ "id": "l2_travel_06",
+ "region": "R2",
+ "island": "travel",
+ "kind": "shadow",
+ "title": "기차에서 잠들어 내릴 역을 지나쳤는데 검표원은 태연하기만 하다",
+ "emoji": "✈️",
+ "scene": "기차 안",
+ "where": "기차 안",
+ "speakers": {
+  "A": "{name}",
+  "C": "Contrôleur"
+ },
+ "register": "polite",
+ "expressions": [
+  "il y a dix minutes",
+  "sinon",
+  "Ne vous inquiétez pas",
+  "le train d'en face",
+  "je vais régler ça"
+ ],
+ "keys": [
+  {
+   "fr": "il y a dix minutes",
+   "turn": 2,
+   "ko": "십 분 전에 — 얼마 전 일인지 말할 때"
+  },
+  {
+   "fr": "sinon",
+   "turn": 7,
+   "ko": "안 그러면 — 그렇게 안 되면 생길 일을 말할 때"
+  },
+  {
+   "fr": "Ne vous inquiétez pas",
+   "turn": 8,
+   "ko": "걱정하지 마세요 — 상대를 안심시킬 때"
+  },
+  {
+   "fr": "le train d'en face",
+   "turn": 10,
+   "ko": "맞은편 기차 — 반대쪽 승강장에 서는 기차"
+  },
+  {
+   "fr": "je vais régler ça",
+   "turn": 12,
+   "ko": "제가 처리할게요 — 문제를 맡아 해결해 주겠다고 할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Excusez-moi, monsieur. On arrive bientôt à Lyon ?",
+   "rd": "엑스뀌제 무아, 므씨외. 오 나리브 비앵또 아 리옹?",
+   "ko": "실례합니다. 리옹에 곧 도착하나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "monsieur",
+     "monsieur",
+     ""
+    ],
+    [
+     "arrive",
+     "arriver",
+     ""
+    ],
+    [
+     "bientôt",
+     "bientôt",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "monsieur",
+     "monsieur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "arrive",
+     "arriver",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Lyon ? On est passés il y a dix minutes.",
+   "rd": "리옹? 오 네 빠쎄 일 리 아 디 미뉘뜨.",
+   "ko": "리옹이요? 십 분 전에 지났는데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "passés",
+     "passer",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "passés",
+     "passer",
+     "VERB",
+     "Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "minutes",
+     "minute",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Quoi ? Mais ma montre devait sonner !",
+   "rd": "꾸아? 메 마 몽트르 드베 쏘네!",
+   "ko": "네? 제 시계가 울리게 돼 있었는데요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "montre",
+     "montre",
+     ""
+    ],
+    [
+     "devait",
+     "devoir",
+     ""
+    ],
+    [
+     "sonner",
+     "sonner",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "montre",
+     "montre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "devait",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "sonner",
+     "sonner",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Elle a sonné. Tout le train l'a entendue, sauf vous.",
+   "rd": "엘 라 쏘네. 뚜 르 트랭 라 앙땅뒤, 쏘프 부.",
+   "ko": "울렸습니다. 기차 안 사람이 다 들었어요, 손님만 빼고요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sonné",
+     "sonner",
+     ""
+    ],
+    [
+     "Tout",
+     "tout",
+     ""
+    ],
+    [
+     "train",
+     "train",
+     ""
+    ],
+    [
+     "entendue",
+     "entendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sonné",
+     "sonner",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "Tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "train",
+     "train",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "entendue",
+     "entendre",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Et personne ne m'a rien dit ?",
+   "rd": "에 뻬르쏜 느 마 리앵 디?",
+   "ko": "그런데 아무도 저한테 말을 안 해 줬어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "personne",
+     "personne",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "personne",
+     "personn",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Vous dormiez si bien.",
+   "rd": "부 도르미에 씨 비앵.",
+   "ko": "너무 잘 주무시길래요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "dormiez",
+     "dormir",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "dormiez",
+     "dormir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Je fais quoi, maintenant ? Je dois être à Lyon ce soir, sinon je perds ma chambre.",
+   "rd": "쥬 페 꾸아, 맹뜨낭? 쥬 두아 에트르 아 리옹 쓰 쑤아르, 씨농 쥬 뻬르 마 샹브르.",
+   "ko": "이제 어떡하죠? 오늘 저녁까지 리옹에 가야 해요, 안 그러면 방이 취소돼요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "fais",
+     "faire",
+     ""
+    ],
+    [
+     "maintenant",
+     "maintenant",
+     ""
+    ],
+    [
+     "dois",
+     "devoir",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "sinon",
+     "sinon",
+     ""
+    ],
+    [
+     "perds",
+     "perdre",
+     ""
+    ],
+    [
+     "chambre",
+     "chambre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fais",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "dois",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "être",
+     "être",
+     "AUX",
+     "VerbForm=Inf"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "perds",
+     "perdre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "chambre",
+     "chambre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Ne vous inquiétez pas. Vous descendez au prochain arrêt, dans cinq minutes.",
+   "rd": "느 부 쟁끼에떼 빠. 부 데쌍데 오 프로섕 나레, 당 쌩 미뉘뜨.",
+   "ko": "걱정하지 마세요. 오 분 뒤 다음 역에서 내리시면 됩니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Ne",
+     "ne",
+     ""
+    ],
+    [
+     "inquiétez",
+     "inquiéter",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "descendez",
+     "descendre",
+     ""
+    ],
+    [
+     "prochain",
+     "prochain",
+     ""
+    ],
+    [
+     "arrêt",
+     "arrêt",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "inquiétez",
+     "inquiéter",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "descendez",
+     "descendre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "prochain",
+     "prochain",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "arrêt",
+     "arrêt",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "minutes",
+     "minute",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Et après ?",
+   "rd": "에 아프레?",
+   "ko": "그다음에는요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Vous prenez le train d'en face, vers Lyon. Il part à six heures.",
+   "rd": "부 프르네 르 트랭 당 파쓰, 베르 리옹. 일 빠르 아 씨 죄르.",
+   "ko": "맞은편에서 리옹 쪽으로 가는 기차를 타세요. 여섯 시에 출발합니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "prenez",
+     "prendre",
+     ""
+    ],
+    [
+     "train",
+     "train",
+     ""
+    ],
+    [
+     "face",
+     "face",
+     ""
+    ],
+    [
+     "part",
+     "part",
+     ""
+    ],
+    [
+     "heures",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "prenez",
+     "prendre",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "train",
+     "train",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "face",
+     "face",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "part",
+     "part",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "heures",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Et mon billet ? Je dois encore payer ?",
+   "rd": "에 몽 비예? 쥬 두아 장꼬르 뻬예?",
+   "ko": "표는요? 돈을 또 내야 하나요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "billet",
+     "billet",
+     ""
+    ],
+    [
+     "dois",
+     "devoir",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ],
+    [
+     "payer",
+     "payer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "billet",
+     "billet",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "dois",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "payer",
+     "payer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Normalement, oui. Mais bon, je vais régler ça pour vous.",
+   "rd": "노르말르망, 위. 메 봉, 쥬 베 레글레 싸 뿌르 부.",
+   "ko": "원래는 그렇습니다. 그래도 뭐, 제가 처리해 드리죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Normalement",
+     "normalement",
+     ""
+    ],
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "régler",
+     "régler",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "régler",
+     "régler",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Merci ! Cette fois, je reste debout.",
+   "rd": "메르씨! 쎗 푸아, 쥬 레스뜨 드부.",
+   "ko": "감사합니다! 이번엔 서서 갈게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "reste",
+     "reste",
+     ""
+    ],
+    [
+     "debout",
+     "debout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "debout",
+     "debout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

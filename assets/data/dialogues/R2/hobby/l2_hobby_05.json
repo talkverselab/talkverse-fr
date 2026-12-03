@@ -1,0 +1,1173 @@
+{
+ "id": "l2_hobby_05",
+ "region": "R2",
+ "island": "hobby",
+ "kind": "shadow",
+ "title": "저녁 역사 강좌에서 영화에서 본 대로 대답했다가 선생님께 바로잡힌다",
+ "emoji": "🎨",
+ "scene": "시민 강좌 교실, 저녁",
+ "where": "시민 강좌 교실, 저녁",
+ "speakers": {
+  "A": "{name}",
+  "C": "Professeur"
+ },
+ "register": "polite",
+ "expressions": [
+  "au fond",
+  "Je vois",
+  "du début à la fin",
+  "Sans doute",
+  "C'est dommage"
+ ],
+ "keys": [
+  {
+   "fr": "au fond",
+   "turn": 1,
+   "ko": "뒤쪽에, 안쪽에 — 교실·방의 맨 뒤"
+  },
+  {
+   "fr": "Je vois",
+   "turn": 5,
+   "ko": "알겠네요, 그렇군요 — 사정을 알아챘을 때"
+  },
+  {
+   "fr": "du début à la fin",
+   "turn": 5,
+   "ko": "처음부터 끝까지"
+  },
+  {
+   "fr": "Sans doute",
+   "turn": 9,
+   "ko": "아마 그렇겠죠"
+  },
+  {
+   "fr": "C'est dommage",
+   "turn": 10,
+   "ko": "아쉽네요, 안타깝네요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Alors, qui peut me dire comment cette guerre a commencé ? Vous, au fond ?",
+   "rd": "알로르, 끼 뾔 므 디르 꼬망 쎄뜨 게르 아 꼬망쎄? 부, 오 퐁?",
+   "ko": "자, 이 전쟁이 어떻게 시작됐는지 말해 볼 분? 뒤에 계신 분?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ],
+    [
+     "comment",
+     "comment",
+     ""
+    ],
+    [
+     "guerre",
+     "guerre",
+     ""
+    ],
+    [
+     "commencé",
+     "commencer",
+     ""
+    ],
+    [
+     "fond",
+     "fond",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "peut",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "guerre",
+     "guerre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "commencé",
+     "commencer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "fond",
+     "fond",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Moi ? Euh... Un soldat américain a volé une carte, je crois.",
+   "rd": "무아? 외… 앵 쏠다 아메리깽 아 볼레 윈 까르뜨, 쥬 크루아.",
+   "ko": "저요? 어… 미국 병사가 지도를 훔쳐서였던 것 같은데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Euh",
+     "euh",
+     ""
+    ],
+    [
+     "soldat",
+     "soldat",
+     ""
+    ],
+    [
+     "américain",
+     "américain",
+     ""
+    ],
+    [
+     "volé",
+     "voler",
+     ""
+    ],
+    [
+     "carte",
+     "carte",
+     ""
+    ],
+    [
+     "crois",
+     "croire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Euh",
+     "euh",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "soldat",
+     "soldat",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "américain",
+     "américain",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "volé",
+     "voler",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "carte",
+     "carte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crois",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Une carte. Vous avez appris ça où ?",
+   "rd": "윈 까르뜨. 부 자베 자프리 싸 우?",
+   "ko": "지도라. 그건 어디서 배우셨죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "carte",
+     "carte",
+     ""
+    ],
+    [
+     "appris",
+     "apprendre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "carte",
+     "carte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "appris",
+     "apprendre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "où",
+     "où",
+     "PRON",
+     "PronType=Rel"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Dans un film. Un très bon film.",
+   "rd": "당 장 필므. 앵 트레 봉 필므.",
+   "ko": "영화에서요. 아주 좋은 영화였어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "bon",
+     "bon",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "film",
+     "film",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "film",
+     "film",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Je vois. C'est un bel exemple, mais c'est faux du début à la fin.",
+   "rd": "쥬 부아. 쎄 땡 벨 에그장쁠, 메 쎄 포 뒤 데뷔 아 라 팽.",
+   "ko": "그렇군요. 좋은 예이긴 한데, 처음부터 끝까지 틀렸습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "vois",
+     "voir",
+     ""
+    ],
+    [
+     "bel",
+     "bel",
+     ""
+    ],
+    [
+     "exemple",
+     "exemple",
+     ""
+    ],
+    [
+     "faux",
+     "faux",
+     ""
+    ],
+    [
+     "début",
+     "début",
+     ""
+    ],
+    [
+     "fin",
+     "fin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vois",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bel",
+     "bel",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "exemple",
+     "exemple",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "faux",
+     "faux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "début",
+     "début",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fin",
+     "fin",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Même le soldat ?",
+   "rd": "멤 르 쏠다?",
+   "ko": "병사도요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Même",
+     "même",
+     ""
+    ],
+    [
+     "soldat",
+     "soldat",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "soldat",
+     "soldat",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Surtout le soldat. Dans ce cours, on vérifie d'abord, on parle après.",
+   "rd": "쉬르뚜 르 쏠다. 당 쓰 꾸르, 옹 베리피 다보르, 옹 빠를 아프레.",
+   "ko": "병사가 특히요. 이 수업에서는 먼저 확인하고, 말은 그다음에 합니다.",
+   "note": "d'abord = 먼저",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Surtout",
+     "surtout",
+     ""
+    ],
+    [
+     "soldat",
+     "soldat",
+     ""
+    ],
+    [
+     "cours",
+     "cours",
+     ""
+    ],
+    [
+     "vérifie",
+     "vérifier",
+     ""
+    ],
+    [
+     "abord",
+     "abord",
+     ""
+    ],
+    [
+     "parle",
+     "parler",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "soldat",
+     "soldat",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "cours",
+     "cours",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "vérifie",
+     "vérifier",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "parle",
+     "parler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Mais le film était plus simple que vos livres...",
+   "rd": "메 르 필므 에떼 쁠뤼 쌩쁠 끄 보 리브르…",
+   "ko": "그래도 선생님 책보다는 영화가 쉬웠는데요…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "simple",
+     "simple",
+     ""
+    ],
+    [
+     "livres",
+     "livre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "film",
+     "film",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "simple",
+     "simple",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "vos",
+     "votre",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "livres",
+     "livre",
+     "NOUN",
+     "Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Sans doute. Mes livres n'ont pas de musique, et personne ne s'embrasse à la fin.",
+   "rd": "쌍 두뜨. 메 리브르 농 빠 드 뮈지끄, 에 뻬르쏜 느 쌍브라쓰 아 라 팽.",
+   "ko": "그렇겠죠. 제 책에는 음악도 없고, 끝에 입 맞추는 사람도 없으니까요.",
+   "note": "s'embrasser = 입 맞추다",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "doute",
+     "doute",
+     ""
+    ],
+    [
+     "livres",
+     "livre",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "musique",
+     "musique",
+     ""
+    ],
+    [
+     "personne",
+     "personne",
+     ""
+    ],
+    [
+     "embrasse",
+     "embrasser",
+     ""
+    ],
+    [
+     "fin",
+     "fin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "doute",
+     "doute",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Mes",
+     "mon",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "livres",
+     "livre",
+     "NOUN",
+     "Number=Plur"
+    ],
+    [
+     "ont",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "de",
+     "de",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "musique",
+     "musique",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "personne",
+     "personn",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "s'",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "embrasse",
+     "embrasser",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fin",
+     "fin",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "C'est dommage. Avec ça, on apprend plus vite.",
+   "rd": "쎄 도마쥬. 아베끄 싸, 옹 나프랑 쁠뤼 비뜨.",
+   "ko": "아쉽네요. 그런 게 있으면 더 빨리 배우는데.",
+   "note": "dommage = 아쉬운 일",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "dommage",
+     "dommage",
+     ""
+    ],
+    [
+     "apprend",
+     "apprendre",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "vite",
+     "vite",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dommage",
+     "dommage",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "apprend",
+     "apprendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Très bien. Pour la semaine prochaine, vous me faites une recherche sur ce film.",
+   "rd": "트레 비앵. 뿌르 라 쓰멘 프로셴, 부 므 페뜨 윈 르셰르슈 쉬르 쓰 필므.",
+   "ko": "좋습니다. 다음 주까지 그 영화에 대해 조사를 해 오세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "semaine",
+     "semaine",
+     ""
+    ],
+    [
+     "prochaine",
+     "prochain",
+     ""
+    ],
+    [
+     "faites",
+     "fait",
+     ""
+    ],
+    [
+     "recherche",
+     "recherche",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "semaine",
+     "semaine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "prochaine",
+     "prochain",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "faites",
+     "fait",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "recherche",
+     "recherche",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "film",
+     "film",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Sur le film ? Avec plaisir !",
+   "rd": "쉬르 르 필므? 아베끄 쁠레지르!",
+   "ko": "영화에 대해서요? 기꺼이요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "plaisir",
+     "plaisir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "film",
+     "film",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "plaisir",
+     "plaisir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Sur tout ce qui est faux dedans. Ça va vous prendre un mois.",
+   "rd": "쉬르 뚜 쓰 끼 에 포 드당. 싸 바 부 프랑드르 앵 무아.",
+   "ko": "그 안에서 틀린 것 전부에 대해서요. 한 달은 걸리실 겁니다.",
+   "note": "dedans = 그 안에",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "faux",
+     "faux",
+     ""
+    ],
+    [
+     "dedans",
+     "dedans",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "prendre",
+     "prendre",
+     ""
+    ],
+    [
+     "mois",
+     "mois",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "faux",
+     "faux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "dedans",
+     "dedan",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "prendre",
+     "prendre",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "mois",
+     "mois",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

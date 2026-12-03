@@ -1,0 +1,1248 @@
+{
+ "id": "l3_life_02",
+ "region": "R3",
+ "island": "life",
+ "kind": "shadow",
+ "title": "이삿날 위고가 너무 큰 트럭을 빌려 왔는데 시동이 안 걸린다",
+ "emoji": "🏠",
+ "scene": "내가 살던 건물 앞 길",
+ "where": "내가 살던 건물 앞 길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "expressions": [
+  "en une fois",
+  "on y va",
+  "j'ai tout prévu",
+  "un drôle de bruit",
+  "Me dis pas qu'on est en panne",
+  "en fait"
+ ],
+ "keys": [
+  {
+   "fr": "en une fois",
+   "turn": 4,
+   "ko": "한 번에"
+  },
+  {
+   "fr": "on y va",
+   "turn": 6,
+   "ko": "가자, 출발하자"
+  },
+  {
+   "fr": "j'ai tout prévu",
+   "turn": 8,
+   "ko": "내가 다 계획해 놨어"
+  },
+  {
+   "fr": "un drôle de bruit",
+   "turn": 10,
+   "ko": "이상한 소리"
+  },
+  {
+   "fr": "Me dis pas qu'on est en panne",
+   "turn": 11,
+   "ko": "설마 고장 난 건 아니지 — Me dis pas que… = 설마 …라고 하진 마"
+  },
+  {
+   "fr": "en fait",
+   "turn": 12,
+   "ko": "사실은 — 진짜 사정을 밝힐 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Hugo, c'est quoi, ce camion ? Il est beaucoup trop grand !",
+   "rd": "위고, 쎄 꾸아, 쓰 까미옹? 일 레 보꾸 트로 그랑!",
+   "ko": "위고, 이 트럭 뭐야? 너무 크잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "quoi",
+     "quoi",
+     ""
+    ],
+    [
+     "camion",
+     "camion",
+     ""
+    ],
+    [
+     "beaucoup",
+     "beaucoup",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "grand",
+     "grand",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "camion",
+     "camion",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "grand",
+     "grand",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "T'as dit que t'avais beaucoup de cartons, non ? J'ai pris le plus grand.",
+   "rd": "따 디 끄 따베 보꾸 드 까르똥, 농? 줴 프리 르 쁠뤼 그랑.",
+   "ko": "너 상자 많다고 했잖아? 제일 큰 걸로 빌렸지.",
+   "note": "carton = 상자",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "beaucoup",
+     "beaucoup",
+     ""
+    ],
+    [
+     "cartons",
+     "carton",
+     ""
+    ],
+    [
+     "pris",
+     "prendre",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "grand",
+     "grand",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "t'",
+     "te",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "avais",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cartons",
+     "carton",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "pris",
+     "prendre",
+     "VERB",
+     "Gender=Masc|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "grand",
+     "grand",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "J'ai un lit, une table et dix cartons. Pas une maison entière !",
+   "rd": "줴 앵 리, 윈 따블 에 디 까르똥. 빠 윈 메종 앙띠에르!",
+   "ko": "침대 하나, 식탁 하나, 상자 열 개야. 집 한 채가 아니라고!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "lit",
+     "lit",
+     ""
+    ],
+    [
+     "table",
+     "table",
+     ""
+    ],
+    [
+     "cartons",
+     "carton",
+     ""
+    ],
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "maison",
+     "maison",
+     ""
+    ],
+    [
+     "entière",
+     "entier",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "lit",
+     "lit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "table",
+     "table",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "cartons",
+     "carton",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "maison",
+     "maison",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "entière",
+     "entier",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Bon, au moins, tout rentre dedans en une fois.",
+   "rd": "봉, 오 무앵, 뚜 랑트르 드당 앙 윈 푸아.",
+   "ko": "뭐, 적어도 한 번에 다 들어가잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "moins",
+     "moins",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "rentre",
+     "rentrer",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "rentre",
+     "rentrer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Et t'es garé complètement de travers. Personne peut passer.",
+   "rd": "에 떼 가레 꽁쁠레뜨망 드 트라베르. 뻬르쏜 뾔 빠쎄.",
+   "ko": "게다가 완전 삐딱하게 세웠네. 아무도 못 지나가.",
+   "note": "garé = 주차한",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "garé",
+     "garer",
+     ""
+    ],
+    [
+     "complètement",
+     "complètement",
+     ""
+    ],
+    [
+     "travers",
+     "travers",
+     ""
+    ],
+    [
+     "Personne",
+     "personne",
+     ""
+    ],
+    [
+     "peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "passer",
+     "passer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "es",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "garé",
+     "garer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "travers",
+     "travers",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Personne",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "peut",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "passer",
+     "passer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Deux minutes ! On charge vite, et on y va.",
+   "rd": "되 미뉘뜨! 옹 샤르쥬 비뜨, 에 오 니 바.",
+   "ko": "이 분이면 돼! 얼른 싣고 출발하자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "charge",
+     "charge",
+     ""
+    ],
+    [
+     "vite",
+     "vite",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "minutes",
+     "minute",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "charge",
+     "charge",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "On doit traverser tout le centre pour aller chez moi. Avec ça, à cette heure ?",
+   "rd": "옹 두아 트라베르쎄 뚜 르 쌍트르 뿌르 알레 셰 무아. 아벡 싸, 아 쎗 뙤르?",
+   "ko": "우리 집 가려면 시내를 통째로 가로질러야 해. 이걸 몰고, 이 시간에?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "doit",
+     "devoir",
+     ""
+    ],
+    [
+     "traverser",
+     "traverser",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "centre",
+     "centre",
+     ""
+    ],
+    [
+     "aller",
+     "aller",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "doit",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "traverser",
+     "traverser",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "centre",
+     "centre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "aller",
+     "aller",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "cette",
+     "ce",
+     "DET",
+     "Gender=Fem|Number=Sing|PronType=Dem"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "T'inquiète, j'ai tout prévu. On a une heure d'avance, et à l'arrivée on aura même le temps de manger.",
+   "rd": "땡끼에뜨, 줴 뚜 프레뷔. 오 나 윈 뇌르 다방쓰, 에 아 라리베 오 노라 멤 르 땅 드 망졔.",
+   "ko": "걱정 마, 내가 다 계획해 놨어. 한 시간 여유 있고, 도착하면 밥 먹을 시간까지 있을걸.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "T'",
+     "te",
+     ""
+    ],
+    [
+     "inquiète",
+     "inquiet",
+     ""
+    ],
+    [
+     "prévu",
+     "prévoir",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ],
+    [
+     "avance",
+     "avance",
+     ""
+    ],
+    [
+     "arrivée",
+     "arrivée",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "temps",
+     "temps",
+     ""
+    ],
+    [
+     "manger",
+     "manger",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "inquiète",
+     "inquiet",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "prévu",
+     "prévoir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "avance",
+     "avance",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "arrivée",
+     "arrivée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "aura",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "temps",
+     "temps",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "manger",
+     "manger",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Voilà, tout est dedans. Pourquoi on part pas ?",
+   "rd": "부알라, 뚜 떼 드당. 뿌르꾸아 옹 빠르 빠?",
+   "ko": "자, 다 실었어. 왜 출발 안 해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Pourquoi",
+     "pourquoi",
+     ""
+    ],
+    [
+     "part",
+     "part",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "tout",
+     "tout",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "part",
+     "part",
+     "NOUN",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "J'essaie. Le moteur fait un drôle de bruit.",
+   "rd": "줴쎄. 르 모뙤르 페 앵 드롤 드 브뤼.",
+   "ko": "걸고 있어. 엔진에서 이상한 소리가 나.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "essaie",
+     "essayer",
+     ""
+    ],
+    [
+     "moteur",
+     "moteur",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "drôle",
+     "drôle",
+     ""
+    ],
+    [
+     "bruit",
+     "bruit",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "essaie",
+     "essayer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "moteur",
+     "moteur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "drôle",
+     "drôle",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bruit",
+     "bruit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Sérieux ? Me dis pas qu'on est en panne.",
+   "rd": "쎄리외? 므 디 빠 꽁 네 땅 빤.",
+   "ko": "진짜? 설마 고장 난 건 아니지.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Sérieux",
+     "sérieux",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "panne",
+     "panne",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Sérieux",
+     "sérieux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "Me",
+     "me",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "dis",
+     "dire",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "panne",
+     "pann",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Mais non. Ah… en fait, c'est juste qu'il y a plus d'essence.",
+   "rd": "메 농. 아… 앙 페뜨, 쎄 쥐스뜨 낄 리 아 쁠뤼 데쌍쓰.",
+   "ko": "아니야. 아… 사실은, 그냥 기름이 없는 거네.",
+   "note": "essence = 기름(휘발유)",
+   "tags": [],
+   "new": [],
+   "emotion": "",
+   "lemmas": [
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "essence",
+     "essence",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "fait",
+     "fait",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "essence",
+     "essence",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Hugo…",
+   "rd": "위고…",
+   "ko": "위고…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "La bonne nouvelle, c'est qu'on a une heure d'avance pour pousser.",
+   "rd": "라 본 누벨, 쎄 꽁 나 윈 뇌르 다방쓰 뿌르 뿌쎄.",
+   "ko": "좋은 소식은, 밀고 갈 시간이 한 시간이나 있다는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bonne",
+     "bon",
+     ""
+    ],
+    [
+     "nouvelle",
+     "nouveau",
+     ""
+    ],
+    [
+     "heure",
+     "heure",
+     ""
+    ],
+    [
+     "avance",
+     "avance",
+     ""
+    ],
+    [
+     "pousser",
+     "pousser",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "bonne",
+     "bon",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "nouvelle",
+     "nouveau",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "avance",
+     "avance",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "pousser",
+     "pousser",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  }
+ ]
+}

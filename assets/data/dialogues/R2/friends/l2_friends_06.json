@@ -1,0 +1,1133 @@
+{
+ "id": "l2_friends_06",
+ "region": "R2",
+ "island": "friends",
+ "kind": "shadow",
+ "title": "친구가 맡긴 개를 공원에서 잃어버려서 관리인에게 도움을 청한다",
+ "emoji": "🤝",
+ "scene": "공원 입구, 관리인 사무실 앞",
+ "where": "공원 입구, 관리인 사무실 앞",
+ "speakers": {
+  "A": "{name}",
+  "C": "Gardien"
+ },
+ "register": "polite",
+ "expressions": [
+  "Il est comment",
+  "de loin",
+  "Calmez-vous",
+  "Ce n'est pas la peine",
+  "Ça reste entre nous"
+ ],
+ "keys": [
+  {
+   "fr": "Il est comment",
+   "turn": 2,
+   "ko": "어떻게 생겼어요? — 사람·물건의 생김새를 물을 때"
+  },
+  {
+   "fr": "de loin",
+   "turn": 4,
+   "ko": "멀리서 — 가까이 있지 않았다는 뜻으로 비꼴 때도"
+  },
+  {
+   "fr": "Calmez-vous",
+   "turn": 6,
+   "ko": "진정하세요 — 당황한 사람에게"
+  },
+  {
+   "fr": "Ce n'est pas la peine",
+   "turn": 10,
+   "ko": "그러실 것 없어요 — 사양할 때"
+  },
+  {
+   "fr": "Ça reste entre nous",
+   "turn": 11,
+   "ko": "우리끼리만 아는 걸로 해요 — 비밀을 부탁할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Excusez-moi ! Vous n'avez pas vu un gros chien, près de la porte ?",
+   "rd": "엑스뀌제 무아! 부 나베 빠 뷔 앵 그로 시앵, 프레 드 라 뽀르뜨?",
+   "ko": "저기요! 문 근처에서 큰 개 한 마리 못 보셨어요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "vu",
+     "voir",
+     ""
+    ],
+    [
+     "gros",
+     "gros",
+     ""
+    ],
+    [
+     "chien",
+     "chien",
+     ""
+    ],
+    [
+     "près",
+     "près",
+     ""
+    ],
+    [
+     "porte",
+     "porte",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vu",
+     "voir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "gros",
+     "gros",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "chien",
+     "chien",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "porte",
+     "porte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Un chien ? Il y en a plein ici. Il est comment ?",
+   "rd": "앵 시앵? 일 리 앙 나 쁠랭 이씨. 일 레 꼬망?",
+   "ko": "개요? 여기 개는 잔뜩 있어요. 어떻게 생겼는데요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "chien",
+     "chien",
+     ""
+    ],
+    [
+     "plein",
+     "plein",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "comment",
+     "comment",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "chien",
+     "chien",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "plein",
+     "plein",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Gros, blanc, avec les yeux bleus. C'est le chien d'un ami, je le surveillais.",
+   "rd": "그로, 블랑, 아베끄 레 지외 블뢰. 쎄 르 시앵 댕 나미, 쥬 르 쉬르베예.",
+   "ko": "크고, 하얗고, 눈이 파래요. 친구 개인데 제가 보고 있었거든요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Gros",
+     "gros",
+     ""
+    ],
+    [
+     "blanc",
+     "blanc",
+     ""
+    ],
+    [
+     "yeux",
+     "oeil",
+     ""
+    ],
+    [
+     "bleus",
+     "bleu",
+     ""
+    ],
+    [
+     "chien",
+     "chien",
+     ""
+    ],
+    [
+     "ami",
+     "ami",
+     ""
+    ],
+    [
+     "surveillais",
+     "surveillai",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Gros",
+     "gros",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "blanc",
+     "blanc",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "yeux",
+     "oeil",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "bleus",
+     "bleu",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "chien",
+     "chien",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "ami",
+     "ami",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "surveillais",
+     "surveillai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Surveiller... de loin, alors.",
+   "rd": "쉬르베예… 드 루앵, 알로르.",
+   "ko": "보고 계셨다… 그럼 멀리서 보셨나 보네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "loin",
+     "loin",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ]
+   ],
+   "morph_tags": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "J'ai regardé mon téléphone une minute, et il est parti chasser un oiseau !",
+   "rd": "줴 르가르데 몽 뗄레폰 윈 미뉘뜨, 에 일 레 빠르띠 샤쎄 앵 누아조!",
+   "ko": "휴대폰을 일 분 봤을 뿐인데 새를 쫓아서 가 버렸어요!",
+   "note": "oiseau = 새",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "regardé",
+     "regarder",
+     ""
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     ""
+    ],
+    [
+     "minute",
+     "minute",
+     ""
+    ],
+    [
+     "parti",
+     "partir",
+     ""
+    ],
+    [
+     "chasser",
+     "chasser",
+     ""
+    ],
+    [
+     "oiseau",
+     "oiseau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "regardé",
+     "regarder",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "minute",
+     "minute",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "parti",
+     "partir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "chasser",
+     "chasser",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "oiseau",
+     "oiseau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Calmez-vous, il ne peut pas être très loin. Il aime manger ?",
+   "rd": "깔메 부, 일 느 뾔 빠 제트르 트레 루앵. 일 렘 망제?",
+   "ko": "진정하세요, 그리 멀리 못 갔을 거예요. 먹는 걸 좋아하나요?",
+   "note": "se calmer = 진정하다",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "loin",
+     "loin",
+     ""
+    ],
+    [
+     "aime",
+     "aimer",
+     ""
+    ],
+    [
+     "manger",
+     "manger",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "peut",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "être",
+     "être",
+     "AUX",
+     "VerbForm=Inf"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "aime",
+     "aimer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "manger",
+     "manger",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Beaucoup trop. Pourquoi ?",
+   "rd": "보꾸 트로. 뿌르꾸아?",
+   "ko": "너무 좋아하죠. 왜요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "Pourquoi",
+     "pourquoi",
+     ""
+    ]
+   ],
+   "morph_tags": []
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Parce qu'un gros chien blanc vient de manger mon déjeuner, dans mon bureau.",
+   "rd": "빠르쓰 깽 그로 시앵 블랑 비앵 드 망제 몽 데죄네, 당 몽 뷔로.",
+   "ko": "크고 하얀 개 한 마리가 방금 제 사무실에서 제 점심을 먹어 치웠거든요.",
+   "note": "déjeuner = 점심",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "gros",
+     "gros",
+     ""
+    ],
+    [
+     "chien",
+     "chien",
+     ""
+    ],
+    [
+     "blanc",
+     "blanc",
+     ""
+    ],
+    [
+     "vient",
+     "venir",
+     ""
+    ],
+    [
+     "manger",
+     "manger",
+     ""
+    ],
+    [
+     "déjeuner",
+     "déjeuner",
+     ""
+    ],
+    [
+     "bureau",
+     "bureau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "gros",
+     "gros",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "chien",
+     "chien",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "blanc",
+     "blanc",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vient",
+     "venir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "manger",
+     "manger",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "déjeuner",
+     "déjeuner",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "bureau",
+     "bureau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Oh non, pardon ! Je vous en paie un autre tout de suite.",
+   "rd": "오 농, 빠르동! 쥬 부 장 뻬 앵 노트르 뚜 드 쉬뜨.",
+   "ko": "아이고, 죄송해요! 지금 바로 다시 사 드릴게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pardon",
+     "pardon",
+     ""
+    ],
+    [
+     "paie",
+     "payer",
+     ""
+    ],
+    [
+     "autre",
+     "autre",
+     ""
+    ],
+    [
+     "suite",
+     "suite",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Oh",
+     "oh",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "pardon",
+     "pardon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "paie",
+     "payer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "autre",
+     "autre",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "tout",
+     "tout",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "suite",
+     "suite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Ce n'est pas la peine. Mais dites à votre ami que son chien a bon goût.",
+   "rd": "쓰 네 빠 라 뻰. 메 디뜨 아 보트르 아미 끄 쏭 시앵 아 봉 구.",
+   "ko": "그러실 것 없어요. 대신 친구분께 개가 입맛은 좋다고 전해 주세요.",
+   "note": "avoir bon goût = 입맛·안목이 좋다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "peine",
+     "peine",
+     ""
+    ],
+    [
+     "dites",
+     "dire",
+     ""
+    ],
+    [
+     "ami",
+     "ami",
+     ""
+    ],
+    [
+     "chien",
+     "chien",
+     ""
+    ],
+    [
+     "bon",
+     "bon",
+     ""
+    ],
+    [
+     "goût",
+     "goût",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ce",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "peine",
+     "peine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "dites",
+     "dire",
+     "VERB",
+     "Mood=Imp|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "ami",
+     "ami",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "son",
+     "son",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "chien",
+     "chien",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "goût",
+     "goût",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Mon ami ne doit rien savoir. Ça reste entre nous, hein ?",
+   "rd": "모 나미 느 두아 리앵 싸부아르. 싸 레스뜨 앙트르 누, 앵?",
+   "ko": "친구는 아무것도 몰라야 해요. 우리끼리만 아는 걸로 해요, 네?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ami",
+     "ami",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "doit",
+     "devoir",
+     ""
+    ],
+    [
+     "savoir",
+     "savoir",
+     ""
+    ],
+    [
+     "reste",
+     "reste",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "ami",
+     "ami",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "doit",
+     "devoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "savoir",
+     "savoir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Number=Sing|PronType=Dem"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "nous",
+     "nous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "hein",
+     "hein",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Entre nous trois, alors. Lui, il a tout vu.",
+   "rd": "앙트르 누 트루아, 알로르. 뤼, 일 라 뚜 뷔.",
+   "ko": "그럼 우리 셋이서만요. 저 녀석은 다 봤으니까.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "vu",
+     "voir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "nous",
+     "nous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "trois",
+     "trois",
+     "PRON",
+     "NumType=Card"
+    ],
+    [
+     "Lui",
+     "luire",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vu",
+     "voir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  }
+ ]
+}

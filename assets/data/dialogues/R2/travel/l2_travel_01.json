@@ -1,0 +1,1046 @@
+{
+ "id": "l2_travel_01",
+ "region": "R2",
+ "island": "travel",
+ "kind": "shadow",
+ "title": "비행기를 놓쳤는데 레아는 배를 타자 하고 나는 배가 질색이다",
+ "emoji": "✈️",
+ "scene": "공항",
+ "where": "공항",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "expressions": [
+  "C'est pas vrai",
+  "j'ai une idée",
+  "ça vaut pas la peine",
+  "je te dis",
+  "Grâce à moi"
+ ],
+ "keys": [
+  {
+   "fr": "C'est pas vrai",
+   "turn": 1,
+   "ko": "말도 안 돼 — 나쁜 일을 믿고 싶지 않을 때"
+  },
+  {
+   "fr": "j'ai une idée",
+   "turn": 2,
+   "ko": "나한테 생각이 있어 — 해결책을 꺼낼 때"
+  },
+  {
+   "fr": "ça vaut pas la peine",
+   "turn": 7,
+   "ko": "그럴 만한 가치가 없어 — 고생에 비해 얻는 게 적을 때"
+  },
+  {
+   "fr": "je te dis",
+   "turn": 8,
+   "ko": "내 말 믿어, ~라니까 — 같은 말을 힘주어 되풀이할 때"
+  },
+  {
+   "fr": "Grâce à moi",
+   "turn": 12,
+   "ko": "내 덕분에 — 좋은 결과의 공을 말할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "C'est pas vrai… On a manqué l'avion.",
+   "rd": "쎄 빠 브레… 옹 나 망께 라비옹.",
+   "ko": "말도 안 돼… 비행기 놓쳤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "vrai",
+     "vrai",
+     ""
+    ],
+    [
+     "manqué",
+     "manquer",
+     ""
+    ],
+    [
+     "avion",
+     "avion",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "manqué",
+     "manquer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "avion",
+     "avion",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "De quatre minutes ! Mais attends, j'ai une idée.",
+   "rd": "드 까트르 미뉘뜨! 메 아땅, 졔 윈 이데.",
+   "ko": "사 분 차이로! 근데 잠깐, 나한테 생각이 있어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "minutes",
+     "minute",
+     ""
+    ],
+    [
+     "attends",
+     "attend",
+     ""
+    ],
+    [
+     "idée",
+     "idée",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "minutes",
+     "minute",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "attends",
+     "attend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "idée",
+     "idée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Laquelle ?",
+   "rd": "라껠?",
+   "ko": "무슨 생각?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [],
+   "morph_tags": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Le bateau ! Y en a un ce soir, et on arrive demain matin.",
+   "rd": "르 바또! 양 나 앵 쓰 쑤아르, 에 옹 나리브 드맹 마땡.",
+   "ko": "배! 오늘 저녁에 한 편 있어, 내일 아침이면 도착해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "bateau",
+     "bateau",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ],
+    [
+     "arrive",
+     "arriver",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bateau",
+     "bateau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Y",
+     "y",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "arrive",
+     "arriver",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Le bateau ? Je déteste ça. Je suis malade quand ça bouge.",
+   "rd": "르 바또? 쥬 데떼스뜨 싸. 쥬 쒸 말라드 깡 싸 부쥬.",
+   "ko": "배? 나 배 진짜 싫어. 흔들리면 멀미한단 말이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "bateau",
+     "bateau",
+     ""
+    ],
+    [
+     "déteste",
+     "détester",
+     ""
+    ],
+    [
+     "malade",
+     "malade",
+     ""
+    ],
+    [
+     "bouge",
+     "bouge",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bateau",
+     "bateau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "déteste",
+     "détester",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "malade",
+     "malade",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "bouge",
+     "bouge",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Mais c'est mon rêve, une nuit en mer ! Et c'est pas dangereux.",
+   "rd": "메 쎄 몽 레브, 윈 뉘 앙 메르! 에 쎄 빠 당쥬뢰.",
+   "ko": "바다에서 하룻밤, 내 꿈이란 말이야! 위험하지도 않고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "rêve",
+     "rêve",
+     ""
+    ],
+    [
+     "nuit",
+     "nuit",
+     ""
+    ],
+    [
+     "mer",
+     "mer",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "dangereux",
+     "dangereux",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "rêve",
+     "rêve",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "nuit",
+     "nuit",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "mer",
+     "mer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dangereux",
+     "dangereux",
+     "ADJ",
+     "Gender=Masc"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Je sais. Mais ça vaut pas la peine, pour une nuit sans dormir.",
+   "rd": "쥬 쎄. 메 싸 보 빠 라 뻰, 뿌르 윈 뉘 쌍 도르미르.",
+   "ko": "알아. 그래도 한숨도 못 잘 밤을 보낼 만큼은 아니야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "vaut",
+     "valoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "peine",
+     "peine",
+     ""
+    ],
+    [
+     "nuit",
+     "nuit",
+     ""
+    ],
+    [
+     "dormir",
+     "dormir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "vaut",
+     "valoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "peine",
+     "peine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "nuit",
+     "nuit",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "dormir",
+     "dormir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Tu vas dormir, je te dis. La mer est super calme ce soir.",
+   "rd": "뛰 바 도르미르, 쥬 뜨 디. 라 메르 에 쒸뻬르 깔므 쓰 쑤아르.",
+   "ko": "잘 잘 거라니까. 오늘 저녁엔 바다가 엄청 잔잔해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "dormir",
+     "dormir",
+     ""
+    ],
+    [
+     "dis",
+     "dire",
+     ""
+    ],
+    [
+     "mer",
+     "mer",
+     ""
+    ],
+    [
+     "super",
+     "super",
+     ""
+    ],
+    [
+     "calme",
+     "calme",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vas",
+     "aller",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "dormir",
+     "dormir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "te",
+     "te",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mer",
+     "mer",
+     "ADJ",
+     "Gender=Masc|NumType=Ord|Number=Plur"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "super",
+     "super",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "calme",
+     "calme",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "T'en es certaine ?",
+   "rd": "땅 네 쎄르뗀?",
+   "ko": "확실해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "certaine",
+     "certaine",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "certaine",
+     "certaine",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Absolument. Et le prochain avion, c'est dans trois jours.",
+   "rd": "압쏠뤼망. 에 르 프로셴 아비옹, 쎄 당 트루아 쥬르.",
+   "ko": "완전. 그리고 다음 비행기는 사흘 뒤야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Absolument",
+     "absolument",
+     ""
+    ],
+    [
+     "prochain",
+     "prochain",
+     ""
+    ],
+    [
+     "avion",
+     "avion",
+     ""
+    ],
+    [
+     "jours",
+     "jour",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "prochain",
+     "prochain",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "avion",
+     "avion",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Trois jours ? Bon, d'accord pour le bateau.",
+   "rd": "트루아 쥬르? 봉, 다꼬르 뿌르 르 바또.",
+   "ko": "사흘? 알았어, 배 타자.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "jours",
+     "jour",
+     ""
+    ],
+    [
+     "accord",
+     "accord",
+     ""
+    ],
+    [
+     "bateau",
+     "bateau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bateau",
+     "bateau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Super ! Grâce à moi, tu vas voir la mer la nuit.",
+   "rd": "쒸뻬르! 그라쓰 아 무아, 뛰 바 부아르 라 메르 라 뉘.",
+   "ko": "좋았어! 내 덕분에 밤바다를 보게 되는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Grâce",
+     "grâce",
+     ""
+    ],
+    [
+     "voir",
+     "voir",
+     ""
+    ],
+    [
+     "mer",
+     "mer",
+     ""
+    ],
+    [
+     "nuit",
+     "nuit",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Grâce",
+     "grâce",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "vas",
+     "aller",
+     "PRON",
+     "Number=Plur|Person=3"
+    ],
+    [
+     "voir",
+     "voir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mer",
+     "mer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "nuit",
+     "nuit",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Grâce à toi, je vais surtout voir les toilettes.",
+   "rd": "그라쓰 아 뚜아, 쥬 베 쒸르뚜 부아르 레 뚜알렛.",
+   "ko": "네 덕분에 난 화장실만 실컷 보겠지.",
+   "note": "toilettes = 화장실",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Grâce",
+     "grâce",
+     ""
+    ],
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "surtout",
+     "surtout",
+     ""
+    ],
+    [
+     "voir",
+     "voir",
+     ""
+    ],
+    [
+     "toilettes",
+     "toilette",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Grâce",
+     "grâce",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "voir",
+     "voir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "toilettes",
+     "toilette",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1482 @@
+{
+ "id": "l3_shop_01",
+ "region": "R3",
+ "island": "shop",
+ "kind": "shadow",
+ "title": "은행에서 달러를 바꾸려는데 지폐에 얼룩이 있어서 기계가 안 받는다",
+ "emoji": "🛍️",
+ "scene": "은행 창구",
+ "where": "은행 창구",
+ "speakers": {
+  "A": "{name}",
+  "C": "Employé"
+ },
+ "register": "polite",
+ "expressions": [
+  "Je voudrais changer",
+  "Tant mieux",
+  "On dirait",
+  "en fait",
+  "Ce n'est pas ma décision",
+  "j'en fais quoi"
+ ],
+ "keys": [
+  {
+   "fr": "Je voudrais changer",
+   "turn": 2,
+   "ko": "~을 바꾸고 싶은데요 — 환전·교환을 부탁할 때"
+  },
+  {
+   "fr": "Tant mieux",
+   "turn": 4,
+   "ko": "잘됐네요, 다행이에요"
+  },
+  {
+   "fr": "On dirait",
+   "turn": 7,
+   "ko": "~인 것 같네요, ~처럼 보여요"
+  },
+  {
+   "fr": "en fait",
+   "turn": 8,
+   "ko": "사실은, 실은 — 앞말을 바로잡을 때"
+  },
+  {
+   "fr": "Ce n'est pas ma décision",
+   "turn": 9,
+   "ko": "제가 정하는 게 아니에요 — 규정 탓이라고 할 때"
+  },
+  {
+   "fr": "j'en fais quoi",
+   "turn": 12,
+   "ko": "이건 어떻게 하죠? — 처리할 방법을 물을 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonjour. C'est à vous. Je vous écoute.",
+   "rd": "봉쥬르. 쎄 따 부. 쥬 부 제꾸뜨.",
+   "ko": "안녕하세요. 손님 차례입니다. 말씀하세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "écoute",
+     "écoute",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2|PronType=Prs"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "écoute",
+     "écoute",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonjour. Je voudrais changer des dollars, s'il vous plaît. On m'a dit que votre banque le faisait.",
+   "rd": "봉쥬르. 쥬 부드레 샹제 데 돌라르, 씰 부 쁠레. 옹 마 디 끄 보트르 방끄 르 프제.",
+   "ko": "안녕하세요. 달러를 좀 바꾸고 싶은데요. 이 은행에서 해 준다고 들었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "voudrais",
+     "vouloir",
+     ""
+    ],
+    [
+     "changer",
+     "changer",
+     ""
+    ],
+    [
+     "dollars",
+     "dollar",
+     ""
+    ],
+    [
+     "plaît",
+     "plaire",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "banque",
+     "banque",
+     ""
+    ],
+    [
+     "faisait",
+     "faire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "voudrais",
+     "vouloir",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "changer",
+     "changer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "dollars",
+     "dollar",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "plaît",
+     "plaît",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "banque",
+     "banque",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "faisait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Bien sûr. Vous avez de la chance, on vient de finir la mise à jour du système. Ce matin, rien ne marchait.",
+   "rd": "비앵 쒸르. 부 자베 들 라 샹쓰, 옹 비앵 드 피니르 라 미즈 아 쥬르 뒤 씨스뗌. 쓰 마땡, 리앵 느 마르셰.",
+   "ko": "물론이죠. 운이 좋으시네요, 방금 시스템 업데이트가 끝났거든요. 오전에는 아무것도 안 됐어요.",
+   "note": "mise à jour = 업데이트",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Bien",
+     "bien",
+     ""
+    ],
+    [
+     "sûr",
+     "sûr",
+     ""
+    ],
+    [
+     "chance",
+     "chance",
+     ""
+    ],
+    [
+     "vient",
+     "venir",
+     ""
+    ],
+    [
+     "finir",
+     "finir",
+     ""
+    ],
+    [
+     "mise",
+     "mise",
+     ""
+    ],
+    [
+     "jour",
+     "jour",
+     ""
+    ],
+    [
+     "système",
+     "système",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "marchait",
+     "marcher",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "sûr",
+     "sûr",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "chance",
+     "chance",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "vient",
+     "venir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "finir",
+     "finir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mise",
+     "mise",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "jour",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "système",
+     "système",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "marchait",
+     "marcher",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Tant mieux. Voilà, un billet de cent.",
+   "rd": "땅 미외. 부알라, 앵 비예 드 쌍.",
+   "ko": "다행이네요. 여기요, 백 달러짜리 한 장이에요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tant",
+     "tant",
+     ""
+    ],
+    [
+     "mieux",
+     "mieux",
+     ""
+    ],
+    [
+     "Voilà",
+     "voilà",
+     ""
+    ],
+    [
+     "billet",
+     "billet",
+     ""
+    ],
+    [
+     "cent",
+     "cent",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "billet",
+     "billet",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "cent",
+     "cent",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Merci. Attendez... Il y a une trace étrange sur celui-ci.",
+   "rd": "메르씨. 아땅데… 일 리 아 윈 트라쓰 에트랑쥬 쒸르 쓸뤼 씨.",
+   "ko": "감사합니다. 잠깐만요… 이 지폐에 이상한 자국이 있네요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Attendez",
+     "attendez",
+     ""
+    ],
+    [
+     "trace",
+     "trace",
+     ""
+    ],
+    [
+     "étrange",
+     "étrange",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Attendez",
+     "attendez",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "trace",
+     "trace",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "étrange",
+     "étrange",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "celui-ci",
+     "celui-ci",
+     "PRON",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Une trace ? Où ça ?",
+   "rd": "윈 트라쓰? 우 싸?",
+   "ko": "자국이요? 어디요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "trace",
+     "trace",
+     ""
+    ],
+    [
+     "Où",
+     "où",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "trace",
+     "trace",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Là, dans le coin. On dirait du café.",
+   "rd": "라, 당 르 꾸앵. 옹 디레 뒤 까페.",
+   "ko": "여기, 귀퉁이에요. 커피 같은데요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Là",
+     "là",
+     ""
+    ],
+    [
+     "coin",
+     "coin",
+     ""
+    ],
+    [
+     "dirait",
+     "dire",
+     ""
+    ],
+    [
+     "café",
+     "café",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "coin",
+     "coin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "dirait",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "café",
+     "café",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "C'est probablement du thé, en fait. Mais c'est un vrai billet, je vous le promets !",
+   "rd": "쎄 프로바블르망 뒤 떼, 앙 페뜨. 메 쎄 땡 브레 비예, 쥬 불 르 프로메!",
+   "ko": "사실 아마 홍차일 거예요. 그래도 진짜 지폐예요, 정말이에요!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "probablement",
+     "probablement",
+     ""
+    ],
+    [
+     "thé",
+     "thé",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "vrai",
+     "vrai",
+     ""
+    ],
+    [
+     "billet",
+     "billet",
+     ""
+    ],
+    [
+     "promets",
+     "promet",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "thé",
+     "thé",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "fait",
+     "fait",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "billet",
+     "billet",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "promets",
+     "promet",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Je vous crois. Mais avec une trace comme ça, la machine le refuse. Ce n'est pas ma décision, vous savez.",
+   "rd": "쥬 부 크루아. 메 아벡 윈 트라쓰 꼼 싸, 라 마신 르 르퓌즈. 쓰 네 빠 마 데씨지옹, 부 싸베.",
+   "ko": "믿어요. 그런데 이런 자국이 있으면 기계가 안 받아요. 제가 정하는 게 아니라서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "crois",
+     "croire",
+     ""
+    ],
+    [
+     "trace",
+     "trace",
+     ""
+    ],
+    [
+     "machine",
+     "machine",
+     ""
+    ],
+    [
+     "refuse",
+     "refuser",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "décision",
+     "décision",
+     ""
+    ],
+    [
+     "savez",
+     "savoir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "crois",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "trace",
+     "trace",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "machine",
+     "machine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "refuse",
+     "refuser",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Ce",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "décision",
+     "décision",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "savez",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Et si j'en ai un autre ? Un instant... Voilà. Celui-ci est propre.",
+   "rd": "에 씨 쟝 네 앵 노트르? 앵 냉스땅… 부알라. 쓸뤼 씨 에 프로프르.",
+   "ko": "다른 게 있으면요? 잠시만요… 여기요. 이건 깨끗해요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "autre",
+     "autre",
+     ""
+    ],
+    [
+     "instant",
+     "instant",
+     ""
+    ],
+    [
+     "propre",
+     "propre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "autre",
+     "autre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "instant",
+     "instant",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "-",
+     "-",
+     "PRON",
+     "Gender=Masc|Number=Plur|PronType=Dem"
+    ],
+    [
+     "ci",
+     "ci",
+     "PRON",
+     "Gender=Masc|Number=Plur|PronType=Dem"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "propre",
+     "propre",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Parfait, la machine le prend. Signez ici, s'il vous plaît.",
+   "rd": "빠르페, 라 마신 르 프랑. 씨녜 이씨, 씰 부 쁠레.",
+   "ko": "좋습니다, 기계가 받네요. 여기 서명해 주세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Parfait",
+     "parfait",
+     ""
+    ],
+    [
+     "machine",
+     "machine",
+     ""
+    ],
+    [
+     "prend",
+     "prendre",
+     ""
+    ],
+    [
+     "Signez",
+     "signer",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "plaît",
+     "plaire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Parfait",
+     "parfaire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "machine",
+     "machine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "prend",
+     "prend",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Signez",
+     "signer",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "plaît",
+     "plaire",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Merci. Et l'autre billet, j'en fais quoi ?",
+   "rd": "메르씨. 에 로트르 비예, 쟝 페 꾸아?",
+   "ko": "감사합니다. 그럼 다른 지폐는 어떻게 하죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "autre",
+     "autre",
+     ""
+    ],
+    [
+     "billet",
+     "billet",
+     ""
+    ],
+    [
+     "fais",
+     "faire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "autre",
+     "autre",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "billet",
+     "billet",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "fais",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Gardez-le pour vos prochaines vacances. Là-bas, personne ne regardera le coin.",
+   "rd": "가르데 르 뿌르 보 프로셴 바깡쓰. 라 바, 뻬르쏜 느 르가르드라 르 꾸앵.",
+   "ko": "다음 휴가 때 쓰세요. 거기서는 아무도 귀퉁이를 안 볼 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "prochaines",
+     "prochain",
+     ""
+    ],
+    [
+     "vacances",
+     "vacances",
+     ""
+    ],
+    [
+     "Là",
+     "là",
+     ""
+    ],
+    [
+     "bas",
+     "bas",
+     ""
+    ],
+    [
+     "personne",
+     "personne",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "regardera",
+     "regarder",
+     ""
+    ],
+    [
+     "coin",
+     "coin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-",
+     "-",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vos",
+     "votre",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "prochaines",
+     "prochain",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "vacances",
+     "vacance",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "-",
+     "-",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bas",
+     "bas",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "personne",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "regardera",
+     "regarder",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "coin",
+     "coin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Bonne idée. Et la prochaine fois, je bois mon thé loin de mon argent.",
+   "rd": "본 이데. 에 라 프로셴 푸아, 쥬 부아 몽 떼 루앵 드 모 나르쟝.",
+   "ko": "좋은 생각이네요. 다음부터는 차를 돈에서 멀찍이 떨어져서 마실게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bonne",
+     "bon",
+     ""
+    ],
+    [
+     "idée",
+     "idée",
+     ""
+    ],
+    [
+     "prochaine",
+     "prochain",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "bois",
+     "boire",
+     ""
+    ],
+    [
+     "thé",
+     "thé",
+     ""
+    ],
+    [
+     "loin",
+     "loin",
+     ""
+    ],
+    [
+     "argent",
+     "argent",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bonne",
+     "bon",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "idée",
+     "idée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "prochaine",
+     "prochain",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "bois",
+     "boire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "argent",
+     "argent",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "fr": "Très bien.",
+   "rd": "트레 비앵.",
+   "ko": "잘 생각하셨어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ]
+   ],
+   "morph_tags": []
+  }
+ ]
+}

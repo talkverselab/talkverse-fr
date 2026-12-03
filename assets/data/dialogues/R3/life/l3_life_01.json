@@ -1,0 +1,1306 @@
+{
+ "id": "l3_life_01",
+ "region": "R3",
+ "island": "life",
+ "kind": "shadow",
+ "title": "사흘째 아픈 이 때문에 치과에 갔는데 원인이 팝콘이다",
+ "emoji": "🏠",
+ "scene": "치과 진료실",
+ "where": "치과 진료실",
+ "speakers": {
+  "A": "{name}",
+  "C": "Dentiste"
+ },
+ "register": "polite",
+ "expressions": [
+  "où avez-vous mal ?",
+  "me fait mal",
+  "N'ayez pas peur",
+  "pour tout vous dire",
+  "n'a rien du tout",
+  "Tant mieux"
+ ],
+ "keys": [
+  {
+   "fr": "où avez-vous mal ?",
+   "turn": 1,
+   "ko": "어디가 아프세요? — avoir mal = 아프다"
+  },
+  {
+   "fr": "me fait mal",
+   "turn": 2,
+   "ko": "(나를) 아프게 하다 — 아픈 곳 + me fait mal"
+  },
+  {
+   "fr": "N'ayez pas peur",
+   "turn": 5,
+   "ko": "겁내지 마세요"
+  },
+  {
+   "fr": "pour tout vous dire",
+   "turn": 6,
+   "ko": "솔직히 말씀드리면 — 속마음을 털어놓을 때"
+  },
+  {
+   "fr": "n'a rien du tout",
+   "turn": 9,
+   "ko": "아무 문제도 없다"
+  },
+  {
+   "fr": "Tant mieux",
+   "turn": 13,
+   "ko": "다행이네요, 잘됐네요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonjour, asseyez-vous. Alors, dites-moi, où avez-vous mal ?",
+   "rd": "봉쥬르, 아쎄이예 부. 알로르, 디뜨 무아, 우 아베 부 말?",
+   "ko": "안녕하세요, 앉으세요. 자, 말씀해 보세요, 어디가 아프세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "où",
+     "où",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "avez",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonjour. J'ai une dent qui me fait mal depuis trois jours.",
+   "rd": "봉쥬르. 줴 윈 당 끼 므 페 말 드쀠 트루아 쥬르.",
+   "ko": "안녕하세요. 사흘 전부터 이 하나가 아파요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "dent",
+     "dent",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ],
+    [
+     "jours",
+     "jour",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "dent",
+     "dent",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "De quel côté ?",
+   "rd": "드 껠 꼬떼?",
+   "ko": "어느 쪽이요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "côté",
+     "côté",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "quel",
+     "quel",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Int"
+    ],
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "En bas, à droite. La douleur ne cesse jamais, même la nuit.",
+   "rd": "앙 바, 아 드루아뜨. 라 둘뢰르 느 쎄쓰 쟈메, 멤 라 뉘.",
+   "ko": "아래, 오른쪽이요. 통증이 멈추질 않아요, 밤에도요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "bas",
+     "bas",
+     ""
+    ],
+    [
+     "droite",
+     "droite",
+     ""
+    ],
+    [
+     "douleur",
+     "douleur",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "cesse",
+     "cesser",
+     ""
+    ],
+    [
+     "jamais",
+     "jamais",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "nuit",
+     "nuit",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "bas",
+     "bas",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "droite",
+     "droite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "douleur",
+     "douleur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "cesse",
+     "cesser",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "nuit",
+     "nuit",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Très bien. Ouvrez la bouche. N'ayez pas peur, je m'approche juste pour regarder.",
+   "rd": "트레 비앵. 우브레 라 부슈. 네이예 빠 뾔르, 쥬 마프로슈 쥐스뜨 뿌르 르가르데.",
+   "ko": "좋습니다. 입 벌리세요. 겁내지 마세요, 그냥 보려고 가까이 가는 거예요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "Ouvrez",
+     "ouvrir",
+     ""
+    ],
+    [
+     "bouche",
+     "bouche",
+     ""
+    ],
+    [
+     "N'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "peur",
+     "peur",
+     ""
+    ],
+    [
+     "approche",
+     "approche",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "regarder",
+     "regarder",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ouvrez",
+     "ouvrir",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "bouche",
+     "bouche",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ayez",
+     "avoir",
+     "AUX",
+     "Mood=Sub|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "peur",
+     "peur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "approche",
+     "approche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "regarder",
+     "regarder",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Vous êtes sûre ? J'ai un peu peur, pour tout vous dire.",
+   "rd": "부 제뜨 쒸르? 줴 앵 뾔 뾔르, 뿌르 뚜 부 디르.",
+   "ko": "정말이죠? 솔직히 말씀드리면 좀 무서워요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sûre",
+     "sûr",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "peur",
+     "peur",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "êtes",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sûre",
+     "sûr",
+     "VERB",
+     "Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "peur",
+     "peur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Tout le monde a peur ici, c'est normal. Ah, je vois. Vous avez mangé du pop-corn ces derniers jours ?",
+   "rd": "뚜 르 몽드 아 뾔르 이씨, 쎄 노르말. 아, 쥬 부아. 부 자베 망졔 뒤 뽑꼬른 쎄 데르니에 쥬르?",
+   "ko": "여기선 다들 무서워해요, 당연한 거예요. 아, 알겠네요. 요 며칠 사이에 팝콘 드셨어요?",
+   "note": "pop-corn = 팝콘",
+   "tags": [],
+   "new": [],
+   "emotion": "",
+   "lemmas": [
+    [
+     "Tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "peur",
+     "peur",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "normal",
+     "normal",
+     ""
+    ],
+    [
+     "vois",
+     "voir",
+     ""
+    ],
+    [
+     "mangé",
+     "manger",
+     ""
+    ],
+    [
+     "pop",
+     "pop",
+     ""
+    ],
+    [
+     "derniers",
+     "dernier",
+     ""
+    ],
+    [
+     "jours",
+     "jour",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "peur",
+     "peur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "normal",
+     "normal",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vois",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mangé",
+     "manger",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "pop",
+     "pop",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ces",
+     "ce",
+     "DET",
+     "Number=Plur|PronType=Dem"
+    ],
+    [
+     "derniers",
+     "dernier",
+     "ADJ",
+     "Gender=Masc|NumType=Ord|Number=Plur"
+    ],
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Euh… oui, au cinéma, il y a trois jours. Pourquoi ?",
+   "rd": "외… 위, 오 씨네마, 일 리 아 트루아 쥬르. 뿌르꾸아?",
+   "ko": "어… 네, 사흘 전에 영화관에서요. 왜요?",
+   "note": "cinéma = 영화관",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Euh",
+     "euh",
+     ""
+    ],
+    [
+     "cinéma",
+     "cinéma",
+     ""
+    ],
+    [
+     "jours",
+     "jour",
+     ""
+    ],
+    [
+     "Pourquoi",
+     "pourquoi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Euh",
+     "euh",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "cinéma",
+     "cinéma",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Il y en a un petit bout juste là, sous la dent. Votre dent n'a rien du tout.",
+   "rd": "일 리 앙 나 앵 쁘띠 부 쥐스뜨 라, 쑤 라 당. 보트르 당 나 리앵 뒤 뚜.",
+   "ko": "그 조각이 딱 여기, 이 밑에 끼어 있어요. 이는 아무 문제 없어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "petit",
+     "petit",
+     ""
+    ],
+    [
+     "bout",
+     "bout",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ],
+    [
+     "dent",
+     "dent",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "petit",
+     "petit",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bout",
+     "bout",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "dent",
+     "dent",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Votre",
+     "votre",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "dent",
+     "dent",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "tout",
+     "tout",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "C'est vrai ? Trois jours de douleur pour du pop-corn ?",
+   "rd": "쎄 브레? 트루아 쥬르 드 둘뢰르 뿌르 뒤 뽑꼬른?",
+   "ko": "정말요? 팝콘 때문에 사흘을 아팠다고요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "vrai",
+     "vrai",
+     ""
+    ],
+    [
+     "jours",
+     "jour",
+     ""
+    ],
+    [
+     "douleur",
+     "douleur",
+     ""
+    ],
+    [
+     "pop",
+     "pop",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vrai",
+     "vrai",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "jours",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "douleur",
+     "douleur",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "pop",
+     "pop",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Ça arrive très souvent, je vous assure. Voilà, c'est enlevé.",
+   "rd": "싸 아리브 트레 쑤방, 쥬 부 자쒸르. 부알라, 쎄 땅르베.",
+   "ko": "정말 자주 있는 일이에요. 자, 뺐습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "arrive",
+     "arriver",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "souvent",
+     "souvent",
+     ""
+    ],
+    [
+     "assure",
+     "assurer",
+     ""
+    ],
+    [
+     "Voilà",
+     "voilà",
+     ""
+    ],
+    [
+     "enlevé",
+     "enlever",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "arrive",
+     "arriver",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "assure",
+     "assurer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "enlevé",
+     "enlever",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Déjà ? Je n'ai rien senti.",
+   "rd": "데쟈? 쥬 네 리앵 쌍띠.",
+   "ko": "벌써요? 아무 느낌도 없었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Déjà",
+     "déjà",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Tant mieux. Prenez quand même soin de vos dents, et revenez dans six mois.",
+   "rd": "땅 미외. 프르네 깡 멤 쑤앵 드 보 당, 에 르브네 당 씨 무아.",
+   "ko": "다행이네요. 그래도 이 관리 잘하시고, 여섯 달 뒤에 다시 오세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Tant",
+     "tant",
+     ""
+    ],
+    [
+     "mieux",
+     "mieux",
+     ""
+    ],
+    [
+     "Prenez",
+     "prendre",
+     ""
+    ],
+    [
+     "quand",
+     "quand",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "soin",
+     "soin",
+     ""
+    ],
+    [
+     "dents",
+     "dent",
+     ""
+    ],
+    [
+     "revenez",
+     "revenir",
+     ""
+    ],
+    [
+     "mois",
+     "mois",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Prenez",
+     "prendre",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "même",
+     "même",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "soin",
+     "soin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "vos",
+     "votre",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "dents",
+     "dent",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "revenez",
+     "revenir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "mois",
+     "mois",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Promis. Et la prochaine fois, au cinéma, je ne mangerai rien.",
+   "rd": "프로미. 에 라 프로셴 푸아, 오 씨네마, 쥬 느 망쥬레 리앵.",
+   "ko": "약속할게요. 그리고 다음엔 영화관에서 아무것도 안 먹을게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "prochaine",
+     "prochain",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
+     ""
+    ],
+    [
+     "cinéma",
+     "cinéma",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "mangerai",
+     "manger",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "prochaine",
+     "prochain",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "cinéma",
+     "cinéma",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "mangerai",
+     "manger",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

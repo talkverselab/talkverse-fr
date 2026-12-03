@@ -1,0 +1,588 @@
+{
+ "id": "l1_meet_03",
+ "region": "R1",
+ "island": "meet",
+ "kind": "shadow",
+ "title": "길에서 레아가 나를 아는 사람인 줄 알고 불러 세운다",
+ "emoji": "👋",
+ "scene": "길거리",
+ "where": "길거리",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "expressions": [
+  "l'an dernier",
+  "Je crois pas",
+  "Pas mal",
+  "Si, si"
+ ],
+ "keys": [
+  {
+   "fr": "l'an dernier",
+   "turn": 3,
+   "ko": "작년에 — 지난해 일을 말할 때"
+  },
+  {
+   "fr": "Je crois pas",
+   "turn": 4,
+   "ko": "아닌 것 같은데 — 부드럽게 아니라고 할 때"
+  },
+  {
+   "fr": "Pas mal",
+   "turn": 7,
+   "ko": "괜찮아, 꽤 좋아 — 좋다는 말을 살짝 눌러서 할 때"
+  },
+  {
+   "fr": "Si, si",
+   "turn": 8,
+   "ko": "아니야, 맞아 — 상대가 아니라고 한 말을 뒤집을 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Attends ! C'est moi, Léa !",
+   "rd": "아땅! 쎄 무아, 레아!",
+   "ko": "잠깐만! 나야, 레아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Attends",
+     "attend",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Attends",
+     "attend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Moi ? On se connaît ?",
+   "rd": "무아? 옹 쓰 꼬네?",
+   "ko": "나? 우리 아는 사이야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "connaît",
+     "connaître",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "connaît",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Mais oui ! On s'est vus chez Théo, l'an dernier. Non ?",
+   "rd": "메 위! 옹 쎄 뷔 셰 떼오, 랑 데르니에. 농?",
+   "ko": "그럼! 작년에 테오네 집에서 봤잖아. 아니야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "vus",
+     "voir",
+     ""
+    ],
+    [
+     "an",
+     "an",
+     ""
+    ],
+    [
+     "dernier",
+     "dernier",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "oui",
+     "oui",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "On",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "s'",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vus",
+     "voir",
+     "VERB",
+     "Tense=Past|VerbForm=Part"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "an",
+     "an",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "dernier",
+     "dernier",
+     "ADJ",
+     "Gender=Masc|NumType=Ord|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Je crois pas. Je connais aucun Théo.",
+   "rd": "쥬 크루아 빠. 쥬 꼬네 오깽 떼오.",
+   "ko": "아닌 것 같은데. 난 테오라는 사람 몰라.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "crois",
+     "croire",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "Théo",
+     "théo",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crois",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "connais",
+     "connaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "aucun",
+     "aucun",
+     "DET",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Théo",
+     "théo",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Non ? Désolée ! Je cherche un ami, et il est comme toi.",
+   "rd": "농? 데졸레! 쥬 셰르슈 앵 나미, 에 일 레 꼼 뚜아.",
+   "ko": "아니야? 미안! 친구를 찾는 중인데, 너랑 똑같이 생겼거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Désolée",
+     "désolée",
+     ""
+    ],
+    [
+     "cherche",
+     "cherche",
+     ""
+    ],
+    [
+     "ami",
+     "ami",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Désolée",
+     "désolée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "cherche",
+     "cherche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "ami",
+     "ami",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Comme moi ? Il est beau, alors.",
+   "rd": "꼼 무아? 일 레 보, 알로르.",
+   "ko": "나랑? 그럼 잘생겼겠네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "beau",
+     "beau",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "beau",
+     "beau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Pas mal, oui. Mais toi, t'es mieux… J'ai rien dit !",
+   "rd": "빠 말, 위. 메 뚜아, 떼 미외… 줴 리앵 디!",
+   "ko": "응, 괜찮지. 근데 네가 더 낫다… 나 아무 말도 안 했어!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ],
+    [
+     "mieux",
+     "mieux",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Si, si, j'ai entendu. Et ton ami, tu le cherches encore ?",
+   "rd": "씨, 씨, 줴 앙땅뒤. 에 똥 나미, 뛰 르 셰르슈 앙꼬르?",
+   "ko": "아니, 다 들었어. 그래서 그 친구는 계속 찾을 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "entendu",
+     "entendre",
+     ""
+    ],
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "ami",
+     "ami",
+     ""
+    ],
+    [
+     "cherches",
+     "cherche",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "entendu",
+     "entendre",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ton",
+     "ton",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "ami",
+     "ami",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tu",
+     "taire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "cherches",
+     "cherche",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Quel ami ?",
+   "rd": "껠라미?",
+   "ko": "무슨 친구?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ami",
+     "ami",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Quel",
+     "quel",
+     "DET",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ami",
+     "ami",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

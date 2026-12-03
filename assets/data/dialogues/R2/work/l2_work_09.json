@@ -1,0 +1,1052 @@
+{
+ "id": "l2_work_09",
+ "region": "R2",
+ "island": "work",
+ "kind": "shadow",
+ "title": "보고서를 쓰는 줄 알았던 위고가 사무실에서 살인 사건 이야기를 쓰고 있다",
+ "emoji": "💼",
+ "scene": "사무실",
+ "where": "사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "expressions": [
+  "tomber amoureux de",
+  "personne le sait",
+  "je te donne un rôle",
+  "Ça dépend"
+ ],
+ "keys": [
+  {
+   "fr": "tomber amoureux de",
+   "turn": 2,
+   "ko": "~에게 반하다, 사랑에 빠지다"
+  },
+  {
+   "fr": "personne le sait",
+   "turn": 8,
+   "ko": "아무도 몰라 — 비밀이라고 할 때"
+  },
+  {
+   "fr": "je te donne un rôle",
+   "turn": 10,
+   "ko": "너한테 역할 하나 줄게 — 끼워 주겠다고 꾈 때"
+  },
+  {
+   "fr": "Ça dépend",
+   "turn": 12,
+   "ko": "그건 봐서 — 조건에 달렸다고 할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Hugo, t'as fini le rapport ? Le chef le veut à midi.",
+   "rd": "위고, 따 피니 르 라뽀르? 르 셰프 르 뵈 아 미디.",
+   "ko": "위고, 보고서 다 했어? 팀장님이 열두 시까지 달래.",
+   "note": "rapport = 보고서",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "fini",
+     "finir",
+     ""
+    ],
+    [
+     "rapport",
+     "rapport",
+     ""
+    ],
+    [
+     "chef",
+     "chef",
+     ""
+    ],
+    [
+     "veut",
+     "vouloir",
+     ""
+    ],
+    [
+     "midi",
+     "midi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fini",
+     "finir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "rapport",
+     "rapport",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "chef",
+     "chef",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "veut",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "midi",
+     "midi",
+     "NOUN",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Presque. Dis, un juge, ça peut tomber amoureux de la victime ?",
+   "rd": "프레스끄. 디, 앵 쥐쥬, 싸 뾔 똥베 아무뢰 들 라 빅띰?",
+   "ko": "거의. 있잖아, 판사가 피해자한테 반할 수도 있나?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Presque",
+     "presque",
+     ""
+    ],
+    [
+     "juge",
+     "juge",
+     ""
+    ],
+    [
+     "peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "tomber",
+     "tomber",
+     ""
+    ],
+    [
+     "victime",
+     "victime",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "juge",
+     "juge",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "peut",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tomber",
+     "tomber",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "amoureux",
+     "amoureux",
+     "PRON",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "victime",
+     "victime",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Quoi ?",
+   "rd": "꾸아?",
+   "ko": "뭐?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "morph_tags": [
+    [
+     "Quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Dans mon histoire. Y a un meurtre, et le juge…",
+   "rd": "당 모 니스뚜아르. 야 앵 뫼르트르, 에 르 쥐쥬…",
+   "ko": "내 이야기에서. 살인 사건이 있고, 판사가…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "histoire",
+     "histoire",
+     ""
+    ],
+    [
+     "meurtre",
+     "meurtre",
+     ""
+    ],
+    [
+     "juge",
+     "juge",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "histoire",
+     "histoire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Y",
+     "y",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "meurtre",
+     "meurtre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "juge",
+     "juge",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Attends. T'écris une histoire de meurtre au bureau ?",
+   "rd": "아땅. 떼크리 윈 이스뚜아르 드 뫼르트르 오 뷔로?",
+   "ko": "잠깐. 너 사무실에서 살인 사건 이야기를 쓰고 있어?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Attends",
+     "attend",
+     ""
+    ],
+    [
+     "écris",
+     "écrire",
+     ""
+    ],
+    [
+     "histoire",
+     "histoire",
+     ""
+    ],
+    [
+     "meurtre",
+     "meurtre",
+     ""
+    ],
+    [
+     "bureau",
+     "bureau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Attends",
+     "attend",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "écris",
+     "écrire",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "histoire",
+     "histoire",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "meurtre",
+     "meurtre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bureau",
+     "bureau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Chut ! Ouais. Le juge cherche la vérité, mais la victime est pas vraiment morte.",
+   "rd": "슈뜨! 웨. 르 쥐쥬 셰르슈 라 베리떼, 메 라 빅띰 에 빠 브레망 모르뜨.",
+   "ko": "쉿! 응. 판사는 진실을 찾는데, 피해자가 사실은 안 죽었어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Chut",
+     "chut",
+     ""
+    ],
+    [
+     "Ouais",
+     "ouais",
+     ""
+    ],
+    [
+     "juge",
+     "juge",
+     ""
+    ],
+    [
+     "cherche",
+     "cherche",
+     ""
+    ],
+    [
+     "vérité",
+     "vérité",
+     ""
+    ],
+    [
+     "victime",
+     "victime",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "vraiment",
+     "vraiment",
+     ""
+    ],
+    [
+     "morte",
+     "mort",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Chut",
+     "chut",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Ouais",
+     "ouai",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "juge",
+     "juge",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "cherche",
+     "cherche",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "vérité",
+     "vérité",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "victime",
+     "victime",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "morte",
+     "mort",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Elle est pas morte ? C'est plus un meurtre, alors.",
+   "rd": "엘 레 빠 모르뜨? 쎄 쁠뤼 앵 뫼르트르, 알로르.",
+   "ko": "안 죽었어? 그럼 살인이 아니잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "morte",
+     "mourir",
+     ""
+    ],
+    [
+     "plus",
+     "plus",
+     ""
+    ],
+    [
+     "meurtre",
+     "meurtre",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "morte",
+     "mourir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "meurtre",
+     "meurtre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Si, mais ça, personne le sait. Sauf un agent secret, qui l'a sauvée.",
+   "rd": "씨, 메 싸, 뻬르쏜 르 쎄. 쏘프 앵 나쟝 쓰크레, 끼 라 쏘베.",
+   "ko": "맞는데, 그걸 아무도 몰라. 그 여자를 구한 비밀 요원만 빼고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "personne",
+     "personne",
+     ""
+    ],
+    [
+     "sait",
+     "savoir",
+     ""
+    ],
+    [
+     "agent",
+     "agent",
+     ""
+    ],
+    [
+     "secret",
+     "secret",
+     ""
+    ],
+    [
+     "sauvée",
+     "sauver",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ça",
+     "ça",
+     "ADJ",
+     "Number=Plur"
+    ],
+    [
+     "personne",
+     "personne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "sait",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "secret",
+     "secret",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sauvée",
+     "sauver",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Et le rapport, qui va le sauver ?",
+   "rd": "에 르 라뽀르, 끼 바 르 쏘베?",
+   "ko": "그럼 보고서는 누가 구해 주는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "rapport",
+     "rapport",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "sauver",
+     "sauver",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "rapport",
+     "rapport",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "sauver",
+     "sauver",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Toi ? Allez, je te donne un rôle. Tu deviens le chef de la police.",
+   "rd": "뚜아? 알레, 쥬 뜨 돈 앵 롤. 뛰 드비앵 르 셰프 들 라 뽈리쓰.",
+   "ko": "네가? 자, 너한테 역할 하나 줄게. 넌 경찰서장이 되는 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Allez",
+     "aller",
+     ""
+    ],
+    [
+     "donne",
+     "donne",
+     ""
+    ],
+    [
+     "rôle",
+     "rôle",
+     ""
+    ],
+    [
+     "deviens",
+     "devenir",
+     ""
+    ],
+    [
+     "chef",
+     "chef",
+     ""
+    ],
+    [
+     "police",
+     "police",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Allez",
+     "aller",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "donne",
+     "donne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "rôle",
+     "rôle",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "deviens",
+     "devenir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "chef",
+     "chef",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "police",
+     "police",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Le chef ? Bon… Mais je meurs pas à la fin, hein ?",
+   "rd": "르 셰프? 봉… 메 쥬 뫼르 빠 아 라 팽, 앵?",
+   "ko": "서장? 음… 근데 나 마지막에 죽는 건 아니지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "chef",
+     "chef",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "meurs",
+     "mourir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "fin",
+     "fin",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "chef",
+     "chef",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|NumType=Ord|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "meurs",
+     "mourir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fin",
+     "fin",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "hein",
+     "hein",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Ça dépend. Tu finis le rapport avant midi ?",
+   "rd": "싸 데빵. 뛰 피니 르 라뽀르 아방 미디?",
+   "ko": "그건 봐서. 열두 시 전에 보고서 끝내 줄 거야?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dépend",
+     "dépendre",
+     ""
+    ],
+    [
+     "rapport",
+     "rapport",
+     ""
+    ],
+    [
+     "midi",
+     "midi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "dépend",
+     "dépendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "rapport",
+     "rapport",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "midi",
+     "midi",
+     "NOUN",
+     "Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

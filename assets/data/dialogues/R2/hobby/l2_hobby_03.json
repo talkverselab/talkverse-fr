@@ -1,0 +1,1070 @@
+{
+ "id": "l2_hobby_03",
+ "region": "R2",
+ "island": "hobby",
+ "kind": "shadow",
+ "title": "벼룩시장에서 오래된 카메라를 두고 주인과 값을 흥정한다",
+ "emoji": "🎨",
+ "scene": "주말 벼룩시장",
+ "where": "주말 벼룩시장",
+ "speakers": {
+  "A": "{name}",
+  "C": "Vendeur"
+ },
+ "register": "polite",
+ "expressions": [
+  "tout est à vendre",
+  "Je m'en suis servi",
+  "ça irait",
+  "Pas moyen",
+  "De toute façon"
+ ],
+ "keys": [
+  {
+   "fr": "tout est à vendre",
+   "turn": 2,
+   "ko": "전부 파는 거예요 — à + 동사: ~할 것"
+  },
+  {
+   "fr": "Je m'en suis servi",
+   "turn": 6,
+   "ko": "그걸 썼어요 — se servir de: ~을 쓰다"
+  },
+  {
+   "fr": "ça irait",
+   "turn": 9,
+   "ko": "괜찮을까요? — 조심스럽게 제안할 때"
+  },
+  {
+   "fr": "Pas moyen",
+   "turn": 10,
+   "ko": "안 돼요, 절대 못 해요"
+  },
+  {
+   "fr": "De toute façon",
+   "turn": 13,
+   "ko": "어차피, 어쨌든"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour. Excusez-moi, vous vendez cet appareil photo ?",
+   "rd": "봉쥬르. 엑스뀌제 무아, 부 방데 쎄 따빠레이 포또?",
+   "ko": "안녕하세요. 실례지만 이 카메라 파시는 거예요?",
+   "note": "appareil photo = 카메라",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "vendez",
+     "vendre",
+     ""
+    ],
+    [
+     "appareil",
+     "appareil",
+     ""
+    ],
+    [
+     "photo",
+     "photo",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "vendez",
+     "vendre",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cet",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "appareil",
+     "appareil",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "photo",
+     "photo",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Bien sûr, tout est à vendre ici. Lequel ? Le noir ou le petit ?",
+   "rd": "비앵 쉬르, 뚜 떼 따 방드르 이씨. 르껠? 르 누아르 우 르 쁘띠?",
+   "ko": "그럼요, 여기 있는 건 다 팝니다. 어느 거요? 검은 거, 아니면 작은 거?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Bien",
+     "bien",
+     ""
+    ],
+    [
+     "sûr",
+     "sûr",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "vendre",
+     "vendre",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ],
+    [
+     "noir",
+     "noir",
+     ""
+    ],
+    [
+     "petit",
+     "petit",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "sûr",
+     "sûr",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vendre",
+     "vendre",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "noir",
+     "noir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "petit",
+     "petit",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Le petit. Il est ancien, non ?",
+   "rd": "르 쁘띠. 일 레 땅씨앵, 농?",
+   "ko": "작은 거요. 오래된 거죠?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "petit",
+     "petit",
+     ""
+    ],
+    [
+     "ancien",
+     "ancien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "petit",
+     "petit",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ancien",
+     "ancien",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Très ancien. C'est un appareil allemand, il a presque mon âge.",
+   "rd": "트레 장씨앵. 쎄 땅 나빠레이 알망, 일 라 프레스끄 몽 나쥬.",
+   "ko": "아주 오래됐죠. 독일제인데, 나이가 거의 나만큼 됩니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "ancien",
+     "ancien",
+     ""
+    ],
+    [
+     "appareil",
+     "appareil",
+     ""
+    ],
+    [
+     "allemand",
+     "allemand",
+     ""
+    ],
+    [
+     "presque",
+     "presque",
+     ""
+    ],
+    [
+     "âge",
+     "âge",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ancien",
+     "ancien",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "appareil",
+     "appareil",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "allemand",
+     "allemand",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "âge",
+     "âge",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Il marche encore ?",
+   "rd": "일 마르슈 앙꼬르?",
+   "ko": "아직 작동해요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "marche",
+     "marche",
+     ""
+    ],
+    [
+     "encore",
+     "encore",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "marche",
+     "marche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Il marche très bien. Je m'en suis servi tout l'été.",
+   "rd": "일 마르슈 트레 비앵. 쥬 망 쉬 쎄르비 뚜 레떼.",
+   "ko": "아주 잘 됩니다. 여름 내내 내가 썼어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "marche",
+     "marche",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "bien",
+     "bien",
+     ""
+    ],
+    [
+     "servi",
+     "servir",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "été",
+     "été",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "marche",
+     "marche",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "servi",
+     "servir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "l'",
+     "le",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "été",
+     "été",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Vous le vendez combien ?",
+   "rd": "부 르 방데 꽁비앵?",
+   "ko": "얼마에 파세요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "vendez",
+     "vendez",
+     ""
+    ],
+    [
+     "combien",
+     "combien",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "le",
+     "le",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vendez",
+     "vendez",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Soixante euros. À ce prix-là, c'est presque un cadeau.",
+   "rd": "수아쌍뜨 외로. 아 쓰 프리 라, 쎄 프레스끄 앵 까도.",
+   "ko": "육십 유로요. 그 값이면 거의 선물이죠.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "euros",
+     "euro",
+     ""
+    ],
+    [
+     "prix",
+     "prix",
+     ""
+    ],
+    [
+     "-là",
+     "-là",
+     ""
+    ],
+    [
+     "presque",
+     "presque",
+     ""
+    ],
+    [
+     "cadeau",
+     "cadeau",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "euros",
+     "euro",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "prix",
+     "prix",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "cadeau",
+     "cadeau",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Soixante ? Je n'ai pas un million, moi. Quarante, ça irait ?",
+   "rd": "수아쌍뜨? 쥬 네 빠 앵 밀리옹, 무아. 까랑뜨, 싸 이레?",
+   "ko": "육십요? 저 백만장자 아니에요. 사십은 어때요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "million",
+     "million",
+     ""
+    ],
+    [
+     "irait",
+     "aller",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "million",
+     "million",
+     "NOUN",
+     "Gender=Masc|NumType=Card|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "irait",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Quarante ? Pas moyen ! Cinquante, et je vous donne le sac avec.",
+   "rd": "까랑뜨? 빠 무아앵! 쌩깡뜨, 에 쥬 부 돈 르 싸끄 아베끄.",
+   "ko": "사십요? 안 됩니다! 오십, 가방까지 드릴게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Pas",
+     "pas",
+     ""
+    ],
+    [
+     "moyen",
+     "moyen",
+     ""
+    ],
+    [
+     "donne",
+     "donne",
+     ""
+    ],
+    [
+     "sac",
+     "sac",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "moyen",
+     "moyen",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "donne",
+     "donne",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "sac",
+     "sac",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Laissez-moi réfléchir. Quarante-cinq ? Il manque une pièce, là, regardez.",
+   "rd": "레쎄 무아 레플레쉬르. 까랑뜨 쌩끄? 일 망끄 윈 삐에쓰, 라, 르가르데.",
+   "ko": "생각 좀 해 볼게요. 사십오는요? 여기 부품 하나가 없잖아요, 보세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Laissez",
+     "laisser",
+     ""
+    ],
+    [
+     "réfléchir",
+     "réfléchir",
+     ""
+    ],
+    [
+     "cinq",
+     "cinq",
+     ""
+    ],
+    [
+     "manque",
+     "manque",
+     ""
+    ],
+    [
+     "pièce",
+     "pièce",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "réfléchir",
+     "réfléchir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "cinq",
+     "cinq",
+     "NOUN",
+     "NumType=Card"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "manque",
+     "manque",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "pièce",
+     "pièce",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Vous avez l'œil, dites donc. Bon, quarante-cinq, mais c'est mon dernier prix.",
+   "rd": "부 자베 뢰이, 디뜨 동끄. 봉, 까랑뜨 쌩끄, 메 쎄 몽 데르니에 프리.",
+   "ko": "눈썰미가 좋으시네. 좋아요, 사십오. 하지만 더는 못 깎아요.",
+   "note": "avoir l'œil = 눈썰미가 있다",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "œil",
+     "œil",
+     ""
+    ],
+    [
+     "dites",
+     "dire",
+     ""
+    ],
+    [
+     "donc",
+     "donc",
+     ""
+    ],
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "cinq",
+     "cinq",
+     ""
+    ],
+    [
+     "dernier",
+     "dernier",
+     ""
+    ],
+    [
+     "prix",
+     "prix",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "avez",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "l'",
+     "le",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "œil",
+     "œil",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "dites",
+     "dire",
+     "VERB",
+     "Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "cinq",
+     "cinq",
+     "NOUN",
+     "NumType=Card"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mon",
+     "mon",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "dernier",
+     "dernier",
+     "ADJ",
+     "Gender=Masc|NumType=Ord|Number=Sing"
+    ],
+    [
+     "prix",
+     "prix",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Ça marche. De toute façon, je n'avais que quarante-cinq euros sur moi.",
+   "rd": "싸 마르슈. 드 뚜뜨 파쏭, 쥬 나베 끄 까랑뜨 쌩 꾀로 쉬르 무아.",
+   "ko": "좋아요. 어차피 저 사십오 유로밖에 없었어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "marche",
+     "marche",
+     ""
+    ],
+    [
+     "façon",
+     "façon",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "euros",
+     "euro",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "marche",
+     "march",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "toute",
+     "tout",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "façon",
+     "façon",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "avais",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "euros",
+     "euro",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  }
+ ]
+}

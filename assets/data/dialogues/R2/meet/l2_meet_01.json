@@ -1,0 +1,1031 @@
+{
+ "id": "l2_meet_01",
+ "region": "R2",
+ "island": "meet",
+ "kind": "shadow",
+ "title": "친구 생일 파티에서 처음 본 사람이 나를 남의 동생으로 착각한다",
+ "emoji": "👋",
+ "scene": "친구 집 생일 파티",
+ "where": "친구 집 생일 파티",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "expressions": [
+  "c'est fou",
+  "du coup",
+  "par contre",
+  "au juste",
+  "quand même"
+ ],
+ "keys": [
+  {
+   "fr": "c'est fou",
+   "turn": 3,
+   "ko": "말도 안 돼, 신기하다 — 믿기 어려울 만큼 놀라울 때"
+  },
+  {
+   "fr": "du coup",
+   "turn": 5,
+   "ko": "그럼, 그래서 — 앞말을 받아 다음 말로 넘어갈 때"
+  },
+  {
+   "fr": "par contre",
+   "turn": 8,
+   "ko": "그 대신, 반대로 — 앞말과 다른 쪽 이야기를 꺼낼 때"
+  },
+  {
+   "fr": "au juste",
+   "turn": 9,
+   "ko": "정확히, 도대체 — 물음 끝에 붙여 딱 집어 물을 때"
+  },
+  {
+   "fr": "quand même",
+   "turn": 11,
+   "ko": "그래도 — 사정이 어떻든 그렇다고 할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Bonsoir ! Attends, je te reconnais, toi. T'es le frère de Lucas, non ?",
+   "rd": "봉수아르! 아땅, 쥬 뜨 르꼬네, 뚜아. 떼 르 프레르 드 뤼까, 농?",
+   "ko": "안녕! 잠깐, 나 너 알아. 뤼카 동생이지, 맞지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Bonsoir",
+     "bonsoir",
+     ""
+    ],
+    [
+     "reconnais",
+     "reconnaître",
+     ""
+    ],
+    [
+     "frère",
+     "frère",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bonsoir",
+     "bonsoir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "reconnais",
+     "reconnaître",
+     "VERB",
+     "Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "es",
+     "e",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "frère",
+     "frère",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Euh, non. J'ai pas de frère, moi.",
+   "rd": "으, 농. 줴 빠 드 프레르, 무아.",
+   "ko": "어, 아니. 난 형제가 없는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Euh",
+     "euh",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "frère",
+     "frère",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Euh",
+     "euh",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "de",
+     "de",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "frère",
+     "frère",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Sérieux ? Pourtant t'as le même visage que ce mec, c'est fou.",
+   "rd": "쎄리외? 뿌르땅 따 르 멤 비자쥬 끄 쓰 멕, 쎄 푸.",
+   "ko": "진짜? 근데 그 녀석이랑 얼굴이 똑같아, 신기하네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Sérieux",
+     "sérieux",
+     ""
+    ],
+    [
+     "Pourtant",
+     "pourtant",
+     ""
+    ],
+    [
+     "t'",
+     "te",
+     ""
+    ],
+    [
+     "as",
+     "as",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ],
+    [
+     "visage",
+     "visage",
+     ""
+    ],
+    [
+     "mec",
+     "mec",
+     ""
+    ],
+    [
+     "fou",
+     "fou",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Sérieux",
+     "sérieux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "as",
+     "as",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "même",
+     "même",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "visage",
+     "visage",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "mec",
+     "mec",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fou",
+     "fou",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Ah bon ?",
+   "rd": "아 봉?",
+   "ko": "그래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "bon",
+     "bon",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ah",
+     "ah",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Bon, excuse-moi. Du coup, tu connais qui ici ?",
+   "rd": "봉, 엑스뀌즈 무아. 뒤 꾸, 뛰 꼬네 끼 이씨?",
+   "ko": "그래, 미안. 그럼 여기서 누구 알아?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "excuse",
+     "excuse",
+     ""
+    ],
+    [
+     "-moi",
+     "-moi",
+     ""
+    ],
+    [
+     "coup",
+     "coup",
+     ""
+    ],
+    [
+     "connais",
+     "connaître",
+     ""
+    ],
+    [
+     "ici",
+     "ici",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "excuse",
+     "excus",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "-moi",
+     "-moi",
+     "NOUN",
+     "Number=Plur"
+    ],
+    [
+     "coup",
+     "coup",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "tu",
+     "taire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "connais",
+     "connai",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Seulement Camille. C'est une copine du boulot, c'est elle qui m'a dit de venir.",
+   "rd": "쐴르망 까미유. 쎄 뛴 꼬삔 뒤 불로, 쎄 뗄 끼 마 디 드 브니르.",
+   "ko": "까미유만. 회사 친구인데, 걔가 오라고 했어.",
+   "note": "copine = (여자) 친구",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Seulement",
+     "seulement",
+     ""
+    ],
+    [
+     "copine",
+     "copine",
+     ""
+    ],
+    [
+     "boulot",
+     "boulot",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "venir",
+     "venir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "copine",
+     "copine",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "boulot",
+     "boulot",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3|PronType=Prs"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "venir",
+     "venir",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Camille ? C'est ma meilleure pote ! Pourquoi elle nous a jamais présentés ?",
+   "rd": "까미유? 쎄 마 메이외르 뽀뜨! 뿌르꾸아 엘 누 자 자메 프레장떼?",
+   "ko": "까미유? 내 제일 친한 친구야! 걔는 왜 우리를 한 번도 소개 안 해 줬지?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "meilleure",
+     "meilleur",
+     ""
+    ],
+    [
+     "pote",
+     "pote",
+     ""
+    ],
+    [
+     "Pourquoi",
+     "pourquoi",
+     ""
+    ],
+    [
+     "jamais",
+     "jamais",
+     ""
+    ],
+    [
+     "présentés",
+     "présenter",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "meilleure",
+     "meilleur",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "pote",
+     "pote",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "nous",
+     "nous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "présentés",
+     "présenter",
+     "VERB",
+     "Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Elle m'a raconté plein de trucs sur toi, par contre.",
+   "rd": "엘 마 라꽁떼 쁠랭 드 트뤽 쒸르 뚜아, 빠르 꽁트르.",
+   "ko": "나한테는 네 얘기 엄청 많이 했는데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "raconté",
+     "raconter",
+     ""
+    ],
+    [
+     "plein",
+     "plein",
+     ""
+    ],
+    [
+     "contre",
+     "contre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "m'",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "raconté",
+     "raconter",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "plein",
+     "plein",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "contre",
+     "contre",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Oh non. Elle t'a raconté quoi, au juste ?",
+   "rd": "오 농. 엘 따 라꽁떼 꾸아, 오 쥐스뜨?",
+   "ko": "아, 안 돼. 정확히 무슨 얘기를 했는데?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "raconté",
+     "raconter",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Oh",
+     "oh",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "raconté",
+     "raconter",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Rel"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Que tu parles à tout le monde, et que tu te trompes souvent de personne.",
+   "rd": "끄 뛰 빠를 아 뚤 르 몽드, 에 끄 뛰 뜨 트롱쁘 쑤방 드 뻬르쏜.",
+   "ko": "아무한테나 말 걸고, 사람을 자주 착각한다고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "parles",
+     "parle",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "trompes",
+     "tromper",
+     ""
+    ],
+    [
+     "souvent",
+     "souvent",
+     ""
+    ],
+    [
+     "personne",
+     "personne",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Que",
+     "que",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "tu",
+     "taire",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "parles",
+     "parle",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "que",
+     "que",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "tu",
+     "tu",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "trompes",
+     "tromper",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "personne",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Bon, ça me semble juste, ouais. Je suis Théo, enchanté quand même.",
+   "rd": "봉, 싸 므 쌍블 쥐스뜨, 우에. 쥬 쒸 떼오, 앙샹떼 깡 멤.",
+   "ko": "음, 맞는 말 같네. 난 테오야, 그래도 반가워.",
+   "note": "enchanté = 만나서 반가워",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "semble",
+     "sembler",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "ouais",
+     "ouais",
+     ""
+    ],
+    [
+     "enchanté",
+     "enchanter",
+     ""
+    ],
+    [
+     "quand",
+     "quand",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "semble",
+     "sembler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ouais",
+     "ouai",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "enchanté",
+     "enchanter",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "{name}. Et sûrement pas le frère de Lucas.",
+   "rd": "{name}. 에 쒸르망 빠 르 프레르 드 뤼까.",
+   "ko": "{name}. 그리고 뤼카 동생은 절대 아니고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sûrement",
+     "sûrement",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "frère",
+     "frère",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "X.",
+     "x.",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "sûrement",
+     "sûremer",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "frère",
+     "frère",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

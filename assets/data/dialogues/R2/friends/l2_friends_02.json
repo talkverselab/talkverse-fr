@@ -1,0 +1,1130 @@
+{
+ "id": "l2_friends_02",
+ "region": "R2",
+ "island": "friends",
+ "kind": "shadow",
+ "title": "카미유 몰래 생일 파티를 준비하다가 내 입으로 다 불어 버린다",
+ "emoji": "🤝",
+ "scene": "동네 카페",
+ "where": "동네 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "Dis donc",
+  "pour rien",
+  "par erreur",
+  "c'est pas ma faute",
+  "fais comme si"
+ ],
+ "keys": [
+  {
+   "fr": "Dis donc",
+   "turn": 1,
+   "ko": "야, 있잖아 — 따지거나 놀라서 말을 꺼낼 때"
+  },
+  {
+   "fr": "pour rien",
+   "turn": 2,
+   "ko": "아무것도 아니야 — 이유를 숨기거나 별일 아니라고 할 때"
+  },
+  {
+   "fr": "par erreur",
+   "turn": 5,
+   "ko": "실수로 — 일부러 그런 게 아니라고 할 때"
+  },
+  {
+   "fr": "c'est pas ma faute",
+   "turn": 7,
+   "ko": "내 잘못 아니야 — 책임이 없다고 할 때"
+  },
+  {
+   "fr": "fais comme si",
+   "turn": 12,
+   "ko": "~인 척해 — faire comme si 뒤에 반과거"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Dis donc, pourquoi ma sœur t'appelle tous les soirs ?",
+   "rd": "디 동끄, 뿌르꾸아 마 쐬르 따뻴 뚜 레 수아르?",
+   "ko": "야, 우리 언니가 왜 너한테 매일 저녁 전화해?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "donc",
+     "donc",
+     ""
+    ],
+    [
+     "pourquoi",
+     "pourquoi",
+     ""
+    ],
+    [
+     "sœur",
+     "sœur",
+     ""
+    ],
+    [
+     "t'",
+     "te",
+     ""
+    ],
+    [
+     "appelle",
+     "appeler",
+     ""
+    ],
+    [
+     "tous",
+     "tout",
+     ""
+    ],
+    [
+     "soirs",
+     "soir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "sœur",
+     "sœur",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "appelle",
+     "appeler",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tous",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "soirs",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ta sœur ? Euh… pour rien. Elle voulait simplement un avis.",
+   "rd": "따 쐬르? 외… 뿌르 리앵. 엘 불레 쌩쁠르망 앵 나비.",
+   "ko": "너희 언니? 어… 별거 아니야. 그냥 의견 좀 물어본 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "sœur",
+     "sœur",
+     ""
+    ],
+    [
+     "Euh",
+     "euh",
+     ""
+    ],
+    [
+     "voulait",
+     "vouloir",
+     ""
+    ],
+    [
+     "simplement",
+     "simplement",
+     ""
+    ],
+    [
+     "avis",
+     "avis",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ta",
+     "ton",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "sœur",
+     "sœur",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "Euh",
+     "euh",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "voulait",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "avis",
+     "avis",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Un avis sur quoi ?",
+   "rd": "앵 나비 쉬르 꾸아?",
+   "ko": "무슨 의견?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "avis",
+     "avis",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "avis",
+     "avis",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Sur… un téléphone. Elle veut en acheter un.",
+   "rd": "쉬르… 앵 뗄레폰. 엘 뵈 앙 나슈떼 앵.",
+   "ko": "그… 휴대폰. 하나 사고 싶대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "téléphone",
+     "téléphone",
+     ""
+    ],
+    [
+     "veut",
+     "vouloir",
+     ""
+    ],
+    [
+     "acheter",
+     "acheter",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "…",
+     "…",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "veut",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "acheter",
+     "acheter",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Arrête, tu sais pas mentir. J'ai vu plusieurs messages par erreur.",
+   "rd": "아레뜨, 뛰 쎄 빠 망띠르. 줴 뷔 쁠뤼지외르 메싸쥬 빠르 에뢰르.",
+   "ko": "그만해, 너 거짓말 못하잖아. 나 실수로 메시지 몇 개 봤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Arrête",
+     "arrête",
+     ""
+    ],
+    [
+     "sais",
+     "savoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "mentir",
+     "mentir",
+     ""
+    ],
+    [
+     "vu",
+     "voir",
+     ""
+    ],
+    [
+     "messages",
+     "message",
+     ""
+    ],
+    [
+     "erreur",
+     "erreur",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Arrête",
+     "arrête",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "tu",
+     "taire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "sais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mentir",
+     "mentir",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vu",
+     "voir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "plusieurs",
+     "plusieurs",
+     "DET",
+     "Number=Plur"
+    ],
+    [
+     "messages",
+     "message",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "erreur",
+     "erreur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Par erreur ? Sérieux ?",
+   "rd": "빠르 에뢰르? 쎄리외?",
+   "ko": "실수로? 진짜?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "erreur",
+     "erreur",
+     ""
+    ],
+    [
+     "Sérieux",
+     "sérieux",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "erreur",
+     "erreur",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Sérieux",
+     "sérieux",
+     "ADJ",
+     "Gender=Masc"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Bon, presque. Son téléphone était posé sur la table, c'est pas ma faute.",
+   "rd": "봉, 프레스끄. 쏭 뗄레폰 에떼 뽀제 쉬르 라 따블, 쎄 빠 마 포뜨.",
+   "ko": "뭐, 거의. 언니 폰이 탁자 위에 놓여 있었어. 내 잘못 아니야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "presque",
+     "presque",
+     ""
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     ""
+    ],
+    [
+     "posé",
+     "poser",
+     ""
+    ],
+    [
+     "table",
+     "table",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "faute",
+     "faute",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Son",
+     "son",
+     "DET",
+     "Number=Sing|Poss=Yes"
+    ],
+    [
+     "téléphone",
+     "téléphone",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "était",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "posé",
+     "poser",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "table",
+     "table",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "faute",
+     "faute",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Alors tu as tout découvert. La soirée de samedi, le lieu, tout ?",
+   "rd": "알로르 뛰 아 뚜 데꾸베르. 라 수아레 드 쌈디, 르 리외, 뚜?",
+   "ko": "그럼 다 알아낸 거네. 토요일 파티, 장소, 전부?",
+   "note": "samedi = 토요일",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "as",
+     "as",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "découvert",
+     "découvrir",
+     ""
+    ],
+    [
+     "soirée",
+     "soirée",
+     ""
+    ],
+    [
+     "samedi",
+     "samedi",
+     ""
+    ],
+    [
+     "lieu",
+     "lieu",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "as",
+     "as",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "découvert",
+     "découvrir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "soirée",
+     "soirée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "samedi",
+     "samedi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "lieu",
+     "lieu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Une fête ? Je savais rien, ni le jour ni le lieu ! J'ai lu « ne lui dis rien ».",
+   "rd": "윈 페뜨? 쥬 싸베 리앵, 니 르 쥬르 니 르 리외! 줴 뤼 느 뤼 디 리앵.",
+   "ko": "파티? 난 아무것도 몰랐어, 날짜도 장소도! 「걔한테 말하지 마」만 읽었거든.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "fête",
+     "fête",
+     ""
+    ],
+    [
+     "savais",
+     "savoir",
+     ""
+    ],
+    [
+     "jour",
+     "jour",
+     ""
+    ],
+    [
+     "lieu",
+     "lieu",
+     ""
+    ],
+    [
+     "ne",
+     "ne",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fête",
+     "fête",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "savais",
+     "savoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "jour",
+     "jour",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "lieu",
+     "lieu",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "lui",
+     "luire",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Prs"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Oh non. Je viens de tout te dire, là.",
+   "rd": "오 농. 쥬 비앵 드 뚜 뜨 디르, 라.",
+   "ko": "아, 안 돼. 내가 방금 다 말해 버렸네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "viens",
+     "venir",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ],
+    [
+     "là",
+     "là",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Oh",
+     "oh",
+     "DET",
+     "Definite=Def|Number=Sing|PronType=Art"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "viens",
+     "venir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Ouais. Et moi qui imaginais un truc grave !",
+   "rd": "웨. 에 무아 끼 이마지네 앵 트뤽 그라브!",
+   "ko": "응. 난 또 무슨 심각한 일인 줄 알았잖아!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "imaginais",
+     "imaginer",
+     ""
+    ],
+    [
+     "truc",
+     "truc",
+     ""
+    ],
+    [
+     "grave",
+     "grave",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1|PronType=Prs"
+    ],
+    [
+     "qui",
+     "qui",
+     "PRON",
+     "PronType=Rel"
+    ],
+    [
+     "imaginais",
+     "imaginer",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "truc",
+     "truc",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "grave",
+     "grave",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Surtout, fais comme si tu savais rien, samedi.",
+   "rd": "쉬르뚜, 페 꼼 씨 뛰 싸베 리앵, 쌈디.",
+   "ko": "토요일에 꼭 아무것도 모르는 척해 줘.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Surtout",
+     "surtout",
+     ""
+    ],
+    [
+     "fais",
+     "faire",
+     ""
+    ],
+    [
+     "savais",
+     "savai",
+     ""
+    ],
+    [
+     "samedi",
+     "samedi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "fais",
+     "fai",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "tu",
+     "taire",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "savais",
+     "savai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "samedi",
+     "samedi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "T'inquiète. Samedi, je crie très fort, et tout le monde me croit.",
+   "rd": "땡끼에뜨. 쌈디, 쥬 크리 트레 포르, 에 뚤 르 몽드 므 크루아.",
+   "ko": "걱정 마. 토요일에 내가 엄청 크게 소리 지르면 다들 믿을 거야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "T'",
+     "te",
+     ""
+    ],
+    [
+     "inquiète",
+     "inquiet",
+     ""
+    ],
+    [
+     "Samedi",
+     "samedi",
+     ""
+    ],
+    [
+     "crie",
+     "crier",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "fort",
+     "fort",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "monde",
+     "monde",
+     ""
+    ],
+    [
+     "croit",
+     "croire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "inquiète",
+     "inquiet",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Samedi",
+     "samedi",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "crie",
+     "crier",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "tout",
+     "tout",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "monde",
+     "monde",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "croit",
+     "croire",
+     "VERB",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  }
+ ]
+}

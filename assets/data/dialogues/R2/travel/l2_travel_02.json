@@ -1,0 +1,1115 @@
+{
+ "id": "l2_travel_02",
+ "region": "R2",
+ "island": "travel",
+ "kind": "shadow",
+ "title": "호텔 옆방 아기 울음소리 때문에 방을 바꿔 달라고 한다",
+ "emoji": "✈️",
+ "scene": "호텔 프런트, 밤",
+ "where": "호텔 프런트, 밤",
+ "speakers": {
+  "A": "{name}",
+  "C": "Réceptionniste"
+ },
+ "register": "polite",
+ "expressions": [
+  "j'ai un problème avec",
+  "Je vous écoute",
+  "Un instant",
+  "Ça ne fait rien",
+  "Dans ce cas"
+ ],
+ "keys": [
+  {
+   "fr": "j'ai un problème avec",
+   "turn": 1,
+   "ko": "~에 문제가 있어요 — 불편을 알릴 때"
+  },
+  {
+   "fr": "Je vous écoute",
+   "turn": 2,
+   "ko": "말씀하세요 — 손님 이야기를 들을 준비가 됐을 때"
+  },
+  {
+   "fr": "Un instant",
+   "turn": 6,
+   "ko": "잠시만요 — 잠깐 기다려 달라고 할 때"
+  },
+  {
+   "fr": "Ça ne fait rien",
+   "turn": 9,
+   "ko": "상관없어요 — 그 점은 괜찮다고 할 때"
+  },
+  {
+   "fr": "Dans ce cas",
+   "turn": 10,
+   "ko": "그렇다면 — 상대 말을 받아 결정을 말할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonsoir. Je ne veux pas vous déranger, mais j'ai un problème avec ma chambre.",
+   "rd": "봉쑤아르. 쥬 느 뵈 빠 부 데랑졔, 메 졔 앵 프로블렘 아베끄 마 샹브르.",
+   "ko": "안녕하세요. 번거롭게 해 드리고 싶진 않은데, 제 방에 문제가 있어서요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "déranger",
+     "déranger",
+     ""
+    ],
+    [
+     "problème",
+     "problème",
+     ""
+    ],
+    [
+     "chambre",
+     "chambre",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "veux",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "déranger",
+     "déranger",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "problème",
+     "problème",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "chambre",
+     "chambre",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Je vous écoute.",
+   "rd": "쥬 부 제꾸뜨.",
+   "ko": "말씀하세요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "écoute",
+     "écoute",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "écoute",
+     "écoute",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Il y a un bébé juste à côté. Avec ses cris, c'est impossible de dormir.",
+   "rd": "일 리 아 앵 베베 쥐스뜨 아 꼬떼. 아베끄 쎄 크리, 쎄 땡뽀씨블 드 도르미르.",
+   "ko": "바로 옆방에 아기가 있어요. 우는 소리 때문에 도저히 잘 수가 없어요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "bébé",
+     "bébé",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "côté",
+     "côté",
+     ""
+    ],
+    [
+     "cris",
+     "cri",
+     ""
+    ],
+    [
+     "impossible",
+     "impossible",
+     ""
+    ],
+    [
+     "dormir",
+     "dormir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "y",
+     "y",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "bébé",
+     "bébé",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "côté",
+     "côté",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ses",
+     "son",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "cris",
+     "cri",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "impossible",
+     "impossible",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "dormir",
+     "dormir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Je comprends. Mais toutes nos chambres sont prises ce soir.",
+   "rd": "쥬 꽁프랑. 메 뚜뜨 노 샹브르 쏭 프리즈 쓰 쑤아르.",
+   "ko": "이해합니다. 그런데 오늘 밤은 방이 다 찼습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "comprends",
+     "comprend",
+     ""
+    ],
+    [
+     "toutes",
+     "tout",
+     ""
+    ],
+    [
+     "chambres",
+     "chambre",
+     ""
+    ],
+    [
+     "prises",
+     "prendre",
+     ""
+    ],
+    [
+     "soir",
+     "soir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "comprends",
+     "comprend",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "toutes",
+     "tout",
+     "ADJ",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "nos",
+     "notre",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "chambres",
+     "chambre",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "sont",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "prises",
+     "prendre",
+     "VERB",
+     "Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "soir",
+     "soir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Toutes ? Vous en êtes certain ?",
+   "rd": "뚜뜨? 부 장 네뜨 쎄르땡?",
+   "ko": "전부요? 확실한가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "certain",
+     "certain",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "êtes",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "certain",
+     "certain",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Un instant, je regarde… Il en reste une, la numéro six.",
+   "rd": "앵 냉스땅, 쥬 르가르드… 일 랑 레스뜨 윈, 라 뉘메로 씨스.",
+   "ko": "잠시만요, 확인해 볼게요… 하나 남았네요, 육 호실입니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "instant",
+     "instant",
+     ""
+    ],
+    [
+     "regarde",
+     "regarder",
+     ""
+    ],
+    [
+     "reste",
+     "reste",
+     ""
+    ],
+    [
+     "numéro",
+     "numéro",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "instant",
+     "instant",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "regarde",
+     "regarder",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "en",
+     "en",
+     "PRON",
+     "Person=3"
+    ],
+    [
+     "reste",
+     "reste",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "numéro",
+     "numéro",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Elle est calme ?",
+   "rd": "엘 레 깔므?",
+   "ko": "조용한가요?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "calme",
+     "calme",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "calme",
+     "calme",
+     "VERB",
+     "Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Très calme. Mais elle est petite, et elle n'a pas de vue sur la mer.",
+   "rd": "트레 깔므. 메 엘 레 쁘띠뜨, 에 엘 나 빠 드 뷔 쒸르 라 메르.",
+   "ko": "아주 조용합니다. 다만 작고, 바다가 보이지 않습니다.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Très",
+     "très",
+     ""
+    ],
+    [
+     "petite",
+     "petit",
+     ""
+    ],
+    [
+     "n'",
+     "ne",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "vue",
+     "vue",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "petite",
+     "petit",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vue",
+     "vue",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Ça ne fait rien. Je veux dormir, pas regarder la mer.",
+   "rd": "싸 느 페 리앵. 쥬 뵈 도르미르, 빠 르가르데 라 메르.",
+   "ko": "상관없어요. 바다를 보려는 게 아니라 자고 싶은 거니까요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "ne",
+     "ne",
+     ""
+    ],
+    [
+     "fait",
+     "faire",
+     ""
+    ],
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "dormir",
+     "dormir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "regarder",
+     "regarder",
+     ""
+    ],
+    [
+     "mer",
+     "mer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "fait",
+     "faire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "rien",
+     "rien",
+     "PRON",
+     "Number=Sing"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "veux",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dormir",
+     "dormir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "regarder",
+     "regarder",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "mer",
+     "mer",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Dans ce cas, voici la clé. Permettez-moi de vous offrir le petit-déjeuner.",
+   "rd": "당 쓰 까, 부아씨 라 끌레. 뻬르메떼 무아 드 부 조프리르 르 쁘띠 데죄네.",
+   "ko": "그렇다면 여기 열쇠입니다. 아침 식사는 저희가 대접하겠습니다.",
+   "note": "petit-déjeuner = 아침 식사",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "cas",
+     "cas",
+     ""
+    ],
+    [
+     "voici",
+     "voici",
+     ""
+    ],
+    [
+     "clé",
+     "clé",
+     ""
+    ],
+    [
+     "Permettez",
+     "permettre",
+     ""
+    ],
+    [
+     "offrir",
+     "offrir",
+     ""
+    ],
+    [
+     "petit-déjeuner",
+     "petit-déjeuner",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "cas",
+     "cas",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "voici",
+     "voici",
+     "VERB",
+     "Mood=Ind|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "clé",
+     "clé",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Permettez",
+     "permettre",
+     "VERB",
+     "Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "-moi",
+     "moi",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vous",
+     "vous",
+     "PRON",
+     "Number=Plur|Person=2"
+    ],
+    [
+     "offrir",
+     "offrir",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "petit-déjeuner",
+     "petit-déjeuner",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "C'est gentil, merci. Et les voisins de la six, ils sont comment ?",
+   "rd": "쎄 쟝띠, 메르씨. 에 레 부아쟁 드 라 씨스, 일 쏭 꼬망?",
+   "ko": "친절하시네요, 감사합니다. 그런데 육 호실 옆방 사람들은 어때요?",
+   "note": "voisin = 이웃",
+   "tags": [],
+   "new": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gentil",
+     "gentil",
+     ""
+    ],
+    [
+     "voisins",
+     "voisin",
+     ""
+    ],
+    [
+     "six",
+     "six",
+     ""
+    ],
+    [
+     "comment",
+     "comment",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "gentil",
+     "gentil",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "merci",
+     "merci",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "voisins",
+     "voisin",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "six",
+     "six",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ils",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Plur|Person=3"
+    ],
+    [
+     "sont",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Des gens très calmes. Sauf leurs deux bébés, peut-être.",
+   "rd": "데 쟝 트레 깔므. 쏘프 뢰르 되 베베, 뾔떼트르.",
+   "ko": "아주 조용한 분들입니다. 그 댁 아기 둘만 빼면요, 아마도.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "gens",
+     "gens",
+     ""
+    ],
+    [
+     "très",
+     "très",
+     ""
+    ],
+    [
+     "calmes",
+     "calme",
+     ""
+    ],
+    [
+     "bébés",
+     "bébé",
+     ""
+    ],
+    [
+     "peut-être",
+     "peut-être",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "gens",
+     "gens",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "calmes",
+     "calme",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "leurs",
+     "leur",
+     "DET",
+     "Number=Plur|Poss=Yes"
+    ],
+    [
+     "bébés",
+     "bébé",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Deux bébés ? Je vais dormir dans ma voiture.",
+   "rd": "되 베베? 쥬 베 도르미르 당 마 부아뛰르.",
+   "ko": "아기가 둘이요? 그냥 차에서 잘게요.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "bébés",
+     "bébé",
+     ""
+    ],
+    [
+     "vais",
+     "aller",
+     ""
+    ],
+    [
+     "dormir",
+     "dormir",
+     ""
+    ],
+    [
+     "voiture",
+     "voiture",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "bébés",
+     "bébé",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "vais",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dormir",
+     "dormir",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "ma",
+     "mon",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "voiture",
+     "voiture",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

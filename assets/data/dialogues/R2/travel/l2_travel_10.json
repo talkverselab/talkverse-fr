@@ -1,0 +1,1064 @@
+{
+ "id": "l2_travel_10",
+ "region": "R2",
+ "island": "travel",
+ "kind": "shadow",
+ "title": "사진과 딴판인 지저분한 숙소, 카미유는 한밤중에 주인에게 따지겠다 하고 나는 그냥 자고 싶다",
+ "emoji": "✈️",
+ "scene": "여행지 숙소",
+ "where": "여행지 숙소",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "Tu parles",
+  "Et alors ?",
+  "Trop facile",
+  "c'est parti",
+  "tout de suite"
+ ],
+ "keys": [
+  {
+   "fr": "Tu parles",
+   "turn": 1,
+   "ko": "퍽이나, 웃기시네 — 말과 실제가 다를 때 비꼬는 말"
+  },
+  {
+   "fr": "Et alors ?",
+   "turn": 7,
+   "ko": "그래서 뭐? — 그게 무슨 상관이냐고 받아칠 때"
+  },
+  {
+   "fr": "Trop facile",
+   "turn": 9,
+   "ko": "그건 너무 쉽게 넘어가는 거지 — 상대가 편한 쪽만 고를 때"
+  },
+  {
+   "fr": "c'est parti",
+   "turn": 11,
+   "ko": "이미 보냈어, 시작됐어 — 벌써 일이 벌어졌을 때"
+  },
+  {
+   "fr": "tout de suite",
+   "turn": 13,
+   "ko": "지금 바로, 당장"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Bienvenue, qu'il disait ! Tu parles. Regarde la salle de bain.",
+   "rd": "비앵브뉘, 낄 디제! 뛰 빠를르. 르가르드 라 쌀 드 뱅.",
+   "ko": "환영한다더니! 퍽이나. 욕실 좀 봐.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "disait",
+     "dire",
+     ""
+    ],
+    [
+     "parles",
+     "parle",
+     ""
+    ],
+    [
+     "salle",
+     "salle",
+     ""
+    ],
+    [
+     "bain",
+     "bain",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "disait",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
+    ],
+    [
+     "parles",
+     "parle",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "Regarde",
+     "regarder",
+     "DET",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "salle",
+     "salle",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "bain",
+     "bain",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Elle est un peu sale, ouais.",
+   "rd": "엘 레 땅 뾔 쌀, 웨.",
+   "ko": "좀 더럽긴 하네, 응.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "sale",
+     "sale",
+     ""
+    ],
+    [
+     "ouais",
+     "ouais",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "sale",
+     "sale",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ouais",
+     "ouai",
+     "ADJ",
+     "Gender=Masc"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Un peu ? Y a des cheveux partout ! Et la porte reste ouverte, elle ferme pas.",
+   "rd": "앵 뾔? 야 데 슈뵈 빠르뚜! 에 라 뽀르뜨 레스뜨 우베르뜨, 엘 페름 빠.",
+   "ko": "좀? 사방에 머리카락이야! 문도 열린 채로 안 닫혀.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "cheveux",
+     "cheveux",
+     ""
+    ],
+    [
+     "partout",
+     "partout",
+     ""
+    ],
+    [
+     "porte",
+     "porte",
+     ""
+    ],
+    [
+     "reste",
+     "rest",
+     ""
+    ],
+    [
+     "ouverte",
+     "ouvert",
+     ""
+    ],
+    [
+     "ferme",
+     "ferme",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "Y",
+     "y",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "a",
+     "avoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "cheveux",
+     "cheveux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "porte",
+     "porte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "reste",
+     "rest",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "ouverte",
+     "ouvert",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "elle",
+     "lui",
+     "PRON",
+     "Gender=Fem|Number=Sing|Person=3"
+    ],
+    [
+     "ferme",
+     "ferme",
+     "ADJ",
+     "Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "C'est juste pour deux nuits, Camille.",
+   "rd": "쎄 쥐스뜨 뿌르 되 뉘이, 까미유.",
+   "ko": "딱 이틀 밤이잖아, 카미유.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "nuits",
+     "nuit",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "nuits",
+     "nuit",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Non. J'envoie un message au propriétaire. Il va nous expliquer ça.",
+   "rd": "농. 쟝부아 앵 메싸쥬 오 프로프리에떼르. 일 바 누 젝스쁠리께 싸.",
+   "ko": "안 돼. 주인한테 메시지 보낼 거야. 이게 뭔지 설명을 들어야겠어.",
+   "note": "propriétaire = 집주인",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "envoie",
+     "envoyer",
+     ""
+    ],
+    [
+     "message",
+     "message",
+     ""
+    ],
+    [
+     "propriétaire",
+     "propriétaire",
+     ""
+    ],
+    [
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "expliquer",
+     "expliquer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "envoie",
+     "envoyer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "message",
+     "message",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "propriétaire",
+     "propriétaire",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "nous",
+     "nous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "expliquer",
+     "expliquer",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Il est une heure du matin. Il dort.",
+   "rd": "일 레 뛴 외르 뒤 마땡. 일 도르.",
+   "ko": "지금 새벽 한 시야. 자고 있을걸.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "heure",
+     "heure",
+     ""
+    ],
+    [
+     "matin",
+     "matin",
+     ""
+    ],
+    [
+     "dort",
+     "dort",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "heure",
+     "heure",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "matin",
+     "matin",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "dort",
+     "dort",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Et alors ? Nous, on peut pas dormir.",
+   "rd": "에 알로르? 누, 옹 뾔 빠 도르미르.",
+   "ko": "그래서 뭐? 우리는 못 자잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "peut",
+     "pouvoir",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "dormir",
+     "dormir",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Nous",
+     "nous",
+     "PRON",
+     "Number=Plur|Person=1"
+    ],
+    [
+     "on",
+     "on",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "peut",
+     "pouvoir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dormir",
+     "dormir",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Moi, si. J'ai conduit toute la journée, je veux juste me reposer.",
+   "rd": "무아, 씨. 줴 꽁뒤이 뚜뜨 라 쥬르네, 쥬 뵈 쥐스뜨 므 르뽀제.",
+   "ko": "난 잘 수 있어. 하루 종일 운전했어, 그냥 쉬고 싶다고.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "conduit",
+     "conduire",
+     ""
+    ],
+    [
+     "toute",
+     "tout",
+     ""
+    ],
+    [
+     "journée",
+     "journée",
+     ""
+    ],
+    [
+     "veux",
+     "vouloir",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "reposer",
+     "reposer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "conduit",
+     "conduire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "toute",
+     "tout",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "journée",
+     "journée",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "veux",
+     "vouloir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "me",
+     "me",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "reposer",
+     "reposer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Trop facile. Et demain, tu vas dire que t'as mal dormi.",
+   "rd": "트로 파씰. 에 드맹, 뛰 바 디르 끄 따 말 도르미.",
+   "ko": "그건 너무 쉽게 넘어가는 거지. 그래 놓고 내일은 잠 못 잤다고 할 거잖아.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Trop",
+     "trop",
+     ""
+    ],
+    [
+     "demain",
+     "demain",
+     ""
+    ],
+    [
+     "dire",
+     "dire",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ],
+    [
+     "dormi",
+     "dormi",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "vas",
+     "aller",
+     "AUX",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "dire",
+     "dire",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "mal",
+     "mal",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "dormi",
+     "dormi",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bon, envoie ton message. Mais sois gentille.",
+   "rd": "봉, 앙부아 똥 메싸쥬. 메 쑤아 쟝띠유.",
+   "ko": "알았어, 메시지 보내. 대신 좋게 말해.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "envoie",
+     "envoyer",
+     ""
+    ],
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "message",
+     "message",
+     ""
+    ],
+    [
+     "gentille",
+     "gentil",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "envoie",
+     "envoyer",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ton",
+     "ton",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "message",
+     "messag",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "sois",
+     "être",
+     "AUX",
+     "Mood=Sub|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "gentille",
+     "gentil",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Trop tard, c'est parti. Oh… il répond déjà.",
+   "rd": "트로 따르, 쎄 빠르띠. 오… 일 레뽕 데쟈.",
+   "ko": "늦었어, 이미 보냈어. 어… 벌써 답이 오네.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Trop",
+     "trop",
+     ""
+    ],
+    [
+     "tard",
+     "tard",
+     ""
+    ],
+    [
+     "parti",
+     "partir",
+     ""
+    ],
+    [
+     "répond",
+     "répondre",
+     ""
+    ],
+    [
+     "déjà",
+     "déjà",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "parti",
+     "partir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "Oh",
+     "oh",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "répond",
+     "répondre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Il dit quoi ?",
+   "rd": "일 디 꾸아?",
+   "ko": "뭐래?",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "dit",
+     "dire",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Int"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Qu'il monte régler ça tout de suite. Il vit juste en bas.",
+   "rd": "낄 몽뜨 레글레 싸 뚜 드 쒸이뜨. 일 비 쥐스뜨 앙 바.",
+   "ko": "지금 바로 올라와서 해결해 주겠대. 바로 아래층에 산대.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "monte",
+     "monte",
+     ""
+    ],
+    [
+     "régler",
+     "régler",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ],
+    [
+     "suite",
+     "suite",
+     ""
+    ],
+    [
+     "vit",
+     "voir",
+     ""
+    ],
+    [
+     "juste",
+     "juste",
+     ""
+    ],
+    [
+     "bas",
+     "bas",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Qu'",
+     "que",
+     "PRON",
+     "PronType=Int"
+    ],
+    [
+     "il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "monte",
+     "monte",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "régler",
+     "régler",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "suite",
+     "suite",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "Il",
+     "il",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3"
+    ],
+    [
+     "vit",
+     "voir",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "bas",
+     "bas",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

@@ -114,7 +114,7 @@ class Dialogue {
   });
 
   /// 고정 인물 성별(인물표 `data/review/uxui/CHARACTERS.md`). 그 밖의 조연은 이름 끝으로 짐작.
-  static const _knownGender = {'Léa': 'female', 'Camille': 'female', 'Hugo': 'male', 'Théo': 'male'};
+  static const _knownGender = {'Léa': 'female', 'Camille': 'female', 'Hugo': 'male', 'Théo': 'male', 'Maman': 'female', 'Mère de Hugo': 'female', 'Guide': 'male', 'Responsable': 'female'};
   static String _guessGender(String name) {
     final n = name.replaceAll(RegExp(r'[{}]'), '');
     if (_knownGender.containsKey(n)) return _knownGender[n]!;
@@ -164,10 +164,13 @@ class DialogueService {
   DialogueService._();
   static final DialogueService instance = DialogueService._();
 
-  static const islands = ['survival', 'friends', 'love', 'life', 'travel', 'culture', 'work', 'study'];
+  static const islands = ['survival', 'meet', 'friends', 'love', 'life', 'shop', 'hobby', 'travel', 'culture', 'work', 'study'];
   static const islandKo = {
     'survival': '서바이벌',
+    'meet': '만남',
     'friends': '친구',
+    'shop': '쇼핑',
+    'hobby': '취미',
     'love': '사랑',
     'life': '생활',
     'travel': '여행',
@@ -177,7 +180,10 @@ class DialogueService {
   };
   static const islandEmoji = {
     'survival': '🆘',
+    'meet': '👋',
     'friends': '🤝',
+    'shop': '🛍️',
+    'hobby': '🎨',
     'love': '💘',
     'life': '🏠',
     'travel': '✈️',

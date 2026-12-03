@@ -1,0 +1,1144 @@
+{
+ "id": "l2_friends_05",
+ "region": "R2",
+ "island": "friends",
+ "kind": "shadow",
+ "title": "카미유가 고른 전쟁 영화를 보고 나오는데, 운 사람은 나뿐인 것 같다",
+ "emoji": "🤝",
+ "scene": "영화관 앞, 밤",
+ "where": "영화관 앞, 밤",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "expressions": [
+  "Me dis pas que",
+  "T'as pas de cœur",
+  "ça marche",
+  "un drôle de",
+  "Tu le dis à personne"
+ ],
+ "keys": [
+  {
+   "fr": "Me dis pas que",
+   "turn": 1,
+   "ko": "설마 ~라고 하진 마 — 믿기 싫은 일을 짐작할 때"
+  },
+  {
+   "fr": "T'as pas de cœur",
+   "turn": 4,
+   "ko": "넌 인정머리가 없어 — 감동을 모르는 사람에게"
+  },
+  {
+   "fr": "ça marche",
+   "turn": 6,
+   "ko": "효과가 있어, 먹혀 — 일이 뜻대로 될 때"
+  },
+  {
+   "fr": "un drôle de",
+   "turn": 7,
+   "ko": "이상한, 희한한 ~ — 뒤에 명사를 붙인다"
+  },
+  {
+   "fr": "Tu le dis à personne",
+   "turn": 11,
+   "ko": "아무한테도 말하지 마 — 비밀로 해 달라고 할 때"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Alors, ce film ? Me dis pas que t'as pleuré.",
+   "rd": "알로르, 쓰 필므? 므 디 빠 끄 따 쁠뢰레.",
+   "ko": "그래서 영화 어땠어? 설마 울었다고 하진 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Alors",
+     "alors",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "pleuré",
+     "pleurer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "film",
+     "film",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Me",
+     "me",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "as",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "pleuré",
+     "pleurer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Un peu. À la fin, quand le soldat américain retrouve sa mère...",
+   "rd": "앵 뾔. 아 라 팽, 깡 르 쏠다 아메리깽 르트루브 싸 메르…",
+   "ko": "조금. 마지막에 그 미국 병사가 엄마를 다시 만날 때…",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "fin",
+     "fin",
+     ""
+    ],
+    [
+     "soldat",
+     "soldat",
+     ""
+    ],
+    [
+     "américain",
+     "américain",
+     ""
+    ],
+    [
+     "retrouve",
+     "retrouver",
+     ""
+    ],
+    [
+     "mère",
+     "mère",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "fin",
+     "fin",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "soldat",
+     "soldat",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "américain",
+     "américain",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "retrouve",
+     "retrouver",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "sa",
+     "son",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "mère",
+     "mère",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Sérieux ? Moi, j'ai trouvé ça trop long, surtout au début.",
+   "rd": "쎄리외? 무아, 줴 트루베 싸 트로 롱, 쉬르뚜 오 데뷔.",
+   "ko": "진짜? 난 너무 길던데, 특히 앞부분이.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Sérieux",
+     "sérieux",
+     ""
+    ],
+    [
+     "trouvé",
+     "trouver",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "long",
+     "long",
+     ""
+    ],
+    [
+     "surtout",
+     "surtout",
+     ""
+    ],
+    [
+     "début",
+     "début",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Sérieux",
+     "sérieux",
+     "ADJ",
+     "Gender=Masc"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "trouvé",
+     "trouver",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "long",
+     "long",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "début",
+     "début",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "T'as pas de cœur. La seconde partie est trop triste, sa mère le reconnaît même pas !",
+   "rd": "따 빠 드 꾀르. 라 쓰공드 빠르띠 에 트로 트리스뜨, 싸 메르 르 르꼬네 멤 빠!",
+   "ko": "넌 인정머리도 없다. 뒷부분은 너무 슬프잖아, 엄마가 아들을 알아보지도 못하는데!",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "as",
+     "as",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "seconde",
+     "second",
+     ""
+    ],
+    [
+     "partie",
+     "partie",
+     ""
+    ],
+    [
+     "trop",
+     "trop",
+     ""
+    ],
+    [
+     "triste",
+     "triste",
+     ""
+    ],
+    [
+     "mère",
+     "mère",
+     ""
+    ],
+    [
+     "reconnaît",
+     "reconnaître",
+     ""
+    ],
+    [
+     "même",
+     "même",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "as",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "de",
+     "de",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
+    ],
+    [
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "seconde",
+     "second",
+     "ADJ",
+     "Gender=Fem|NumType=Ord|Number=Sing"
+    ],
+    [
+     "partie",
+     "partie",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "triste",
+     "triste",
+     "ADJ",
+     "Number=Sing"
+    ],
+    [
+     "sa",
+     "son",
+     "DET",
+     "Gender=Fem|Number=Sing|Poss=Yes"
+    ],
+    [
+     "mère",
+     "mère",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "reconnaît",
+     "reconnaître",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "C'est du cinéma, {name}. Avec une musique douce pour te faire pleurer.",
+   "rd": "쎄 뒤 씨네마, {name}. 아베끄 윈 뮈지끄 두쓰 뿌르 뜨 페르 쁠뢰레.",
+   "ko": "그건 영화야, {name}. 너 울리려고 잔잔한 음악까지 깔아 놓은 거지.",
+   "note": "cinéma = 영화",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "cinéma",
+     "cinéma",
+     ""
+    ],
+    [
+     "musique",
+     "musique",
+     ""
+    ],
+    [
+     "douce",
+     "doux",
+     ""
+    ],
+    [
+     "pleurer",
+     "pleurer",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "cinéma",
+     "cinéma",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "X.",
+     "x.",
+     "NOUN",
+     "Number=Sing"
+    ],
+    [
+     "une",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "musique",
+     "musique",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "douce",
+     "doux",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "te",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "faire",
+     "faire",
+     "AUX",
+     "VerbForm=Inf"
+    ],
+    [
+     "pleurer",
+     "pleurer",
+     "VERB",
+     "VerbForm=Inf"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Et ça marche ! J'ai pas dit un mot pendant dix minutes.",
+   "rd": "에 싸 마르슈! 줴 빠 디 앵 모 빵당 디 미뉘뜨.",
+   "ko": "그게 먹힌다니까! 나 십 분 동안 한마디도 못 했어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "marche",
+     "marche",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "dit",
+     "dire",
+     ""
+    ],
+    [
+     "mot",
+     "mot",
+     ""
+    ],
+    [
+     "minutes",
+     "minute",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "marche",
+     "marche",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "dit",
+     "dire",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "mot",
+     "mot",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "minutes",
+     "minute",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "J'ai vu, oui. Tu faisais un drôle de bruit avec ton nez.",
+   "rd": "줴 뷔, 위. 뛰 프제 앵 드롤 드 브뤼 아베끄 똥 네.",
+   "ko": "봤어, 응. 코로 이상한 소리 내더라.",
+   "note": "nez = 코",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "vu",
+     "voir",
+     ""
+    ],
+    [
+     "faisais",
+     "faisai",
+     ""
+    ],
+    [
+     "drôle",
+     "drôle",
+     ""
+    ],
+    [
+     "bruit",
+     "bruit",
+     ""
+    ],
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "nez",
+     "nez",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "J'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vu",
+     "voir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "oui",
+     "oui",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "Tu",
+     "tu",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "faisais",
+     "faisai",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "drôle",
+     "drôle",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "bruit",
+     "bruit",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ton",
+     "ton",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "nez",
+     "nez",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "C'est pas vrai... Et toi, alors ? T'as les yeux rouges.",
+   "rd": "쎄 빠 브레… 에 뚜아, 알로르? 따 레 지외 루쥬.",
+   "ko": "아, 진짜… 그러는 넌? 눈이 빨간데.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "vrai",
+     "vrai",
+     ""
+    ],
+    [
+     "alors",
+     "alors",
+     ""
+    ],
+    [
+     "as",
+     "as",
+     ""
+    ],
+    [
+     "yeux",
+     "oeil",
+     ""
+    ],
+    [
+     "rouges",
+     "rouge",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "C'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "T'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "as",
+     "as",
+     "NOUN",
+     "Gender=Masc"
+    ],
+    [
+     "les",
+     "le",
+     "DET",
+     "Definite=Def|Number=Plur|PronType=Art"
+    ],
+    [
+     "yeux",
+     "oeil",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "rouges",
+     "rouge",
+     "ADJ",
+     "Number=Plur"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Moi ? Je suis fatiguée, c'est tout.",
+   "rd": "무아? 쥬 쉬 파띠게, 쎄 뚜.",
+   "ko": "나? 피곤해서 그래, 그뿐이야.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "fatiguée",
+     "fatiguer",
+     ""
+    ],
+    [
+     "tout",
+     "tout",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "suis",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "fatiguée",
+     "fatiguer",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Mais oui, c'est ça. Je t'ai vue cacher ton visage derrière ton sac.",
+   "rd": "메 위, 쎄 싸. 쥬 떼 뷔 까셰 똥 비자쥬 데리에르 똥 싹.",
+   "ko": "그래, 퍽이나. 너 가방 뒤로 얼굴 숨기는 거 봤어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "vue",
+     "voir",
+     ""
+    ],
+    [
+     "cacher",
+     "cacher",
+     ""
+    ],
+    [
+     "ton",
+     "ton",
+     ""
+    ],
+    [
+     "visage",
+     "visage",
+     ""
+    ],
+    [
+     "sac",
+     "sac",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "oui",
+     "oui",
+     "ADJ",
+     "Gender=Masc|Number=Plur"
+    ],
+    [
+     "c'",
+     "ce",
+     "PRON",
+     "Number=Sing|Person=3"
+    ],
+    [
+     "est",
+     "être",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "ça",
+     "cela",
+     "PRON",
+     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+    ],
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "t'",
+     "te",
+     "PRON",
+     "Number=Sing|Person=1|Reflex=Yes"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "vue",
+     "voir",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "cacher",
+     "cacher",
+     "VERB",
+     "VerbForm=Inf"
+    ],
+    [
+     "ton",
+     "ton",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "visage",
+     "visage",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "ton",
+     "ton",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "sac",
+     "sac",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Bon, d'accord, j'ai pleuré un peu. Tu le dis à personne.",
+   "rd": "봉, 다꼬르, 줴 쁠뢰레 앵 뾔. 뛰 르 디 아 뻬르쏜.",
+   "ko": "그래, 알았어, 조금 울었어. 아무한테도 말하지 마.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Bon",
+     "bon",
+     ""
+    ],
+    [
+     "accord",
+     "accord",
+     ""
+    ],
+    [
+     "pleuré",
+     "pleurer",
+     ""
+    ],
+    [
+     "peu",
+     "peu",
+     ""
+    ],
+    [
+     "personne",
+     "personne",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Bon",
+     "bon",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "accord",
+     "accord",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "j'",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "ai",
+     "avoir",
+     "AUX",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "pleuré",
+     "pleurer",
+     "VERB",
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"
+    ],
+    [
+     "un",
+     "un",
+     "DET",
+     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "le",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "personne",
+     "personne",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Promis. Enfin, peut-être à Hugo.",
+   "rd": "프로미. 앙팽, 뾔 떼트르 아 위고.",
+   "ko": "약속. 뭐, 위고한테는 할지도.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Enfin",
+     "enfin",
+     ""
+    ],
+    [
+     "peut-être",
+     "peut-être",
+     ""
+    ]
+   ],
+   "morph_tags": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Je te déteste.",
+   "rd": "쥬 뜨 데떼스뜨.",
+   "ko": "너 진짜 싫어.",
+   "note": "",
+   "tags": [],
+   "new": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "déteste",
+     "détest",
+     ""
+    ]
+   ],
+   "morph_tags": [
+    [
+     "Je",
+     "je",
+     "PRON",
+     "Number=Sing|Person=1"
+    ],
+    [
+     "te",
+     "te",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "déteste",
+     "détest",
+     "ADJ",
+     "Gender=Masc|Number=Sing"
+    ]
+   ]
+  }
+ ]
+}

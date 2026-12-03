@@ -1,0 +1,198 @@
+{
+ "id": "l2_travel_06",
+ "written_by": "c",
+ "level": "L2",
+ "part": "travel",
+ "title": "기차에서 잠들어 내릴 역을 지나쳤는데 검표원은 태연하기만 하다",
+ "where": "기차 안",
+ "speakers": {
+  "A": "{name}",
+  "C": "Contrôleur"
+ },
+ "register": "polite",
+ "must": [
+  "bientôt",
+  "montre",
+  "sonner",
+  "train",
+  "sinon",
+  "descendre",
+  "vers",
+  "régler"
+ ],
+ "keys": [
+  {
+   "fr": "il y a dix minutes",
+   "turn": 2,
+   "ko": "십 분 전에 — 얼마 전 일인지 말할 때",
+   "def": "dix minutes avant maintenant"
+  },
+  {
+   "fr": "sinon",
+   "turn": 7,
+   "ko": "안 그러면 — 그렇게 안 되면 생길 일을 말할 때",
+   "def": "si ça ne se passe pas comme ça"
+  },
+  {
+   "fr": "Ne vous inquiétez pas",
+   "turn": 8,
+   "ko": "걱정하지 마세요 — 상대를 안심시킬 때",
+   "def": "tout va bien se passer"
+  },
+  {
+   "fr": "le train d'en face",
+   "turn": 10,
+   "ko": "맞은편 기차 — 반대쪽 승강장에 서는 기차",
+   "def": "le train de l'autre côté"
+  },
+  {
+   "fr": "je vais régler ça",
+   "turn": 12,
+   "ko": "제가 처리할게요 — 문제를 맡아 해결해 주겠다고 할 때",
+   "def": "je vais m'en occuper"
+  }
+ ],
+ "dictee": [
+  8,
+  12
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Excusez-moi, monsieur. On arrive bientôt à Lyon ?",
+   "rd": "엑스뀌제 무아, 므씨외. 오 나리브 비앵또 아 리옹?",
+   "ko": "실례합니다. 리옹에 곧 도착하나요?",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Lyon ? On est passés il y a dix minutes.",
+   "rd": "리옹? 오 네 빠쎄 일 리 아 디 미뉘뜨.",
+   "ko": "리옹이요? 십 분 전에 지났는데요.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Quoi ? Mais ma montre devait sonner !",
+   "rd": "꾸아? 메 마 몽트르 드베 쏘네!",
+   "ko": "네? 제 시계가 울리게 돼 있었는데요!",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Elle a sonné. Tout le train l'a entendue, sauf vous.",
+   "rd": "엘 라 쏘네. 뚜 르 트랭 라 앙땅뒤, 쏘프 부.",
+   "ko": "울렸습니다. 기차 안 사람이 다 들었어요, 손님만 빼고요.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Et personne ne m'a rien dit ?",
+   "rd": "에 뻬르쏜 느 마 리앵 디?",
+   "ko": "그런데 아무도 저한테 말을 안 해 줬어요?",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Vous dormiez si bien.",
+   "rd": "부 도르미에 씨 비앵.",
+   "ko": "너무 잘 주무시길래요.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Je fais quoi, maintenant ? Je dois être à Lyon ce soir, sinon je perds ma chambre.",
+   "rd": "쥬 페 꾸아, 맹뜨낭? 쥬 두아 에트르 아 리옹 쓰 쑤아르, 씨농 쥬 뻬르 마 샹브르.",
+   "ko": "이제 어떡하죠? 오늘 저녁까지 리옹에 가야 해요, 안 그러면 방이 취소돼요.",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Ne vous inquiétez pas. Vous descendez au prochain arrêt, dans cinq minutes.",
+   "rd": "느 부 쟁끼에떼 빠. 부 데쌍데 오 프로섕 나레, 당 쌩 미뉘뜨.",
+   "ko": "걱정하지 마세요. 오 분 뒤 다음 역에서 내리시면 됩니다.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Et après ?",
+   "rd": "에 아프레?",
+   "ko": "그다음에는요?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Vous prenez le train d'en face, vers Lyon. Il part à six heures.",
+   "rd": "부 프르네 르 트랭 당 파쓰, 베르 리옹. 일 빠르 아 씨 죄르.",
+   "ko": "맞은편에서 리옹 쪽으로 가는 기차를 타세요. 여섯 시에 출발합니다.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Et mon billet ? Je dois encore payer ?",
+   "rd": "에 몽 비예? 쥬 두아 장꼬르 뻬예?",
+   "ko": "표는요? 돈을 또 내야 하나요?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Normalement, oui. Mais bon, je vais régler ça pour vous.",
+   "rd": "노르말르망, 위. 메 봉, 쥬 베 레글레 싸 뿌르 부.",
+   "ko": "원래는 그렇습니다. 그래도 뭐, 제가 처리해 드리죠.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft_edit"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Merci ! Cette fois, je reste debout.",
+   "rd": "메르씨! 쎗 푸아, 쥬 레스뜨 드부.",
+   "ko": "감사합니다! 이번엔 서서 갈게요.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 1,
+  "drop": 0,
+  "draft_turns": 13,
+  "mode": "draft"
+ }
+}

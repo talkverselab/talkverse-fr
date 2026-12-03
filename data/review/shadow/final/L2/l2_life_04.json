@@ -1,0 +1,182 @@
+{
+ "id": "l2_life_04",
+ "written_by": "c",
+ "level": "L2",
+ "part": "life",
+ "title": "저녁 뉴스에서 대통령이 말하는 내내 테오가 텔레비전에 대고 소리를 질러서 밥을 못 먹겠다",
+ "where": "거실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "être tranquille",
+   "turn": 2,
+   "ko": "조용히 있다, 방해받지 않다 — 가만히 좀 두라고 할 때",
+   "def": "ne pas avoir de bruit autour de moi"
+  },
+  {
+   "fr": "toute la sainte journée",
+   "turn": 6,
+   "ko": "하루 온종일 — 지겹도록 종일 그런다고 투덜댈 때",
+   "def": "du matin au soir, sans arrêt"
+  },
+  {
+   "fr": "Voilà",
+   "turn": 10,
+   "ko": "거봐, 그것 봐 — 내 말이 맞았다고 짚을 때",
+   "def": "tu vois, j'ai raison"
+  },
+  {
+   "fr": "Y a quoi à manger",
+   "turn": 11,
+   "ko": "먹을 거 뭐 있어? — 집에서 끼니를 물을 때",
+   "def": "qu'est-ce qu'on mange ?"
+  }
+ ],
+ "dictee": [
+  2,
+  11
+ ],
+ "must": [
+  "président",
+  "tranquille",
+  "système",
+  "mauvais",
+  "peuple",
+  "propos",
+  "humain",
+  "saint"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Non mais écoute-le ! Le président dit encore que tout va bien !",
+   "rd": "농 메 에꾸뜨 르! 르 프레지당 디 앙꼬르 끄 뚜 바 비앵!",
+   "ko": "아니, 저 말 좀 들어 봐! 대통령이 또 다 잘되고 있대!",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Théo, je mange. Je voudrais juste être tranquille.",
+   "rd": "떼오, 쥬 망쥬. 쥬 부드레 쥐스뜨 에트르 트랑낄.",
+   "ko": "테오, 나 밥 먹잖아. 그냥 조용히 좀 있고 싶어.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Tranquille ? Le système est mauvais, le peuple est fatigué, et toi, tu manges !",
+   "rd": "트랑낄? 르 씨스뗌 에 모베, 르 뾔쁠 에 파띠게, 에 뚜아, 뛰 망쥬!",
+   "ko": "조용히? 제도는 엉망이고 국민은 지쳤는데, 넌 밥이 넘어가냐!",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "J'ai faim.",
+   "rd": "졔 팽.",
+   "ko": "배고프니까.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "T'as entendu ses propos sur le travail ? C'est pas humain !",
+   "rd": "따 앙땅뒤 쎄 프로뽀 쒸르 르 트라바이? 쎄 빠 쥐맹!",
+   "ko": "일자리에 대해 한 말 들었어? 사람이 할 소리가 아니야!",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Tu cries sur la télé toute la sainte journée. Elle t'entend pas, tu sais.",
+   "rd": "뛰 크리 쒸르 라 뗄레 뚯뜨 라 쌩뜨 쥬르네. 엘 땅땅 빠, 뛰 쎄.",
+   "ko": "넌 하루 온종일 텔레비전에 대고 소리 지르잖아. 걔는 네 말 못 들어, 알지?",
+   "emotion": "tsukkomi",
+   "note": "télé = 텔레비전",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Je crie pas, je donne mon avis. C'est important, la politique.",
+   "rd": "쥬 크리 빠, 쥬 돈 모 나비. 쎄 땡뽀르땅, 라 뽈리띠끄.",
+   "ko": "소리 지르는 게 아니라 내 의견을 말하는 거야. 정치는 중요하다고.",
+   "emotion": "stiff",
+   "note": "politique = 정치",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "D'accord. Et t'as voté, la dernière fois ?",
+   "rd": "다꼬르. 에 따 보떼, 라 데르니에르 푸아?",
+   "ko": "알았어. 그럼 지난번에 투표는 했어?",
+   "emotion": "teasing",
+   "note": "voter = 투표하다",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Euh… non. Ce jour-là, j'ai dormi jusqu'à midi.",
+   "rd": "으… 농. 쓰 쥬르 라, 졔 도르미 쥐스까 미디.",
+   "ko": "어… 아니. 그날은 낮 열두 시까지 잤어.",
+   "emotion": "flustered",
+   "note": "midi = 낮 열두 시",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Voilà. Alors arrête la télé et viens manger.",
+   "rd": "부알라. 알로르 아렛뜨 라 뗄레 에 비앵 망졔.",
+   "ko": "거봐. 그러니까 텔레비전 끄고 와서 밥 먹어.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Bon… Y a quoi à manger ?",
+   "rd": "봉… 이 아 꾸아 아 망졔?",
+   "ko": "알았어… 먹을 거 뭐 있어?",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Des pâtes. Et c'est pas la faute du président.",
+   "rd": "데 빠뜨. 에 쎄 빠 라 포뜨 뒤 프레지당.",
+   "ko": "파스타. 그리고 이건 대통령 탓 아니다.",
+   "emotion": "teasing",
+   "note": "pâtes = 파스타",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

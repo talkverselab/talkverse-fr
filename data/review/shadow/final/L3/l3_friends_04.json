@@ -1,0 +1,226 @@
+{
+ "id": "l3_friends_04",
+ "written_by": "c",
+ "level": "L3",
+ "part": "friends",
+ "title": "레아에게 끌려 간 춤 수업에서 내가 더 잘 춘다",
+ "where": "춤 교습소",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "must": [
+  "danse",
+  "danser",
+  "don",
+  "niveau",
+  "court",
+  "approcher",
+  "douleur",
+  "blague",
+  "merveilleux",
+  "ailleurs"
+ ],
+ "keys": [
+  {
+   "fr": "J'ai aucun don pour ça",
+   "turn": 2,
+   "ko": "난 그런 데 소질이 전혀 없어",
+   "def": "je ne suis pas du tout bon pour ça"
+  },
+  {
+   "fr": "Mais si",
+   "turn": 3,
+   "ko": "아니야, 돼 — 상대의 부정하는 말을 뒤집을 때",
+   "def": "au contraire, c'est possible"
+  },
+  {
+   "fr": "boire un verre",
+   "turn": 4,
+   "ko": "한잔하다 — 가볍게 술이나 음료를 마시러 갈 때",
+   "def": "aller prendre quelque chose à boire"
+  },
+  {
+   "fr": "se laisse aller",
+   "turn": 7,
+   "ko": "몸을 맡기다, 긴장을 풀다",
+   "def": "ne plus se contrôler, être libre"
+  },
+  {
+   "fr": "c'est tout",
+   "turn": 10,
+   "ko": "그게 다야 — 별거 아니라고 말을 끝낼 때",
+   "def": "rien de plus"
+  },
+  {
+   "fr": "la semaine prochaine",
+   "turn": 14,
+   "ko": "다음 주",
+   "def": "dans sept jours"
+  }
+ ],
+ "dictee": [
+  2,
+  4
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Allez, viens ! Le cours de danse commence dans cinq minutes.",
+   "rd": "알레, 비앵! 르 꾸르 드 당쓰 꼬망쓰 당 쌩 미뉘뜨.",
+   "ko": "자, 얼른 와! 춤 수업 오 분 뒤에 시작해.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Léa, je sais pas danser. J'ai aucun don pour ça.",
+   "rd": "레아, 쥬 쎄 빠 당쎄. 줴 오껭 동 뿌르 싸.",
+   "ko": "레아, 나 춤 못 춰. 그런 데 소질이 전혀 없다니까.",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Mais si ! C'est le niveau débutant, et le cours est très court. Personne va te regarder.",
+   "rd": "메 씨! 쎄 르 니보 데뷔땅, 에 르 꾸르 에 트레 꾸르. 뻬르쏜 바 뜨 르가르데.",
+   "ko": "아니야, 돼! 초급반이고 수업도 엄청 짧아. 아무도 너 안 볼 거야.",
+   "emotion": "cheerful",
+   "note": "débutant = 초보",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Tu m'avais dit qu'on allait juste boire un verre.",
+   "rd": "뛰 마베 디 꽁 날레 쥐스뜨 부아르 앵 베르.",
+   "ko": "그냥 한잔하러 가는 거라며.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Après, c'est promis. Tiens, la prof approche. Souris un peu !",
+   "rd": "아프레, 쎄 프로미. 띠앵, 라 프로프 아프로슈. 쑤리 앵 뾔!",
+   "ko": "끝나고, 약속할게. 어, 선생님 오신다. 좀 웃어!",
+   "emotion": "teasing",
+   "note": "prof = 선생님 · sourire = 웃다",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "C'est ce que je fais. C'est de la douleur, pas de la joie.",
+   "rd": "쎄 쓰 끄 쥬 페. 쎄 들 라 둘뢰르, 빠 들 라 쥬아.",
+   "ko": "웃고 있잖아. 기쁨이 아니라 고통의 미소야.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Toi et tes blagues. Tu vas voir, c'est merveilleux quand on se laisse aller.",
+   "rd": "뚜아 에 떼 블라그. 뛰 바 부아르, 쎄 메르베이외 깡 똥 쓰 레쓰 알레.",
+   "ko": "너는 맨날 농담이야. 두고 봐, 몸을 맡기면 진짜 황홀해.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Comme ça ?",
+   "rd": "꼼 싸?",
+   "ko": "이렇게?",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Attends… comment tu fais ça avec tes pieds ?",
+   "rd": "아땅… 꼬망 뛰 페 싸 아벡 떼 삐에?",
+   "ko": "잠깐… 너 발을 어떻게 그렇게 해?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Je sais pas. Je suis la musique, c'est tout.",
+   "rd": "쥬 쎄 빠. 쥬 쒸 라 뮈지끄, 쎄 뚜.",
+   "ko": "몰라. 그냥 음악 따라가는 거야, 그게 다야.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Sérieux ? La prof t'a dit bravo trois fois ! À moi, rien.",
+   "rd": "쎄리외? 라 프로프 따 디 브라보 트루아 푸아! 아 무아, 리앵.",
+   "ko": "진짜? 선생님이 너한테 잘한다고 세 번이나 했어! 나한텐 한 번도 안 하고.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "C'est toi qui voulais venir, non ?",
+   "rd": "쎄 뚜아 끼 불레 브니르, 농?",
+   "ko": "오자고 한 건 너잖아?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Oui, mais c'était pour briller, moi ! Pas pour te regarder.",
+   "rd": "위, 메 쎄떼 뿌르 브리예, 무아! 빠 뿌르 뜨 르가르데.",
+   "ko": "그래, 근데 그건 내가 빛나려고 온 거지! 너 구경하려고 온 게 아니라.",
+   "emotion": "tsukkomi",
+   "note": "briller = 빛나다",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Bon, on revient la semaine prochaine ?",
+   "rd": "봉, 옹 르비앵 라 스멘 프로셴?",
+   "ko": "그럼, 다음 주에 또 올까?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Oui, mais ailleurs. Dans un cours où tu sais rien faire.",
+   "rd": "위, 메 아이외르. 당 장 꾸르 우 뛰 쎄 리앵 페르.",
+   "ko": "응, 근데 다른 데로. 네가 아무것도 못하는 수업으로.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 15,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 15,
+  "mode": "draft"
+ }
+}

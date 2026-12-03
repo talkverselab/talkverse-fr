@@ -1,0 +1,210 @@
+{
+ "id": "l2_work_04",
+ "written_by": "c",
+ "level": "L2",
+ "part": "work",
+ "title": "면접에서 약점을 묻자 너무 솔직하게 대답해 버렸다",
+ "where": "회사 면접실",
+ "speakers": {
+  "A": "{name}",
+  "C": "Recruteur"
+ },
+ "register": "polite",
+ "must": [
+  "voici",
+  "poste",
+  "envie",
+  "différent",
+  "boulot",
+  "quatre",
+  "force",
+  "calme",
+  "situation",
+  "sujet",
+  "supposer",
+  "détester",
+  "lever",
+  "réponse",
+  "six",
+  "capable",
+  "accepter",
+  "absolument",
+  "assez",
+  "argent"
+ ],
+ "keys": [
+  {
+   "fr": "J'ai envie de",
+   "turn": 2,
+   "ko": "~하고 싶어요 — 마음이 끌리는 것을 말할 때",
+   "def": "je voudrais bien"
+  },
+  {
+   "fr": "Je suppose que",
+   "turn": 6,
+   "ko": "아마 ~인 것 같아요 — 확신 없이 조심스레 답할 때",
+   "def": "je crois que"
+  },
+  {
+   "fr": "la bonne réponse",
+   "turn": 8,
+   "ko": "정답, 맞는 대답",
+   "def": "ce qu'il fallait dire"
+  },
+  {
+   "fr": "Au moins",
+   "turn": 9,
+   "ko": "적어도 — 나쁜 가운데 좋은 점 하나를 짚을 때",
+   "def": "c'est déjà ça"
+  },
+  {
+   "fr": "capable d'",
+   "turn": 11,
+   "ko": "~할 수 있는 — 해낼 힘이나 각오가 있는지 물을 때",
+   "def": "qui peut le faire"
+  }
+ ],
+ "dictee": [
+  4,
+  8
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Asseyez-vous. Voici ma première question : pourquoi voulez-vous ce poste ?",
+   "rd": "아쎄이에 부. 부아씨 마 프르미에르 께스띠옹, 뿌르꾸아 불레 부 쓰 뽀스뜨?",
+   "ko": "앉으세요. 첫 질문입니다. 왜 이 자리를 원하시죠?",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "J'ai envie de quelque chose de différent. Je fais le même boulot depuis quatre ans.",
+   "rd": "졔 앙비 드 껠끄 쇼즈 드 디페랑. 쥬 페 르 멤 불로 드쀠 까트랑.",
+   "ko": "뭔가 다른 걸 해 보고 싶어서요. 사 년째 똑같은 일을 하고 있거든요.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Je vois. Et quelle est votre plus grande force ?",
+   "rd": "쥬 부아. 에 껠 레 보트르 쁠뤼 그랑드 포르쓰?",
+   "ko": "그렇군요. 그럼 가장 큰 강점은 뭔가요?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Je reste calme, même dans une situation difficile.",
+   "rd": "쥬 레스뜨 깔므, 멤 당 쥔 씨뛰아씨옹 디피씰.",
+   "ko": "어려운 상황에서도 침착함을 잃지 않습니다.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Très bien. Changeons de sujet : votre point faible ?",
+   "rd": "트레 비앵. 샹죵 드 쒸졔, 보트르 뿌앵 페블?",
+   "ko": "좋습니다. 주제를 바꿔 보죠. 약점은요?",
+   "emotion": "neutral",
+   "note": "point faible = 약점",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Je suppose que… je déteste me lever tôt.",
+   "rd": "쥬 쒸뽀즈 끄… 쥬 데떼스뜨 므 르베 또.",
+   "ko": "아마도… 일찍 일어나는 걸 정말 싫어합니다.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Pardon ?",
+   "rd": "빠르동?",
+   "ko": "네?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Excusez-moi, ce n'était pas la bonne réponse. Je peux la changer ?",
+   "rd": "엑스뀌제 무아, 쓰 네떼 빠 라 본 레뽕쓰. 쥬 뾔 라 샹졔?",
+   "ko": "죄송합니다, 좋은 대답이 아니었네요. 바꿔도 될까요?",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Au moins, vous êtes honnête. Mais ici, on commence à six heures.",
+   "rd": "오 무앵, 부 제뜨 오네뜨. 메 이씨, 옹 꼬망쓰 아 씨 죄르.",
+   "ko": "적어도 솔직하시네요. 그런데 여긴 여섯 시에 시작합니다.",
+   "emotion": "amused",
+   "note": "honnête = 솔직한",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Six heures ? Du matin ?",
+   "rd": "씨 죄르? 뒤 마땡?",
+   "ko": "여섯 시요? 아침요?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Du matin. Vous êtes toujours capable d'accepter le poste ?",
+   "rd": "뒤 마땡. 부 제뜨 뚜쥬르 까빠블 닥쎕떼 르 뽀스뜨?",
+   "ko": "아침요. 그래도 이 자리를 받아들일 수 있겠어요?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Absolument. Avec assez d'argent, je me lève à l'heure que vous voulez.",
+   "rd": "압쏠뤼망. 아벡 아쎄 다르쟝, 쥬 므 레브 아 뢰르 끄 부 불레.",
+   "ko": "물론이죠. 돈만 충분하면 원하시는 시간에 일어나겠습니다.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft_edit"
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Bonne réponse, cette fois.",
+   "rd": "본 레뽕쓰, 쎗 푸아.",
+   "ko": "이번엔 좋은 대답이네요.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 1,
+  "drop": 0,
+  "draft_turns": 13,
+  "mode": "draft"
+ }
+}

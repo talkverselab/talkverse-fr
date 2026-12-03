@@ -1,0 +1,190 @@
+{
+ "id": "l2_life_01",
+ "written_by": "c",
+ "level": "L2",
+ "part": "life",
+ "title": "같이 사는 테오와 사흘째 쌓인 설거지를 두고 다툰다",
+ "where": "같이 사는 집 부엌",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "en ce moment",
+   "turn": 4,
+   "ko": "요즘 — 지금 이 시기를 말할 때",
+   "def": "ces jours-ci"
+  },
+  {
+   "fr": "c'est dur",
+   "turn": 4,
+   "ko": "힘들어 — 일이 고되다고 할 때",
+   "def": "c'est difficile"
+  },
+  {
+   "fr": "c'est pas la fin du monde",
+   "turn": 6,
+   "ko": "세상 끝난 것도 아니잖아 — 별일 아니라고 할 때",
+   "def": "ce n'est pas si grave"
+  },
+  {
+   "fr": "Je rigole",
+   "turn": 10,
+   "ko": "농담이야 — 방금 한 말이 장난이었다고 할 때",
+   "def": "ce n'est pas sérieux, je joue"
+  },
+  {
+   "fr": "Comme ça",
+   "turn": 12,
+   "ko": "그러면, 그렇게 하면 — 그 방법의 좋은 점을 말할 때",
+   "def": "de cette façon"
+  }
+ ],
+ "dictee": [
+  4,
+  6
+ ],
+ "must": [
+  "propre",
+  "bosser",
+  "tôt",
+  "dur",
+  "enlever",
+  "table",
+  "point",
+  "puisque",
+  "autant",
+  "continuer"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Théo, la vaisselle est là depuis trois jours. Y a plus rien de propre.",
+   "rd": "떼오, 라 베쎌 에 라 드쀠 트루아 쥬르. 이 아 쁠뤼 리앵 드 프로프르.",
+   "ko": "테오, 설거지가 사흘째 그대로야. 깨끗한 게 하나도 없어.",
+   "emotion": "annoyed",
+   "note": "vaisselle = 설거지, 그릇",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Je sais, je sais. Je la fais ce soir.",
+   "rd": "쥬 쎄, 쥬 쎄. 쥬 라 페 쓰 쑤아르.",
+   "ko": "알아, 알아. 오늘 저녁에 할게.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "T'as dit ça hier. Et avant-hier aussi.",
+   "rd": "따 디 싸 이에르. 에 아방 띠에르 오씨.",
+   "ko": "어제도 그렇게 말했어. 그저께도.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Mais je bosse tôt en ce moment, c'est dur !",
+   "rd": "메 쥬 보쓰 또 앙 쓰 모망, 쎄 뒤르!",
+   "ko": "나 요즘 아침 일찍 일하잖아, 힘들다고!",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Moi aussi je bosse. Et j'enlève quand même mes affaires de la table.",
+   "rd": "무아 오씨 쥬 보쓰. 에 쟝레브 깡 멤 메 자페르 드 라 따블.",
+   "ko": "나도 일해. 그래도 식탁에서 내 건 치우거든.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Oh, ça va. C'est pas la fin du monde.",
+   "rd": "오, 싸 바. 쎄 빠 라 팽 뒤 몽드.",
+   "ko": "아, 됐어. 세상 끝난 것도 아닌데.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Ah oui ? Regarde la cuisine.",
+   "rd": "아 위? 르가르드 라 뀌진.",
+   "ko": "아, 그래? 부엌 좀 봐.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Bon, un point pour toi. Mais puisque ça te dérange autant, fais-la, toi.",
+   "rd": "봉, 앵 뿌앵 뿌르 뚜아. 메 쀠스끄 싸 뜨 데랑쥬 오땅, 페 라, 뚜아.",
+   "ko": "그래, 그건 네 말이 맞아. 근데 그렇게 거슬리면 네가 해.",
+   "emotion": "teasing",
+   "note": "déranger = 거슬리게 하다",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Sérieux ?",
+   "rd": "쎄리외?",
+   "ko": "진심이야?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Je rigole ! Je la fais maintenant. Mais toi, tu sors les poubelles.",
+   "rd": "쥬 리골! 쥬 라 페 맹뜨낭. 메 뚜아, 뛰 쏘르 레 뿌벨.",
+   "ko": "농담이야! 지금 할게. 대신 넌 쓰레기 내놔.",
+   "emotion": "amused",
+   "note": "poubelle = 쓰레기통",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Ça marche. Et demain, on continue comme ça ?",
+   "rd": "싸 마르슈. 에 드맹, 옹 꽁띠뉘 꼼 싸?",
+   "ko": "좋아. 그럼 내일도 이렇게 계속하는 거지?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Demain, on mange dehors. Comme ça, pas de vaisselle.",
+   "rd": "드맹, 옹 망쥬 드오르. 꼼 싸, 빠 드 베쎌.",
+   "ko": "내일은 나가서 먹자. 그러면 설거지가 없잖아.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

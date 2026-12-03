@@ -1,0 +1,167 @@
+{
+ "id": "l1_shop_01",
+ "written_by": "c",
+ "level": "L1",
+ "part": "shop",
+ "title": "빵집에 하나 남은 크루아상을 두고 카미유와 서로 자기 거라고 다툰다",
+ "where": "빵집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille",
+  "C": "Vendeuse"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Je voudrais",
+   "turn": 2,
+   "ko": "~주세요, ~을 원해요 — 가게에서 공손하게 주문할 때",
+   "def": "je veux, s'il vous plaît"
+  },
+  {
+   "fr": "un peu",
+   "turn": 7,
+   "ko": "조금 — 양이 적을 때",
+   "def": "pas beaucoup"
+  },
+  {
+   "fr": "Ça marche",
+   "turn": 8,
+   "ko": "좋아, 그렇게 하자 — 제안을 받아들일 때",
+   "def": "ok, on fait comme ça"
+  },
+  {
+   "fr": "en plus",
+   "turn": 9,
+   "ko": "덤으로, 게다가 — 원래 것에 더 얹을 때",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  2,
+  7
+ ],
+ "must": [
+  "dernier",
+  "moi",
+  "pourquoi",
+  "avant",
+  "vraiment",
+  "aussi",
+  "peu",
+  "plus",
+  "voilà",
+  "votre",
+  "truc",
+  "bon"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Et pour vous ?",
+   "rd": "에 뿌르 부?",
+   "ko": "손님은 뭐 드릴까요?",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonjour ! Je voudrais un croissant, s'il vous plaît.",
+   "rd": "봉쥬르! 쥬 부드레 앵 크루아쌍, 씰 부 쁠레.",
+   "ko": "안녕하세요! 크루아상 하나 주세요.",
+   "emotion": "polite",
+   "note": "croissant = 크루아상",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Très bien. C'est mon dernier croissant.",
+   "rd": "트레 비앵. 쎄 몽 데르니에 크루아쌍.",
+   "ko": "네. 이게 마지막 크루아상이네요.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Le dernier ? Alors il est pour moi.",
+   "rd": "르 데르니에? 알로르 일 레 뿌르 무아.",
+   "ko": "마지막? 그럼 그건 내 거.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Pourquoi toi ? J'ai demandé avant !",
+   "rd": "뿌르꾸아 뚜아? 줴 드망데 아방!",
+   "ko": "왜 네 건데? 내가 먼저 달라고 했잖아!",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Oui, mais moi, j'ai vraiment faim.",
+   "rd": "위, 메 무아, 줴 브레망 팽.",
+   "ko": "그래, 근데 난 진짜 배고프단 말이야.",
+   "emotion": "annoyed",
+   "note": "faim = 배고픔",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Moi aussi ! Bon. Un peu pour toi, un peu pour moi ?",
+   "rd": "무아 오씨! 봉. 앵 쁘 뿌르 뚜아, 앵 쁘 뿌르 무아?",
+   "ko": "나도 고파! 알았어. 너 조금, 나 조금?",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Ça marche. Mais moi, je prends un peu plus.",
+   "rd": "싸 마르슈. 메 무아, 쥬 프랑 앵 쁘 쁠뤼쓰.",
+   "ko": "좋아. 근데 내가 조금 더 먹을게.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Voilà votre croissant. Et un petit truc en plus, pour vous deux.",
+   "rd": "부알라 보트르 크루아쌍. 에 앵 쁘띠 트뤽 앙 쁠뤼쓰, 뿌르 부 되.",
+   "ko": "크루아상 여기 있어요. 그리고 두 분 드시라고 작은 거 하나 더요.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Merci ! Le truc en plus, il est pour moi.",
+   "rd": "메르씨! 르 트뤽 앙 쁠뤼쓰, 일 레 뿌르 무아.",
+   "ko": "감사합니다! 덤은 내 거야.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 10,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 10,
+  "mode": "draft"
+ }
+}

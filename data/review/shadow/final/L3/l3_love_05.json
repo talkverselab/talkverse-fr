@@ -1,0 +1,229 @@
+{
+ "id": "l3_love_05",
+ "written_by": "c",
+ "level": "L3",
+ "part": "love",
+ "title": "와인을 잘 아는 척하던 두 사람이 첫 데이트에서 서로 들통난다",
+ "where": "와인 바",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "t'en penses quoi",
+   "turn": 1,
+   "ko": "넌 어떻게 생각해? — 의견을 물을 때",
+   "def": "quel est ton avis"
+  },
+  {
+   "fr": "J'y connais rien",
+   "turn": 8,
+   "ko": "난 그쪽은 하나도 몰라 — s'y connaître = 잘 알다",
+   "def": "je ne sais rien sur ça"
+  },
+  {
+   "fr": "avoir l'air",
+   "turn": 10,
+   "ko": "~해 보이다 — avoir l'air bête = 바보 같아 보이다",
+   "def": "sembler, paraître"
+  },
+  {
+   "fr": "En vrai",
+   "turn": 11,
+   "ko": "사실은, 솔직히는",
+   "def": "en réalité"
+  },
+  {
+   "fr": "ça veut dire quoi",
+   "turn": 12,
+   "ko": "그게 무슨 뜻이야?",
+   "def": "quel est le sens de ça"
+  },
+  {
+   "fr": "Aucune idée",
+   "turn": 13,
+   "ko": "전혀 모르겠어",
+   "def": "je ne sais pas du tout"
+  }
+ ],
+ "dictee": [
+  8,
+  13
+ ],
+ "must": [
+  "vin",
+  "vif",
+  "note",
+  "bouche",
+  "exact",
+  "vert",
+  "excellent",
+  "image",
+  "manière",
+  "attaquer",
+  "terrible",
+  "sacré",
+  "rêver"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Alors, ce vin, t'en penses quoi ?",
+   "rd": "알로르, 쓰 뱅, 땅 빵쓰 꾸아?",
+   "ko": "자, 이 와인 어떤 것 같아?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Il est… vif. Avec une petite note de fruits rouges en fin de bouche.",
+   "rd": "일 레… 비프. 아벡 윈 쁘띠뜨 노뜨 드 프뤼 루쥬 앙 팽 드 부슈.",
+   "ko": "음… 산뜻하네. 끝맛에 붉은 과일 향이 살짝 돌고.",
+   "emotion": "stiff",
+   "note": "fruit = 과일",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "C'est exact. Moi, je le trouve un peu vert, mais excellent quand même.",
+   "rd": "쎄 떼그작뜨. 무아, 쥬 르 트루브 앵 쁘 베르, 메 엑쎌랑 깡 멤.",
+   "ko": "맞아. 난 좀 덜 익은 느낌인데, 그래도 훌륭해.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Un peu vert, oui. Exactement.",
+   "rd": "앵 쁘 베르, 위. 에그작뜨망.",
+   "ko": "좀 덜 익었지, 응. 정확해.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "{name}, c'est du blanc.",
+   "rd": "{name}, 쎄 뒤 블랑.",
+   "ko": "{name}, 이거 화이트 와인이야.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Je sais bien que c'est du blanc ! Les fruits rouges, c'était une image.",
+   "rd": "쥬 쎄 비앵 끄 쎄 뒤 블랑! 레 프뤼 루쥬, 쎄떼 뛴 이마쥬.",
+   "ko": "화이트인 거 나도 알아! 붉은 과일은 비유였어.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Et ta manière de tenir le verre ? On dirait qu'il va t'attaquer.",
+   "rd": "에 따 마니에르 드 뜨니르 르 베르? 옹 디레 낄 바 따따께.",
+   "ko": "그리고 잔 잡는 그 방식은 뭐야? 잔이 널 공격하기라도 할 것 같네.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Bon, ça va. J'y connais rien. J'ai lu trois lignes sur mon téléphone avant de venir.",
+   "rd": "봉, 싸 바. 지 꼬네 리앵. 줴 뤼 트루아 리뉴 쒸르 몽 뗄레폰 아방 드 브니르.",
+   "ko": "그래, 알았어. 나 와인 하나도 몰라. 오기 전에 휴대폰으로 세 줄 읽은 게 다야.",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Sérieux ?",
+   "rd": "쎄리으?",
+   "ko": "진짜?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "T'as dit que t'adorais le vin ! Je voulais pas avoir l'air bête.",
+   "rd": "따 디 끄 따도레 르 뱅! 쥬 불레 빠 아부아르 레르 베뜨.",
+   "ko": "네가 와인 엄청 좋아한다며! 바보 같아 보이기 싫었단 말이야.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Moi ? J'ai dit ça pour faire bien. En vrai, j'y connais rien non plus.",
+   "rd": "무아? 줴 디 싸 뿌르 페르 비앵. 앙 브레, 지 꼬네 리앵 농 쁠뤼.",
+   "ko": "나? 그건 있어 보이려고 한 말이야. 사실 나도 하나도 몰라.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Mais alors… « un peu vert », ça veut dire quoi ?",
+   "rd": "메 잘로르… \"앵 쁘 베르\", 싸 브 디르 꾸아?",
+   "ko": "그럼… \"좀 덜 익었다\"는 건 무슨 뜻이야?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Aucune idée. Je l'ai entendu dans un film.",
+   "rd": "오뀐 이데. 쥬 레 앙땅뒤 당 쟁 필름.",
+   "ko": "전혀 몰라. 영화에서 들었어.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "On est terribles, tous les deux.",
+   "rd": "옹 네 떼리블, 뚜 레 되.",
+   "ko": "우리 둘 다 진짜 못 말린다.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Un sacré rendez-vous, ouais. Bon, on prend quoi, maintenant ? Moi, j'ai rêvé d'un thé toute la soirée.",
+   "rd": "앵 싸크레 랑데부, 웨. 봉, 옹 프랑 꾸아, 맹뜨낭? 무아, 줴 레베 댕 떼 뚜뜨 라 쑤아레.",
+   "ko": "대단한 데이트네, 진짜. 자, 이제 뭐 마실까? 난 저녁 내내 차 한 잔이 간절했어.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 15,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 15,
+  "mode": "draft"
+ }
+}

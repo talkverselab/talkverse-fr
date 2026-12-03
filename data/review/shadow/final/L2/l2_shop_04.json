@@ -1,0 +1,191 @@
+{
+ "id": "l2_shop_04",
+ "written_by": "c",
+ "level": "L2",
+ "part": "shop",
+ "title": "위고가 비밀이라며 고르던 크리스마스 선물이 알고 보니 내 것이다",
+ "where": "선물 가게",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "C'est un secret",
+   "turn": 3,
+   "ko": "비밀이야 — 말해 줄 수 없다고 할 때",
+   "def": "je ne peux pas le dire"
+  },
+  {
+   "fr": "promis",
+   "turn": 4,
+   "ko": "약속할게 — 꼭 그러겠다고 다짐할 때",
+   "def": "je te donne ma parole"
+  },
+  {
+   "fr": "t'as gagné",
+   "turn": 9,
+   "ko": "네가 이겼어, 졌다 — 상대 말이 맞다고 물러설 때",
+   "def": "bon, tu as raison"
+  },
+  {
+   "fr": "Mais si",
+   "turn": 10,
+   "ko": "아니야, 그렇지 않아 — 부정하는 말에 맞설 때",
+   "def": "au contraire, oui"
+  },
+  {
+   "fr": "Bien essayé",
+   "turn": 12,
+   "ko": "시도는 좋았어 — 상대 꾀에 안 넘어갈 때",
+   "def": "bonne idée, mais non"
+  }
+ ],
+ "dictee": [
+  3,
+  9
+ ],
+ "must": [
+  "frère",
+  "secret",
+  "raconter",
+  "seulement",
+  "voyage",
+  "sûrement",
+  "copain",
+  "garçon",
+  "gagner",
+  "surprise",
+  "puisque"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Bon, aide-moi. Je cherche un cadeau de Noël pour quelqu'un.",
+   "rd": "봉, 에드 무아. 쥬 셰르슈 앵 까도 드 노엘 뿌르 껠깽.",
+   "ko": "자, 좀 도와줘. 누구 줄 크리스마스 선물을 찾고 있거든.",
+   "emotion": "cheerful",
+   "note": "cadeau = 선물",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Pour ton frère ?",
+   "rd": "뿌르 똥 프레르?",
+   "ko": "네 동생 거?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Non. C'est un secret.",
+   "rd": "농. 쎄 땡 쓰크레.",
+   "ko": "아니. 비밀이야.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Allez, raconte ! Je dis rien, promis.",
+   "rd": "알레, 라꽁뜨! 쥬 디 리앵, 프로미.",
+   "ko": "아, 말해 봐! 아무한테도 말 안 할게, 약속.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Non non. Dis-moi seulement, tu préfères ce sac ou ce livre de voyage ?",
+   "rd": "농 농. 디 무아 쐴르망, 뛰 프레페르 쓰 싹 우 쓰 리브르 드 부아야쥬?",
+   "ko": "안 돼. 이것만 말해 줘, 이 가방이 좋아, 아니면 이 여행 책이 좋아?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Moi ? Le livre, sûrement. Mais c'est pas pour moi, hein ?",
+   "rd": "무아? 르 리브르, 쒸르망. 메 쎄 빠 뿌르 무아, 엥?",
+   "ko": "나? 당연히 책이지. 근데 내 선물은 아니지, 응?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft_edit"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Euh… non. C'est pour un copain. Un garçon qui te ressemble beaucoup.",
+   "rd": "으… 농. 쎄 뿌르 앵 꼬뺑. 앵 가르쏭 끼 뜨 르쌍블 보꾸.",
+   "ko": "어… 아니. 친구 거야. 너랑 엄청 닮은 애.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Hugo. Tu mens très mal, tu sais.",
+   "rd": "위고. 뛰 망 트레 말, 뛰 쎄.",
+   "ko": "위고. 너 거짓말 진짜 못한다, 알지?",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Bon, d'accord, c'est pour toi. Voilà, t'as gagné, y a plus de surprise.",
+   "rd": "봉, 다꼬르, 쎄 뿌르 뚜아. 부알라, 따 가녜, 이 아 쁠뤼 드 쒸르프리즈.",
+   "ko": "그래, 알았어, 네 거야. 됐지, 네가 이겼어, 이제 깜짝 선물은 없다.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Mais si ! Je vais tout oublier, promis.",
+   "rd": "메 씨! 쥬 베 뚜 뚜블리에, 프로미.",
+   "ko": "아니야, 있어! 나 다 잊어버릴게, 약속.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Puisque t'es là, tu peux aussi le payer, non ?",
+   "rd": "쀠스끄 떼 라, 뛰 뾔 오씨 르 뻬예, 농?",
+   "ko": "어차피 온 김에, 계산도 네가 하면 되겠네, 안 그래?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Bien essayé. Je t'attends dehors.",
+   "rd": "비앵 에쎄예. 쥬 따땅 드오르.",
+   "ko": "시도는 좋았어. 밖에서 기다릴게.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 11,
+  "edit": 1,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

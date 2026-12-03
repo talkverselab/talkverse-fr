@@ -1,0 +1,157 @@
+{
+ "id": "l1_hobby_02",
+ "written_by": "c",
+ "level": "L1",
+ "part": "hobby",
+ "title": "떼오랑 처음 같이 달리는데 떼오가 너무 빠르다",
+ "where": "공원",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "je suis mort",
+   "turn": 3,
+   "ko": "나 죽겠어, 완전 녹초야 — 너무 힘들 때",
+   "def": "je peux plus rien faire"
+  },
+  {
+   "fr": "ou quoi",
+   "turn": 4,
+   "ko": "~이기라도 해? — 놀리듯 되물을 때 문장 끝에",
+   "def": ""
+  },
+  {
+   "fr": "on s'arrête",
+   "turn": 6,
+   "ko": "좀 쉬자, 멈추자",
+   "def": ""
+  },
+  {
+   "fr": "ça va venir",
+   "turn": 8,
+   "ko": "곧 될 거야 — 아직 서툰 사람을 달랠 때",
+   "def": "tu vas y arriver"
+  }
+ ],
+ "dictee": [
+  3,
+  8
+ ],
+ "must": [
+  "vite",
+  "depuis",
+  "heure",
+  "mort",
+  "fois",
+  "quoi",
+  "merci",
+  "falloir",
+  "juste",
+  "temps",
+  "moins"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Théo ! Pas si vite !",
+   "rd": "떼오! 빠 씨 비뜨!",
+   "ko": "떼오! 좀 천천히 가!",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Déjà ? On court depuis dix minutes !",
+   "rd": "데쟈? 옹 꾸르 드쀠이 디 미뉘뜨!",
+   "ko": "벌써? 우리 뛴 지 십 분밖에 안 됐어!",
+   "emotion": "amused",
+   "note": "courir = 달리다 · dix minutes = 십 분",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Dix minutes ? Pour moi, c'est une heure. Je suis mort.",
+   "rd": "디 미뉘뜨? 뿌르 무아, 쎄 뛴 외르. 쥬 쒸이 모르.",
+   "ko": "십 분? 난 한 시간 같아. 죽겠어.",
+   "emotion": "annoyed",
+   "note": "",
+   "fr_f": "Dix minutes ? Pour moi, c'est une heure. Je suis morte.",
+   "rd_f": "디 미뉘뜨? 뿌르 무아, 쎄 뛴 외르. 쥬 쒸이 모르뜨.",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "C'est ta première fois, ou quoi ?",
+   "rd": "쎄 따 프르미에르 푸아, 우 꾸아?",
+   "ko": "뭐야, 달리기 처음이야?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Oui ! Et la dernière, je crois.",
+   "rd": "위! 에 라 데르니에르, 쥬 크루아.",
+   "ko": "응! 그리고 마지막일 것 같아.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Bon, on s'arrête un peu. Prends ton temps.",
+   "rd": "봉, 옹 싸레뜨 앵 뾔. 프랑 똥 땅.",
+   "ko": "알았어, 좀 쉬자. 천천히 해.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Merci.",
+   "rd": "메르씨.",
+   "ko": "고마워.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Ça va venir. Il faut juste un peu de temps.",
+   "rd": "싸 바 브니르. 일 포 쥐스뜨 앵 뾔 드 땅.",
+   "ko": "곧 될 거야. 시간이 좀 필요할 뿐이야.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Ok. Mais après, on rentre moins vite !",
+   "rd": "오케. 메 아프레, 옹 랑트르 무앵 비뜨!",
+   "ko": "알았어. 대신 돌아갈 땐 좀 천천히 가는 거야!",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 9,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 9,
+  "mode": "draft"
+ }
+}

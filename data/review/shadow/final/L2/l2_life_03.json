@@ -1,0 +1,204 @@
+{
+ "id": "l2_life_03",
+ "written_by": "c",
+ "level": "L2",
+ "part": "life",
+ "title": "바람 부는 밤 집에 불이 나갔는데 레아는 좋아하고 나는 걱정이다",
+ "where": "내 집 거실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "à cause du",
+   "turn": 1,
+   "ko": "~ 때문에 — 안 좋은 일의 까닭을 말할 때(à cause de)",
+   "def": "parce qu'il y a"
+  },
+  {
+   "fr": "on voit rien",
+   "turn": 3,
+   "ko": "아무것도 안 보여",
+   "def": "il fait trop noir pour voir"
+  },
+  {
+   "fr": "Pas grave",
+   "turn": 6,
+   "ko": "괜찮아, 별일 아냐 — 가볍게 넘길 때",
+   "def": "c'est rien"
+  },
+  {
+   "fr": "T'as besoin d'aide",
+   "turn": 9,
+   "ko": "도와줄까? — avoir besoin de(~이 필요하다)",
+   "def": "je peux t'aider"
+  },
+  {
+   "fr": "C'était mieux ainsi",
+   "turn": 12,
+   "ko": "아까 그대로가 더 좋았어 — ainsi 는 「그렇게」의 점잖은 말",
+   "def": "c'était mieux comme ça"
+  }
+ ],
+ "dictee": [
+  3,
+  9
+ ],
+ "must": [
+  "lumière",
+  "cause",
+  "vent",
+  "sûrement",
+  "ciel",
+  "durer",
+  "feu",
+  "droite",
+  "mur",
+  "bruit",
+  "vivant",
+  "table",
+  "jambe",
+  "aide",
+  "ainsi"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Ah ! Y a plus de lumière. C'est à cause du vent, tu crois ?",
+   "rd": "아! 이 아 쁠뤼 드 뤼미에르. 쎄 따 꼬즈 뒤 방, 뛰 크루아?",
+   "ko": "앗! 불이 나갔어. 바람 때문일까?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Sûrement. Oh, regarde le ciel par la fenêtre ! C'est trop beau.",
+   "rd": "쒸르망. 오, 르가르드 르 씨엘 빠르 라 프네트르! 쎄 트로 보.",
+   "ko": "그렇겠지. 와, 창밖 하늘 좀 봐! 너무 예쁘다.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Léa, on voit rien. Ça va durer combien de temps ?",
+   "rd": "레아, 옹 부아 리앵. 싸 바 뒤레 꽁비앵 드 땅?",
+   "ko": "레아, 아무것도 안 보여. 이거 얼마나 갈까?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Je sais pas. T'as des bougies ? Et du feu ?",
+   "rd": "쥬 쎄 빠. 따 데 부지? 에 뒤 푀?",
+   "ko": "몰라. 초 있어? 불 붙일 것도?",
+   "emotion": "cheerful",
+   "note": "bougie = 초",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Les bougies, à droite, contre le mur. Mais j'ai pas de feu.",
+   "rd": "레 부지, 아 드루아뜨, 꽁트르 르 뮈르. 메 줴 빠 드 푀.",
+   "ko": "초는 오른쪽, 벽 쪽에. 근데 불 붙일 게 없어.",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Pas grave. Reste là, bouge pas.",
+   "rd": "빠 그라브. 레스뜨 라, 부쥬 빠.",
+   "ko": "괜찮아. 거기 있어, 움직이지 말고.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "C'était quoi, ce bruit ? T'es encore vivante ?",
+   "rd": "쎄떼 꾸아, 쓰 브뤼? 떼 앙꼬르 비방뜨?",
+   "ko": "방금 무슨 소리야? 너 아직 살아 있어?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Rien, c'est moi. J'ai trouvé la table… avec ma jambe.",
+   "rd": "리앵, 쎄 무아. 줴 트루베 라 따블… 아베끄 마 쟝브.",
+   "ko": "아무것도 아냐, 나야. 탁자를 찾았어… 다리로.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Ça va ? T'as besoin d'aide ?",
+   "rd": "싸 바? 따 브주앵 데드?",
+   "ko": "괜찮아? 도와줄까?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Non non. Moi j'adore, on dirait un soir de Noël.",
+   "rd": "농 농. 무아 쟈도르, 옹 디레 앵 쑤아르 드 노엘.",
+   "ko": "아니, 아니. 난 너무 좋아, 꼭 크리스마스 저녁 같아.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Ah, la lumière !",
+   "rd": "아, 라 뤼미에르!",
+   "ko": "아, 불 들어왔다!",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Déjà ? Attends, j'éteins. C'était mieux ainsi.",
+   "rd": "데쟈? 아땅, 줴땡. 쎄떼 미외 앵씨.",
+   "ko": "벌써? 잠깐, 내가 끌게. 아까 그대로가 더 좋았어.",
+   "segs": [
+    [
+     "sad",
+     "Déjà ?"
+    ],
+    [
+     "teasing",
+     "Attends, j'éteins. C'était mieux ainsi."
+    ]
+   ],
+   "note": "éteindre = 끄다",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

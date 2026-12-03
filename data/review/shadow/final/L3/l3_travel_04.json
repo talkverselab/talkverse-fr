@@ -1,0 +1,234 @@
+{
+ "id": "l3_travel_04",
+ "written_by": "c",
+ "level": "L3",
+ "part": "travel",
+ "title": "시내 구경을 하고 싶은데 테오는 자기 동네만 보여 준다",
+ "where": "테오네 동네 골목",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "must": [
+  "quartier",
+  "planète",
+  "frais",
+  "embrasser",
+  "rencontre",
+  "adorer",
+  "bonheur",
+  "chat"
+ ],
+ "keys": [
+  {
+   "fr": "y a que",
+   "turn": 3,
+   "ko": "~밖에 없어 — il n'y a que 의 구어",
+   "def": "il y a seulement"
+  },
+  {
+   "fr": "D'abord",
+   "turn": 5,
+   "ko": "먼저, 우선",
+   "def": "avant tout le reste"
+  },
+  {
+   "fr": "Pas mal du tout",
+   "turn": 6,
+   "ko": "꽤 괜찮은데 — 기대보다 좋을 때",
+   "def": "c'est vraiment bien"
+  },
+  {
+   "fr": "J'adore",
+   "turn": 10,
+   "ko": "너무 좋다 — 마음에 쏙 들 때",
+   "def": "j'aime beaucoup ça"
+  },
+  {
+   "fr": "c'est le bonheur",
+   "turn": 11,
+   "ko": "이게 행복이지 — 아주 좋은 순간·장소를 두고",
+   "def": "c'est un moment parfait"
+  },
+  {
+   "fr": "peut attendre",
+   "turn": 14,
+   "ko": "(그건) 나중에 해도 돼",
+   "def": "ce n'est pas pressé"
+  }
+ ],
+ "dictee": [
+  11,
+  12
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Voilà, bienvenue dans mon quartier ! Le plus beau de la planète.",
+   "rd": "부알라, 비앵브뉘 당 몽 까르띠에! 르 쁠뤼 보 드 라 쁠라네뜨.",
+   "ko": "자, 우리 동네에 온 걸 환영해! 지구에서 제일 멋진 동네야.",
+   "emotion": "excited",
+   "note": "bienvenue = 환영해",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Théo, je voulais voir la ville, pas ta rue.",
+   "rd": "떼오, 쥬 불레 부아르 라 빌, 빠 따 뤼.",
+   "ko": "테오, 난 시내를 보고 싶었던 거지, 너네 골목이 아니야.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Mais c'est ici, la vraie ville ! Là-bas, y a que des gens qui font des photos.",
+   "rd": "메 쎄 띠씨, 라 브레 빌! 라 바, 야 끄 데 장 끼 퐁 데 포또.",
+   "ko": "여기가 진짜 도시라니까! 거긴 사진 찍는 사람들밖에 없어.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Justement. Moi aussi, je veux faire des photos.",
+   "rd": "쥐스뜨망. 무아 오씨, 쥬 뵈 페르 데 포또.",
+   "ko": "그러니까. 나도 사진 찍고 싶다고.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Plus tard. D'abord, goûte ce pain. Il est encore chaud, tout frais.",
+   "rd": "쁠뤼 따르. 다보르, 구뜨 스 뺑. 일 레 땅꼬르 쇼, 뚜 프레.",
+   "ko": "나중에. 먼저 이 빵 먹어 봐. 아직 따뜻해, 갓 나온 거야.",
+   "emotion": "cheerful",
+   "note": "goûter = 맛보다 · pain = 빵",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Bon, si tu veux. Ouais, pas mal. Pas mal du tout.",
+   "rd": "봉, 씨 뛰 뵈. 우에, 빠 말. 빠 말 뒤 뚜.",
+   "ko": "그래, 뭐. 음, 괜찮네. 꽤 괜찮은데.",
+   "emotion": "",
+   "note": "",
+   "segs": [
+    [
+     "annoyed",
+     "Bon, si tu veux."
+    ],
+    [
+     "surprised",
+     "Ouais, pas mal. Pas mal du tout."
+    ]
+   ],
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Et là, c'est la place où mes parents se sont embrassés la première fois.",
+   "rd": "에 라, 쎄 라 쁠라쓰 우 메 빠랑 스 쏭 땅브라쎄 라 프르미에르 푸아.",
+   "ko": "그리고 저기가 우리 부모님이 처음 키스한 광장이야.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Sérieux ?",
+   "rd": "쎄리외?",
+   "ko": "진짜?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Une rencontre un soir de fête, sous la pluie. Mon père la raconte encore à chaque repas.",
+   "rd": "윈 랑꽁트르 앵 쑤아르 드 페뜨, 쑤 라 쁠뤼이. 몽 뻬르 라 라꽁뜨 앙꼬르 아 샤끄 르빠.",
+   "ko": "축제 날 저녁, 빗속의 만남이었대. 아빠는 아직도 밥 먹을 때마다 그 얘기를 해.",
+   "emotion": "amused",
+   "note": "pluie = 비 · repas = 식사",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "J'adore. Et ce petit café, là, avec les chats devant la porte ?",
+   "rd": "자도르. 에 스 쁘띠 까페, 라, 아베끄 레 샤 드방 라 뽀르뜨?",
+   "ko": "너무 좋다. 그럼 저기, 문 앞에 고양이들 있는 작은 카페는?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Ça, c'est le bonheur. On s'assoit, on regarde les gens, on fait rien.",
+   "rd": "싸, 쎄 르 보뇌르. 옹 싸쑤아, 옹 르가르드 레 장, 옹 페 리앵.",
+   "ko": "저기, 저게 행복이지. 앉아서 사람 구경하고, 아무것도 안 하는 거야.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "On peut rester un peu ? Juste une heure.",
+   "rd": "옹 뾔 레스떼 앵 뾔? 쥐스뜨 윈 외르.",
+   "ko": "우리 좀 있다 가도 돼? 딱 한 시간만.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Une heure ? Et ta ville, tes photos ?",
+   "rd": "윈 외르? 에 따 빌, 떼 포또?",
+   "ko": "한 시간? 네 시내는, 네 사진은?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Elle a pas bougé depuis des siècles, la ville. Elle peut attendre demain.",
+   "rd": "엘 라 빠 부제 드쀠이 데 씨에끌, 라 빌. 엘 뾔 아땅드르 드맹.",
+   "ko": "시내는 몇백 년째 그 자리에 있잖아. 내일 봐도 돼.",
+   "emotion": "amused",
+   "note": "siècle = 세기(백 년)",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "T'es déjà du quartier, toi.",
+   "rd": "떼 데자 뒤 까르띠에, 뚜아.",
+   "ko": "넌 벌써 이 동네 사람 다 됐네.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 15,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 15,
+  "mode": "draft"
+ }
+}

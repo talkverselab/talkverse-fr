@@ -1,0 +1,187 @@
+{
+ "id": "l2_meet_05",
+ "written_by": "c",
+ "level": "L2",
+ "part": "meet",
+ "title": "보드게임 모임 첫날, 처음 본 테오가 규칙도 모르면서 대장 노릇을 한다",
+ "where": "보드게임 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Avec plaisir",
+   "turn": 2,
+   "ko": "좋지, 기꺼이 — 권유를 반갑게 받을 때",
+   "def": "oui, je veux bien"
+  },
+  {
+   "fr": "au moins",
+   "turn": 6,
+   "ko": "적어도, 설마 ~는 — 가장 기본은 되어 있는지 따질 때",
+   "def": "j'espère que oui, pour ça"
+  },
+  {
+   "fr": "pas vraiment",
+   "turn": 7,
+   "ko": "딱히, 별로 — 부드럽게 아니라고 할 때",
+   "def": "non, pas trop"
+  },
+  {
+   "fr": "grâce à moi",
+   "turn": 11,
+   "ko": "내 덕분에 — 잘된 까닭이 나라고 할 때",
+   "def": "parce que je suis là"
+  },
+  {
+   "fr": "c'est ta faute",
+   "turn": 12,
+   "ko": "네 탓이야 — 잘못된 까닭이 상대라고 할 때",
+   "def": "c'est à cause de toi"
+  }
+ ],
+ "dictee": [
+  6,
+  12
+ ],
+ "must": [
+  "groupe",
+  "mission",
+  "capitaine",
+  "ordre",
+  "arme",
+  "mener",
+  "réussir"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Salut ! Tu joues avec notre groupe ? Il nous manque quelqu'un.",
+   "rd": "쌀뤼! 뛰 쥬 아베끄 노트르 그루쁘? 일 누 망끄 껠깽.",
+   "ko": "안녕! 우리 팀이랑 같이 할래? 한 명이 모자라거든.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Avec plaisir. C'est quoi, le jeu ?",
+   "rd": "아베끄 쁠레지르. 쎄 꾸아, 르 죄?",
+   "ko": "좋지. 무슨 게임인데?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Une mission dans l'espace. Moi, je suis le capitaine, donc c'est moi qui donne les ordres.",
+   "rd": "윈 미씨옹 당 레스빠쓰. 무아, 쥬 쒸 르 까삐뗀, 동끄 쎄 무아 끼 돈 레 조르드르.",
+   "ko": "우주에서 임무를 하는 거야. 내가 선장이니까 명령은 내가 내려.",
+   "emotion": "excited",
+   "note": "espace = 우주",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "D'accord, capitaine. Et moi, je fais quoi ?",
+   "rd": "다꼬르, 까삐뗀. 에 무아, 쥬 페 꾸아?",
+   "ko": "알겠습니다, 선장님. 그럼 난 뭐 해?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Toi, tu gardes cette arme et tu attends mes ordres.",
+   "rd": "뚜아, 뛰 가르드 쎗 따름 에 뛰 아땅 메 조르드르.",
+   "ko": "넌 이 무기를 들고 내 명령을 기다려.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Attends. Tu connais les règles, au moins ?",
+   "rd": "아땅. 뛰 꼬네 레 레글, 오 무앵?",
+   "ko": "잠깐. 너 규칙은 알긴 아는 거지?",
+   "emotion": "tsukkomi",
+   "note": "règle = 규칙",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Euh… pas vraiment. C'est la première fois que je joue.",
+   "rd": "으… 빠 브레망. 쎄 라 프르미에르 푸아 끄 쥬 쥬.",
+   "ko": "어… 딱히. 나 오늘 처음 해 봐.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Sérieux ?",
+   "rd": "쎄리외?",
+   "ko": "진짜?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Ben oui ! Un bon capitaine n'a pas besoin de tout savoir.",
+   "rd": "뱅 위! 앵 봉 까삐뗀 나 빠 브주앵 드 뚜 싸부아르.",
+   "ko": "그럼! 좋은 선장이 다 알아야 하는 건 아니잖아.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Et tu veux mener le groupe ? Donne-moi ça, je lis les règles.",
+   "rd": "에 뛰 뵈 므네 르 그루쁘? 돈 무아 싸, 쥬 리 레 레글.",
+   "ko": "그러면서 팀을 이끌겠다고? 이리 줘 봐, 규칙은 내가 읽을게.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Bon, d'accord. Mais si on réussit la mission, c'est grâce à moi.",
+   "rd": "봉, 다꼬르. 메 씨 옹 레위씨 라 미씨옹, 쎄 그라쓰 아 무아.",
+   "ko": "그래, 알았어. 근데 임무에 성공하면 그건 내 덕이야.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Et si on perd, c'est ta faute, capitaine.",
+   "rd": "에 씨 옹 뻬르, 쎄 따 포뜨, 까삐뗀.",
+   "ko": "그리고 지면 네 탓이고요, 선장님.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

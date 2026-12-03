@@ -1,0 +1,231 @@
+{
+ "id": "l2_work_10",
+ "written_by": "c",
+ "level": "L2",
+ "part": "work",
+ "title": "학교 연극 연습, 여왕 역 레아가 장미를 건네지 않고 자꾸 던진다",
+ "where": "학교 강당",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "must": [
+  "bienvenu",
+  "majesté",
+  "salle",
+  "rose",
+  "lancer",
+  "descendre",
+  "vers",
+  "cheveu",
+  "semaine",
+  "blesser",
+  "mademoiselle"
+ ],
+ "keys": [
+  {
+   "fr": "comme ça",
+   "turn": 6,
+   "ko": "이렇게 — 손짓으로 보여 주며 말할 때",
+   "def": "de cette façon"
+  },
+  {
+   "fr": "on s'en fiche",
+   "turn": 7,
+   "ko": "그게 뭐가 중요해, 알 게 뭐야 — 친한 사이에서 쓰는 말",
+   "def": "c'est pas important"
+  },
+  {
+   "fr": "on reprend",
+   "turn": 9,
+   "ko": "다시 가자 — 연습을 처음부터 다시 할 때",
+   "def": "on recommence"
+  },
+  {
+   "fr": "C'est rien",
+   "turn": 11,
+   "ko": "별거 아니야 — 다친 사람을 달랠 때",
+   "def": "c'est pas grave"
+  },
+  {
+   "fr": "par cœur",
+   "turn": 13,
+   "ko": "외워서, 줄줄 — 안 보고도 다 알 때",
+   "def": "sans regarder le texte"
+  }
+ ],
+ "dictee": [
+  7,
+  13
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bienvenue, Majesté ! Tout le monde vous attend dans la grande salle.",
+   "rd": "비앵브뉘, 마줴스떼! 뚜 르 몽드 부 자땅 당 라 그랑드 쌀.",
+   "ko": "어서 오십시오, 폐하! 모두가 큰 홀에서 기다리고 있습니다.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Merci. Prenez cette rose !",
+   "rd": "메르씨. 프르네 쎗 로즈!",
+   "ko": "고맙소. 이 장미를 받으시오!",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Aïe ! Léa, tu me la lances pas à la tête ! Tu me la donnes.",
+   "rd": "아이! 레아, 뛰 므 라 랑쓰 빠 알 라 뗏! 뛰 므 라 돈.",
+   "ko": "아야! 레아, 내 머리에 던지는 게 아니야! 건네주는 거라고.",
+   "emotion": "shout",
+   "segs": [
+    [
+     "shout",
+     "Aïe !"
+    ],
+    [
+     "annoyed",
+     "Léa, tu me la lances pas à la tête ! Tu me la donnes."
+    ]
+   ],
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Une reine lance ce qu'elle veut.",
+   "rd": "윈 렌 랑쓰 쓰 껠 뵈.",
+   "ko": "여왕은 던지고 싶은 걸 던지는 법이야.",
+   "emotion": "teasing",
+   "note": "reine = 여왕",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Non. Dans le texte, tu dois descendre vers moi et me la donner doucement.",
+   "rd": "농. 당 르 떽스뜨, 뛰 두아 데쌍드르 베르 무아 에 므 라 도네 두쓰망.",
+   "ko": "아니야. 대본에서는 네가 내 쪽으로 내려와서 살며시 건네줘야 해.",
+   "emotion": "stiff",
+   "note": "texte = 대본, 글",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "C'est moins drôle. Et mes cheveux, je les mets comme ça ou comme ça ?",
+   "rd": "쎄 무앵 드롤. 에 메 슈뵈, 쥬 레 메 꼼 싸 우 꼼 싸?",
+   "ko": "그건 재미없는데. 그리고 내 머리, 이렇게 할까 이렇게 할까?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Tes cheveux, on s'en fiche ! On joue dans une semaine et tu sais pas ton texte.",
+   "rd": "떼 슈뵈, 옹 쌍 피슈! 옹 쥬 당 쥔 쓰멘 에 뛰 쎄 빠 똥 떽스뜨.",
+   "ko": "네 머리가 뭐가 중요해! 공연이 일주일 뒤인데 넌 대사도 모르잖아.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Je le sais. Presque.",
+   "rd": "쥬 르 쎄. 프레스끄.",
+   "ko": "알아. 거의.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Presque. Bon, on reprend. Bienvenue, Majesté !",
+   "rd": "프레스끄. 봉, 옹 르프랑. 비앵브뉘, 마줴스떼!",
+   "ko": "거의라. 자, 다시 가자. 어서 오십시오, 폐하!",
+   "emotion": "annoyed",
+   "segs": [
+    [
+     "annoyed",
+     "Presque. Bon, on reprend."
+    ],
+    [
+     "polite",
+     "Bienvenue, Majesté !"
+    ]
+   ],
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Merci. Prenez cette rose… Aïe ! Je me suis blessée avec !",
+   "rd": "메르씨. 프르네 쎗 로즈… 아이! 쥬 므 쒸이 블레쎄 아벡!",
+   "ko": "고맙소. 이 장미를 받으시… 아야! 나 이거에 찔렸어!",
+   "emotion": "cheerful",
+   "segs": [
+    [
+     "cheerful",
+     "Merci. Prenez cette rose…"
+    ],
+    [
+     "shout",
+     "Aïe ! Je me suis blessée avec !"
+    ]
+   ],
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Montre. C'est rien, mademoiselle la reine. Y a même pas de sang.",
+   "rd": "몽트르. 쎄 리앵, 마드무아젤 라 렌. 야 멤 빠 드 쌍.",
+   "ko": "어디 봐. 별거 아니네요, 여왕 아가씨. 피도 안 나.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Pas mademoiselle. Majesté.",
+   "rd": "빠 마드무아젤. 마줴스떼.",
+   "ko": "아가씨 말고. 폐하.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Ah, ça, tu le sais par cœur.",
+   "rd": "아, 싸, 뛰 르 쎄 빠르 꾀르.",
+   "ko": "아, 그건 또 줄줄 외우네.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 13,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 13,
+  "mode": "draft"
+ }
+}

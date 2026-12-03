@@ -1,0 +1,233 @@
+{
+ "id": "l3_work_05",
+ "written_by": "c",
+ "level": "L3",
+ "part": "work",
+ "title": "구내식당 생선 냄새가 이상한데 코 막힌 레아만 모른다",
+ "where": "회사 구내식당",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "must": [
+  "poisson",
+  "nez",
+  "maladie",
+  "frais",
+  "goût",
+  "dommage",
+  "embrasser"
+ ],
+ "keys": [
+  {
+   "fr": "Ça a l'air",
+   "turn": 1,
+   "ko": "~해 보여 — 겉으로 본 느낌을 말할 때",
+   "def": "on dirait que c'est"
+  },
+  {
+   "fr": "rien du tout",
+   "turn": 3,
+   "ko": "전혀, 하나도",
+   "def": "absolument rien"
+  },
+  {
+   "fr": "crois-moi",
+   "turn": 6,
+   "ko": "내 말 믿어",
+   "def": "tu peux me faire confiance"
+  },
+  {
+   "fr": "un drôle de goût",
+   "turn": 9,
+   "ko": "이상한 맛 — drôle de = 이상한",
+   "def": "un goût bizarre"
+  },
+  {
+   "fr": "Je te l'avais dit",
+   "turn": 10,
+   "ko": "내가 그랬잖아 — 내 말이 맞았을 때",
+   "def": "j'avais raison"
+  },
+  {
+   "fr": "Quel dommage",
+   "turn": 11,
+   "ko": "아쉽다, 아깝네",
+   "def": "c'est triste, tant pis"
+  },
+  {
+   "fr": "Même pas en rêve",
+   "turn": 14,
+   "ko": "꿈도 꾸지 마 — 장난스럽게 딱 자를 때",
+   "def": "jamais, n'y pense même pas"
+  }
+ ],
+ "dictee": [
+  6,
+  9
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Du poisson ! Ça a l'air trop bon.",
+   "rd": "뒤 뿌아쏭! 싸 아 레르 트로 봉.",
+   "ko": "생선이다! 진짜 맛있어 보여.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Une seconde. Il sent bizarre, non ?",
+   "rd": "윈 스공드. 일 쌍 비자르, 농?",
+   "ko": "잠깐만. 냄새가 좀 이상한데, 안 그래?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Je sens rien du tout. J'ai le nez bouché depuis trois jours.",
+   "rd": "쥬 쌍 리앵 뒤 뚜. 줴 르 네 부셰 드쀠이 트루아 주르.",
+   "ko": "난 아무 냄새도 안 나. 사흘째 코가 막혔거든.",
+   "emotion": "neutral",
+   "note": "bouché = 막힌",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Encore malade ?",
+   "rd": "앙꼬르 말라드?",
+   "ko": "또 아파?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "C'est rien, c'est pas une maladie grave. J'ai juste le nez qui marche plus.",
+   "rd": "쎄 리앵, 쎄 빠 윈 말라디 그라브. 줴 쥐스뜨 르 네 끼 마르슈 쁠뤼.",
+   "ko": "별거 아냐, 큰 병도 아닌데. 그냥 코만 일을 안 하는 거야.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Le mien, il marche très bien. Et ce poisson, il est pas frais, crois-moi.",
+   "rd": "르 미앵, 일 마르슈 트레 비앵. 에 스 뿌아쏭, 일 레 빠 프레, 크루아 무아.",
+   "ko": "내 코는 아주 멀쩡해. 그리고 이 생선은 안 신선해, 내 말 믿어.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "N'importe quoi. Tout le monde en prend, et personne dit rien.",
+   "rd": "냉뽀르뜨 꾸아. 뚜 르 몽드 앙 프랑, 에 뻬르쏜 디 리앵.",
+   "ko": "말도 안 돼. 다들 가져가는데 아무도 뭐라고 안 하잖아.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Vas-y, alors. Juste un petit bout, pour voir.",
+   "rd": "바 지, 알로르. 쥐스뜨 앵 쁘띠 부, 뿌르 부아르.",
+   "ko": "그럼 먹어 봐. 조금만, 어떤가 보게.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Bon… Ah oui. Il a un drôle de goût, c'est vrai.",
+   "rd": "봉… 아 위. 일 라 앵 드롤 드 구, 쎄 브레.",
+   "ko": "좋아… 아, 그러네. 맛이 이상하다, 진짜.",
+   "emotion": "",
+   "note": "",
+   "segs": [
+    [
+     "neutral",
+     "Bon…"
+    ],
+    [
+     "surprised",
+     "Ah oui."
+    ],
+    [
+     "flustered",
+     "Il a un drôle de goût, c'est vrai."
+    ]
+   ],
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Je te l'avais dit ! Même avec ton nez, tu le sens.",
+   "rd": "쥬 뜨 라베 디! 멤 아베끄 똥 네, 뛰 르 쌍.",
+   "ko": "내가 그랬잖아! 네 그 코로도 느껴지지.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Quel dommage, j'avais tellement faim. On fait quoi, du coup ?",
+   "rd": "껠 도마주, 자베 뗄망 팽. 옹 페 꾸아, 뒤 꾸?",
+   "ko": "아쉽다, 진짜 배고팠는데. 그럼 우리 어떡해?",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Y a un bon café au coin de la rue. C'est moi qui paie, mais tu gardes ta maladie pour toi.",
+   "rd": "야 앵 봉 까페 오 꾸앵 드 라 뤼. 쎄 무아 끼 뻬, 메 뛰 가르드 따 말라디 뿌르 뚜아.",
+   "ko": "길모퉁이에 괜찮은 카페 있어. 내가 살게, 대신 네 병은 너만 갖고 있어.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Ça marche. Et pour te remercier, je t'embrasse !",
+   "rd": "싸 마르슈. 에 뿌르 뜨 르메르씨에, 쥬 땅브라쓰!",
+   "ko": "좋아. 고마우니까 뽀뽀해 줄게!",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Même pas en rêve ! Toi, tu marches loin derrière moi.",
+   "rd": "멤 빠 장 레브! 뚜아, 뛰 마르슈 루앵 데리에르 무아.",
+   "ko": "꿈도 꾸지 마! 넌 내 뒤에 멀찍이 떨어져서 걸어.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 14,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 14,
+  "mode": "draft"
+ }
+}

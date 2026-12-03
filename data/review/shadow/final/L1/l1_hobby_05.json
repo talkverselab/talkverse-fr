@@ -1,0 +1,178 @@
+{
+ "id": "l1_hobby_05",
+ "written_by": "c",
+ "level": "L1",
+ "part": "hobby",
+ "title": "레아한테 끌려간 춤 수업 첫날, 나갈 생각만 한다",
+ "where": "춤 교실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa",
+  "C": "Prof"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "y a",
+   "turn": 1,
+   "ko": "~이 있어 — il y a 를 줄여 말하는 구어",
+   "def": "il y a"
+  },
+  {
+   "fr": "ça se voit",
+   "turn": 4,
+   "ko": "티 나요? — 겉으로 드러나는지 물을 때",
+   "def": "on peut le voir"
+  },
+  {
+   "fr": "il faut juste",
+   "turn": 5,
+   "ko": "~하기만 하면 돼",
+   "def": ""
+  },
+  {
+   "fr": "j'aime bien",
+   "turn": 9,
+   "ko": "꽤 좋은데, 마음에 들어",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  4,
+  5
+ ],
+ "must": [
+  "y",
+  "beaucoup",
+  "gens",
+  "fois",
+  "voir",
+  "falloir",
+  "juste",
+  "musique",
+  "question",
+  "sortir",
+  "quand",
+  "rester",
+  "maintenant"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Regarde, y a beaucoup de gens ! C'est bien, non ?",
+   "rd": "르갸르드, 야 보꾸 드 쟝! 쎄 비앵, 농?",
+   "ko": "봐, 사람 많다! 좋지 않아?",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Trop de gens. Je sais pas danser, moi.",
+   "rd": "트로 드 쟝. 쥬 쎄 빠 당쎄, 무아.",
+   "ko": "너무 많아. 난 춤 못 춘단 말이야.",
+   "emotion": "worried",
+   "note": "danser = 춤추다",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Bonjour ! C'est votre première fois ?",
+   "rd": "봉쥬르! 쎄 보트르 프르미에르 푸아?",
+   "ko": "안녕하세요! 처음 오셨어요?",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Oui… Ça se voit ?",
+   "rd": "위… 싸 쓰 부아?",
+   "ko": "네… 티 나요?",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Un peu. Il faut juste écouter la musique. Des questions ?",
+   "rd": "앵 뾔. 일 포 쥐스뜨 에꾸떼 라 뮈지끄. 데 께스띠옹?",
+   "ko": "조금요. 음악만 잘 들으면 돼요. 질문 있으세요?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Oui, une. Je peux sortir quand ?",
+   "rd": "위, 윈. 쥬 뾔 쏘르띠르 깡?",
+   "ko": "네, 하나요. 저 언제 나갈 수 있어요?",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Dans une heure !",
+   "rd": "당 쥔 외르!",
+   "ko": "한 시간 뒤에요!",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Reste avec moi. Tu fais comme moi, c'est tout.",
+   "rd": "레스뜨 아벡 무아. 뛰 페 꼼 무아, 쎄 뚜.",
+   "ko": "나랑 붙어 있어. 나 하는 대로만 하면 돼.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Attends… J'aime bien ça ! On revient quand ?",
+   "rd": "아땅… 쥄 비앵 싸! 옹 르비앵 깡?",
+   "ko": "잠깐… 이거 꽤 재밌는데! 우리 언제 또 와?",
+   "segs": [
+    [
+     "surprised",
+     "Attends…"
+    ],
+    [
+     "excited",
+     "J'aime bien ça ! On revient quand ?"
+    ]
+   ],
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Tu vois ! Tu veux plus sortir, maintenant ?",
+   "rd": "뛰 부아! 뛰 뵈 쁠뤼 쏘르띠르, 맹뜨낭?",
+   "ko": "거봐! 이제 나가고 싶지 않지?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 10,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 10,
+  "mode": "draft"
+ }
+}

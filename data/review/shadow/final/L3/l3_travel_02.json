@@ -1,0 +1,239 @@
+{
+ "id": "l3_travel_02",
+ "written_by": "c",
+ "level": "L3",
+ "part": "travel",
+ "title": "비행기가 무서운 레아를 달래 주다가 이륙 직전에 내가 더 겁을 먹는다",
+ "where": "이륙을 기다리는 비행기 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "must": [
+  "vol",
+  "seconde",
+  "calmer",
+  "craindre",
+  "ange",
+  "courage",
+  "rouler"
+ ],
+ "keys": [
+  {
+   "fr": "Essaie de te calmer",
+   "turn": 4,
+   "ko": "진정해 봐 — 겁먹거나 흥분한 사람에게",
+   "def": "reste tranquille, n'aie pas peur"
+  },
+  {
+   "fr": "Je crains le pire",
+   "turn": 5,
+   "ko": "최악의 일이 일어날까 봐 겁나",
+   "def": "j'ai peur que ça se passe très mal"
+  },
+  {
+   "fr": "c'est plus fort que moi",
+   "turn": 5,
+   "ko": "나도 어쩔 수가 없어 — 참으려 해도 안 될 때",
+   "def": "je ne peux pas m'en empêcher"
+  },
+  {
+   "fr": "au moins",
+   "turn": 7,
+   "ko": "적어도, ~라도",
+   "def": "au minimum"
+  },
+  {
+   "fr": "T'es un ange",
+   "turn": 9,
+   "ko": "넌 천사야 — 고마울 때 다정하게",
+   "def": "tu es très gentil avec moi"
+  },
+  {
+   "fr": "tu me fais mal",
+   "turn": 11,
+   "ko": "너 때문에 아파 — faire mal à = ~을 아프게 하다",
+   "def": "j'ai mal à cause de toi"
+  },
+  {
+   "fr": "Pas du tout",
+   "turn": 14,
+   "ko": "전혀 아니야",
+   "def": "absolument pas"
+  }
+ ],
+ "dictee": [
+  5,
+  9
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "{name}, on peut encore descendre, non ?",
+   "rd": "{name}, 옹 뾔 앙꼬르 데쌍드르, 농?",
+   "ko": "{name}, 우리 아직 내릴 수 있지, 그치?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Léa, les portes sont fermées. C'est un vol d'une heure, c'est rien.",
+   "rd": "레아, 레 뽀르뜨 쏭 페르메. 쎄 땅 볼 뒨 외르, 쎄 리앵.",
+   "ko": "레아, 문 닫혔어. 한 시간짜리 비행이야, 아무것도 아니야.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Une heure ! Tu sais combien de secondes ça fait ?",
+   "rd": "윈 외르! 뛰 쎄 꽁비앵 드 스공드 싸 페?",
+   "ko": "한 시간! 그게 몇 초인지 알아?",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Non, et toi non plus. Essaie de te calmer. Respire.",
+   "rd": "농, 에 뚜아 농 쁠뤼. 에쎄 드 뜨 깔메. 레스삐르.",
+   "ko": "몰라, 너도 모르잖아. 진정해 봐. 숨 쉬어.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Je crains le pire, c'est plus fort que moi. Et si on tombe ?",
+   "rd": "쥬 크랭 르 삐르, 쎄 쁠뤼 포르 끄 무아. 에 씨 옹 똥브?",
+   "ko": "자꾸 최악만 생각나, 나도 어쩔 수가 없어. 우리 떨어지면 어떡해?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "On tombera pas. L'avion, c'est moins dangereux que ta façon de conduire.",
+   "rd": "옹 똥브라 빠. 라비옹, 쎄 무앵 당주뢰 끄 따 파쏭 드 꽁뒤이르.",
+   "ko": "안 떨어져. 비행기가 네 운전보다는 덜 위험해.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Très drôle. Donne-moi ta main, au moins.",
+   "rd": "트레 드롤. 돈 무아 따 맹, 오 무앵.",
+   "ko": "참 웃기네. 손이라도 줘 봐.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Tiens. Ferme les yeux et pense à la mer, au soleil.",
+   "rd": "띠앵. 페름 레 지외 에 빵쓰 아 라 메르, 오 쏠레유.",
+   "ko": "자. 눈 감고 바다랑 햇볕을 생각해.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "T'es un ange. Ça va déjà mieux.",
+   "rd": "떼 앵 낭주. 싸 바 데자 미외.",
+   "ko": "넌 천사야. 벌써 좀 낫다.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Tu vois bien. Il fallait juste un peu de courage.",
+   "rd": "뛰 부아 비앵. 일 팔레 쥐스뜨 앵 뾔 드 꾸라주.",
+   "ko": "거봐. 용기가 조금 필요했던 거야.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "{name} ? L'avion commence à rouler. Et tu me fais mal à la main.",
+   "rd": "{name}? 라비옹 꼬망쓰 아 룰레. 에 뛰 므 페 말 아 라 맹.",
+   "ko": "{name}? 비행기 움직이기 시작했어. 그리고 너 내 손 너무 꽉 잡아서 아파.",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Pardon. C'est rien, c'est juste que ça bouge beaucoup, non ?",
+   "rd": "빠르동. 쎄 리앵, 쎄 쥐스뜨 끄 싸 부주 보꾸, 농?",
+   "ko": "미안. 아무것도 아냐, 그냥 좀 많이 흔들려서, 안 그래?",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Une seconde. C'est toi qui as peur, maintenant ?",
+   "rd": "윈 스공드. 쎄 뚜아 끼 아 뾔르, 맹뜨낭?",
+   "ko": "잠깐만. 지금은 네가 무서운 거야?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Pas du tout.",
+   "rd": "빠 뒤 뚜.",
+   "ko": "전혀 아니거든.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Ta main est toute froide, {name}.",
+   "rd": "따 맹 에 뚜뜨 프루아드, {name}.",
+   "ko": "{name}, 네 손 완전 차가운데.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Bon, un peu. Garde-la encore deux minutes.",
+   "rd": "봉, 앵 뾔. 가르드 라 앙꼬르 되 미뉘뜨.",
+   "ko": "그래, 조금. 이 분만 더 잡고 있어 줘.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 16,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 16,
+  "mode": "draft"
+ }
+}

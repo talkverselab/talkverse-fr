@@ -1,0 +1,190 @@
+{
+ "id": "l2_meet_04",
+ "written_by": "c",
+ "level": "L2",
+ "part": "meet",
+ "title": "미술관에서 여왕 그림을 아는 척 설명했는데 상대가 그곳 해설사다",
+ "where": "미술관",
+ "speakers": {
+  "A": "{name}",
+  "C": "Dame"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "vous ne trouvez pas",
+   "turn": 1,
+   "ko": "그렇지 않아요? — 내 생각에 맞장구를 구할 때",
+   "def": "vous êtes d'accord avec moi ?"
+  },
+  {
+   "fr": "à mon avis",
+   "turn": 6,
+   "ko": "제 생각에는 — 확실하지 않은 내 의견을 말할 때",
+   "def": "je pense que"
+  },
+  {
+   "fr": "Pas du tout",
+   "turn": 8,
+   "ko": "전혀 아니에요 — 세게 아니라고 할 때",
+   "def": "non, vraiment pas"
+  },
+  {
+   "fr": "Quelle honte",
+   "turn": 10,
+   "ko": "아, 창피해 — 부끄러운 일을 들켰을 때",
+   "def": "je me sens très mal devant vous"
+  },
+  {
+   "fr": "Mais non",
+   "turn": 11,
+   "ko": "아니에요, 괜찮아요 — 상대를 달래며 아니라고 할 때",
+   "def": "ce n'est pas grave du tout"
+  }
+ ],
+ "dictee": [
+  6,
+  10
+ ],
+ "must": [
+  "reine",
+  "magnifique",
+  "histoire",
+  "triste",
+  "peuple",
+  "fleur",
+  "blanc",
+  "public",
+  "honte",
+  "plutôt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Elle est magnifique, cette reine, vous ne trouvez pas ?",
+   "rd": "엘 레 마니피끄, 쎗뜨 렌, 부 느 트루베 빠?",
+   "ko": "이 여왕, 참 아름답죠, 안 그래요?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui. Vous connaissez son histoire ?",
+   "rd": "위. 부 꼬네쎄 쏘 니스뚜아르?",
+   "ko": "네. 이 여왕 이야기 아세요?",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Un peu. Et vous ?",
+   "rd": "앵 뾔. 에 부?",
+   "ko": "조금요. 그쪽은요?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Bien sûr ! C'est une reine très triste, que son peuple n'a jamais aimée.",
+   "rd": "비앵 쒸르! 쎄 뛴 렌 트레 트리스뜨, 끄 쏭 뾔쁠 나 쟈메 에메.",
+   "ko": "그럼요! 아주 슬픈 여왕이에요, 백성들한테 한 번도 사랑받지 못했거든요.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Ah bon ? Et les fleurs blanches, dans sa main ?",
+   "rd": "아 봉? 에 레 플뢰르 블랑슈, 당 싸 맹?",
+   "ko": "그래요? 그럼 손에 든 흰 꽃은요?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Euh… un cadeau du roi, à mon avis. Pour lui demander pardon.",
+   "rd": "으… 앵 까도 뒤 루아, 아 모 나비. 뿌르 뤼 드망데 빠르동.",
+   "ko": "어… 제 생각엔 왕이 준 선물이에요. 용서를 구하려고요.",
+   "emotion": "flustered",
+   "note": "cadeau = 선물",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Intéressant. Vous inventez tout, n'est-ce pas ?",
+   "rd": "앵떼레쌍. 부 쟁방떼 뚜, 네 쓰 빠?",
+   "ko": "재미있네요. 전부 지어내시는 거죠, 그렇죠?",
+   "emotion": "amused",
+   "note": "inventer = 지어내다",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Pas du tout ! Enfin… un petit peu. Comment vous le savez ?",
+   "rd": "빠 뒤 뚜! 앙팽… 앵 쁘띠 뾔. 꼬망 부 르 싸베?",
+   "ko": "전혀요! 음… 아주 조금요. 어떻게 아셨어요?",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Je travaille ici. Je raconte son histoire au public tous les jours.",
+   "rd": "쥬 트라바이 이씨. 쥬 라꽁뜨 쏘 니스뚜아르 오 쀠블리끄 뚜 레 쥬르.",
+   "ko": "저 여기서 일해요. 날마다 관람객들한테 이 여왕 이야기를 해 주거든요.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Quelle honte !",
+   "rd": "껠 옹뜨!",
+   "ko": "아, 창피해라!",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Mais non ! Votre histoire est plutôt jolie. La vraie est moins belle.",
+   "rd": "메 농! 보트르 이스뚜아르 에 쁠뤼또 죨리. 라 브레 에 무앵 벨.",
+   "ko": "아니에요! 손님 이야기가 꽤 예쁜걸요. 진짜 이야기는 그만큼 곱지 않아요.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Alors gardez la mienne pour le public de demain !",
+   "rd": "알로르 가르데 라 미엔 뿌르 르 쀠블리끄 드 드맹!",
+   "ko": "그럼 내일 관람객들한테는 제 걸로 해 주세요!",
+   "emotion": "cheerful",
+   "note": "la mienne = 내 것",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

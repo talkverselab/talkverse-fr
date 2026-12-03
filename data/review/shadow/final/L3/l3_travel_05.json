@@ -1,0 +1,252 @@
+{
+ "id": "l3_travel_05",
+ "written_by": "c",
+ "level": "L3",
+ "part": "travel",
+ "title": "산속 캠핑 밤, 텐트 밖을 맴도는 소리가 늑대일까 봐 카미유를 깨운다",
+ "where": "산속 야영장 텐트 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "must": [
+  "loup",
+  "télé",
+  "radio",
+  "gouvernement",
+  "méchant",
+  "dingue",
+  "défendre",
+  "animal",
+  "chat",
+  "poisson"
+ ],
+ "keys": [
+  {
+   "fr": "Et si c'était",
+   "turn": 3,
+   "ko": "혹시 ~이면 어떡해 — 걱정되는 짐작을 말할 때",
+   "def": "c'est peut-être"
+  },
+  {
+   "fr": "Je rigole pas",
+   "turn": 5,
+   "ko": "나 농담 아니야",
+   "def": "je suis sérieux"
+  },
+  {
+   "fr": "Il suffit d'un seul",
+   "turn": 7,
+   "ko": "한 마리(하나)면 충분해",
+   "def": "un seul, c'est assez"
+  },
+  {
+   "fr": "T'es dingue",
+   "turn": 9,
+   "ko": "너 미쳤어 — 무모한 짓을 말릴 때",
+   "def": "tu es fou"
+  },
+  {
+   "fr": "C'est pas drôle",
+   "turn": 13,
+   "ko": "하나도 안 웃겨",
+   "def": "ça ne me fait pas rire"
+  },
+  {
+   "fr": "en train de",
+   "turn": 14,
+   "ko": "~하는 중 — être en train de",
+   "def": "il le fait en ce moment"
+  },
+  {
+   "fr": "Trop tard",
+   "turn": 16,
+   "ko": "이미 늦었어",
+   "def": "ce n'est plus possible maintenant"
+  }
+ ],
+ "dictee": [
+  7,
+  14
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Camille, tu dors ? Y a un bruit dehors.",
+   "rd": "까미유, 뛰 도르? 야 앵 브뤼이 드오르.",
+   "ko": "카미유, 자? 밖에서 무슨 소리가 나.",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Le vent. Dors.",
+   "rd": "르 방. 도르.",
+   "ko": "바람이야. 자.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Non, ça bouge. Ça fait le tour de la tente. Et si c'était un loup ?",
+   "rd": "농, 싸 부쥬. 싸 페 르 뚜르 드 라 땅뜨. 에 씨 쎄떼 앵 루?",
+   "ko": "아냐, 움직여. 텐트 주위를 돌고 있어. 혹시 늑대면 어떡해?",
+   "emotion": "worried",
+   "note": "tente = 텐트",
+   "src": "draft_edit"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Un loup ? T'as trop regardé la télé.",
+   "rd": "앵 루? 따 트로 르가르데 라 뗄레.",
+   "ko": "늑대? 너 텔레비전을 너무 많이 봤어.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Je rigole pas ! Y en a par ici, je l'ai entendu à la radio. Le gouvernement veut même les protéger.",
+   "rd": "쥬 리골 빠! 양 나 빠르 이씨, 쥬 레 앙땅뒤 아 라 라디오. 르 구베르느망 뵈 멤 레 프로떼제.",
+   "ko": "농담 아니야! 이 근처에 있대, 라디오에서 들었어. 정부가 보호하려고까지 한대.",
+   "emotion": "shout",
+   "note": "rigoler = 농담하다, 웃다",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Justement. S'il faut les protéger, c'est qu'il en reste pas beaucoup.",
+   "rd": "쥐스뜨망. 씰 포 레 프로떼제, 쎄 낄 앙 레스뜨 빠 보꾸.",
+   "ko": "그러니까. 보호해야 한다는 건 몇 마리 안 남았다는 거잖아.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Il suffit d'un seul. Tu crois que c'est méchant, un loup ?",
+   "rd": "일 쒸피 댕 쐴. 뛰 크루아 끄 쎄 메샹, 앵 루?",
+   "ko": "한 마리면 충분하거든. 늑대는 사나울까?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Moins que moi quand on me réveille. Bon, je sors voir.",
+   "rd": "무앵 끄 무아 깡 똥 므 레베유. 봉, 쥬 쏘르 부아르.",
+   "ko": "자다 깬 나보다는 덜해. 됐어, 내가 나가 볼게.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "T'es dingue ! Et tu vas te défendre avec quoi ?",
+   "rd": "떼 댕그! 에 뛰 바 뜨 데팡드르 아베끄 꾸아?",
+   "ko": "너 미쳤어! 뭘로 막으려고?",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Avec ma chaussure. Tiens, {name}, viens voir ton animal.",
+   "rd": "아베끄 마 쇼쒸르. 띠앵, {name}, 비앵 부아르 똥 나니말.",
+   "ko": "내 신발로. 어, {name}, 와서 네 짐승 좀 봐.",
+   "emotion": "",
+   "note": "chaussure = 신발",
+   "segs": [
+    [
+     "stiff",
+     "Avec ma chaussure."
+    ],
+    [
+     "amused",
+     "Tiens, {name}, viens voir ton animal."
+    ]
+   ],
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "C'est quoi ? C'est gros ?",
+   "rd": "쎄 꾸아? 쎄 그로?",
+   "ko": "뭔데? 커?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Énorme. Et il a très faim.",
+   "rd": "에노름. 에 일 라 트레 팽.",
+   "ko": "엄청 커. 그리고 배가 많이 고픈가 봐.",
+   "emotion": "teasing",
+   "note": "énorme = 엄청 큰",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Arrête, c'est pas drôle. C'est un loup ou pas ?",
+   "rd": "아레뜨, 쎄 빠 드롤. 쎄 땅 루 우 빠?",
+   "ko": "그만해, 하나도 안 웃겨. 늑대야, 아니야?",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "C'est un chat. Un gros chat noir, et il est en train de finir notre poisson.",
+   "rd": "쎄 땅 샤. 앵 그로 샤 누아르, 에 일 레 땅 트랭 드 피니르 노트르 뿌아쏭.",
+   "ko": "고양이야. 커다란 검은 고양이인데, 우리 생선을 다 먹어 치우는 중이야.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Le poisson de demain ? Alors lui, il est vraiment méchant !",
+   "rd": "르 뿌아쏭 드 드맹? 알로르 뤼이, 일 레 브레망 메샹!",
+   "ko": "내일 먹을 생선? 그럼 쟤는 진짜 못됐네!",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "fr": "Trop tard, il est parti avec. Bonne nuit, {name}.",
+   "rd": "트로 따르, 일 레 빠르띠 아베끄. 본 뉘이, {name}.",
+   "ko": "늦었어, 물고 가 버렸어. 잘 자, {name}.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 15,
+  "edit": 1,
+  "drop": 0,
+  "draft_turns": 16,
+  "mode": "draft"
+ }
+}

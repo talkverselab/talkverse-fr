@@ -1,0 +1,161 @@
+{
+ "id": "l1_meet_01",
+ "written_by": "c",
+ "level": "L1",
+ "part": "meet",
+ "title": "파티에서 처음 만난 카미유가 내 이름을 자꾸 잊어버린다",
+ "where": "친구 집 파티",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "On se connaît",
+   "turn": 1,
+   "ko": "우리 아는 사이지? — 본 적 있는 것 같은 사람에게 말 걸 때",
+   "def": "je t'ai déjà vu"
+  },
+  {
+   "fr": "Moi, c'est",
+   "turn": 2,
+   "ko": "난 ~야 — 이름을 가볍게 댈 때",
+   "def": "mon nom, c'est"
+  },
+  {
+   "fr": "C'est quoi ton nom, déjà ?",
+   "turn": 5,
+   "ko": "이름이 뭐였더라? — 들었는데 잊어버려서 다시 물을 때",
+   "def": ""
+  },
+  {
+   "fr": "Pas de problème",
+   "turn": 8,
+   "ko": "괜찮아, 문제없어 — 사과를 받아 줄 때",
+   "def": "c'est rien"
+  }
+ ],
+ "dictee": [
+  1,
+  5
+ ],
+ "must": [
+  "connaître",
+  "moi",
+  "croire",
+  "personne",
+  "seul",
+  "nom",
+  "vraiment"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Salut ! On se connaît, non ?",
+   "rd": "쌀뤼! 옹 쓰 꼬네, 농?",
+   "ko": "안녕! 우리 아는 사이지, 맞지?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Non, je crois pas. Moi, c'est {name}.",
+   "rd": "농, 쥬 크루아 빠. 무아, 쎄 {name}.",
+   "ko": "아니, 아닌 것 같은데. 난 {name}야.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Moi, c'est Camille. Tu connais du monde ici ?",
+   "rd": "무아, 쎄 까미유. 뛰 꼬네 뒤 몽드 이씨?",
+   "ko": "난 카미유. 여기 아는 사람 좀 있어?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Personne. Mon seul ami ici parle avec tout le monde.",
+   "rd": "뻬르쏜. 몽 쐴라미 이씨 빠를르 아베끄 뚜 르 몽드.",
+   "ko": "아무도. 하나 있는 친구는 여기저기 얘기하느라 바빠.",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Alors reste avec moi ! C'est quoi ton nom, déjà ?",
+   "rd": "알로르 레스뜨 아베끄 무아! 쎄 꾸아 똥 농, 데쟈?",
+   "ko": "그럼 나랑 있어! 근데 이름이 뭐였더라?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "{name}. Je te l'ai déjà dit !",
+   "rd": "{name}. 쥬 뜨 레 데쟈 디!",
+   "ko": "{name}. 아까 말했잖아!",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Désolée ! J'ai vraiment un problème avec les noms.",
+   "rd": "데졸레! 줴 브레망 앵 프로블렘 아베끄 레 농.",
+   "ko": "미안! 내가 이름을 진짜 못 외워.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Pas de problème, Chloé.",
+   "rd": "빠 드 프로블렘, 끌로에.",
+   "ko": "괜찮아, 클로에.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Quoi ? Moi, c'est Camille !",
+   "rd": "꾸아? 무아, 쎄 까미유!",
+   "ko": "뭐? 나 카미유거든!",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Je sais. Maintenant, tu comprends.",
+   "rd": "쥬 쎄. 맹뜨낭, 뛰 꽁프랑.",
+   "ko": "알아. 이제 내 기분 알겠지.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 10,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 10,
+  "mode": "draft"
+ }
+}

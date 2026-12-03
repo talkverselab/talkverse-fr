@@ -1,0 +1,217 @@
+{
+ "id": "l2_travel_01",
+ "written_by": "c",
+ "level": "L2",
+ "part": "travel",
+ "title": "비행기를 놓쳤는데 레아는 배를 타자 하고 나는 배가 질색이다",
+ "where": "공항",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "must": [
+  "manquer",
+  "avion",
+  "quatre",
+  "idée",
+  "bateau",
+  "détester",
+  "malade",
+  "rêve",
+  "mer",
+  "dangereux",
+  "valoir",
+  "peine",
+  "dormir",
+  "calme",
+  "certain",
+  "absolument",
+  "grâce"
+ ],
+ "keys": [
+  {
+   "fr": "C'est pas vrai",
+   "turn": 1,
+   "ko": "말도 안 돼 — 나쁜 일을 믿고 싶지 않을 때",
+   "def": "j'y crois pas"
+  },
+  {
+   "fr": "j'ai une idée",
+   "turn": 2,
+   "ko": "나한테 생각이 있어 — 해결책을 꺼낼 때",
+   "def": "je sais ce qu'on peut faire"
+  },
+  {
+   "fr": "ça vaut pas la peine",
+   "turn": 7,
+   "ko": "그럴 만한 가치가 없어 — 고생에 비해 얻는 게 적을 때",
+   "def": "c'est trop pour si peu"
+  },
+  {
+   "fr": "je te dis",
+   "turn": 8,
+   "ko": "내 말 믿어, ~라니까 — 같은 말을 힘주어 되풀이할 때",
+   "def": "crois-moi"
+  },
+  {
+   "fr": "Grâce à moi",
+   "turn": 12,
+   "ko": "내 덕분에 — 좋은 결과의 공을 말할 때",
+   "def": "c'est moi qui t'aide"
+  }
+ ],
+ "dictee": [
+  1,
+  7
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "C'est pas vrai… On a manqué l'avion.",
+   "rd": "쎄 빠 브레… 옹 나 망께 라비옹.",
+   "ko": "말도 안 돼… 비행기 놓쳤어.",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "De quatre minutes ! Mais attends, j'ai une idée.",
+   "rd": "드 까트르 미뉘뜨! 메 아땅, 졔 윈 이데.",
+   "ko": "사 분 차이로! 근데 잠깐, 나한테 생각이 있어.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Laquelle ?",
+   "rd": "라껠?",
+   "ko": "무슨 생각?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Le bateau ! Y en a un ce soir, et on arrive demain matin.",
+   "rd": "르 바또! 양 나 앵 쓰 쑤아르, 에 옹 나리브 드맹 마땡.",
+   "ko": "배! 오늘 저녁에 한 편 있어, 내일 아침이면 도착해.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Le bateau ? Je déteste ça. Je suis malade quand ça bouge.",
+   "rd": "르 바또? 쥬 데떼스뜨 싸. 쥬 쒸 말라드 깡 싸 부쥬.",
+   "ko": "배? 나 배 진짜 싫어. 흔들리면 멀미한단 말이야.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Mais c'est mon rêve, une nuit en mer ! Et c'est pas dangereux.",
+   "rd": "메 쎄 몽 레브, 윈 뉘 앙 메르! 에 쎄 빠 당쥬뢰.",
+   "ko": "바다에서 하룻밤, 내 꿈이란 말이야! 위험하지도 않고.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Je sais. Mais ça vaut pas la peine, pour une nuit sans dormir.",
+   "rd": "쥬 쎄. 메 싸 보 빠 라 뻰, 뿌르 윈 뉘 쌍 도르미르.",
+   "ko": "알아. 그래도 한숨도 못 잘 밤을 보낼 만큼은 아니야.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Tu vas dormir, je te dis. La mer est super calme ce soir.",
+   "rd": "뛰 바 도르미르, 쥬 뜨 디. 라 메르 에 쒸뻬르 깔므 쓰 쑤아르.",
+   "ko": "잘 잘 거라니까. 오늘 저녁엔 바다가 엄청 잔잔해.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "T'en es certaine ?",
+   "rd": "땅 네 쎄르뗀?",
+   "ko": "확실해?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Absolument. Et le prochain avion, c'est dans trois jours.",
+   "rd": "압쏠뤼망. 에 르 프로셴 아비옹, 쎄 당 트루아 쥬르.",
+   "ko": "완전. 그리고 다음 비행기는 사흘 뒤야.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Trois jours ? Bon, d'accord pour le bateau.",
+   "rd": "트루아 쥬르? 봉, 다꼬르 뿌르 르 바또.",
+   "ko": "사흘? 알았어, 배 타자.",
+   "emotion": "surprised",
+   "segs": [
+    [
+     "surprised",
+     "Trois jours ?"
+    ],
+    [
+     "annoyed",
+     "Bon, d'accord pour le bateau."
+    ]
+   ],
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Super ! Grâce à moi, tu vas voir la mer la nuit.",
+   "rd": "쒸뻬르! 그라쓰 아 무아, 뛰 바 부아르 라 메르 라 뉘.",
+   "ko": "좋았어! 내 덕분에 밤바다를 보게 되는 거야.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Grâce à toi, je vais surtout voir les toilettes.",
+   "rd": "그라쓰 아 뚜아, 쥬 베 쒸르뚜 부아르 레 뚜알렛.",
+   "ko": "네 덕분에 난 화장실만 실컷 보겠지.",
+   "emotion": "tsukkomi",
+   "note": "toilettes = 화장실",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 13,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 13,
+  "mode": "draft"
+ }
+}

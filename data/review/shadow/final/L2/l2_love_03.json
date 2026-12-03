@@ -1,0 +1,201 @@
+{
+ "id": "l2_love_03",
+ "written_by": "c",
+ "level": "L2",
+ "part": "love",
+ "title": "추운 밤, 카미유를 바래다주는데 카미유가 일부러 먼 길로 돈다",
+ "where": "밤거리",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "J'ai du mal à",
+   "turn": 1,
+   "ko": "~하기가 힘들어 — avoir du mal à + 동사",
+   "def": "c'est difficile pour moi de"
+  },
+  {
+   "fr": "Et alors ?",
+   "turn": 6,
+   "ko": "그래서 뭐? — 그게 무슨 문제냐고 받아칠 때",
+   "def": "où est le problème ?"
+  },
+  {
+   "fr": "pas du tout",
+   "turn": 7,
+   "ko": "전혀 아니야",
+   "def": "vraiment pas"
+  },
+  {
+   "fr": "en général",
+   "turn": 7,
+   "ko": "보통은, 대체로",
+   "def": "presque toujours"
+  },
+  {
+   "fr": "tout à l'heure",
+   "turn": 8,
+   "ko": "아까 (또는 이따가) — 같은 날의 조금 전이나 조금 뒤",
+   "def": "il y a un petit moment"
+  }
+ ],
+ "dictee": [
+  7,
+  8
+ ],
+ "must": [
+  "froid",
+  "respirer",
+  "suivre",
+  "tourner",
+  "rue",
+  "surtout",
+  "presque",
+  "coucher",
+  "général",
+  "mentir",
+  "simplement"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Qu'est-ce qu'il fait froid ! J'ai du mal à respirer.",
+   "rd": "께스 낄 페 프루아! 줴 뒤 말 아 레스삐레.",
+   "ko": "진짜 춥다! 숨쉬기도 힘들어.",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Toi, t'as toujours froid. T'as qu'à me suivre, je connais un chemin.",
+   "rd": "뚜아, 따 뚜쥬르 프루아. 따 까 므 쉬브르, 쥬 꼬네 앵 슈맹.",
+   "ko": "넌 맨날 춥대. 나만 따라와. 내가 아는 길이 있어.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Attends, c'est pas par là. Chez toi, on tourne à droite.",
+   "rd": "아땅, 쎄 빠 빠르 라. 셰 뚜아, 옹 뚜른 아 드루아뜨.",
+   "ko": "잠깐, 그쪽 아니잖아. 너희 집은 오른쪽으로 돌아야지.",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Je sais. Mais cette rue est plus jolie.",
+   "rd": "쥬 쎄. 메 쎄뜨 뤼 에 쁠뤼 졸리.",
+   "ko": "알아. 근데 이 길이 더 예뻐.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Plus jolie et surtout plus longue. Presque le double.",
+   "rd": "쁠뤼 졸리 에 쉬르뚜 쁠뤼 롱그. 프레스끄 르 두블.",
+   "ko": "더 예쁘고, 무엇보다 더 길지. 거의 두 배야.",
+   "emotion": "tsukkomi",
+   "note": "le double = 두 배",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Et alors ? Tu veux déjà rentrer ?",
+   "rd": "에 알로르? 뛰 뵈 데자 랑트레?",
+   "ko": "그래서 뭐? 벌써 집에 가고 싶어?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Non, pas du tout. J'aime me coucher tard, en général.",
+   "rd": "농, 빠 뒤 뚜. 젬 므 꾸셰 따르, 앙 제네랄.",
+   "ko": "아니, 전혀. 난 원래 늦게 자.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Parfait. Parce que j'ai menti, tout à l'heure.",
+   "rd": "빠르페. 빠르쓰 끄 줴 망띠, 뚜 따 뢰르.",
+   "ko": "잘됐네. 왜냐면 나 아까 거짓말했거든.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Menti ? Sur quoi ?",
+   "rd": "망띠? 쉬르 꾸아?",
+   "ko": "거짓말? 뭘?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Cette rue est pas plus jolie. Elle est simplement plus longue.",
+   "rd": "쎄뜨 뤼 에 빠 쁠뤼 졸리. 엘 레 쌩쁠르망 쁠뤼 롱그.",
+   "ko": "이 길, 더 예쁘지 않아. 그냥 더 길 뿐이야.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Ah. Donc tu voulais rester plus longtemps avec moi.",
+   "rd": "아. 동끄 뛰 불레 레스떼 쁠뤼 롱땅 아베끄 무아.",
+   "ko": "아. 그러니까 나랑 더 오래 있고 싶었던 거네.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "J'ai pas dit ça. C'est toi qui l'as dit.",
+   "rd": "줴 빠 디 싸. 쎄 뚜아 끼 라 디.",
+   "ko": "난 그런 말 안 했어. 네가 한 말이야.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Alors on fait encore un tour ? J'ai plus froid du tout.",
+   "rd": "알로르 옹 페 앙꼬르 앵 뚜르? 줴 쁠뤼 프루아 뒤 뚜.",
+   "ko": "그럼 한 바퀴 더 돌까? 나 이제 하나도 안 추워.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 13,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 13,
+  "mode": "draft"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "id": "l1_work_05",
+ "written_by": "c",
+ "level": "L1",
+ "part": "work",
+ "title": "컴퓨터가 안 켜져 전산 담당자를 불렀는데 선이 빠져 있었다",
+ "where": "사무실",
+ "speakers": {
+  "A": "{name}",
+  "C": "Technicien"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "je vous écoute",
+   "turn": 2,
+   "ko": "말씀하세요 — 가게·사무실에서 용건을 들을 때",
+   "def": "dites-moi"
+  },
+  {
+   "fr": "tout le monde",
+   "turn": 5,
+   "ko": "모두, 다들",
+   "def": "tous les gens"
+  },
+  {
+   "fr": "quelque chose",
+   "turn": 6,
+   "ko": "무언가, 뭐 하나",
+   "def": "une chose"
+  },
+  {
+   "fr": "ça arrive",
+   "turn": 10,
+   "ko": "그럴 수 있죠, 흔한 일이에요 — 실수한 사람을 달랠 때",
+   "def": "c'est rien"
+  }
+ ],
+ "dictee": [
+  1,
+  6
+ ],
+ "must": [
+  "problème",
+  "quelque",
+  "demander",
+  "monde",
+  "petit",
+  "fou",
+  "monsieur",
+  "regarder",
+  "devoir",
+  "ou",
+  "ici"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour monsieur. J'ai un petit problème.",
+   "rd": "봉쥬르 므씨외. 줴 앵 쁘띠 프로블렘.",
+   "ko": "안녕하세요. 작은 문제가 하나 있어요.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Je vous écoute.",
+   "rd": "쥬 부 제꾸뜨.",
+   "ko": "말씀하세요.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Mon ordinateur ne marche plus. J'ai tout essayé, c'est fou !",
+   "rd": "모 노르디나뙤르 느 마르슈 쁠뤼. 줴 뚜 떼쎄예, 쎄 푸!",
+   "ko": "컴퓨터가 안 돼요. 다 해 봤는데, 미치겠어요!",
+   "emotion": "annoyed",
+   "note": "ordinateur = 컴퓨터 · marcher = 작동하다",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Tout, vraiment ?",
+   "rd": "뚜, 브레망?",
+   "ko": "정말 다요?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Oui ! J'ai même demandé à tout le monde ici.",
+   "rd": "위! 줴 멤 드망데 아 뚜 르 몽드 이씨.",
+   "ko": "네! 여기 사람들한테 다 물어보기까지 했어요.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Je peux regarder quelque chose, s'il vous plaît ?",
+   "rd": "쥬 뾔 르가르데 껠끄 쇼즈, 씰 부 쁠레?",
+   "ko": "뭐 하나만 봐도 될까요?",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Bien sûr.",
+   "rd": "비앵 쒸르.",
+   "ko": "그럼요.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Voilà. Ça, vous devez le mettre là.",
+   "rd": "부알라. 싸, 부 드베 르 메트르 라.",
+   "ko": "됐습니다. 이 선은 저기 꽂으셔야죠.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Non… C'est tout ?",
+   "rd": "농… 쎄 뚜?",
+   "ko": "아니… 그게 다예요?",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Ce n'est rien. Ça arrive à tout le monde… ou presque.",
+   "rd": "쓰 네 리앵. 싸 아리브 아 뚜 르 몽드… 우 프레스끄.",
+   "ko": "괜찮습니다. 누구나 그래요… 거의 누구나요.",
+   "emotion": "teasing",
+   "note": "presque = 거의",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 10,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 10,
+  "mode": "draft"
+ }
+}

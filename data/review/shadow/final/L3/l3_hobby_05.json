@@ -1,0 +1,241 @@
+{
+ "id": "l3_hobby_05",
+ "written_by": "c",
+ "level": "L3",
+ "part": "hobby",
+ "title": "등산 모임에 신청하러 갔는데 담당자가 겁을 너무 준다",
+ "where": "등산 동호회 사무실",
+ "speakers": {
+  "A": "{name}",
+  "C": "Responsable"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "C'est bien vous",
+   "turn": 1,
+   "ko": "~가 맞으시죠? — bien 을 넣어 확인하는 물음",
+   "def": "vous êtes vraiment"
+  },
+  {
+   "fr": "Je vois",
+   "turn": 4,
+   "ko": "알겠네요, 그렇군요 — 상황을 파악했을 때",
+   "def": "je comprends"
+  },
+  {
+   "fr": "il reste des places",
+   "turn": 7,
+   "ko": "자리가 남아 있다",
+   "def": "il y a encore de la place"
+  },
+  {
+   "fr": "je fais peur aux gens",
+   "turn": 10,
+   "ko": "내가 사람들을 겁준다 — faire peur à = ~를 무섭게 하다",
+   "def": "les gens ont peur de moi"
+  },
+  {
+   "fr": "Vous voulez la vérité",
+   "turn": 11,
+   "ko": "솔직히 말해도 돼요? — 듣기 싫을 말을 꺼내기 전에",
+   "def": "je peux être sincère"
+  },
+  {
+   "fr": "en cas de",
+   "turn": 14,
+   "ko": "~의 경우에, ~가 생기면",
+   "def": "si jamais il y a"
+  }
+ ],
+ "dictee": [
+  7,
+  10
+ ],
+ "must": [
+  "souhaiter",
+  "responsable",
+  "gosse",
+  "kilomètre",
+  "départ",
+  "remonter",
+  "danger",
+  "lorsque",
+  "secours",
+  "vide",
+  "directeur",
+  "personnel",
+  "nord",
+  "liste",
+  "déjeuner"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour, je souhaite m'inscrire à la sortie de dimanche. C'est bien vous, la responsable ?",
+   "rd": "봉쥬르, 쥬 쑤에뜨 맹스크리르 알 라 쏘르띠 드 디망슈. 쎄 비앵 부, 라 레스뽕싸블?",
+   "ko": "안녕하세요, 일요일 산행에 신청하고 싶은데요. 담당자분 맞으시죠?",
+   "emotion": "polite",
+   "note": "s'inscrire = 신청하다 · sortie = 나들이, 산행 · dimanche = 일요일",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "C'est moi. Vous avez déjà marché en montagne ?",
+   "rd": "쎄 무아. 부 자베 데쟈 마르셰 앙 몽따뉴?",
+   "ko": "접니다. 산은 걸어 보신 적 있어요?",
+   "emotion": "stiff",
+   "note": "montagne = 산",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Un peu. Enfin… une fois, quand j'étais gosse.",
+   "rd": "앵 쁘. 앙팽… 윈 푸아, 깡 줴떼 고쓰.",
+   "ko": "조금요. 그러니까… 한 번이요, 꼬마 때.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Je vois. Dimanche, c'est vingt kilomètres. Départ à six heures, et on remonte par le nord.",
+   "rd": "쥬 부아. 디망슈, 쎄 뱅 낄로메트르. 데빠르 아 씨 죄르, 에 옹 르몽뜨 빠르 르 노르.",
+   "ko": "알겠습니다. 일요일은 이십 킬로미터예요. 여섯 시 출발이고, 북쪽 길로 다시 올라옵니다.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Vingt ?",
+   "rd": "뱅?",
+   "ko": "이십이요?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Vingt. Il y a du danger par endroits, et le téléphone ne passe pas. Lorsque quelqu'un tombe, les secours mettent deux heures à arriver.",
+   "rd": "뱅. 일 리 아 뒤 당줴 빠르 앙드루아, 에 르 뗄레폰 느 빠쓰 빠. 로르스끄 껠꺙 똥브, 레 쓰꾸르 메뜨 되 죄르 아 아리베.",
+   "ko": "이십이요. 군데군데 위험한 곳이 있고 전화도 안 터져요. 누가 넘어지면 구조대가 오는 데 두 시간 걸리고요.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Très bien. Et… il reste des places ?",
+   "rd": "트레 비앵. 에… 일 레스뜨 데 쁠라쓰?",
+   "ko": "그렇군요. 그런데… 자리는 남아 있나요?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "La liste est vide. Personne ne veut venir, je ne comprends pas pourquoi.",
+   "rd": "라 리스뜨 에 비드. 뻬르쏜 느 브 브니르, 쥬 느 꽁프랑 빠 뿌르꾸아.",
+   "ko": "명단이 비어 있어요. 아무도 안 오려고 하는데, 왜 그런지 모르겠네요.",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Vraiment, vous ne voyez pas ?",
+   "rd": "브레망, 부 느 부아예 빠?",
+   "ko": "정말 모르시겠어요?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Non. Le directeur dit que je fais peur aux gens. Vous trouvez, vous ?",
+   "rd": "농. 르 디렉뙤르 디 끄 쥬 페 뾔르 오 쟝. 부 트루베, 부?",
+   "ko": "네. 회장님은 제가 사람들을 겁준다고 하시는데요. 그렇게 보이세요?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Vous voulez la vérité ? Un peu, oui.",
+   "rd": "부 불레 라 베리떼? 앵 쁘, 위.",
+   "ko": "솔직히 말해도 돼요? 조금 그래요.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Bon. Alors disons dix kilomètres, départ à neuf heures, et on s'arrête pour déjeuner.",
+   "rd": "봉. 알로르 디종 디 낄로메트르, 데빠르 아 뇌 뵈르, 에 옹 싸레뜨 뿌르 데쥬네.",
+   "ko": "좋아요. 그럼 십 킬로미터, 아홉 시 출발, 중간에 점심 먹는 걸로 하죠.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Là, ça me va.",
+   "rd": "라, 싸 므 바.",
+   "ko": "그거라면 좋아요.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "fr": "Parfait. Votre nom ? Et un numéro personnel, en cas de problème.",
+   "rd": "빠르페. 보트르 농? 에 앵 뉘메로 뻬르쏘넬, 앙 까 드 프로블렘.",
+   "ko": "좋습니다. 성함이요? 그리고 문제가 생길 때를 대비해 개인 번호도요.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "{name}. Mais on a dit qu'il n'y avait plus de danger, non ?",
+   "rd": "{name}. 메 옹 나 디 낄 니 아베 쁠뤼 드 당줴, 농?",
+   "ko": "{name}이에요. 근데 이제 위험한 건 없다고 한 거 아니었어요?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 16,
+   "speaker": "C",
+   "fr": "Presque plus. À dimanche !",
+   "rd": "프레스끄 쁠뤼. 아 디망슈!",
+   "ko": "거의 없어요. 일요일에 봬요!",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 16,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 16,
+  "mode": "draft"
+ }
+}

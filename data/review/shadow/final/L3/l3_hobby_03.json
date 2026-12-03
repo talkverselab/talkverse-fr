@@ -1,0 +1,223 @@
+{
+ "id": "l3_hobby_03",
+ "written_by": "c",
+ "level": "L3",
+ "part": "hobby",
+ "title": "테오와 게임을 하다 내가 던진 폭탄에 둘 다 죽는다",
+ "where": "테오의 방, 게임 화면 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Je fais quoi",
+   "turn": 2,
+   "ko": "난 뭐 해? — 구어에서는 quoi 를 뒤에 둔다",
+   "def": "qu'est-ce que je dois faire"
+  },
+  {
+   "fr": "il te reste",
+   "turn": 5,
+   "ko": "너한테 ~가 남아 있다 — il reste = 남아 있다",
+   "def": "tu as encore"
+  },
+  {
+   "fr": "Surtout pas",
+   "turn": 7,
+   "ko": "절대 안 돼, 그것만은 안 돼",
+   "def": "non, il ne faut vraiment pas"
+  },
+  {
+   "fr": "c'est pas vrai",
+   "turn": 11,
+   "ko": "말도 안 돼, 설마 — 믿기 싫은 일이 벌어졌을 때",
+   "def": "je n'y crois pas"
+  },
+  {
+   "fr": "pour rien",
+   "turn": 11,
+   "ko": "헛되이, 아무 소용 없이",
+   "def": "sans résultat"
+  },
+  {
+   "fr": "Je retire ce que j'ai dit",
+   "turn": 14,
+   "ko": "아까 한 말 취소할게",
+   "def": "je ne pense plus ce que j'ai dit"
+  }
+ ],
+ "dictee": [
+  7,
+  14
+ ],
+ "must": [
+  "monstre",
+  "attaquer",
+  "position",
+  "bombe",
+  "proche",
+  "retirer",
+  "danger"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Attention, le monstre arrive par la gauche ! Reste bien derrière moi.",
+   "rd": "아땅씨옹, 르 몽스트르 아리브 빠르 라 고슈! 레스뜨 비앵 데리에르 무아.",
+   "ko": "조심해, 괴물이 왼쪽에서 온다! 내 뒤에 있어.",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Je fais quoi, moi ? J'attaque ?",
+   "rd": "쥬 페 꾸아, 무아? 쟈따끄?",
+   "ko": "난 뭐 해? 공격해?",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Non ! Tu bouges pas. Tu gardes ta position et tu me laisses faire, d'accord ?",
+   "rd": "농! 뛰 부쥬 빠. 뛰 가르드 따 뽀지씨옹 에 뛰 므 레쓰 페르, 다꼬르?",
+   "ko": "아니! 움직이지 마. 네 자리 지키고 나한테 맡겨, 알았지?",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "C'est nul, je veux attaquer aussi. Je sers à rien, derrière toi.",
+   "rd": "쎄 뉠, 쥬 브 아따께 오씨. 쥬 쎄르 아 리앵, 데리에르 뚜아.",
+   "ko": "재미없어, 나도 공격하고 싶은데. 네 뒤에 있으면 난 아무 쓸모가 없잖아.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "{name}, il te reste presque plus de vie. Si t'y vas, tu tiens pas deux secondes.",
+   "rd": "{name}, 일 뜨 레스뜨 프레스끄 쁠뤼 드 비. 씨 띠 바, 뛰 띠앵 빠 되 쓰공드.",
+   "ko": "{name}, 너 체력 거의 안 남았어. 지금 나가면 이 초도 못 버텨.",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Et la bombe ? J'ai une grosse bombe, là, regarde.",
+   "rd": "에 라 봉브? 줴 윈 그로쓰 봉브, 라, 르가르드.",
+   "ko": "폭탄은? 나 지금 큰 폭탄 하나 있는데, 봐.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Surtout pas la bombe ! Pas ici, on est trop proches du mur !",
+   "rd": "쒸르뚜 빠 라 봉브! 빠 이씨, 옹 네 트로 프로슈 뒤 뮈르!",
+   "ko": "폭탄만은 안 돼! 여기선 안 돼, 벽이랑 너무 가깝잖아!",
+   "emotion": "shout",
+   "note": "mur = 벽",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Trop tard.",
+   "rd": "트로 따르.",
+   "ko": "이미 늦었어.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Quoi ?",
+   "rd": "꾸아?",
+   "ko": "뭐?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Je l'ai déjà lancée. Elle est partie toute seule.",
+   "rd": "쥬 레 데쟈 랑쎄. 엘 레 빠르띠 뚜뜨 쐴.",
+   "ko": "벌써 던졌어. 폭탄이 혼자 날아갔어.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Mais c'est pas vrai ! On est morts tous les deux ! Une heure de jeu pour rien !",
+   "rd": "메 쎄 빠 브레! 옹 네 모르 뚜 레 되! 윈 뇌르 드 쥬 뿌르 리앵!",
+   "ko": "말도 안 돼! 우리 둘 다 죽었잖아! 한 시간 한 게 다 날아갔어!",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Peut-être, mais le monstre est mort aussi, non ?",
+   "rd": "쁘떼트르, 메 르 몽스트르 에 모르 오씨, 농?",
+   "ko": "그럴지도, 근데 괴물도 죽었잖아, 아냐?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Attends… oui. Niveau terminé. On a gagné ?",
+   "rd": "아땅… 위. 니보 떼르미네. 옹 나 가녜?",
+   "ko": "잠깐… 그러네. 레벨 완료. 우리가 이긴 거야?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Tu vois ? Je retire ce que j'ai dit, ce jeu est génial.",
+   "rd": "뛰 부아? 쥬 르띠르 쓰 끄 줴 디, 쓰 쥬 에 줴니알.",
+   "ko": "봤지? 아까 한 말 취소할게, 이 게임 최고다.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "T'es un danger, toi. Bon, on recommence, et cette fois tu touches à rien.",
+   "rd": "떼 앵 당줴, 뚜아. 봉, 옹 르꼬망쓰, 에 쎄뜨 푸아 뛰 뚜슈 아 리앵.",
+   "ko": "넌 진짜 위험한 애야. 자, 다시 하자, 이번엔 아무것도 건드리지 마.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 15,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 15,
+  "mode": "draft"
+ }
+}

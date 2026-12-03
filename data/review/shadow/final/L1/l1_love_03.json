@@ -1,0 +1,175 @@
+{
+ "id": "l1_love_03",
+ "written_by": "c",
+ "level": "L1",
+ "part": "love",
+ "title": "전화가 없는 그 사람 때문에 까미유한테 하소연한다",
+ "where": "까미유의 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "il faut",
+   "turn": 4,
+   "ko": "~해야 해 — 꼭 할 일을 말할 때",
+   "def": "tu dois"
+  },
+  {
+   "fr": "c'est tout",
+   "turn": 4,
+   "ko": "그게 다야, 그러면 돼 — 말을 딱 자를 때",
+   "def": "et rien de plus"
+  },
+  {
+   "fr": "tu crois",
+   "turn": 7,
+   "ko": "그럴까? — 상대 말이 맞는지 되물을 때",
+   "def": "tu penses ça"
+  },
+  {
+   "fr": "ben voilà",
+   "turn": 10,
+   "ko": "거봐, 됐네 — 일이 풀렸을 때",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  4,
+  6
+ ],
+ "must": [
+  "jamais",
+  "comprendre",
+  "quoi",
+  "falloir",
+  "parler",
+  "penser",
+  "autre",
+  "peut-être",
+  "rester",
+  "maintenant",
+  "sortir"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Il m'appelle jamais. Je comprends pas.",
+   "rd": "일 마뻴 쟈메. 쥬 꽁프랑 빠.",
+   "ko": "걔는 나한테 전화를 한 번도 안 해. 이해가 안 돼.",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Et toi, tu l'appelles ?",
+   "rd": "에 뚜아, 뛰 라뻴?",
+   "ko": "그러는 너는 전화해?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Moi ? Non… J'attends.",
+   "rd": "무아? 농… 쟈땅.",
+   "ko": "나? 아니… 기다리지.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Tu attends quoi ? Il faut lui parler, c'est tout !",
+   "rd": "뛰 아땅 꾸아? 일 포 뤼이 빠를레, 쎄 뚜!",
+   "ko": "뭘 기다려? 걔랑 얘기를 해야지, 그럼 되잖아!",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Et s'il pense à une autre fille ?",
+   "rd": "에 씰 빵스 아 윈 오트르 피유?",
+   "ko": "걔가 다른 여자 생각하고 있으면?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Peut-être. Ou peut-être qu'il a peur, comme toi.",
+   "rd": "뾔떼트르. 우 뾔떼트르 낄 라 뾔르, 꼼 뚜아.",
+   "ko": "그럴 수도. 아니면 걔도 너처럼 겁나는 걸 수도 있고.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Tu crois ?",
+   "rd": "뛰 크루아?",
+   "ko": "그럴까?",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Je sais pas. Appelle-le maintenant. Je reste ici.",
+   "rd": "쥬 쎄 빠. 아뻴 르 맹뜨낭. 쥬 레스뜨 이씨.",
+   "ko": "나도 몰라. 지금 전화해. 나 여기 있을게.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft_edit"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Maintenant ? Attends… C'est lui ! Il m'appelle !",
+   "rd": "맹뜨낭? 아땅… 쎄 뤼이! 일 마뻴!",
+   "ko": "지금? 잠깐… 걔야! 걔가 전화했어!",
+   "segs": [
+    [
+     "flustered",
+     "Maintenant ?"
+    ],
+    [
+     "excited",
+     "Attends… C'est lui ! Il m'appelle !"
+    ]
+   ],
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Ben voilà. Bon, moi, je sors.",
+   "rd": "뱅 부알라. 봉, 무아, 쥬 쏘르.",
+   "ko": "거봐. 그럼 난 나가 있을게.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 9,
+  "edit": 1,
+  "drop": 0,
+  "draft_turns": 10,
+  "mode": "draft"
+ }
+}

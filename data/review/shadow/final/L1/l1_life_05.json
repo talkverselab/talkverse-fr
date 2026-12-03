@@ -1,0 +1,166 @@
+{
+ "id": "l1_life_05",
+ "written_by": "c",
+ "level": "L1",
+ "part": "life",
+ "title": "같이 살던 레아가 짐을 싸서 떠나는 아침",
+ "where": "같이 사는 집 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "c'est le jour",
+   "turn": 1,
+   "ko": "드디어 그날이야 — 기다리던(걱정하던) 날이 왔을 때",
+   "def": "c'est aujourd'hui"
+  },
+  {
+   "fr": "sans toi",
+   "turn": 4,
+   "ko": "너 없이",
+   "def": "quand tu es pas là"
+  },
+  {
+   "fr": "J'ai un peu peur",
+   "turn": 5,
+   "ko": "좀 겁나 — 걱정을 조심스럽게 털어놓을 때",
+   "def": ""
+  },
+  {
+   "fr": "te faire des amis",
+   "turn": 6,
+   "ko": "친구를 사귀다",
+   "def": "trouver des amis"
+  }
+ ],
+ "dictee": [
+  4,
+  5
+ ],
+ "must": [
+  "jour",
+  "partir",
+  "vie",
+  "peur",
+  "ami",
+  "premier",
+  "revenir",
+  "alors",
+  "deux",
+  "encore",
+  "trop",
+  "oui"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Voilà, c'est le jour. Je pars.",
+   "rd": "부알라, 쎄 르 쥬르. 쥬 빠르.",
+   "ko": "자, 드디어 그날이야. 나 간다.",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Déjà ?",
+   "rd": "데쟈?",
+   "ko": "벌써?",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Oui. Le train est dans une heure.",
+   "rd": "위. 르 트랭 에 당 쥔 외르.",
+   "ko": "응. 기차가 한 시간 뒤야.",
+   "emotion": "neutral",
+   "note": "train = 기차",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "La maison va être trop grande sans toi.",
+   "rd": "라 메종 바 에트르 트로 그랑드 쌍 뚜아.",
+   "ko": "너 없으면 집이 너무 넓겠다.",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "C'est une nouvelle vie, tu sais. J'ai un peu peur.",
+   "rd": "쎄 뛴 누벨 비, 뛰 쎄. 줴 앵 뾔 뾔르.",
+   "ko": "완전히 새로 시작하는 거잖아. 좀 겁나.",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Toi, peur ? Tu vas te faire des amis le premier jour !",
+   "rd": "뚜아, 뾔르? 뛰 바 뜨 페르 데 자미 르 프르미에 쥬르!",
+   "ko": "네가 겁을 내? 넌 첫날부터 친구 생길 거야!",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Peut-être. Mais personne comme toi.",
+   "rd": "뾔떼트르. 메 뻬르쏜 꼼 뚜아.",
+   "ko": "그럴지도. 그래도 너 같은 사람은 없을 거야.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Bon. Et tu vas revenir me voir quand ?",
+   "rd": "봉. 에 뛰 바 르브니르 므 부아르 깡?",
+   "ko": "그래. 그럼 나 보러 언제 올 건데?",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Dans deux jours. J'ai encore tous mes trucs ici !",
+   "rd": "당 되 쥬르. 줴 앙꼬르 뚜 메 트뤼끄 이씨!",
+   "ko": "이틀 뒤에. 내 짐이 아직 다 여기 있거든!",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Deux jours ? Bon, alors pars vite !",
+   "rd": "되 쥬르? 봉, 알로르 빠르 비뜨!",
+   "ko": "이틀? 됐어, 그럼 얼른 가!",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 10,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 10,
+  "mode": "draft"
+ }
+}

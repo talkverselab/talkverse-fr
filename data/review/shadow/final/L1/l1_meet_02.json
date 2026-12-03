@@ -1,0 +1,165 @@
+{
+ "id": "l1_meet_02",
+ "written_by": "c",
+ "level": "L1",
+ "part": "meet",
+ "title": "위고네 문을 열어 준 남자가 형인 줄 알고 반말로 인사했다",
+ "where": "위고네 집 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "c'est qui",
+   "turn": 1,
+   "ko": "누구야? — 모르는 사람을 가리켜 물을 때",
+   "def": ""
+  },
+  {
+   "fr": "Mon Dieu",
+   "turn": 5,
+   "ko": "세상에, 맙소사 — 놀라거나 큰일 났다 싶을 때",
+   "def": ""
+  },
+  {
+   "fr": "C'est rien",
+   "turn": 6,
+   "ko": "별거 아니야, 괜찮아 — 상대를 안심시킬 때",
+   "def": "pas de problème"
+  },
+  {
+   "fr": "c'est autre chose",
+   "turn": 10,
+   "ko": "그건 얘기가 달라 — 앞의 것과 전혀 다르다고 할 때",
+   "def": "c'est pas la même chose"
+  }
+ ],
+ "dictee": [
+  6,
+  10
+ ],
+ "must": [
+  "homme",
+  "porte",
+  "père",
+  "fils",
+  "vraiment",
+  "dieu",
+  "famille",
+  "aussi",
+  "là",
+  "chose",
+  "moi"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Salut ! L'homme à la porte, c'est qui ? Ton frère ?",
+   "rd": "쌀뤼! 롬 아 라 뽀르뜨, 쎄 끼? 똥 프레르?",
+   "ko": "안녕! 문 열어 준 남자 누구야? 너희 형?",
+   "emotion": "cheerful",
+   "note": "frère = 형, 남동생",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Non ! Lui, c'est mon père. Le fils, c'est moi.",
+   "rd": "농! 뤼, 쎄 몽 뻬르. 르 피쓰, 쎄 무아.",
+   "ko": "아니! 저 사람은 우리 아버지고, 아들이 나야.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft_edit"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Ton père ? Vraiment ?",
+   "rd": "똥 뻬르? 브레망?",
+   "ko": "너희 아버지? 진짜?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Ouais, je sais. Tout le monde le prend pour mon frère.",
+   "rd": "웨, 쥬 쎄. 뚜 르 몽드 르 프랑 뿌르 몽 프레르.",
+   "ko": "응, 알아. 다들 우리 형인 줄 알아.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Mon Dieu. Et moi, je lui ai dit : salut, ça va ?",
+   "rd": "몽 디외. 에 무아, 쥬 뤼 에 디, 쌀뤼, 싸 바?",
+   "ko": "맙소사. 나 방금 '안녕, 잘 지내?' 그랬는데.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "C'est rien ! Il aime bien ça, tu sais.",
+   "rd": "쎄 리앵! 일렘 비앵 싸, 뛰 쎄.",
+   "ko": "괜찮아! 아빠 그런 거 좋아해.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "C'est vrai ? Dieu merci !",
+   "rd": "쎄 브레? 디외 메르씨!",
+   "ko": "정말? 아, 다행이다!",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Mais oui. Entre, toute la famille est là.",
+   "rd": "메 위. 앙트르, 뚜뜨 라 파미유 에 라.",
+   "ko": "그럼. 들어와, 식구들 다 와 있어.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Ta mère aussi ?",
+   "rd": "따 메르 오씨?",
+   "ko": "어머니도?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Oui. Mais à elle, tu dis vous. Elle, c'est autre chose.",
+   "rd": "위. 메 아 엘, 뛰 디 부. 엘, 쎄 또트르 쇼즈.",
+   "ko": "응. 근데 엄마한텐 존댓말 써. 엄마는 얘기가 달라.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 9,
+  "edit": 1,
+  "drop": 0,
+  "draft_turns": 10,
+  "mode": "draft"
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "id": "l2_love_04",
+ "written_by": "c",
+ "level": "L2",
+ "part": "love",
+ "title": "카페에서 같은 신문에 손을 뻗은 낯선 사람과 말을 트게 된다",
+ "where": "아침의 카페",
+ "speakers": {
+  "A": "{name}",
+  "C": "Inconnue"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "je vous en prie",
+   "turn": 2,
+   "ko": "그러세요, 어서요 — 공손하게 양보할 때",
+   "def": "allez-y, ce n'est rien"
+  },
+  {
+   "fr": "Aucune idée",
+   "turn": 5,
+   "ko": "전혀 모르겠어요",
+   "def": "je ne sais pas du tout"
+  },
+  {
+   "fr": "À mon avis",
+   "turn": 6,
+   "ko": "제 생각에는",
+   "def": "je pense que"
+  },
+  {
+   "fr": "se dire tu",
+   "turn": 10,
+   "ko": "서로 말을 놓다",
+   "def": "se parler avec « tu »"
+  },
+  {
+   "fr": "c'est sûr",
+   "turn": 12,
+   "ko": "확실해요, 틀림없어",
+   "def": "il n'y a pas de doute"
+  }
+ ],
+ "dictee": [
+  6,
+  10
+ ],
+ "must": [
+  "journal",
+  "prier",
+  "pays",
+  "vivre",
+  "heureux",
+  "lequel",
+  "avis",
+  "rencontrer",
+  "poser",
+  "chaque",
+  "presque"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Oh, pardon. Vous vouliez le journal ?",
+   "rd": "오, 빠르동. 부 불리에 르 쥬르날?",
+   "ko": "아, 죄송해요. 신문 보시려던 거예요?",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Non non, je vous en prie, prenez-le. Je peux très bien le lire après vous.",
+   "rd": "농 농, 쥬 부 장 프리, 프르네 르. 쥬 뾔 트레 비앵 르 리르 아프레 부.",
+   "ko": "아니에요, 먼저 보세요. 저는 다음에 읽어도 괜찮아요.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Merci. En fait, je cherche juste une page. Celle sur les pays où il fait bon vivre.",
+   "rd": "메르씨. 앙 페뜨, 쥬 셰르슈 쥐스뜨 윈 빠쥬. 쎌 쉬르 레 뻬이 우 일 페 봉 비브르.",
+   "ko": "고마워요. 사실 한 쪽만 찾고 있어요. 살기 좋은 나라들 기사요.",
+   "emotion": "cheerful",
+   "note": "page = 쪽, 면",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Ah oui ? Et dans lequel on est le plus heureux, cette année ?",
+   "rd": "아 위? 에 당 르껠 옹 네 르 쁠뤼 죄뢰, 쎄 따네?",
+   "ko": "아, 그래요? 올해는 어느 나라 사람들이 제일 행복하대요?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Aucune idée. C'est pour ça que je cherche.",
+   "rd": "오뀐 이데. 쎄 뿌르 싸 끄 쥬 셰르슈.",
+   "ko": "전혀 몰라요. 그래서 찾는 거예요.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "À mon avis, ce n'est pas ici. Les gens ne se parlent jamais.",
+   "rd": "아 모 나비, 쓰 네 빠 지씨. 레 장 느 쓰 빠를 자메.",
+   "ko": "제 생각엔 여기는 아니에요. 사람들이 서로 말을 안 하잖아요.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Et nous, alors ?",
+   "rd": "에 누, 알로르?",
+   "ko": "그럼 우리는요?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "C'est vrai. Vous êtes la première personne que j'ai rencontrée ici.",
+   "rd": "쎄 브레. 부 제뜨 라 프르미에르 뻬르쏜 끄 줴 랑꽁트레 이씨.",
+   "ko": "그러네요. 여기서 누굴 만난 건 그쪽이 처음이에요.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Alors je pose le journal entre nous. On peut le lire à deux.",
+   "rd": "알로르 쥬 뽀즈 르 쥬르날 앙트르 누. 옹 뾔 르 리르 아 되.",
+   "ko": "그럼 신문을 우리 사이에 놓을게요. 둘이 같이 읽어요.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bonne idée. Mais on peut se dire tu, peut-être ?",
+   "rd": "본 이데. 메 옹 뾔 쓰 디르 뛰, 뾔 떼트르?",
+   "ko": "좋은 생각이에요. 근데 우리 말 놓아도 될까요?",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Si tu veux. Tu viens ici chaque matin ?",
+   "rd": "씨 뛰 뵈. 뛰 비앵 이씨 샤끄 마땡?",
+   "ko": "그래, 좋아. 여기 매일 아침 와?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Presque. Mais à partir de demain, chaque matin, c'est sûr.",
+   "rd": "프레스끄. 메 아 빠르띠르 드 드맹, 샤끄 마땡, 쎄 쉬르.",
+   "ko": "거의. 근데 내일부터는 매일 아침이야, 확실해.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

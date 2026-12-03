@@ -1,0 +1,239 @@
+{
+ "id": "l3_friends_01",
+ "written_by": "c",
+ "level": "L3",
+ "part": "friends",
+ "title": "오늘 밤 볼 시리즈를 고르다가 위고가 범인을 말해 버린다",
+ "where": "위고네 거실 소파",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "must": [
+  "intéressant",
+  "commandant",
+  "tueur",
+  "drogue",
+  "fric",
+  "avocat",
+  "combat",
+  "assurer",
+  "entier",
+  "moitié",
+  "coupable",
+  "blague",
+  "ficher"
+ ],
+ "keys": [
+  {
+   "fr": "Ça parle de quoi ?",
+   "turn": 2,
+   "ko": "무슨 내용이야? — 영화·책·시리즈의 줄거리를 물을 때",
+   "def": "C'est quoi, l'histoire ?"
+  },
+  {
+   "fr": "T'en as pas marre ?",
+   "turn": 4,
+   "ko": "지겹지도 않아? — 상대가 같은 걸 또 할 때",
+   "def": "Tu n'es pas fatigué de ça ?"
+  },
+  {
+   "fr": "je t'assure",
+   "turn": 5,
+   "ko": "진짜야, 장담해 — 내 말을 믿어 달라고 할 때",
+   "def": "c'est vrai, crois-moi"
+  },
+  {
+   "fr": "De toute façon",
+   "turn": 9,
+   "ko": "어차피 — 앞 얘기와 상관없이 결론은 같다고 할 때",
+   "def": "dans tous les cas"
+  },
+  {
+   "fr": "Tu te fiches de moi ?",
+   "turn": 12,
+   "ko": "지금 나 놀려? — 상대 말이 어이없을 때",
+   "def": "Tu te moques de moi ?"
+  },
+  {
+   "fr": "fais pas la tête",
+   "turn": 13,
+   "ko": "삐치지 마 — 상대가 토라졌을 때 달래는 말",
+   "def": "ne sois pas fâché"
+  }
+ ],
+ "dictee": [
+  2,
+  12
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Bon, on regarde quoi ce soir ? J'ai une série super intéressante.",
+   "rd": "봉, 옹 르가르드 꾸아 쓰 쑤아르? 줴 윈 쎄리 쒸뻬르 앵떼레쌍뜨.",
+   "ko": "자, 오늘 밤 뭐 볼까? 나 진짜 재밌는 시리즈 하나 알아.",
+   "emotion": "cheerful",
+   "note": "série = 시리즈",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ça parle de quoi ?",
+   "rd": "싸 빠를 드 꾸아?",
+   "ko": "무슨 내용인데?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "C'est un commandant de police qui cherche un tueur. Y a de la drogue, du fric, des avocats bizarres…",
+   "rd": "쎄 땅 꼬망당 드 뽈리쓰 끼 쉐르슈 앵 뛰외르. 야 들 라 드로그, 뒤 프릭, 데 자보까 비자르…",
+   "ko": "살인범을 쫓는 경찰 반장 얘기야. 마약 나오고, 돈 나오고, 수상한 변호사들도 나오고…",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Encore une histoire de flics, avec des combats partout ? T'en as pas marre ?",
+   "rd": "앙꼬르 윈 이스뚜아르 드 플릭, 아벡 데 꽁바 빠르뚜? 땅 나 빠 마르?",
+   "ko": "또 경찰 얘기에 싸움판이야? 지겹지도 않아?",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Non, cette fois, c'est différent, je t'assure. J'ai regardé la saison entière en deux jours.",
+   "rd": "농, 쎗 푸아, 쎄 디페랑, 쥬 따쒸르. 줴 르가르데 라 쎄종 앙띠에르 앙 되 쥬르.",
+   "ko": "아니야, 이번엔 달라, 진짜야. 나 시즌 하나를 이틀 만에 다 봤어.",
+   "emotion": "excited",
+   "note": "saison = 시즌",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Sérieux ? Moi, je dors toujours avant la moitié.",
+   "rd": "쎄리외? 무아, 쥬 도르 뚜쥬르 아방 라 무아띠에.",
+   "ko": "진짜? 난 맨날 절반도 못 보고 자는데.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Pas avec celle-là. Dès le début, tu veux savoir qui est le coupable.",
+   "rd": "빠 아벡 쎌라. 데 르 데뷔, 뛰 뵈 싸부아르 끼 에 르 꾸빠블.",
+   "ko": "이건 안 그럴걸. 처음부터 범인이 누군지 궁금해져.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Bon, d'accord. Mais tu me dis rien, hein ?",
+   "rd": "봉, 다꼬르. 메 뛰 므 디 리앵, 앵?",
+   "ko": "그래, 알았어. 근데 아무 말도 하지 마, 알았지?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Promis. De toute façon, tu vas jamais croire que c'est sa femme.",
+   "rd": "프로미. 드 뚜뜨 파쏭, 뛰 바 쟈메 크루아르 끄 쎄 싸 팜.",
+   "ko": "약속. 어차피 그게 그 사람 아내라는 건 절대 안 믿길 거야.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Hugo ! Tu viens de me dire qui c'est !",
+   "rd": "위고! 뛰 비앵 드 므 디르 끼 쎄!",
+   "ko": "위고! 방금 누군지 말했잖아!",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Pardon ! Non mais c'était une blague, c'est pas elle.",
+   "rd": "빠르동! 농 메 쎄떼 윈 블라그, 쎄 빠 엘.",
+   "ko": "미안! 아니, 농담이었어, 그 여자 아니야.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Tu te fiches de moi ? Je te crois plus du tout.",
+   "rd": "뛰 뜨 피슈 드 무아? 쥬 뜨 크루아 쁠뤼 뒤 뚜.",
+   "ko": "지금 나 놀려? 이제 네 말 하나도 안 믿어.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Allez, fais pas la tête. On peut regarder autre chose.",
+   "rd": "알레, 페 빠 라 떼뜨. 옹 뾔 르가르데 오트르 쇼즈.",
+   "ko": "에이, 삐치지 마. 다른 거 봐도 돼.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Non non, on regarde ça. Je veux voir si tu dis la vérité.",
+   "rd": "농 농, 옹 르가르드 싸. 쥬 뵈 부아르 씨 뛰 디 라 베리떼.",
+   "ko": "아니야, 이거 봐. 네 말이 진짜인지 확인해야겠어.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Et si c'est vraiment elle, tu me pardonnes ?",
+   "rd": "에 씨 쎄 브레망 엘, 뛰 므 빠르돈?",
+   "ko": "진짜 그 여자면, 나 용서해 줄 거야?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Jamais.",
+   "rd": "쟈메.",
+   "ko": "절대 안 해.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 16,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 16,
+  "mode": "draft"
+ }
+}

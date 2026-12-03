@@ -1,0 +1,231 @@
+{
+ "id": "l3_travel_01",
+ "written_by": "c",
+ "level": "L3",
+ "part": "travel",
+ "title": "기차에서 검표원이 표를 보더니 내일 날짜 표라고 한다",
+ "where": "달리는 기차 안",
+ "speakers": {
+  "A": "{name}",
+  "C": "Contrôleur"
+ },
+ "register": "formal",
+ "must": [
+  "billet",
+  "neuf",
+  "milieu",
+  "nord",
+  "embrasser"
+ ],
+ "keys": [
+  {
+   "fr": "Il y a un petit problème",
+   "turn": 3,
+   "ko": "문제가 좀 있네요 — 나쁜 소식을 부드럽게 꺼낼 때",
+   "def": "quelque chose ne va pas"
+  },
+  {
+   "fr": "Ce n'est pas possible",
+   "turn": 6,
+   "ko": "그럴 리가 없어요 — 믿기지 않을 때",
+   "def": "je ne peux pas le croire"
+  },
+  {
+   "fr": "me tromper",
+   "turn": 6,
+   "ko": "(내가) 착각하다, 잘못하다 — se tromper",
+   "def": "faire une erreur"
+  },
+  {
+   "fr": "Ça arrive",
+   "turn": 7,
+   "ko": "그럴 수 있어요, 흔한 일이에요",
+   "def": "c'est normal, ça se passe parfois"
+  },
+  {
+   "fr": "Il faut absolument que",
+   "turn": 10,
+   "ko": "꼭 ~해야 해요",
+   "def": "je dois vraiment"
+  },
+  {
+   "fr": "Je n'ai rien vu",
+   "turn": 15,
+   "ko": "저는 아무것도 못 봤습니다 — 눈감아 줄 때",
+   "def": "je fais comme si je ne savais pas"
+  }
+ ],
+ "dictee": [
+  6,
+  10
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonjour, votre billet, s'il vous plaît.",
+   "rd": "봉주르, 보트르 비예, 씰 부 쁠레.",
+   "ko": "안녕하세요, 표 좀 보여 주세요.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonjour. Tenez, le voilà.",
+   "rd": "봉주르. 뜨네, 르 부알라.",
+   "ko": "안녕하세요. 여기요.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Merci. Il y a un petit problème. Ce billet est pour demain.",
+   "rd": "메르씨. 일 리 아 앵 쁘띠 프로블렘. 스 비예 에 뿌르 드맹.",
+   "ko": "감사합니다. 문제가 좀 있네요. 이 표는 내일 거예요.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Pour demain ?",
+   "rd": "뿌르 드맹?",
+   "ko": "내일 거라고요?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Vous voyez, c'est écrit ici. Le neuf. Et aujourd'hui, nous sommes le huit.",
+   "rd": "부 부아예, 쎄 떼크리 이씨. 르 뇌프. 에 오주르뒤이, 누 쏨 르 위뜨.",
+   "ko": "보세요, 여기 적혀 있죠. 구 일. 그런데 오늘은 팔 일입니다.",
+   "emotion": "polite",
+   "note": "huit = 여덟(8)",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Ce n'est pas possible ! J'ai dû me tromper en l'achetant hier soir.",
+   "rd": "스 네 빠 뽀씨블! 줴 뒤 므 트롱뻬 앙 라슈땅 이에르 쑤아르.",
+   "ko": "그럴 리가요! 어젯밤에 사면서 제가 착각했나 봐요.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Ça arrive souvent. Mais vous êtes aussi en première classe, avec un billet de seconde.",
+   "rd": "싸 아리브 쑤방. 메 부 제뜨 오씨 앙 프르미에르 끌라쓰, 아베끄 앵 비예 드 스공드.",
+   "ko": "자주 있는 일이에요. 그런데 이등석 표로 일등석에 앉아 계시기도 하네요.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "J'ai pris la première place libre, au milieu du train. Excusez-moi.",
+   "rd": "줴 프리 라 프르미에르 쁠라쓰 리브르, 오 밀리외 뒤 트랭. 엑스뀌제 무아.",
+   "ko": "기차 가운데쯤에서 제일 먼저 보인 빈자리에 앉았어요. 죄송합니다.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Normalement, vous devez payer un nouveau billet, plus cher.",
+   "rd": "노르말망, 부 드베 뻬예 앵 누보 비예, 쁠뤼 셰르.",
+   "ko": "원래는 더 비싼 표를 새로 사셔야 합니다.",
+   "emotion": "neutral",
+   "note": "normalement = 원래는, 보통은",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bien sûr. C'est combien ? Il faut absolument que j'arrive dans le nord ce soir.",
+   "rd": "비앵 쒸르. 쎄 꽁비앵? 일 포 압쏠뤼망 끄 자리브 당 르 노르 스 쑤아르.",
+   "ko": "물론이죠. 얼마예요? 오늘 저녁엔 꼭 북쪽에 도착해야 해서요.",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Qu'est-ce qu'il y a de si important dans le nord ?",
+   "rd": "께스 낄 리 아 드 씨 앵뽀르땅 당 르 노르?",
+   "ko": "북쪽에 뭐가 그렇게 중요한 일이 있습니까?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Ma grand-mère a cent ans aujourd'hui. Toute la famille m'attend.",
+   "rd": "마 그랑 메르 아 쌍 땅 오주르뒤이. 뚜뜨 라 파미유 마땅.",
+   "ko": "저희 할머니가 오늘 백 살이 되세요. 온 가족이 저를 기다려요.",
+   "emotion": "gentle",
+   "note": "grand-mère = 할머니",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Cent ans ! Bon, allez en seconde, deux voitures plus loin. Il y a encore de la place.",
+   "rd": "쌍 땅! 봉, 알레 장 스공드, 되 부아뛰르 쁠뤼 루앵. 일 리 아 앙꼬르 드 라 쁠라쓰.",
+   "ko": "백 살이요! 좋아요, 두 칸 뒤 이등석으로 가세요. 아직 자리가 있습니다.",
+   "emotion": "",
+   "note": "",
+   "segs": [
+    [
+     "surprised",
+     "Cent ans !"
+    ],
+    [
+     "gentle",
+     "Bon, allez en seconde, deux voitures plus loin. Il y a encore de la place."
+    ]
+   ],
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Et pour le billet ?",
+   "rd": "에 뿌르 르 비예?",
+   "ko": "그럼 표는요?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "fr": "Quel billet ? Je n'ai rien vu. Embrassez votre grand-mère pour moi.",
+   "rd": "껠 비예? 쥬 네 리앵 뷔. 앙브라쎄 보트르 그랑 메르 뿌르 무아.",
+   "ko": "무슨 표요? 저는 아무것도 못 봤습니다. 할머니를 제 대신 꼭 안아 드리세요.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 15,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 15,
+  "mode": "draft"
+ }
+}

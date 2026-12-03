@@ -1,0 +1,233 @@
+{
+ "id": "l3_meet_05",
+ "written_by": "c",
+ "level": "L3",
+ "part": "meet",
+ "title": "첫 출근 날 엘리베이터에서 만난 사람에게 사장 소문을 물었는데 그 사람이 사장이다",
+ "where": "회사 엘리베이터",
+ "speakers": {
+  "A": "{name}",
+  "C": "Femme"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "Ça se voit",
+   "turn": 2,
+   "ko": "티가 나나요 — 겉으로 드러날 때",
+   "def": "on le voit tout de suite"
+  },
+  {
+   "fr": "J'ai le sentiment que",
+   "turn": 4,
+   "ko": "~할 것 같은 느낌이 든다",
+   "def": "je crois que, il me semble que"
+  },
+  {
+   "fr": "Il paraît que",
+   "turn": 8,
+   "ko": "~라고들 하던데요 — 들은 소문을 옮길 때",
+   "def": "on m'a dit que"
+  },
+  {
+   "fr": "Ça dépend des jours",
+   "turn": 11,
+   "ko": "날마다 달라요 — 딱 잘라 말할 수 없을 때",
+   "def": "ce n'est pas toujours pareil"
+  },
+  {
+   "fr": "à l'heure",
+   "turn": 13,
+   "ko": "제시간에",
+   "def": "pas en retard"
+  },
+  {
+   "fr": "Bienvenue chez nous",
+   "turn": 15,
+   "ko": "우리 회사(집)에 오신 걸 환영해요",
+   "def": "nous sommes contents de vous avoir ici"
+  }
+ ],
+ "dictee": [
+  11,
+  8
+ ],
+ "must": [
+  "sentiment",
+  "société",
+  "décision",
+  "sept",
+  "dépendre",
+  "base",
+  "profiter"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonjour ! Vous montez aussi ? C'est votre premier jour, non ?",
+   "rd": "봉쥬르! 부 몽떼 오씨? 쎄 보트르 프르미에 쥬르, 농?",
+   "ko": "안녕하세요! 올라가세요? 오늘 첫 출근이시죠?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonjour ! Oui, je commence aujourd'hui. Ça se voit tant que ça ?",
+   "rd": "봉쥬르! 위, 쥬 꼬망쓰 오쥬르뒤. 싸 쓰 부아 땅 끄 싸?",
+   "ko": "안녕하세요! 네, 오늘부터예요. 그렇게 티가 나나요?",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Un peu. Vous regardez partout, comme tous les nouveaux.",
+   "rd": "앵 쁘. 부 르가르데 빠르뚜, 꼼 뚜 레 누보.",
+   "ko": "조금요. 새로 오신 분들처럼 여기저기 둘러보시길래요.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "C'est vrai. J'ai le sentiment que je vais me perdre dans cette société.",
+   "rd": "쎄 브레. 줴 르 쌍띠망 끄 쥬 베 므 뻬르드르 당 쎗 쏘씨에떼.",
+   "ko": "맞아요. 이 회사에서 길을 잃을 것 같은 느낌이에요.",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Mais non. Au début, c'est normal. Vous allez dans quelle équipe ?",
+   "rd": "메 농. 오 데뷔, 쎄 노르말. 부 잘레 당 껠 에끼쁘?",
+   "ko": "아니에요. 처음엔 다 그래요. 어느 팀으로 가세요?",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "L'équipe des nouveaux projets, tout en haut. Enfin, je crois.",
+   "rd": "레끼쁘 데 누보 프로제, 뚜 땅 오. 앙팽, 쥬 크루아.",
+   "ko": "신규 프로젝트 팀이요, 맨 위층에. 아마 그럴 거예요.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Très bien. C'est une bonne équipe, vous verrez.",
+   "rd": "트레 비앵. 쎄 뛴 본 에끼쁘, 부 베레.",
+   "ko": "잘됐네요. 좋은 팀이에요, 곧 아실 거예요.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Dites, je peux vous poser une question ? Il paraît que la patronne est terrible.",
+   "rd": "디뜨, 쥬 쁘 부 뽀제 윈 께스띠옹? 일 빠레 끄 라 빠트론 에 떼리블르.",
+   "ko": "저, 하나 여쭤봐도 될까요? 사장님이 엄청 무섭다던데요.",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Ah bon ? Qui vous a dit ça ?",
+   "rd": "아 봉? 끼 부 자 디 싸?",
+   "ko": "그래요? 누가 그러던가요?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Tout le monde ! Il paraît qu'elle change de décision sept fois par jour, et que personne ne veut lui parler.",
+   "rd": "뚜 르 몽드! 일 빠레 껠 샹쥬 드 데씨지옹 쎗 푸아 빠르 쥬르, 에 끄 뻬르쏜 느 뵈 뤼 빠를레.",
+   "ko": "다들요! 하루에 일곱 번씩 결정을 바꾸고, 아무도 말을 걸고 싶어 하지 않는대요.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Sept fois ? Ça dépend des jours. Parfois, c'est seulement trois.",
+   "rd": "쎗 푸아? 싸 데빵 데 쥬르. 빠르푸아, 쎄 쐴르망 트루아.",
+   "ko": "일곱 번요? 날마다 달라요. 세 번뿐인 날도 있어요.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Vous la connaissez ?",
+   "rd": "부 라 꼬네쎄?",
+   "ko": "그분을 아세요?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Assez bien, oui. Avec elle, la base, c'est simple : il faut arriver à l'heure et dire la vérité.",
+   "rd": "아쎄 비앵, 위. 아베 껠, 라 바즈, 쎄 쌩쁠르, 일 포 아리베 아 뢰르 에 디르 라 베리떼.",
+   "ko": "꽤 잘 알죠. 그분한테는 기본만 지키면 돼요. 제시간에 오고 사실대로 말하는 거요.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Merci du conseil. Et vous, vous travaillez dans quel service ?",
+   "rd": "메르씨 뒤 꽁쎄이. 에 부, 부 트라바예 당 껠 쎄르비쓰?",
+   "ko": "조언 감사해요. 그런데 어느 부서에서 일하세요?",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "fr": "Moi ? La patronne, c'est moi. Bienvenue chez nous, et profitez bien de votre premier jour !",
+   "rd": "무아? 라 빠트론, 쎄 무아. 비앵브뉘 셰 누, 에 프로피떼 비앵 드 보트르 프르미에 쥬르!",
+   "ko": "저요? 제가 그 사장이에요. 우리 회사에 온 걸 환영해요, 첫날 잘 보내세요!",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Oh... Merci, madame. Demain, je monte à pied.",
+   "rd": "오… 메르씨, 마담. 드맹, 쥬 몽뜨 아 삐에.",
+   "ko": "아… 감사합니다, 사장님. 내일부터는 걸어서 올라갈게요.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 16,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 16,
+  "mode": "draft"
+ }
+}

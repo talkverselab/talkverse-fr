@@ -1,0 +1,204 @@
+{
+ "id": "l2_hobby_06",
+ "written_by": "c",
+ "level": "L2",
+ "part": "hobby",
+ "title": "레아에게 끌려간 연극 수업에서 받은 역할은 대사 한마디 없는 병사다",
+ "where": "연극 연습실, 쉬는 시간",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "depuis des mois",
+   "turn": 1,
+   "ko": "몇 달 전부터 — 오래 벼르던 일",
+   "def": "depuis longtemps"
+  },
+  {
+   "fr": "Et alors",
+   "turn": 3,
+   "ko": "그래서 뭐? — 그게 무슨 문제냐고 되물을 때",
+   "def": "où est le problème"
+  },
+  {
+   "fr": "par cœur",
+   "turn": 6,
+   "ko": "외워서 — apprendre par cœur: 통째로 외우다",
+   "def": "sans regarder le texte"
+  },
+  {
+   "fr": "C'est pas juste",
+   "turn": 8,
+   "ko": "불공평해",
+   "def": "ce n'est pas normal, on n'a pas la même chose"
+  },
+  {
+   "fr": "Tout le monde",
+   "turn": 11,
+   "ko": "모두, 다들",
+   "def": "toutes les personnes"
+  }
+ ],
+ "dictee": [
+  6,
+  8
+ ],
+ "must": [
+  "amener",
+  "cours",
+  "mois",
+  "soldat",
+  "mot",
+  "près",
+  "surveiller",
+  "importer",
+  "ligne",
+  "apprendre",
+  "cœur",
+  "présent",
+  "pleurer",
+  "oeil"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Alors, ça te plaît ? Je voulais t'amener à ce cours de théâtre depuis des mois !",
+   "rd": "알로르, 싸 뜨 쁠레? 쥬 불레 따므네 아 쓰 꾸르 드 떼아트르 드쀠 데 무아!",
+   "ko": "어때, 마음에 들어? 몇 달 전부터 널 이 연극 수업에 데려오고 싶었어!",
+   "emotion": "excited",
+   "note": "théâtre = 연극",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Léa, j'ai lu mon rôle. Je suis un soldat, j'ai pas un mot à dire.",
+   "rd": "레아, 줴 뤼 몽 롤. 쥬 쉬 장 쏠다, 줴 빠 장 모 아 디르.",
+   "ko": "레아, 내 역할 읽어 봤어. 병사인데, 대사가 한마디도 없어.",
+   "emotion": "annoyed",
+   "note": "rôle = 역할",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Et alors ? C'est un rôle très important !",
+   "rd": "에 알로르? 쎄 땡 롤 트레 장뽀르땅!",
+   "ko": "그래서 뭐? 아주 중요한 역할이야!",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Je reste debout près d'une porte pendant toute la pièce.",
+   "rd": "쥬 레스뜨 드부 프레 뒨 뽀르뜨 빵당 뚜뜨 라 삐에쓰.",
+   "ko": "연극 내내 문 옆에 서 있기만 한다고.",
+   "emotion": "tsukkomi",
+   "note": "debout = 서서 · pièce = 연극 작품",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Tu surveilles la porte. Sans toi, n'importe qui entre chez le roi !",
+   "rd": "뛰 쉬르베유 라 뽀르뜨. 쌍 뚜아, 냉뽀르뜨 끼 앙트르 셰 르 루아!",
+   "ko": "넌 문을 지키는 거야. 네가 없으면 아무나 왕한테 들어간다고!",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Et toi, t'as combien de lignes à apprendre par cœur ?",
+   "rd": "에 뚜아, 따 꽁비앵 드 리뉴 아 아프랑드르 빠르 꾀르?",
+   "ko": "그러는 넌 외울 대사가 몇 줄인데?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Cent, je crois.",
+   "rd": "쌍, 쥬 크루아.",
+   "ko": "백 줄쯤.",
+   "emotion": "shy",
+   "note": "cent = 백",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Cent lignes, et moi rien. C'est pas juste.",
+   "rd": "쌍 리뉴, 에 무아 리앵. 쎄 빠 쥐스뜨.",
+   "ko": "넌 백 줄인데 난 아무것도 없네. 불공평해.",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Attends. À la fin, ton soldat est présent quand la reine pleure, non ?",
+   "rd": "아땅. 아 라 팽, 똥 쏠다 에 프레장 깡 라 렌 쁠뢰르, 농?",
+   "ko": "잠깐. 마지막에 왕비가 울 때 네 병사도 그 자리에 있잖아, 맞지?",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Oui. Debout. Sans rien dire.",
+   "rd": "위. 드부. 쌍 리앵 디르.",
+   "ko": "응. 서서. 아무 말 없이.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Alors regarde-moi avec des yeux tristes. Tout le monde va te regarder.",
+   "rd": "알로르 르가르드 무아 아베끄 데 지외 트리스뜨. 뚜 르 몽드 바 뜨 르가르데.",
+   "ko": "그럼 슬픈 눈으로 날 바라봐. 다들 너만 볼 거야.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Des yeux tristes. Super. Trois mois de cours pour ça.",
+   "rd": "데 지외 트리스뜨. 쒸뻬르. 트루아 무아 드 꾸르 뿌르 싸.",
+   "ko": "슬픈 눈. 대단하네. 그거 하려고 석 달 수업을 듣는구나.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Les plus grands ont tous commencé comme ça.",
+   "rd": "레 쁠뤼 그랑 옹 뚜쓰 꼬망쎄 꼼 싸.",
+   "ko": "대단한 사람들도 다 그렇게 시작했어.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 13,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 13,
+  "mode": "draft"
+ }
+}

@@ -1,5 +1,6 @@
 {
- "_meta": "L0 자주 쓰는 문장 — Claude 작성(2026-12-02, 원고 data/review/l0/fr_l0_draft.txt). 하루 20문장. id 는 기록·음성 키라 바꾸지 않는다(문장을 더하면 뒤에 붙인다).",
+ "_meta": "L0 자주 쓰는 문장(2026-12-02, 원고 data/review/l0/fr_l0_draft.txt). 하루 20문장. id 는 기록·음성 키라 바꾸지 않는다(문장을 더하면 뒤에 붙인다).",
+ "written_by": "c",
  "sentences": [
   {
    "id": "f001",

@@ -1,0 +1,224 @@
+{
+ "id": "l3_love_02",
+ "written_by": "c",
+ "level": "L3",
+ "part": "love",
+ "title": "데이트 뒤 집 앞에서 바뀐 현관 비밀번호를 몰라 테오와 문 앞에 서 있다",
+ "where": "밤, 건물 현관 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "c'était vraiment sympa",
+   "turn": 2,
+   "ko": "정말 좋았어 — 만남·저녁이 즐거웠다고 가볍게 말할 때",
+   "def": "c'était très agréable"
+  },
+  {
+   "fr": "Te moque pas",
+   "turn": 6,
+   "ko": "놀리지 마 — se moquer de = ~를 놀리다",
+   "def": "ne ris pas de moi"
+  },
+  {
+   "fr": "on a tout le temps",
+   "turn": 7,
+   "ko": "시간 많아, 급할 것 없어",
+   "def": "rien ne presse"
+  },
+  {
+   "fr": "j'ai pas envie de",
+   "turn": 7,
+   "ko": "~하고 싶지 않아 — avoir envie de + 동사원형",
+   "def": "je ne veux pas"
+  },
+  {
+   "fr": "Ça me va",
+   "turn": 9,
+   "ko": "난 좋아, 괜찮아 — 제안을 받아들일 때",
+   "def": "c'est bien pour moi"
+  },
+  {
+   "fr": "Dommage",
+   "turn": 11,
+   "ko": "아쉽네 — 일이 바라던 대로 안 됐을 때",
+   "def": "c'est triste, tant pis"
+  }
+ ],
+ "dictee": [
+  7,
+  9
+ ],
+ "must": [
+  "code",
+  "voisin",
+  "fenêtre",
+  "vide",
+  "debout",
+  "sympa",
+  "proche",
+  "remonter"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Voilà, on est arrivés. C'est ici, chez toi ?",
+   "rd": "부알라, 옹 네 따리베. 쎄 띠씨, 셰 뚜아?",
+   "ko": "자, 다 왔네. 여기가 너희 집이야?",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, c'est ici. Merci pour la soirée, c'était vraiment sympa.",
+   "rd": "위, 쎄 띠씨. 메르씨 뿌르 라 쑤아레, 쎄떼 브레망 쌩빠.",
+   "ko": "응, 여기야. 오늘 저녁 고마워, 진짜 좋았어.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Ouais, très sympa. Bon… tu veux pas rentrer ?",
+   "rd": "웨, 트레 쌩빠. 봉… 뛰 브 빠 랑트레?",
+   "ko": "응, 정말 좋았지. 근데… 안 들어가?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "J'essaie. Ils ont changé le code de la porte ce matin, et je l'ai pas noté.",
+   "rd": "줴쎄. 일 종 샹줴 르 꼬드 들 라 뽀르뜨 쓰 마땡, 에 쥬 레 빠 노떼.",
+   "ko": "들어가려는 중이야. 오늘 아침에 현관 비밀번호가 바뀌었는데 안 적어 놨어.",
+   "emotion": "flustered",
+   "note": "noter = 적어 두다",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Sérieux ?",
+   "rd": "쎄리으?",
+   "ko": "진짜?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Te moque pas ! Y a de la lumière à la fenêtre du voisin, je vais l'appeler.",
+   "rd": "뜨 모끄 빠! 야 들 라 뤼미에르 알 라 프네트르 뒤 부아쟁, 쥬 베 라쁠레.",
+   "ko": "놀리지 마! 옆집 창문에 불 켜져 있으니까 불러 볼게.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Attends, on a tout le temps. La rue est vide, il fait bon, et moi, j'ai pas envie de partir.",
+   "rd": "아땅, 옹 나 뚜 르 땅. 라 뤼 에 비드, 일 페 봉, 에 무아, 줴 빠 장비 드 빠르띠르.",
+   "ko": "잠깐, 시간 많잖아. 길도 텅 비었고 날도 좋고, 난 가고 싶지 않은데.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Donc on va rester debout devant la porte toute la nuit ?",
+   "rd": "동끄 옹 바 레스떼 드부 드방 라 뽀르뜨 뚜뜨 라 뉘?",
+   "ko": "그래서 밤새 문 앞에 서 있자고?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Pourquoi pas ? Ça me va très bien.",
+   "rd": "뿌르꾸아 빠? 싸 므 바 트레 비앵.",
+   "ko": "안 될 거 있어? 난 아주 좋은데.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "T'es dingue. Tiens, regarde, quelqu'un sort ! C'est le voisin.",
+   "rd": "떼 댕그. 띠앵, 르가르드, 껠꺙 쏘르! 쎄 르 부아쟁.",
+   "ko": "미쳤어. 어, 봐, 누가 나온다! 옆집 사람이야.",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Dommage. Je commençais à aimer cette porte. Bon, le métro est tout proche, je remonte par là.",
+   "rd": "도마쥬. 쥬 꼬망쎄 아 에메 쎄뜨 뽀르뜨. 봉, 르 메트로 에 뚜 프로슈, 쥬 르몽뜨 빠르 라.",
+   "ko": "아쉽네. 이 문이 좋아지려던 참인데. 그럼, 지하철이 바로 근처니까 난 저쪽으로 올라갈게.",
+   "emotion": "sad",
+   "note": "métro = 지하철",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Ou alors… tu veux monter boire un thé ?",
+   "rd": "우 알로르… 뛰 브 몽떼 부아르 앵 떼?",
+   "ko": "아니면… 올라와서 차 한잔할래?",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Un thé ? À minuit ?",
+   "rd": "앵 떼? 아 미뉘?",
+   "ko": "차? 자정에?",
+   "emotion": "surprised",
+   "note": "minuit = 자정",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "J'ai que ça. C'est oui ou c'est non ?",
+   "rd": "줴 끄 싸. 쎄 위 우 쎄 농?",
+   "ko": "그것밖에 없어. 올 거야, 말 거야?",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "C'est oui. Mais cette fois, note le code.",
+   "rd": "쎄 위. 메 쎄뜨 푸아, 노뜨 르 꼬드.",
+   "ko": "갈게. 근데 이번엔 비밀번호 적어 둬.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 15,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 15,
+  "mode": "draft"
+ }
+}

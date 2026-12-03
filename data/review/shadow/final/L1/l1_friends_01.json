@@ -1,0 +1,164 @@
+{
+ "id": "l1_friends_01",
+ "written_by": "c",
+ "level": "L1",
+ "part": "friends",
+ "title": "빌려 간 책을 일 년째 안 돌려주는 위고",
+ "where": "카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "pas encore",
+   "turn": 4,
+   "ko": "아직 안 — 끝나지 않은 일을 말할 때",
+   "def": "pas fini maintenant"
+  },
+  {
+   "fr": "Tu me tues",
+   "turn": 5,
+   "ko": "너 때문에 못 살아 — 어이없거나 기가 막힐 때 하는 농담",
+   "def": "Tu es trop, toi !"
+  },
+  {
+   "fr": "c'est tout",
+   "turn": 6,
+   "ko": "그게 다야, 그뿐이야 — 더 할 말 없다고 자를 때",
+   "def": "rien de plus"
+  },
+  {
+   "fr": "J'en ai besoin",
+   "turn": 7,
+   "ko": "나 그거 필요해 — 앞에 나온 것을 받아서",
+   "def": "Il me faut ça."
+  }
+ ],
+ "dictee": [
+  4,
+  7
+ ],
+ "must": [
+  "rendre",
+  "encore",
+  "très",
+  "alors",
+  "besoin",
+  "deux",
+  "jour",
+  "laisser",
+  "finir",
+  "ok"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu vas me rendre mon livre quand ?",
+   "rd": "뛰 바 므 랑드르 몽 리브르 깡?",
+   "ko": "내 책 언제 돌려줄 거야?",
+   "emotion": "annoyed",
+   "note": "livre = 책",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Quel livre ?",
+   "rd": "껠 리브르?",
+   "ko": "무슨 책?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Tu sais bien. Tu l'as depuis un an !",
+   "rd": "뛰 쎄 비앵. 뛰 라 드쀠 앵 낭!",
+   "ko": "알면서 왜 그래. 일 년째 네가 갖고 있잖아!",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Oui, ça ! Je l'ai pas encore fini.",
+   "rd": "위, 싸! 쥬 레 빠 장꼬르 피니.",
+   "ko": "아, 그거! 아직 다 못 읽었어.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Un an pour un petit livre ? Tu me tues.",
+   "rd": "앵 낭 뿌르 앵 쁘띠 리브르? 뛰 므 뛰.",
+   "ko": "그 얇은 책 하나에 일 년? 너 진짜 못 말린다.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Je lis pas vite, c'est tout. Et il est très bien !",
+   "rd": "쥬 리 빠 비뜨, 쎄 뚜. 에 일 레 뜨레 비앵!",
+   "ko": "내가 읽는 게 좀 느릴 뿐이야. 그리고 책 진짜 좋더라!",
+   "emotion": "amused",
+   "note": "lire = 읽다",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Alors rends-le-moi demain. J'en ai besoin.",
+   "rd": "알로르 랑 르 무아 드맹. 쟝 네 브주앵.",
+   "ko": "그럼 내일 돌려줘. 나 그거 필요해.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Demain… Tu me laisses encore deux jours pour finir ?",
+   "rd": "드맹… 뛰 므 레쓰 앙꼬르 되 쥬르 뿌르 피니르?",
+   "ko": "내일이라… 다 읽게 이틀만 더 주면 안 돼?",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Deux jours, pas un de plus.",
+   "rd": "되 쥬르, 빠 앵 드 쁠뤼쓰.",
+   "ko": "이틀이야. 하루도 더는 안 돼.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Bon, ok. Mais je te dis pas qui meurt !",
+   "rd": "봉, 오께. 메 쥬 뜨 디 빠 끼 뫼르!",
+   "ko": "그래, 알았어. 근데 누가 죽는지는 안 알려 준다!",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 10,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 10,
+  "mode": "draft"
+ }
+}

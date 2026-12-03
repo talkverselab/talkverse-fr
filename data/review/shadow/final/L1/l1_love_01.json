@@ -1,0 +1,157 @@
+{
+ "id": "l1_love_01",
+ "written_by": "c",
+ "level": "L1",
+ "part": "love",
+ "title": "카페에서 한 시간 늦게 온 레아를 기다렸다",
+ "where": "카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa",
+  "C": "Serveur"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "autre chose",
+   "turn": 1,
+   "ko": "다른 것 — 가게에서 더 필요한 게 있는지 묻거나 답할 때",
+   "def": "une chose en plus"
+  },
+  {
+   "fr": "t'as vu l'heure",
+   "turn": 4,
+   "ko": "지금 몇 신지 알아? — 늦은 사람한테 따질 때",
+   "def": ""
+  },
+  {
+   "fr": "tout le temps",
+   "turn": 6,
+   "ko": "맨날, 늘 — 자꾸 되풀이되는 일을 말할 때",
+   "def": "toujours"
+  },
+  {
+   "fr": "ça va",
+   "turn": 8,
+   "ko": "됐어, 괜찮아 — 화를 풀고 넘어갈 때",
+   "def": "c'est bon"
+  }
+ ],
+ "dictee": [
+  4,
+  6
+ ],
+ "must": [
+  "autre",
+  "merci",
+  "salut",
+  "heure",
+  "depuis",
+  "voir",
+  "perdre",
+  "chez",
+  "temps",
+  "vite",
+  "juste",
+  "quoi"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Vous voulez autre chose ?",
+   "rd": "부 불레 오트르 쇼즈?",
+   "ko": "더 필요한 거 있으세요?",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Non merci. J'attends quelqu'un.",
+   "rd": "농 메르씨. 쟈땅 껠꺵.",
+   "ko": "아뇨, 괜찮아요. 누구 기다리고 있어요.",
+   "emotion": "stiff",
+   "note": "quelqu'un = 누군가",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Salut ! Me voilà !",
+   "rd": "쌀뤼! 므 부알라!",
+   "ko": "안녕! 나 왔어!",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Léa, t'as vu l'heure ? Je t'attends depuis une heure !",
+   "rd": "레아, 따 뷔 뢰르? 쥬 따땅 드쀠이 윈 외르!",
+   "ko": "레아, 지금 몇 신지 알아? 나 한 시간째 기다렸어!",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Je sais, désolée. J'ai perdu mon téléphone chez moi.",
+   "rd": "쥬 쎄, 데졸레. 줴 뻬르뒤 몽 뗄레폰 셰 무아.",
+   "ko": "알아, 미안. 집에서 휴대폰을 잃어버렸어.",
+   "emotion": "flustered",
+   "note": "téléphone = 전화기",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Encore ? Tu le perds tout le temps !",
+   "rd": "앙꼬르? 뛰 르 뻬르 뚜 르 땅!",
+   "ko": "또? 너 그거 맨날 잃어버리잖아!",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Oui, mais je suis venue très vite. Juste pour te voir.",
+   "rd": "위, 메 쥬 쒸이 브뉘 트레 비뜨. 쥐스뜨 뿌르 뜨 부아르.",
+   "ko": "응, 그래도 엄청 빨리 왔어. 너 보려고.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Bon, ça va. Mais c'est toi qui paies !",
+   "rd": "봉, 싸 바. 메 쎄 뚜아 끼 뻬!",
+   "ko": "그래, 됐어. 대신 네가 사!",
+   "emotion": "amused",
+   "note": "payer = 돈을 내다",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Ok, ok ! On prend quoi ?",
+   "rd": "오케, 오케! 옹 프랑 꾸아?",
+   "ko": "알았어, 알았어! 우리 뭐 마실까?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 9,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 9,
+  "mode": "draft"
+ }
+}

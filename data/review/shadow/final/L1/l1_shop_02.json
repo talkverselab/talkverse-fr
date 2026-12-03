@@ -1,0 +1,162 @@
+{
+ "id": "l1_shop_02",
+ "written_by": "c",
+ "level": "L1",
+ "part": "shop",
+ "title": "위고와 아버지 선물을 고르는데 내가 보는 것마다 퇴짜를 놓는다",
+ "where": "선물 가게",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "j'ai aucune idée",
+   "turn": 1,
+   "ko": "전혀 모르겠어 — 뭘 할지 생각이 하나도 안 날 때",
+   "def": "je sais pas"
+  },
+  {
+   "fr": "la même chose",
+   "turn": 5,
+   "ko": "같은 것 — 똑같은 물건이나 일을 가리킬 때",
+   "def": ""
+  },
+  {
+   "fr": "Non plus",
+   "turn": 7,
+   "ko": "그것도 아니야 — 앞에 이어 또 아니라고 할 때",
+   "def": "ça aussi, c'est non"
+  },
+  {
+   "fr": "J'ai besoin de rien",
+   "turn": 9,
+   "ko": "난 아무것도 필요 없어 — 뭘 받기를 사양할 때",
+   "def": "je veux rien"
+  }
+ ],
+ "dictee": [
+  1,
+  9
+ ],
+ "must": [
+  "chercher",
+  "truc",
+  "père",
+  "aucun",
+  "chose",
+  "là",
+  "donner",
+  "bon"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Je cherche un truc pour mon père, mais j'ai aucune idée.",
+   "rd": "쥬 셰르슈 앵 트뤽 뿌르 몽 뻬르, 메 줴 오뀐 이데.",
+   "ko": "아빠 드릴 걸 찾는데, 뭘 살지 전혀 모르겠어.",
+   "emotion": "worried",
+   "note": "idée = 생각, 아이디어",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Un livre ?",
+   "rd": "앵 리브르?",
+   "ko": "책은?",
+   "emotion": "cheerful",
+   "note": "livre = 책",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Il en a déjà trop.",
+   "rd": "일 랑 나 데쟈 트로.",
+   "ko": "이미 너무 많아.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Alors ça ! Regarde, c'est beau, non ?",
+   "rd": "알로르 싸! 르가르드, 쎄 보, 농?",
+   "ko": "그럼 이거! 봐, 예쁘지 않아?",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Non, il a déjà la même chose à la maison.",
+   "rd": "농, 일 라 데쟈 라 멤 쇼즈 아 라 메종.",
+   "ko": "아니, 집에 똑같은 게 벌써 있어.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Bon. Et ça, là ?",
+   "rd": "봉. 에 싸, 라?",
+   "ko": "그래. 그럼 저기 저건?",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Non plus.",
+   "rd": "농 쁠뤼.",
+   "ko": "그것도 아니야.",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Tu dis non à tout ! Il aime quoi, ton père ?",
+   "rd": "뛰 디 농 아 뚜! 일렘 꾸아, 똥 뻬르?",
+   "ko": "넌 다 싫대! 너희 아빠는 대체 뭘 좋아하셔?",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Rien ! Il dit toujours : « J'ai besoin de rien. »",
+   "rd": "리앵! 일 디 뚜쥬르, 줴 브주앵 드 리앵.",
+   "ko": "없어! 맨날 '난 필요한 거 없다' 그러셔.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Alors donne-lui rien. Mais dans un beau papier !",
+   "rd": "알로르 돈 뤼 리앵. 메 당 장 보 빠삐에!",
+   "ko": "그럼 아무것도 드리지 마. 대신 예쁜 포장지에 싸서!",
+   "emotion": "amused",
+   "note": "papier = 종이, 포장지",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 10,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 10,
+  "mode": "draft"
+ }
+}

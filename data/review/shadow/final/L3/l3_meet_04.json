@@ -1,0 +1,242 @@
+{
+ "id": "l3_meet_04",
+ "written_by": "c",
+ "level": "L3",
+ "part": "meet",
+ "title": "바에서 다시 만난 테오가 내가 자기 이름을 기억하는지 시험한다",
+ "where": "동네 바",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "On se connaît",
+   "turn": 1,
+   "ko": "우리 아는 사이지 — 본 적 있는 사람에게 말을 걸 때",
+   "def": "on s'est déjà vus, on s'est déjà parlé"
+  },
+  {
+   "fr": "prouve-le",
+   "turn": 5,
+   "ko": "증명해 봐 — 못 믿겠으니 보여 달라고 할 때",
+   "def": "montre-moi que c'est vrai"
+  },
+  {
+   "fr": "sur le bout de la langue",
+   "turn": 6,
+   "ko": "혀끝에서 맴돈다 — 알 듯한데 말이 안 나올 때",
+   "def": "je connais le mot, mais il ne vient pas"
+  },
+  {
+   "fr": "ou quoi",
+   "turn": 10,
+   "ko": "~라도 돼? — 따지듯 되물을 때 문장 끝에 붙임",
+   "def": "on dirait que oui, non ?"
+  },
+  {
+   "fr": "l'esprit ailleurs",
+   "turn": 10,
+   "ko": "정신이 딴 데 팔려 — 집중하지 못했을 때",
+   "def": "je pensais à autre chose"
+  },
+  {
+   "fr": "Tu vois",
+   "turn": 14,
+   "ko": "거봐, 봤지",
+   "def": "j'avais raison, regarde"
+  },
+  {
+   "fr": "Je t'offre un verre",
+   "turn": 16,
+   "ko": "내가 한잔 살게",
+   "def": "je paie ta boisson"
+  }
+ ],
+ "dictee": [
+  10,
+  16
+ ],
+ "must": [
+  "mémoire",
+  "prouver",
+  "rater",
+  "commissaire",
+  "esprit",
+  "franc",
+  "mériter",
+  "recommencer",
+  "bar",
+  "cent"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Hé ! On se connaît, non ? La soirée chez Léa, le mois dernier.",
+   "rd": "에! 옹 쓰 꼬네, 농? 라 수아레 셰 레아, 르 무아 데르니에.",
+   "ko": "어! 우리 아는 사이지? 지난달 레아네 파티.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ah oui, bien sûr ! Salut... toi. Ça va ?",
+   "rd": "아 위, 비앵 쒸르! 쌀뤼… 뚜아. 싸 바?",
+   "ko": "아, 그럼, 물론이지! 안녕… 너. 잘 지내?",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Toi ? T'as oublié mon nom, c'est ça ?",
+   "rd": "뚜아? 따 우블리에 몽 농, 쎄 싸?",
+   "ko": "'너'? 내 이름 까먹었구나, 맞지?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Pas du tout ! Ma mémoire marche à cent pour cent.",
+   "rd": "빠 뒤 뚜! 마 메무아르 마르슈 아 쌍 뿌르 쌍.",
+   "ko": "전혀 아니야! 내 기억력은 백 퍼센트 멀쩡해.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Alors prouve-le. Je m'appelle comment ?",
+   "rd": "알로르 프루브 르. 쥬 마뻴 꼬망?",
+   "ko": "그럼 증명해 봐. 내 이름이 뭔데?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Attends, je l'ai sur le bout de la langue... Thomas ?",
+   "rd": "아땅, 쥴 레 쒸르 르 부 들 라 랑그… 또마?",
+   "ko": "잠깐, 혀끝에서 맴도는데… 토마?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "T'as raté. Moi, c'est Théo.",
+   "rd": "따 라떼. 무아, 쎄 떼오.",
+   "ko": "틀렸어. 난 테오야.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Théo, voilà ! J'allais le dire, je te jure.",
+   "rd": "떼오, 부알라! 쟐레 르 디르, 쥬 뜨 쥐르.",
+   "ko": "테오, 그래! 막 말하려던 참이었어, 진짜야.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Mais oui, bien sûr. Et on a parlé de quoi, ce soir-là ? Et pendant combien de temps ?",
+   "rd": "메 위, 비앵 쒸르. 에 옹 나 빠를레 드 꾸아, 쓰 수아르 라? 에 빵당 꽁비앵 드 땅?",
+   "ko": "그래, 그러시겠지. 그럼 그날 밤 우리 무슨 얘기 했는데? 얼마나 오래?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "T'es commissaire ou quoi ? Bon, ok. J'avais l'esprit ailleurs ce soir-là, et j'ai tout oublié.",
+   "rd": "떼 꼬미쎄르 우 꾸아? 봉, 오께. 쟈베 레스프리 아이외르 쓰 수아르 라, 에 줴 뚜 우블리에.",
+   "ko": "네가 무슨 형사라도 돼? 그래, 알았어. 그날은 정신이 딴 데 가 있어서 다 까먹었어.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Enfin la vérité ! Moi, je suis franc, alors je préfère ça.",
+   "rd": "앙팽 라 베리떼! 무아, 쥬 쒸 프랑, 알로르 쥬 프레페르 싸.",
+   "ko": "드디어 진실이 나오네! 난 솔직한 사람이라 그게 더 좋아.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Et toi, alors ? Tu te souviens de mon nom, toi ?",
+   "rd": "에 뚜아, 알로르? 뛰 뜨 쑤비앵 드 몽 농, 뚜아?",
+   "ko": "그럼 너는? 넌 내 이름 기억해?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Évidemment. Tu t'appelles... euh...",
+   "rd": "에비다망. 뛰 따뻴… 외…",
+   "ko": "당연하지. 네 이름은… 어…",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Ah ! Tu vois !",
+   "rd": "아! 뛰 부아!",
+   "ko": "아하! 거봐!",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Ok, ok. Je me souviens de ton visage, mais pas de ton nom. On est pareils, toi et moi.",
+   "rd": "오께, 오께. 쥬 므 쑤비앵 드 똥 비자쥬, 메 빠 드 똥 농. 옹 네 빠레이, 뚜아 에 무아.",
+   "ko": "알았어, 알았어. 얼굴은 기억나는데 이름은 안 나. 너나 나나 똑같네.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Alors on a mérité de tout recommencer. Salut, moi c'est {name}. Je t'offre un verre au bar ?",
+   "rd": "알로르 옹 나 메리떼 드 뚜 르꼬망쎄. 쌀뤼, 무아 쎄 {name}. 쥬 또프르 앵 베르 오 바르?",
+   "ko": "그럼 우리 처음부터 다시 하자. 안녕, 난 {name}. 바에서 한잔 살까?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 16,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 16,
+  "mode": "draft"
+ }
+}

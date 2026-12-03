@@ -1,0 +1,191 @@
+{
+ "id": "l2_meet_01",
+ "written_by": "c",
+ "level": "L2",
+ "part": "meet",
+ "title": "친구 생일 파티에서 처음 본 사람이 나를 남의 동생으로 착각한다",
+ "where": "친구 집 생일 파티",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "c'est fou",
+   "turn": 3,
+   "ko": "말도 안 돼, 신기하다 — 믿기 어려울 만큼 놀라울 때",
+   "def": "c'est difficile à croire"
+  },
+  {
+   "fr": "du coup",
+   "turn": 5,
+   "ko": "그럼, 그래서 — 앞말을 받아 다음 말로 넘어갈 때",
+   "def": "alors, donc"
+  },
+  {
+   "fr": "par contre",
+   "turn": 8,
+   "ko": "그 대신, 반대로 — 앞말과 다른 쪽 이야기를 꺼낼 때",
+   "def": "mais, de l'autre côté"
+  },
+  {
+   "fr": "au juste",
+   "turn": 9,
+   "ko": "정확히, 도대체 — 물음 끝에 붙여 딱 집어 물을 때",
+   "def": "exactement"
+  },
+  {
+   "fr": "quand même",
+   "turn": 11,
+   "ko": "그래도 — 사정이 어떻든 그렇다고 할 때",
+   "def": "malgré tout"
+  }
+ ],
+ "dictee": [
+  3,
+  9
+ ],
+ "must": [
+  "bonsoir",
+  "reconnaître",
+  "frère",
+  "visage",
+  "mec",
+  "seulement",
+  "pote",
+  "raconter",
+  "sembler",
+  "sûrement",
+  "présenter"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Bonsoir ! Attends, je te reconnais, toi. T'es le frère de Lucas, non ?",
+   "rd": "봉수아르! 아땅, 쥬 뜨 르꼬네, 뚜아. 떼 르 프레르 드 뤼까, 농?",
+   "ko": "안녕! 잠깐, 나 너 알아. 뤼카 동생이지, 맞지?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Euh, non. J'ai pas de frère, moi.",
+   "rd": "으, 농. 줴 빠 드 프레르, 무아.",
+   "ko": "어, 아니. 난 형제가 없는데.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Sérieux ? Pourtant t'as le même visage que ce mec, c'est fou.",
+   "rd": "쎄리외? 뿌르땅 따 르 멤 비자쥬 끄 쓰 멕, 쎄 푸.",
+   "ko": "진짜? 근데 그 녀석이랑 얼굴이 똑같아, 신기하네.",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Ah bon ?",
+   "rd": "아 봉?",
+   "ko": "그래?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Bon, excuse-moi. Du coup, tu connais qui ici ?",
+   "rd": "봉, 엑스뀌즈 무아. 뒤 꾸, 뛰 꼬네 끼 이씨?",
+   "ko": "그래, 미안. 그럼 여기서 누구 알아?",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Seulement Camille. C'est une copine du boulot, c'est elle qui m'a dit de venir.",
+   "rd": "쐴르망 까미유. 쎄 뛴 꼬삔 뒤 불로, 쎄 뗄 끼 마 디 드 브니르.",
+   "ko": "까미유만. 회사 친구인데, 걔가 오라고 했어.",
+   "emotion": "neutral",
+   "note": "copine = (여자) 친구",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Camille ? C'est ma meilleure pote ! Pourquoi elle nous a jamais présentés ?",
+   "rd": "까미유? 쎄 마 메이외르 뽀뜨! 뿌르꾸아 엘 누 자 자메 프레장떼?",
+   "ko": "까미유? 내 제일 친한 친구야! 걔는 왜 우리를 한 번도 소개 안 해 줬지?",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Elle m'a raconté plein de trucs sur toi, par contre.",
+   "rd": "엘 마 라꽁떼 쁠랭 드 트뤽 쒸르 뚜아, 빠르 꽁트르.",
+   "ko": "나한테는 네 얘기 엄청 많이 했는데.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Oh non. Elle t'a raconté quoi, au juste ?",
+   "rd": "오 농. 엘 따 라꽁떼 꾸아, 오 쥐스뜨?",
+   "ko": "아, 안 돼. 정확히 무슨 얘기를 했는데?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Que tu parles à tout le monde, et que tu te trompes souvent de personne.",
+   "rd": "끄 뛰 빠를 아 뚤 르 몽드, 에 끄 뛰 뜨 트롱쁘 쑤방 드 뻬르쏜.",
+   "ko": "아무한테나 말 걸고, 사람을 자주 착각한다고.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Bon, ça me semble juste, ouais. Je suis Théo, enchanté quand même.",
+   "rd": "봉, 싸 므 쌍블 쥐스뜨, 우에. 쥬 쒸 떼오, 앙샹떼 깡 멤.",
+   "ko": "음, 맞는 말 같네. 난 테오야, 그래도 반가워.",
+   "emotion": "amused",
+   "note": "enchanté = 만나서 반가워",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "{name}. Et sûrement pas le frère de Lucas.",
+   "rd": "{name}. 에 쒸르망 빠 르 프레르 드 뤼까.",
+   "ko": "{name}. 그리고 뤼카 동생은 절대 아니고.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

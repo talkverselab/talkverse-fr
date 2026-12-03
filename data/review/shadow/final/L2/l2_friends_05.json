@@ -1,0 +1,200 @@
+{
+ "id": "l2_friends_05",
+ "written_by": "c",
+ "level": "L2",
+ "part": "friends",
+ "title": "카미유가 고른 전쟁 영화를 보고 나오는데, 운 사람은 나뿐인 것 같다",
+ "where": "영화관 앞, 밤",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Me dis pas que",
+   "turn": 1,
+   "ko": "설마 ~라고 하진 마 — 믿기 싫은 일을 짐작할 때",
+   "def": "j'espère que ce n'est pas vrai"
+  },
+  {
+   "fr": "T'as pas de cœur",
+   "turn": 4,
+   "ko": "넌 인정머리가 없어 — 감동을 모르는 사람에게",
+   "def": "tu ne sens rien, tu es dur"
+  },
+  {
+   "fr": "ça marche",
+   "turn": 6,
+   "ko": "효과가 있어, 먹혀 — 일이 뜻대로 될 때",
+   "def": "ça fait l'effet voulu"
+  },
+  {
+   "fr": "un drôle de",
+   "turn": 7,
+   "ko": "이상한, 희한한 ~ — 뒤에 명사를 붙인다",
+   "def": "bizarre"
+  },
+  {
+   "fr": "Tu le dis à personne",
+   "turn": 11,
+   "ko": "아무한테도 말하지 마 — 비밀로 해 달라고 할 때",
+   "def": "ça reste un secret"
+  }
+ ],
+ "dictee": [
+  6,
+  11
+ ],
+ "must": [
+  "pleurer",
+  "soldat",
+  "américain",
+  "début",
+  "cœur",
+  "second",
+  "doux",
+  "mot",
+  "oeil",
+  "cacher"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Alors, ce film ? Me dis pas que t'as pleuré.",
+   "rd": "알로르, 쓰 필므? 므 디 빠 끄 따 쁠뢰레.",
+   "ko": "그래서 영화 어땠어? 설마 울었다고 하진 마.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Un peu. À la fin, quand le soldat américain retrouve sa mère...",
+   "rd": "앵 뾔. 아 라 팽, 깡 르 쏠다 아메리깽 르트루브 싸 메르…",
+   "ko": "조금. 마지막에 그 미국 병사가 엄마를 다시 만날 때…",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Sérieux ? Moi, j'ai trouvé ça trop long, surtout au début.",
+   "rd": "쎄리외? 무아, 줴 트루베 싸 트로 롱, 쉬르뚜 오 데뷔.",
+   "ko": "진짜? 난 너무 길던데, 특히 앞부분이.",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "T'as pas de cœur. La seconde partie est trop triste, sa mère le reconnaît même pas !",
+   "rd": "따 빠 드 꾀르. 라 쓰공드 빠르띠 에 트로 트리스뜨, 싸 메르 르 르꼬네 멤 빠!",
+   "ko": "넌 인정머리도 없다. 뒷부분은 너무 슬프잖아, 엄마가 아들을 알아보지도 못하는데!",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "C'est du cinéma, {name}. Avec une musique douce pour te faire pleurer.",
+   "rd": "쎄 뒤 씨네마, {name}. 아베끄 윈 뮈지끄 두쓰 뿌르 뜨 페르 쁠뢰레.",
+   "ko": "그건 영화야, {name}. 너 울리려고 잔잔한 음악까지 깔아 놓은 거지.",
+   "emotion": "tsukkomi",
+   "note": "cinéma = 영화",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Et ça marche ! J'ai pas dit un mot pendant dix minutes.",
+   "rd": "에 싸 마르슈! 줴 빠 디 앵 모 빵당 디 미뉘뜨.",
+   "ko": "그게 먹힌다니까! 나 십 분 동안 한마디도 못 했어.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "J'ai vu, oui. Tu faisais un drôle de bruit avec ton nez.",
+   "rd": "줴 뷔, 위. 뛰 프제 앵 드롤 드 브뤼 아베끄 똥 네.",
+   "ko": "봤어, 응. 코로 이상한 소리 내더라.",
+   "emotion": "amused",
+   "note": "nez = 코",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "C'est pas vrai... Et toi, alors ? T'as les yeux rouges.",
+   "rd": "쎄 빠 브레… 에 뚜아, 알로르? 따 레 지외 루쥬.",
+   "ko": "아, 진짜… 그러는 넌? 눈이 빨간데.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Moi ? Je suis fatiguée, c'est tout.",
+   "rd": "무아? 쥬 쉬 파띠게, 쎄 뚜.",
+   "ko": "나? 피곤해서 그래, 그뿐이야.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Mais oui, c'est ça. Je t'ai vue cacher ton visage derrière ton sac.",
+   "rd": "메 위, 쎄 싸. 쥬 떼 뷔 까셰 똥 비자쥬 데리에르 똥 싹.",
+   "ko": "그래, 퍽이나. 너 가방 뒤로 얼굴 숨기는 거 봤어.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Bon, d'accord, j'ai pleuré un peu. Tu le dis à personne.",
+   "rd": "봉, 다꼬르, 줴 쁠뢰레 앵 뾔. 뛰 르 디 아 뻬르쏜.",
+   "ko": "그래, 알았어, 조금 울었어. 아무한테도 말하지 마.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Promis. Enfin, peut-être à Hugo.",
+   "rd": "프로미. 앙팽, 뾔 떼트르 아 위고.",
+   "ko": "약속. 뭐, 위고한테는 할지도.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Je te déteste.",
+   "rd": "쥬 뜨 데떼스뜨.",
+   "ko": "너 진짜 싫어.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 13,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 13,
+  "mode": "draft"
+ }
+}

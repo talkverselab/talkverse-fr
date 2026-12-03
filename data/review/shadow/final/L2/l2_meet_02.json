@@ -1,0 +1,192 @@
+{
+ "id": "l2_meet_02",
+ "written_by": "c",
+ "level": "L2",
+ "part": "meet",
+ "title": "밤늦게 옆집 이웃이 시끄럽다며 문을 두드린다",
+ "where": "아파트 현관문 앞",
+ "speakers": {
+  "A": "{name}",
+  "C": "Voisine"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "Excusez-moi de",
+   "turn": 1,
+   "ko": "~해서 죄송합니다 — 실례되는 일을 하면서 먼저 사과할 때",
+   "def": "pardon de faire ça"
+  },
+  {
+   "fr": "on dirait",
+   "turn": 5,
+   "ko": "~인 것 같다 — 보이거나 들리는 대로 짐작할 때",
+   "def": "ça ressemble à"
+  },
+  {
+   "fr": "d'en haut",
+   "turn": 8,
+   "ko": "위에서, 위층에서 — 소리나 물건이 온 곳을 말할 때",
+   "def": "de plus haut, de l'étage au-dessus"
+  },
+  {
+   "fr": "Ce n'est pas grave",
+   "turn": 10,
+   "ko": "괜찮습니다 — 상대의 사과를 받아 줄 때",
+   "def": "ce n'est rien"
+  },
+  {
+   "fr": "Ça marche",
+   "turn": 12,
+   "ko": "좋아요, 그렇게 해요 — 제안을 받아들일 때",
+   "def": "d'accord"
+  }
+ ],
+ "dictee": [
+  3,
+  10
+ ],
+ "must": [
+  "bonsoir",
+  "excuser",
+  "frapper",
+  "bruit",
+  "durer",
+  "mari",
+  "tôt",
+  "seulement",
+  "mur",
+  "bouger",
+  "table",
+  "réveiller"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonsoir. Excusez-moi de frapper si tard, je suis votre voisine d'à côté.",
+   "rd": "봉수아르. 엑스뀌제 무아 드 프라뻬 씨 따르, 쥬 쒸 보트르 부아진 다 꼬떼.",
+   "ko": "안녕하세요. 늦은 시간에 문 두드려서 죄송해요, 옆집 사람이에요.",
+   "emotion": "stiff",
+   "note": "voisine = 이웃(여자)",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonsoir, madame. Il y a un problème ?",
+   "rd": "봉수아르, 마담. 일 리 아 앵 프로블렘?",
+   "ko": "안녕하세요. 무슨 문제 있나요?",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Oui, le bruit. Ça va durer encore longtemps ? Mon mari se lève très tôt demain.",
+   "rd": "위, 르 브뤼. 싸 바 뒤레 앙꼬르 롱땅? 몽 마리 쓰 레브 트레 또 드맹.",
+   "ko": "네, 소음이요. 아직 한참 더 걸리나요? 남편이 내일 아주 일찍 일어나야 해서요.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Le bruit ? Mais je ne fais rien, je lis seulement.",
+   "rd": "르 브뤼? 메 쥬 느 페 리앵, 쥬 리 쐴르망.",
+   "ko": "소음이요? 전 아무것도 안 하는데요, 책만 읽고 있어요.",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Ah bon ? Pourtant ça vient de votre mur. On dirait qu'on bouge une table.",
+   "rd": "아 봉? 뿌르땅 싸 비앵 드 보트르 뮈르. 옹 디레 꽁 부쥬 윈 따블.",
+   "ko": "그래요? 그런데 그쪽 벽에서 나는데요. 꼭 탁자를 옮기는 소리 같아요.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Attendez… Écoutez. Vous entendez, là ?",
+   "rd": "아땅데… 에꾸떼. 부 장땅데, 라?",
+   "ko": "잠깐만요… 들어 보세요. 지금 들리세요?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Ah oui. Encore !",
+   "rd": "아 위. 앙꼬르!",
+   "ko": "아, 네. 또 나네요!",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Ça vient d'en haut, pas de chez moi. Moi aussi, ça me réveille la nuit.",
+   "rd": "싸 비앵 당 오, 빠 드 셰 무아. 무아 오씨, 싸 므 레베이 라 뉘.",
+   "ko": "위층에서 나는 거예요, 저희 집이 아니라. 저도 밤에 저 소리에 깨요.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Oh, je suis vraiment désolée. Je me suis trompée de porte, alors.",
+   "rd": "오, 쥬 쒸 브레망 데졸레. 쥬 므 쒸 트롱뻬 드 뽀르뜨, 알로르.",
+   "ko": "아, 정말 죄송해요. 제가 문을 잘못 찾았네요.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Ce n'est pas grave. On monte lui dire ensemble ?",
+   "rd": "쓰 네 빠 그라브. 옹 몽뜨 뤼 디르 앙쌍블?",
+   "ko": "괜찮아요. 같이 올라가서 말할까요?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Maintenant ? Bon, d'accord. Mais c'est vous qui frappez.",
+   "rd": "맹뜨낭? 봉, 다꼬르. 메 쎄 부 끼 프라뻬.",
+   "ko": "지금요? 음, 좋아요. 대신 문은 그쪽이 두드리세요.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Ça marche. Et vous, vous parlez.",
+   "rd": "싸 마르슈. 에 부, 부 빠를레.",
+   "ko": "좋아요. 말은 그쪽이 하시고요.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

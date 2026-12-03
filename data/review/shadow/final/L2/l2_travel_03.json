@@ -1,0 +1,214 @@
+{
+ "id": "l2_travel_03",
+ "written_by": "c",
+ "level": "L2",
+ "part": "travel",
+ "title": "숲 산책길, 길을 안다던 위고와 같은 말 앞을 또 지나간다",
+ "where": "숲속 산책길, 해 질 무렵",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "must": [
+  "cheval",
+  "noir",
+  "différent",
+  "souvenir",
+  "endroit",
+  "gauche",
+  "sauter",
+  "jeu",
+  "dangereux",
+  "risque",
+  "bras",
+  "lâcher",
+  "capable",
+  "bravo"
+ ],
+ "keys": [
+  {
+   "fr": "Mais non",
+   "turn": 2,
+   "ko": "아니라니까 — 상대 걱정이나 말을 가볍게 부정할 때",
+   "def": "c'est pas ça du tout"
+  },
+  {
+   "fr": "je m'en souviens",
+   "turn": 3,
+   "ko": "나 그거 기억나 — 본 적이 있다고 할 때",
+   "def": "je l'ai pas oublié"
+  },
+  {
+   "fr": "Aucun risque",
+   "turn": 8,
+   "ko": "위험할 거 하나도 없어 — 안심시킬 때",
+   "def": "c'est pas dangereux du tout"
+  },
+  {
+   "fr": "je te jure",
+   "turn": 9,
+   "ko": "맹세하는데, 진짜로 — 경고나 다짐에 힘을 줄 때",
+   "def": "je te le dis très sérieusement"
+  },
+  {
+   "fr": "T'en es capable",
+   "turn": 10,
+   "ko": "넌 그거 할 수 있어 — 해낸 사람을 북돋울 때",
+   "def": "tu peux le faire"
+  }
+ ],
+ "dictee": [
+  3,
+  8
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Attends. Ce cheval noir, on l'a déjà vu, non ?",
+   "rd": "아땅. 쓰 슈발 누아르, 옹 라 데쟈 뷔, 농?",
+   "ko": "잠깐. 저 검은 말, 아까 본 거 아니야?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Mais non. C'est un cheval différent.",
+   "rd": "메 농. 쎄 땡 슈발 디페랑.",
+   "ko": "아니야. 다른 말이야.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "C'est le même, je m'en souviens ! On tourne en rond dans ce bois.",
+   "rd": "쎄 르 멤, 쥬 망 쑤비앵! 옹 뚜른 앙 롱 당 쓰 부아.",
+   "ko": "같은 말이야, 기억난다고! 우리 이 숲에서 뱅뱅 돌고 있잖아.",
+   "emotion": "annoyed",
+   "note": "tourner en rond = 제자리를 맴돌다",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Calme-toi, je connais cet endroit. C'est à gauche, juste après l'eau.",
+   "rd": "깔므 뚜아, 쥬 꼬네 쎄 땅드루아. 쎄 따 고슈, 쥐스뜨 아프레 로.",
+   "ko": "진정해, 나 여기 알아. 저 물만 건너면 바로 왼쪽이야.",
+   "emotion": "gentle",
+   "note": "eau = 물",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Et on passe comment ?",
+   "rd": "에 옹 빠쓰 꼬망?",
+   "ko": "근데 어떻게 건너?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "On saute.",
+   "rd": "옹 쏘뜨.",
+   "ko": "뛰어넘지.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Sauter ? C'est pas un jeu ! C'est dangereux, et il fait presque noir.",
+   "rd": "쏘떼? 쎄 빠 앵 죄! 쎄 당쥬뢰, 에 일 페 프레스끄 누아르.",
+   "ko": "뛰어? 장난이 아니야! 위험하다고, 거의 깜깜해졌고.",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Aucun risque. Donne-moi ton bras, et tu me lâches pas.",
+   "rd": "오꾕 리스끄. 돈 무아 똥 브라, 에 뛰 므 라슈 빠.",
+   "ko": "위험할 거 하나도 없어. 팔 이리 줘, 절대 놓지 말고.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Si je tombe, je te jure…",
+   "rd": "씨 쥬 똥브, 쥬 뜨 쥐르…",
+   "ko": "나 빠지면, 진짜 가만 안 둬…",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Tu vois ? T'en es capable. Et regarde, là, derrière les arbres !",
+   "rd": "뛰 부아? 땅 네 까빠블. 에 르가르드, 라, 데리에르 레 자르브르!",
+   "ko": "봤지? 너도 할 수 있잖아. 그리고 저기 봐, 나무 뒤에!",
+   "emotion": "excited",
+   "note": "arbre = 나무",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "La voiture ! Et le cheval noir, juste à côté.",
+   "rd": "라 부아뛰르! 에 르 슈발 누아르, 쥐스뜨 아 꼬떼.",
+   "ko": "차다! 그리고 그 검은 말도, 바로 옆에 있네.",
+   "emotion": "excited",
+   "segs": [
+    [
+     "excited",
+     "La voiture !"
+    ],
+    [
+     "teasing",
+     "Et le cheval noir, juste à côté."
+    ]
+   ],
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Bon, d'accord. C'était le même cheval.",
+   "rd": "봉, 다꼬르. 쎄떼 르 멤 슈발.",
+   "ko": "그래, 알았어. 같은 말이었네.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Bravo. La prochaine fois, c'est moi qui lis la carte.",
+   "rd": "브라보. 라 프로셴 푸아, 쎄 무아 끼 리 라 까르뜨.",
+   "ko": "잘했다. 다음엔 지도는 내가 본다.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 13,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 13,
+  "mode": "draft"
+ }
+}

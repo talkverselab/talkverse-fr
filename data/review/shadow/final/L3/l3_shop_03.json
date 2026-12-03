@@ -1,0 +1,240 @@
+{
+ "id": "l3_shop_03",
+ "written_by": "c",
+ "level": "L3",
+ "part": "shop",
+ "title": "화장품 가게에서 손 크림을 사려는데 점원이 자꾸 비싼 것만 권한다",
+ "where": "화장품 가게",
+ "speakers": {
+  "A": "{name}",
+  "C": "Vendeuse"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "en ce moment",
+   "turn": 2,
+   "ko": "요즘, 지금은",
+   "def": "ces jours-ci, maintenant"
+  },
+  {
+   "fr": "C'est combien",
+   "turn": 6,
+   "ko": "얼마예요?",
+   "def": "quel est le prix ?"
+  },
+  {
+   "fr": "Je ne suis pas si riche",
+   "turn": 8,
+   "ko": "저 그렇게 부자 아니에요 — 너무 비쌀 때 하는 농담",
+   "def": "je n'ai pas autant d'argent"
+  },
+  {
+   "fr": "profitez-en",
+   "turn": 9,
+   "ko": "이 기회를 놓치지 마세요 — 좋은 조건을 권할 때",
+   "def": "c'est le bon moment, prenez-le"
+  },
+  {
+   "fr": "Comme vous voulez",
+   "turn": 13,
+   "ko": "원하시는 대로 하세요",
+   "def": "c'est vous qui choisissez"
+  },
+  {
+   "fr": "quand même",
+   "turn": 13,
+   "ko": "그래도, 그렇긴 해도",
+   "def": "malgré ça, même si vous dites non"
+  },
+  {
+   "fr": "C'est offert",
+   "turn": 13,
+   "ko": "공짜예요, 서비스예요",
+   "def": "vous ne payez pas"
+  }
+ ],
+ "dictee": [
+  8,
+  6
+ ],
+ "must": [
+  "peau",
+  "doigt",
+  "riche",
+  "mériter",
+  "cent",
+  "bain",
+  "profiter",
+  "celui-ci"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonjour ! Vous cherchez quelque chose ?",
+   "rd": "봉쥬르! 부 셰르셰 껠끄 쇼즈?",
+   "ko": "안녕하세요! 찾으시는 거 있으세요?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonjour. Oui, une crème pour les mains. J'ai la peau très sèche en ce moment.",
+   "rd": "봉쥬르. 위, 윈 크렘 뿌르 레 맹. 줴 라 뽀 트레 쎄슈 앙 쓰 모망.",
+   "ko": "안녕하세요. 네, 손에 바를 크림이요. 요즘 피부가 너무 건조해서요.",
+   "emotion": "polite",
+   "note": "crème = 크림 · sec(sèche) = 건조한",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Montrez-moi. Ah oui, surtout au bout des doigts. C'est le froid.",
+   "rd": "몽트레 무아. 아 위, 쒸르뚜 오 부 데 두아. 쎄 르 프루아.",
+   "ko": "어디 봐요. 아, 그러네요, 특히 손가락 끝이요. 추워서 그래요.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "C'est ça. Vous avez quelque chose de simple ?",
+   "rd": "쎄 싸. 부 자베 껠끄 쇼즈 드 쌩쁠르?",
+   "ko": "맞아요. 그냥 무난한 걸로 있을까요?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "J'ai mieux que simple. Celle-ci est très riche, et elle sent la rose. Vos mains ont mérité ça.",
+   "rd": "줴 미외 끄 쌩쁠르. 쎌 씨 에 트레 리슈, 에 엘 쌍 라 로즈. 보 맹 옹 메리떼 싸.",
+   "ko": "무난한 것보다 좋은 게 있어요. 이건 아주 진하고 장미 향이 나요. 손님 손은 이 정도 대접은 받아야죠.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Elle est jolie. C'est combien ?",
+   "rd": "엘 레 죨리. 쎄 꽁비앵?",
+   "ko": "예쁘네요. 얼마예요?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Cent euros.",
+   "rd": "쌍 뙤로.",
+   "ko": "백 유로예요.",
+   "emotion": "polite",
+   "note": "euro = 유로",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Cent euros ? Pour mes doigts ? Je ne suis pas si riche !",
+   "rd": "쌍 뙤로? 뿌르 메 두아? 쥬 느 쒸 빠 씨 리슈!",
+   "ko": "백 유로요? 손가락에 바르는 건데요? 저 그렇게 부자 아니에요!",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Je comprends. Alors prenez celui-ci, pour le bain. Il est à moitié prix cette semaine, profitez-en.",
+   "rd": "쥬 꽁프랑. 알로르 프르네 쓸뤼 씨, 뿌르 르 뱅. 일 레 따 무아띠에 프리 쎗 스멘, 프로피떼 장.",
+   "ko": "이해해요. 그럼 이걸로 하세요, 목욕할 때 쓰는 거예요. 이번 주에 반값이니까 이 기회에 사세요.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Mais je cherche une crème, pas un bain. Et celle-là, tout en bas ?",
+   "rd": "메 쥬 셰르슈 윈 크렘, 빠 앵 뱅. 에 쎌 라, 뚜 땅 바?",
+   "ko": "근데 저는 크림을 찾는 거지 목욕용품이 아니에요. 저기 맨 아래 있는 건요?",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Celle-là ? C'est la plus simple. Elle marche bien, mais elle ne sent rien.",
+   "rd": "쎌 라? 쎄 라 쁠뤼 쌩쁠르. 엘 마르슈 비앵, 메 엘 느 쌍 리앵.",
+   "ko": "저거요? 제일 기본이에요. 효과는 좋은데 향이 전혀 없어요.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Parfait. Mes mains n'ont pas besoin de sentir la rose.",
+   "rd": "빠르페. 메 맹 농 빠 브주앵 드 쌍띠르 라 로즈.",
+   "ko": "딱 좋네요. 제 손에서 장미 향이 날 필요는 없으니까요.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Comme vous voulez. Mais essayez quand même la première, juste un peu. C'est offert.",
+   "rd": "꼼 부 불레. 메 에쎄예 깡 멤 라 프르미에르, 쥐스뜨 앵 쁘. 쎄 또페르.",
+   "ko": "원하시는 대로 하세요. 그래도 처음 것도 조금만 발라 보세요. 이건 그냥 드리는 거예요.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Bon... C'est vrai qu'elle est douce.",
+   "rd": "봉… 쎄 브레 껠 레 두쓰.",
+   "ko": "음… 정말 부드럽긴 하네요.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "fr": "Vous voyez ! Alors, laquelle je vous mets ?",
+   "rd": "부 부아예! 알로르, 라껠 쥬 부 메?",
+   "ko": "거봐요! 자, 어느 걸로 드릴까요?",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "La simple. Mais je reviens demain, pour essayer encore un peu.",
+   "rd": "라 쌩쁠르. 메 쥬 르비앵 드맹, 뿌르 에쎄예 앙꼬르 앵 쁘.",
+   "ko": "기본으로 주세요. 대신 내일 또 올게요, 조금 더 발라 보러요.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 16,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 16,
+  "mode": "draft"
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "id": "l3_meet_01",
+ "written_by": "c",
+ "level": "L3",
+ "part": "meet",
+ "title": "결혼식 피로연에서 노래하는 아저씨 흉을 봤는데 옆자리 사람이 그 아들이다",
+ "where": "결혼식 피로연장",
+ "speakers": {
+  "A": "{name}",
+  "C": "Invité"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "Ce n'est pas grave",
+   "turn": 5,
+   "ko": "괜찮아요, 별일 아니에요 — 상대를 안심시킬 때",
+   "def": "ce n'est pas un problème"
+  },
+  {
+   "fr": "de suite",
+   "turn": 6,
+   "ko": "연달아, 잇따라 — 같은 일이 쉬지 않고 이어질 때",
+   "def": "l'un après l'autre, sans arrêt"
+  },
+  {
+   "fr": "Par pitié",
+   "turn": 8,
+   "ko": "제발 좀 — 더는 못 참겠다고 사정할 때",
+   "def": "s'il vous plaît, je n'en peux plus"
+  },
+  {
+   "fr": "Il chante faux",
+   "turn": 8,
+   "ko": "음이 안 맞게 노래한다 — 노래를 못한다는 말",
+   "def": "il chante mal, ce n'est pas la bonne note"
+  },
+  {
+   "fr": "on en a marre",
+   "turn": 13,
+   "ko": "우리도 지긋지긋하다 — 참을 만큼 참았을 때",
+   "def": "on ne veut plus de ça, c'est trop"
+  },
+  {
+   "fr": "Il en reste",
+   "turn": 15,
+   "ko": "(그중에) ~개가 남았다",
+   "def": "il y en a encore"
+  }
+ ],
+ "dictee": [
+  8,
+  13
+ ],
+ "must": [
+  "cousin",
+  "chanter",
+  "chanson",
+  "pitié",
+  "recommencer",
+  "oncle",
+  "épouser",
+  "marre",
+  "joie",
+  "mériter",
+  "liste",
+  "sept"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonsoir ! Cette place est libre ?",
+   "rd": "봉수아르! 쎗 쁠라스 에 리브르?",
+   "ko": "안녕하세요! 여기 자리 비었나요?",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, oui, asseyez-vous. Vous êtes de quel côté, vous ?",
+   "rd": "위, 위, 아쎄예 부. 부 젯 드 껠 꼬떼, 부?",
+   "ko": "네, 네, 앉으세요. 그쪽은 어느 쪽 손님이세요?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Du côté du marié. C'est mon cousin. Et vous ?",
+   "rd": "뒤 꼬떼 뒤 마리에. 쎄 몽 꾸쟁. 에 부?",
+   "ko": "신랑 쪽이요. 제 사촌이거든요. 그쪽은요?",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Moi, je suis avec une amie de la mariée. Je ne connais presque personne ici.",
+   "rd": "무아, 쥬 쒸 아벡 윈 아미 들 라 마리에. 쥬 느 꼬네 프레스끄 뻬르쏜 이씨.",
+   "ko": "저는 신부 친구를 따라왔어요. 여기 아는 사람이 거의 없네요.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Ce n'est pas grave, tout le monde est gentil ici. Enfin, presque.",
+   "rd": "쓰 네 빠 그라브, 뚜 르 몽드 에 쟝띠 이씨. 앙팽, 프레스끄.",
+   "ko": "괜찮아요, 여기 다들 좋은 사람들이에요. 뭐, 거의요.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Dites, vous savez qui chante, là ? Ça fait trois chansons de suite.",
+   "rd": "디뜨, 부 싸베 끼 샹뜨, 라? 싸 페 트루아 샹쏭 드 쒸뜨.",
+   "ko": "저기, 지금 노래하는 분 누군지 아세요? 벌써 세 곡째 연달아 부르시는데요.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Ah, lui... Pourquoi ?",
+   "rd": "아, 뤼… 뿌르꾸아?",
+   "ko": "아, 저분요… 왜요?",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Par pitié, il faut que quelqu'un l'arrête ! Il chante faux, et il recommence à chaque fois.",
+   "rd": "빠르 삐띠에, 일 포 끄 껠꺵 라렛! 일 샹뜨 포, 에 일 르꼬망쓰 아 샤끄 푸아.",
+   "ko": "제발 누가 좀 말려야 해요! 음도 안 맞는데 끝나면 또 시작하시잖아요.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "C'est mon père.",
+   "rd": "쎄 몽 뻬르.",
+   "ko": "저희 아버지예요.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Pardon ?",
+   "rd": "빠르동?",
+   "ko": "네?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "L'oncle du marié. Il a épousé ma mère il y a longtemps, et depuis, il chante à tous les mariages.",
+   "rd": "롱끌 뒤 마리에. 일 라 에뿌제 마 메르 일 리 아 롱땅, 에 드쀠, 일 샹뜨 아 뚜 레 마리아쥬.",
+   "ko": "신랑의 삼촌이요. 오래전에 저희 어머니랑 결혼하셨는데, 그 뒤로 결혼식마다 노래를 하세요.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Oh non... Excusez-moi, je ne savais pas !",
+   "rd": "오 농… 엑스뀌제 무아, 쥬 느 싸베 빠!",
+   "ko": "아이고… 죄송해요, 몰랐어요!",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Ne vous excusez pas, vous avez raison. Dans la famille, on en a marre aussi. Mais regardez sa joie quand il chante !",
+   "rd": "느 부 젝스뀌제 빠, 부 자베 레종. 당 라 파미유, 옹 낭 나 마르 오씨. 메 르가르데 싸 쥬아 깡 띨 샹뜨!",
+   "ko": "사과하지 마세요, 맞는 말인데요. 저희 가족도 지긋지긋해해요. 그래도 노래할 때 저 기뻐하시는 것 좀 보세요!",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "C'est vrai, il est heureux, ça se voit. Bon, il a mérité une dernière chanson, non ?",
+   "rd": "쎄 브레, 일 레 뙤뢰, 싸 쓰 부아. 봉, 일 라 메리떼 윈 데르니에르 샹쏭, 농?",
+   "ko": "정말 행복하신 게 보이네요. 뭐, 마지막으로 한 곡쯤은 더 부르셔도 되겠어요.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "fr": "Parfait, parce qu'il vient de prendre la liste. Il en reste sept, je crois.",
+   "rd": "빠르페, 빠르쓰 낄 비앵 드 프랑드르 라 리스뜨. 일 랑 레스뜨 쎗, 쥬 크루아.",
+   "ko": "잘됐네요, 방금 곡 목록을 집어 드셨거든요. 일곱 곡 남은 것 같아요.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Encore sept ?",
+   "rd": "앙꼬르 쎗?",
+   "ko": "일곱 곡이나 더요?",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 16,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 16,
+  "mode": "draft"
+ }
+}

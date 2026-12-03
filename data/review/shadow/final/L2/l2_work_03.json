@@ -1,0 +1,213 @@
+{
+ "id": "l2_work_03",
+ "written_by": "c",
+ "level": "L2",
+ "part": "work",
+ "title": "회의 직전, 책상 위 계약서가 사라져서 카미유를 의심한다",
+ "where": "사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "must": [
+  "papier",
+  "bureau",
+  "disparaître",
+  "doute",
+  "jeter",
+  "preuve",
+  "sauf",
+  "évidemment",
+  "idiot",
+  "remettre",
+  "incroyable",
+  "pourtant",
+  "offrir"
+ ],
+ "keys": [
+  {
+   "fr": "y a aucun doute",
+   "turn": 3,
+   "ko": "틀림없어 — 확실하다고 못 박을 때",
+   "def": "c'est sûr"
+  },
+  {
+   "fr": "t'as aucune preuve",
+   "turn": 6,
+   "ko": "증거 하나도 없잖아 — 의심받을 때 받아치는 말",
+   "def": "tu peux pas le montrer"
+  },
+  {
+   "fr": "jette un œil",
+   "turn": 8,
+   "ko": "한번 슬쩍 봐 — 잠깐 확인해 보라고 할 때",
+   "def": "regarde vite"
+  },
+  {
+   "fr": "Et pourtant",
+   "turn": 12,
+   "ko": "그런데도 — 앞말과 어긋나는 사실을 꼬집을 때",
+   "def": "mais quand même"
+  },
+  {
+   "fr": "cette fois",
+   "turn": 13,
+   "ko": "이번에는 — 지난번과 다르다고 할 때",
+   "def": "pas comme avant"
+  }
+ ],
+ "dictee": [
+  6,
+  8
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Camille, t'as pas vu un papier sur mon bureau ? Il a disparu !",
+   "rd": "까미유, 따 빠 뷔 앵 빠삐에 쒸르 몽 뷔로? 일 라 디스빠뤼!",
+   "ko": "카미유, 내 책상 위에 있던 서류 못 봤어? 사라졌어!",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Quel papier ?",
+   "rd": "껠 빠삐에?",
+   "ko": "무슨 서류?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Le contrat pour le client. Je l'ai posé là ce matin, y a aucun doute.",
+   "rd": "르 꽁트라 뿌르 르 끌리앙. 쥬 레 뽀제 라 쓰 마땡, 야 오꾕 두뜨.",
+   "ko": "고객한테 줄 계약서. 오늘 아침에 여기 뒀어, 틀림없어.",
+   "emotion": "worried",
+   "note": "contrat = 계약서",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Et pourquoi tu me regardes comme ça ?",
+   "rd": "에 뿌르꾸아 뛰 므 르가르드 꼼 싸?",
+   "ko": "근데 왜 날 그렇게 쳐다봐?",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Tu jettes tout ce qui traîne ! Hier, t'as jeté mon café.",
+   "rd": "뛰 졧 뚜 쓰 끼 트렌! 이에르, 따 쥬떼 몽 까페.",
+   "ko": "넌 굴러다니는 건 다 버리잖아! 어제는 내 커피도 버렸고.",
+   "emotion": "annoyed",
+   "note": "traîner = 굴러다니다, 널려 있다",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Il était froid, ton café. Et t'as aucune preuve.",
+   "rd": "일 레떼 프루아, 똥 까페. 에 따 오뀐 프뢰브.",
+   "ko": "그 커피 다 식었었거든. 그리고 증거 하나도 없잖아.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Personne vient ici, sauf toi.",
+   "rd": "뻬르쏜 비앵 이씨, 쏘프 뚜아.",
+   "ko": "여기 오는 사람은 너밖에 없어.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Évidemment, c'est toujours moi ! Bon, jette un œil dans ton sac, pour voir.",
+   "rd": "에비다망, 쎄 뚜쥬르 무아! 봉, 졧 앵 뇌이 당 똥 싹, 뿌르 부아르.",
+   "ko": "그럼 그렇지, 맨날 나지! 자, 네 가방이나 한번 들여다봐.",
+   "emotion": "annoyed",
+   "segs": [
+    [
+     "annoyed",
+     "Évidemment, c'est toujours moi !"
+    ],
+    [
+     "teasing",
+     "Bon, jette un œil dans ton sac, pour voir."
+    ]
+   ],
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Pourquoi mon sac ? C'est idiot, il peut pas être là.",
+   "rd": "뿌르꾸아 몽 싹? 쎄 띠디오, 일 뾔 빠 에트르 라.",
+   "ko": "내 가방은 왜? 말도 안 돼, 거기 있을 리가 없어.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Regarde.",
+   "rd": "르가르드.",
+   "ko": "봐 봐.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "… Il est là. Je l'ai remis dans mon sac pour pas le perdre.",
+   "rd": "… 일 레 라. 쥬 레 르미 당 몽 싹 뿌르 빠 르 뻬르드르.",
+   "ko": "… 여기 있네. 안 잃어버리려고 가방에 도로 넣어 놨었어.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Incroyable. Et pourtant, c'est moi qui jette tout.",
+   "rd": "앵크루아야블. 에 뿌르땅, 쎄 무아 끼 졧 뚜.",
+   "ko": "기가 막혀. 그런데도 다 버리는 건 나라 이거지.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Pardon. Je t'offre un café ? Un chaud, cette fois.",
+   "rd": "빠르동. 쥬 또프르 앵 까페? 앵 쇼, 쎗 푸아.",
+   "ko": "미안. 커피 살까? 이번엔 따뜻한 걸로.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 13,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 13,
+  "mode": "draft"
+ }
+}

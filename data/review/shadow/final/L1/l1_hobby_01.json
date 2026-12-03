@@ -1,0 +1,154 @@
+{
+ "id": "l1_hobby_01",
+ "written_by": "c",
+ "level": "L1",
+ "part": "hobby",
+ "title": "위고 방에서 음악 소리가 커서 말이 안 들린다",
+ "where": "위고의 방",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "c'est quoi",
+   "turn": 1,
+   "ko": "이게 뭐야? — 낯선 것을 보고 물을 때",
+   "def": ""
+  },
+  {
+   "fr": "moins fort",
+   "turn": 5,
+   "ko": "덜 크게, 소리 좀 줄여서",
+   "def": ""
+  },
+  {
+   "fr": "mon truc",
+   "turn": 6,
+   "ko": "내 취향, 내가 좋아하는 것",
+   "def": "la chose que j'aime"
+  },
+  {
+   "fr": "tu vois",
+   "turn": 9,
+   "ko": "거봐, 봤지? — 내 말이 맞았을 때",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  3,
+  6
+ ],
+ "must": [
+  "quoi",
+  "musique",
+  "entendre",
+  "quand",
+  "moins",
+  "tien",
+  "mère",
+  "temps",
+  "parler",
+  "voir"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Hugo ! C'est quoi, cette musique ?",
+   "rd": "위고! 쎄 꾸아, 쎗 뮈지끄?",
+   "ko": "위고! 이 음악 뭐야?",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "C'est bien, non ? J'écoute ça tout le temps.",
+   "rd": "쎄 비앵, 농? 줴꾸뜨 싸 뚜 르 땅.",
+   "ko": "좋지 않아? 난 맨날 이거 들어.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Bien ? J'entends rien quand tu parles !",
+   "rd": "비앵? 쟝땅 리앵 깡 뛰 빠를르!",
+   "ko": "좋다고? 네가 말하는 게 하나도 안 들려!",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Quoi ?",
+   "rd": "꾸아?",
+   "ko": "뭐라고?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Moins fort, Hugo !",
+   "rd": "무앵 포르, 위고!",
+   "ko": "소리 좀 줄여, 위고!",
+   "emotion": "shout",
+   "note": "fort = (소리가) 큰",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Voilà. Moi, mon truc, c'est ça. Et le tien ?",
+   "rd": "부알라. 무아, 몽 트뤽, 쎄 싸. 에 르 띠앵?",
+   "ko": "됐지. 난 이런 게 취향이야. 넌?",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Moi, j'aime la musique de ma mère. Écoute.",
+   "rd": "무아, 쥄 라 뮈지끄 드 마 메르. 에꾸뜨.",
+   "ko": "난 우리 엄마가 듣는 음악이 좋아. 들어 봐.",
+   "emotion": "shy",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Mais… je connais ça ! Ma mère aime ça aussi !",
+   "rd": "메… 쥬 꼬네 싸! 마 메르 엠 싸 오씨!",
+   "ko": "어… 나 이거 알아! 우리 엄마도 이거 좋아해!",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Tu vois ? Et là, tu m'entends bien !",
+   "rd": "뛰 부아? 에 라, 뛰 망땅 비앵!",
+   "ko": "거봐. 그리고 이제 내 말도 잘 들리잖아!",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 9,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 9,
+  "mode": "draft"
+ }
+}

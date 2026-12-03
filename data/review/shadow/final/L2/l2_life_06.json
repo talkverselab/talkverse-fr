@@ -1,0 +1,198 @@
+{
+ "id": "l2_life_06",
+ "written_by": "c",
+ "level": "L2",
+ "part": "life",
+ "title": "새 흰 이불을 깐 내 침대에 레아의 고양이가 누워 있는데 레아는 고양이 편만 든다",
+ "where": "내 방",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Et alors",
+   "turn": 2,
+   "ko": "그래서 뭐? — 그게 무슨 문제냐고 받아칠 때",
+   "def": "où est le problème ?"
+  },
+  {
+   "fr": "Tu m'aides à",
+   "turn": 5,
+   "ko": "~하는 것 좀 도와줄래? — 같이 해 달라고 할 때",
+   "def": "fais-le avec moi, s'il te plaît"
+  },
+  {
+   "fr": "dégage",
+   "turn": 7,
+   "ko": "저리 가, 비켜 — 거칠게 쫓을 때(친한 사이·동물에게만)",
+   "def": "va-t'en d'ici"
+  },
+  {
+   "fr": "Tant mieux",
+   "turn": 9,
+   "ko": "잘됐네 — 오히려 좋다고 받아칠 때",
+   "def": "c'est une bonne chose"
+  },
+  {
+   "fr": "C'est lui le maître",
+   "turn": 10,
+   "ko": "여기 주인은 얘야 — 누가 제일 위인지 말할 때",
+   "def": "c'est lui qui décide"
+  }
+ ],
+ "dictee": [
+  5,
+  9
+ ],
+ "must": [
+  "blanc",
+  "dessus",
+  "chéri",
+  "corps",
+  "content",
+  "aider",
+  "dégager",
+  "maître"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Léa ! Ton chat est encore sur mon lit !",
+   "rd": "레아! 똥 샤 에 땅꼬르 쒸르 몽 리!",
+   "ko": "레아! 네 고양이 또 내 침대에 있어!",
+   "emotion": "annoyed",
+   "note": "chat = 고양이",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Et alors ?",
+   "rd": "에 알로르?",
+   "ko": "그래서 뭐?",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "J'ai mis des draps blancs ce matin. Regarde, il y a des poils partout dessus !",
+   "rd": "졔 미 데 드라 블랑 쓰 마땡. 르가르드, 일 리 아 데 뿌알 빠르뚜 드쒸!",
+   "ko": "오늘 아침에 흰 이불 깔았단 말이야. 봐, 위에 온통 털이잖아!",
+   "emotion": "annoyed",
+   "note": "drap = 침대 시트 · poil = 털",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Chut… Regarde comme il est content, mon chéri. Son petit corps a besoin de dormir.",
+   "rd": "쉿… 르가르드 꼼 일 레 꽁땅, 몽 셰리. 쏭 쁘띠 꼬르 아 브주앵 드 도르미르.",
+   "ko": "쉿… 우리 애기 좋아하는 것 좀 봐. 저 조그만 몸은 잠이 필요해.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Le mien aussi ! Tu m'aides à le sortir de là ?",
+   "rd": "르 미앵 오씨! 뛰 메드 아 르 쏘르띠르 드 라?",
+   "ko": "내 몸도 그래! 쟤 저기서 내보내는 것 좀 도와줄래?",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Non, non. On réveille pas un chat qui dort.",
+   "rd": "농, 농. 옹 레베이 빠 앵 샤 끼 도르.",
+   "ko": "안 돼. 자는 고양이는 깨우는 거 아니야.",
+   "emotion": "stiff",
+   "note": "réveiller = 깨우다",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Bon. Allez, dégage, le chat ! Va dans le salon.",
+   "rd": "봉. 알레, 데가쥬, 르 샤! 바 당 르 쌀롱.",
+   "ko": "좋아. 야, 고양이, 비켜! 거실로 가.",
+   "emotion": "shout",
+   "note": "salon = 거실",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Hé ! Tu lui parles pas comme ça. Il comprend tout.",
+   "rd": "에! 뛰 뤼 빠를르 빠 꼼 싸. 일 꽁프랑 뚜.",
+   "ko": "야! 쟤한테 그렇게 말하지 마. 다 알아듣는단 말이야.",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Tant mieux. Alors il comprend que c'est mon lit.",
+   "rd": "땅 미외. 알로르 일 꽁프랑 끄 쎄 몽 리.",
+   "ko": "잘됐네. 그럼 여기가 내 침대라는 것도 알겠네.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Pour lui, c'est sa maison. C'est lui le maître ici, tu sais.",
+   "rd": "뿌르 뤼, 쎄 싸 메종. 쎄 뤼 르 메트르 이씨, 뛰 쎄.",
+   "ko": "쟤한테는 여기가 자기 집이야. 여기 주인은 쟤라고, 알지?",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Ah ouais ? Et c'est lui qui lave les draps ?",
+   "rd": "아 웨? 에 쎄 뤼 끼 라브 레 드라?",
+   "ko": "아, 그래? 그럼 이불 빨래도 쟤가 해?",
+   "emotion": "tsukkomi",
+   "note": "laver = 빨다, 씻다",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Bon, bon. Je le prends avec moi. Mais tu lui demandes pardon.",
+   "rd": "봉, 봉. 쥬 르 프랑 아베끄 무아. 메 뛰 뤼 드망드 빠르동.",
+   "ko": "알았어, 알았어. 내가 데려갈게. 대신 쟤한테 사과해.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Pardon, monsieur le chat. Bonne nuit quand même.",
+   "rd": "빠르동, 므씨외 르 샤. 본 뉘 깡 멤.",
+   "ko": "죄송합니다, 고양이 님. 그래도 잘 자요.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 13,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 13,
+  "mode": "draft"
+ }
+}

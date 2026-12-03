@@ -1,0 +1,186 @@
+{
+ "id": "l2_friends_04",
+ "written_by": "c",
+ "level": "L2",
+ "part": "friends",
+ "title": "보드게임 밤, 질 것 같으면 규칙을 새로 지어내는 위고와 한판 붙는다",
+ "where": "위고네 거실, 보드게임 판 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "N'importe quoi",
+   "turn": 6,
+   "ko": "말도 안 돼, 헛소리 — 상대 말이 터무니없을 때",
+   "def": "ce que tu dis est bête ou faux"
+  },
+  {
+   "fr": "au lieu d'une",
+   "turn": 8,
+   "ko": "하나 대신에 — au lieu de: ~ 대신에",
+   "def": "à la place d'une"
+  },
+  {
+   "fr": "c'est tout",
+   "turn": 9,
+   "ko": "그게 다야, 그뿐이야 — 별일 아니라고 말을 끊을 때",
+   "def": "rien de plus"
+  },
+  {
+   "fr": "le droit de",
+   "turn": 10,
+   "ko": "~할 권리(avoir le droit de = ~해도 된다)",
+   "def": "pouvoir faire quelque chose, selon les règles"
+  }
+ ],
+ "dictee": [
+  6,
+  9
+ ],
+ "must": [
+  "seigneur",
+  "sort",
+  "détruire",
+  "camp",
+  "faux",
+  "soldat",
+  "début",
+  "importer",
+  "exemple",
+  "tirer",
+  "battre",
+  "apprendre"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Attends, mon seigneur peut jeter des sorts : il détruit ton camp en un seul tour.",
+   "rd": "아땅, 몽 쎄녀르 뾔 쥬떼 데 쏘르, 일 데트뤼 똥 깡 앙 낭 쐴 뚜르.",
+   "ko": "잠깐, 내 영주는 마법을 쓸 수 있어. 한 턴 만에 네 진영을 부숴.",
+   "emotion": "excited",
+   "note": "jeter des sorts = 마법(주문)을 걸다",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "C'est faux. C'est écrit où, ça ?",
+   "rd": "쎄 포. 쎄 떼크리 우, 싸?",
+   "ko": "거짓말. 그게 어디 쓰여 있는데?",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Nulle part. Mais c'est mon jeu, je connais les règles.",
+   "rd": "뉠 빠르. 메 쎄 몽 죄, 쥬 꼬네 레 레글.",
+   "ko": "아무 데도. 근데 내 게임이잖아, 규칙은 내가 알지.",
+   "emotion": "stiff",
+   "note": "règle = 규칙",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Ah bon ? Tout à l'heure, tes soldats pouvaient même pas sortir du camp.",
+   "rd": "아 봉? 뚜 따 뢰르, 떼 쏠다 뿌베 멤 빠 쏘르띠르 뒤 깡.",
+   "ko": "아 그래? 아까는 네 병사들이 진영 밖으로 나오지도 못한다며.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Ça, c'était au début. Les règles changent pendant la partie.",
+   "rd": "싸, 쎄떼 오 데뷔. 레 레글 샹쥬 빵당 라 빠르띠.",
+   "ko": "그건 처음에나 그랬지. 규칙은 게임 하다가 바뀌는 거야.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "N'importe quoi ! Tu changes les règles chaque fois que tu perds.",
+   "rd": "냉뽀르뜨 꾸아! 뛰 샹쥬 레 레글 샤끄 푸아 끄 뛰 뻬르.",
+   "ko": "말도 안 돼! 넌 질 때마다 규칙을 바꾸잖아.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Par exemple ?",
+   "rd": "빠 레그장쁠?",
+   "ko": "예를 들면?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Par exemple, quand t'as tiré trois cartes au lieu d'une.",
+   "rd": "빠 레그장쁠, 깡 따 띠레 트루아 까르뜨 오 리외 뒨.",
+   "ko": "예를 들면, 카드를 한 장 말고 세 장 뽑았을 때.",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "J'avais mal compté, c'est tout. Bon, on se bat ou on parle ?",
+   "rd": "쟈베 말 꽁떼, 쎄 뚜. 봉, 옹 쓰 바 우 옹 빠를?",
+   "ko": "잘못 센 것뿐이야. 자, 싸울 거야, 말만 할 거야?",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "On se bat. Mais alors, mon soldat a aussi le droit de détruire ton seigneur.",
+   "rd": "옹 쓰 바. 메 알로르, 몽 쏠다 아 오씨 르 드루아 드 데트뤼르 똥 쎄녀르.",
+   "ko": "싸워야지. 근데 그럼 내 병사도 네 영주를 없앨 수 있는 거다.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Quoi ? C'est pas dans les règles, ça !",
+   "rd": "꾸아? 쎄 빠 당 레 레글, 싸!",
+   "ko": "뭐? 그건 규칙에 없잖아!",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Maintenant, si. C'est toi qui me l'as appris.",
+   "rd": "맹뜨낭, 씨. 쎄 뚜아 끼 므 라 아프리.",
+   "ko": "이제 있어. 네가 가르쳐 준 거야.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "id": "l3_shop_02",
+ "written_by": "c",
+ "level": "L3",
+ "part": "shop",
+ "title": "찻집에서 레아가 차를 끝도 없이 못 골라서 둘이 나눠 마시기로 한다",
+ "where": "찻집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Prends ton temps",
+   "turn": 2,
+   "ko": "천천히 해, 서두르지 마",
+   "def": "tu n'as pas besoin d'aller vite"
+  },
+  {
+   "fr": "Ça a l'air bien",
+   "turn": 4,
+   "ko": "괜찮아 보이네",
+   "def": "ça semble bon"
+  },
+  {
+   "fr": "J'ai une idée",
+   "turn": 8,
+   "ko": "나한테 생각이 있어 — 해결책을 꺼낼 때",
+   "def": "je sais ce qu'on peut faire"
+  },
+  {
+   "fr": "on peut partager",
+   "turn": 8,
+   "ko": "나눠 먹자(마시자)",
+   "def": "on prend chacun un peu des deux"
+  },
+  {
+   "fr": "Tant pis",
+   "turn": 10,
+   "ko": "할 수 없지 — 아쉽지만 포기할 때",
+   "def": "c'est dommage, mais ce n'est pas grave"
+  },
+  {
+   "fr": "c'est décidé",
+   "turn": 11,
+   "ko": "그럼 정한 거다, 결정했어",
+   "def": "on a choisi, on ne change plus"
+  }
+ ],
+ "dictee": [
+  8,
+  2
+ ],
+ "must": [
+  "cent",
+  "thé",
+  "nature",
+  "celui-ci",
+  "russe",
+  "décision",
+  "partager",
+  "pis",
+  "profiter"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Regarde cette carte ! Il y a au moins cent thés. Je vais jamais réussir à choisir.",
+   "rd": "르가르드 쎗 까르뜨! 일 리 아 오 무앵 쌍 떼. 쥬 베 쟈메 레위씨르 아 슈아지르.",
+   "ko": "이 메뉴판 좀 봐! 차가 적어도 백 가지는 돼. 난 절대 못 고를 거야.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Prends ton temps. Moi, c'est simple : un thé noir, nature, sans rien.",
+   "rd": "프랑 똥 땅. 무아, 쎄 쌩쁠르, 앵 떼 누아르, 나뛰르, 쌍 리앵.",
+   "ko": "천천히 골라. 난 간단해. 홍차, 아무것도 안 넣고 그냥.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Nature ? Mais c'est triste ! Écoute celui-ci : thé russe, très fort, pour les nuits froides.",
+   "rd": "나뛰르? 메 쎄 트리스뜨! 에꾸뜨 쓸뤼 씨, 떼 뤼쓰, 트레 포르, 뿌르 레 뉘 프루아드.",
+   "ko": "아무것도 안 넣고? 너무 심심하잖아! 이것 좀 들어 봐. 러시아식 차, 아주 진함, 추운 밤을 위한 차.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Ça a l'air bien. Prends-le.",
+   "rd": "싸 아 레르 비앵. 프랑 르.",
+   "ko": "괜찮아 보이네. 그걸로 해.",
+   "emotion": "neutral",
+   "note": "avoir l'air = ~해 보이다",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Oui, mais y a aussi le thé à la rose. Et le thé vert... non, attends.",
+   "rd": "위, 메 야 오씨 르 떼 알 라 로즈. 에 르 떼 베르… 농, 아땅.",
+   "ko": "응, 근데 장미차도 있어. 그리고 녹차… 아니, 잠깐만.",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Léa. Le serveur est déjà passé trois fois.",
+   "rd": "레아. 르 쎄르뵈르 에 데쟈 빠쎄 트루아 푸아.",
+   "ko": "레아. 직원이 벌써 세 번이나 왔다 갔어.",
+   "emotion": "annoyed",
+   "note": "serveur = (식당·카페) 직원",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Je sais, je sais ! C'est une décision difficile, tu comprends pas.",
+   "rd": "쥬 쎄, 쥬 쎄! 쎄 뛴 데씨지옹 디피씰, 뛰 꽁프랑 빠.",
+   "ko": "알아, 안다고! 이게 얼마나 어려운 결정인지 넌 몰라.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "J'ai une idée. Tu prends le russe, je prends la rose, et on peut partager.",
+   "rd": "줴 윈 이데. 뛰 프랑 르 뤼쓰, 쥬 프랑 라 로즈, 에 옹 쁘 빠르따제.",
+   "ko": "나한테 생각이 있어. 넌 러시아식, 난 장미차 시켜서 나눠 마시자.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Mais toi, tu voulais ton thé nature !",
+   "rd": "메 뚜아, 뛰 불레 똥 떼 나뛰르!",
+   "ko": "근데 넌 그냥 홍차 마시고 싶어 했잖아!",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Tant pis. Je préfère boire un thé bizarre que rester ici jusqu'à demain.",
+   "rd": "땅 삐. 쥬 프레페르 부아르 앵 떼 비자르 끄 레스떼 이씨 쥐스까 드맹.",
+   "ko": "할 수 없지. 내일까지 여기 앉아 있느니 이상한 차를 마시는 게 나아.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "T'es un amour. Bon, c'est décidé : le russe et la rose.",
+   "rd": "떼 앵 나무르. 봉, 쎄 데씨데, 르 뤼쓰 에 라 로즈.",
+   "ko": "넌 천사야. 좋아, 결정했어. 러시아식이랑 장미차.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Enfin !",
+   "rd": "앙팽!",
+   "ko": "드디어!",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Attends. Et si le russe est trop fort pour moi ?",
+   "rd": "아땅. 에 씰 르 뤼쓰 에 트로 포르 뿌르 무아?",
+   "ko": "잠깐. 러시아식이 나한테 너무 진하면 어떡해?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Alors tu bois la rose, et moi le russe.",
+   "rd": "알로르 뛰 부아 라 로즈, 에 무아 르 뤼쓰.",
+   "ko": "그럼 네가 장미차 마시고 내가 러시아식 마시면 되지.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Et si j'aime aucun des deux ?",
+   "rd": "에 씨 젬 오꺵 데 되?",
+   "ko": "둘 다 내 입에 안 맞으면?",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Alors tu regardes, et moi, je profite des deux.",
+   "rd": "알로르 뛰 르가르드, 에 무아, 쥬 프로피뜨 데 되.",
+   "ko": "그럼 넌 구경해. 내가 둘 다 맛있게 마실게.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 16,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 16,
+  "mode": "draft"
+ }
+}

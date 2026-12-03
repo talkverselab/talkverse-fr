@@ -1,0 +1,163 @@
+{
+ "id": "l1_life_03",
+ "written_by": "c",
+ "level": "L1",
+ "part": "life",
+ "title": "일해야 하는데 까미유가 음악을 크게 튼다",
+ "where": "같이 사는 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "J'entends rien",
+   "turn": 2,
+   "ko": "아무것도 안 들려 — 시끄럽거나 소리가 작을 때",
+   "def": ""
+  },
+  {
+   "fr": "c'est ça, le problème",
+   "turn": 3,
+   "ko": "그게 바로 문제야 — 상대 말이 곧 문제의 핵심일 때",
+   "def": ""
+  },
+  {
+   "fr": "j'ai besoin de",
+   "turn": 5,
+   "ko": "~해야 해, ~가 필요해",
+   "def": "il me faut"
+  },
+  {
+   "fr": "C'est bon",
+   "turn": 8,
+   "ko": "이제 됐어? 괜찮아? — 맞게 됐는지 확인할 때",
+   "def": "Ça va comme ça ?"
+  }
+ ],
+ "dictee": [
+  5,
+  10
+ ],
+ "must": [
+  "essayer",
+  "besoin",
+  "finir",
+  "écouter",
+  "vie",
+  "mettre",
+  "très",
+  "ok",
+  "rien"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu peux arrêter ta musique ? J'essaie de travailler.",
+   "rd": "뛰 뾔 아레떼 따 뮈지끄? 줴쎄 드 트라바이예.",
+   "ko": "음악 좀 꺼 줄래? 나 일하는 중이야.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Quoi ? J'entends rien !",
+   "rd": "꾸아? 쟝땅 리앵!",
+   "ko": "뭐? 아무것도 안 들려!",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Voilà, c'est ça, le problème !",
+   "rd": "부알라, 쎄 싸, 르 프로블렘!",
+   "ko": "그래, 바로 그게 문제라고!",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Mais j'en ai besoin ! Sans musique, c'est pas une vie.",
+   "rd": "메 쟝 네 브주앵! 쌍 뮈지끄, 쎄 빠 쥔 비.",
+   "ko": "난 이게 있어야 해! 음악 없으면 사는 게 아니야.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Et moi, j'ai besoin de finir ça avant demain.",
+   "rd": "에 무아, 줴 브주앵 드 피니르 싸 아방 드맹.",
+   "ko": "난 이걸 내일까지 끝내야 한다고.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Ok, ok. Je mets moins fort.",
+   "rd": "오께, 오께. 쥬 메 무앵 포르.",
+   "ko": "알았어, 알았어. 소리 줄일게.",
+   "emotion": "annoyed",
+   "note": "fort = 세게, 크게",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Merci.",
+   "rd": "메르씨.",
+   "ko": "고마워.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "C'est bon, là ?",
+   "rd": "쎄 봉, 라?",
+   "ko": "이제 됐어?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Très bien. Attends… c'est quoi, cette musique ? J'aime bien !",
+   "rd": "뜨레 비앵. 아땅… 쎄 꾸아, 쎄뜨 뮈지끄? 쥄 비앵!",
+   "ko": "딱 좋아. 잠깐… 이 노래 뭐야? 좋은데!",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Tu vois ! Viens écouter, tu finis après.",
+   "rd": "뛰 부아! 비앵 에꾸떼, 뛰 피니 아프레.",
+   "ko": "거봐! 와서 들어, 일은 이따 끝내.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 10,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 10,
+  "mode": "draft"
+ }
+}

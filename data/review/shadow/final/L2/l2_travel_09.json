@@ -1,0 +1,199 @@
+{
+ "id": "l2_travel_09",
+ "written_by": "c",
+ "level": "L2",
+ "part": "travel",
+ "title": "긴 운전길, 레아가 오늘 밤 같이 보려던 영화의 결말을 신나서 다 말해 버린다",
+ "where": "차 안",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "must": [
+  "film",
+  "guerre",
+  "amour",
+  "sauver",
+  "blesser",
+  "vérité",
+  "parfois",
+  "tant",
+  "libre"
+ ],
+ "keys": [
+  {
+   "fr": "à la fin",
+   "turn": 3,
+   "ko": "마지막에, 끝에 가서",
+   "def": "au dernier moment de l'histoire"
+  },
+  {
+   "fr": "Tu viens de",
+   "turn": 6,
+   "ko": "너 방금 ~했잖아 — 바로 조금 전 일을 말할 때",
+   "def": "tu l'as fait il y a un instant"
+  },
+  {
+   "fr": "à chaque fois",
+   "turn": 8,
+   "ko": "매번, 할 때마다",
+   "def": "toutes les fois"
+  },
+  {
+   "fr": "Comme quoi ?",
+   "turn": 10,
+   "ko": "예를 들면 뭐? — 구체적으로 대 보라고 할 때",
+   "def": "par exemple ?"
+  },
+  {
+   "fr": "Trop tard",
+   "turn": 12,
+   "ko": "이미 늦었어 — 돌이킬 수 없다고 할 때",
+   "def": "c'est fini, on peut plus changer"
+  }
+ ],
+ "dictee": [
+  6,
+  8
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Ce soir, à l'hôtel, on regarde le film sur la guerre ? Celui avec l'histoire d'amour.",
+   "rd": "쓰 쑤아르, 아 로뗄, 옹 르가르드 르 필름 쒸르 라 게르? 쓸뤼이 아벡 리스뚜아르 다무르.",
+   "ko": "오늘 밤 호텔에서 그 전쟁 영화 볼까? 사랑 이야기 나오는 거.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ouais, si tu veux. Il est bien ?",
+   "rd": "웨, 씨 뛰 뵈. 일 레 비앵?",
+   "ko": "응, 네가 원하면. 재밌어?",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Trop bien ! Elle arrive à le sauver à la fin, tu vas pleurer.",
+   "rd": "트로 비앵! 엘 라리브 아 르 쏘베 아 라 팽, 뛰 바 쁠뢰레.",
+   "ko": "완전 재밌어! 마지막에 여자가 결국 남자를 구해 내는데, 너 울걸.",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Léa !",
+   "rd": "레아!",
+   "ko": "레아!",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Quoi ?",
+   "rd": "꾸아?",
+   "ko": "왜?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Tu viens de me dire la fin !",
+   "rd": "뛰 비앵 드 므 디르 라 팽!",
+   "ko": "너 방금 결말을 말했잖아!",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Mais non. Je t'ai pas dit qu'il était blessé, ni qu'elle lui cachait la vérité.",
+   "rd": "메 농. 쥬 떼 빠 디 낄 레떼 블레쎄, 니 껠 뤼이 까셰 라 베리떼.",
+   "ko": "아니거든. 남자가 다쳤다는 것도, 여자가 진실을 숨겼다는 것도 말 안 했잖아.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Maintenant, si. Tu me fais ça à chaque fois !",
+   "rd": "맹뜨낭, 씨. 뛰 므 페 싸 아 샤끄 푸아!",
+   "ko": "지금 말했네. 넌 매번 이러더라!",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Pardon… Parfois je parle trop vite. Mais y a tant de choses que tu sais pas !",
+   "rd": "빠르동… 빠르푸아 쥬 빠를르 트로 비뜨. 메 야 땅 드 쇼즈 끄 뛰 쎄 빠!",
+   "ko": "미안… 가끔 말이 먼저 나가. 그래도 네가 모르는 게 아직 엄청 많아!",
+   "emotion": "shy",
+   "segs": [
+    [
+     "shy",
+     "Pardon… Parfois je parle trop vite."
+    ],
+    [
+     "cheerful",
+     "Mais y a tant de choses que tu sais pas !"
+    ]
+   ],
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Comme quoi ?",
+   "rd": "꼼 꾸아?",
+   "ko": "예를 들면 뭐?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Comme… non. Je dis plus rien.",
+   "rd": "꼼… 농. 쥬 디 쁠뤼 리앵.",
+   "ko": "예를 들면… 아니야. 이제 아무 말도 안 할래.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Trop tard. Ce soir, je suis libre de choisir : un film que t'as jamais vu.",
+   "rd": "트로 따르. 쓰 쑤아르, 쥬 쒸이 리브르 드 슈아지르, 앵 필름 끄 따 쟈메 뷔.",
+   "ko": "이미 늦었어. 오늘 밤엔 내 마음대로 고를 거야, 네가 한 번도 안 본 영화로.",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

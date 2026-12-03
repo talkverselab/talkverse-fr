@@ -1,0 +1,167 @@
+{
+ "id": "l1_hobby_04",
+ "written_by": "c",
+ "level": "L1",
+ "part": "hobby",
+ "title": "레아는 영화 보러 나가자 하고 나는 집에 있고 싶다",
+ "where": "레아의 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "je sais pas",
+   "turn": 2,
+   "ko": "글쎄, 모르겠어 — 내키지 않을 때도 쓴다",
+   "def": ""
+  },
+  {
+   "fr": "sur quoi",
+   "turn": 4,
+   "ko": "뭐에 대한 거야? — 내용을 물을 때",
+   "def": ""
+  },
+  {
+   "fr": "à quelle heure",
+   "turn": 6,
+   "ko": "몇 시에",
+   "def": "quand"
+  },
+  {
+   "fr": "tu vas voir",
+   "turn": 9,
+   "ko": "두고 봐, 보면 알아",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  1,
+  6
+ ],
+ "must": [
+  "sortir",
+  "trouver",
+  "voir",
+  "rester",
+  "maison",
+  "jamais",
+  "sur",
+  "quoi",
+  "gens",
+  "beau",
+  "heure",
+  "falloir",
+  "vite"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "On sort ce soir ? J'ai trouvé un bon film !",
+   "rd": "옹 쏘르 쓰 쑤아르? 줴 트루베 앵 봉 필름!",
+   "ko": "오늘 저녁에 나갈까? 나 괜찮은 영화 찾았어!",
+   "emotion": "excited",
+   "note": "film = 영화",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ce soir ? Je sais pas… Je veux rester à la maison.",
+   "rd": "쓰 쑤아르? 쥬 쎄 빠… 쥬 뵈 레스떼 알 라 메종.",
+   "ko": "오늘 저녁? 글쎄… 난 집에 있고 싶은데.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Encore ? Tu sors jamais !",
+   "rd": "앙꼬르? 뛰 쏘르 쟈메!",
+   "ko": "또? 넌 맨날 안 나가잖아!",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Bon, bon. C'est un film sur quoi ?",
+   "rd": "봉, 봉. 쎄 땡 필름 쒸르 꾸아?",
+   "ko": "알았어, 알았어. 뭐에 대한 영화인데?",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Je sais pas. Mais les gens disent que c'est très beau.",
+   "rd": "쥬 쎄 빠. 메 레 쟝 디즈 끄 쎄 트레 보.",
+   "ko": "몰라. 근데 사람들이 엄청 아름답대.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Les gens… Et c'est à quelle heure ?",
+   "rd": "레 쟝… 에 쎄 따 껠 뢰르?",
+   "ko": "사람들이라… 그래서 몇 시인데?",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Dans une heure. Il faut partir vite !",
+   "rd": "당 쥔 외르. 일 포 빠르띠르 비뜨!",
+   "ko": "한 시간 뒤. 빨리 나가야 해!",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Dans une heure ?",
+   "rd": "당 쥔 외르?",
+   "ko": "한 시간 뒤?",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Oui ! Viens, tu vas aimer, tu vas voir.",
+   "rd": "위! 비앵, 뛰 바 에메, 뛰 바 부아르.",
+   "ko": "응! 가자, 너도 좋아할 거야, 두고 봐.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bon, ok. Mais demain, on reste à la maison !",
+   "rd": "봉, 오케. 메 드맹, 옹 레스뜨 알 라 메종!",
+   "ko": "그래, 알았어. 대신 내일은 집에 있는 거야!",
+   "emotion": "amused",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 10,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 10,
+  "mode": "draft"
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "id": "l2_shop_03",
+ "written_by": "c",
+ "level": "L2",
+ "part": "shop",
+ "title": "그릇 가게에서 진열된 유리잔을 깨뜨렸다",
+ "where": "그릇 가게",
+ "speakers": {
+  "A": "{name}",
+  "C": "Vendeuse"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "Ne bougez pas",
+   "turn": 2,
+   "ko": "움직이지 마세요 — 위험해서 그대로 있으라고 할 때",
+   "def": "restez là"
+  },
+  {
+   "fr": "Ça arrive",
+   "turn": 4,
+   "ko": "그럴 수 있어요 — 실수한 사람을 달랠 때",
+   "def": "ce n'est pas grave, c'est normal"
+  },
+  {
+   "fr": "je m'en occupe",
+   "turn": 4,
+   "ko": "제가 처리할게요 — 일을 맡겠다고 할 때",
+   "def": "je vais le faire moi-même"
+  },
+  {
+   "fr": "en plus",
+   "turn": 6,
+   "ko": "게다가 — 한 가지를 더 얹어 말할 때",
+   "def": "et aussi"
+  },
+  {
+   "fr": "ce n'est pas ma faute",
+   "turn": 11,
+   "ko": "제 잘못이 아니에요",
+   "def": "ce n'est pas à cause de moi"
+  }
+ ],
+ "dictee": [
+  2,
+  11
+ ],
+ "must": [
+  "excuser",
+  "casser",
+  "verre",
+  "bouger",
+  "bout",
+  "seulement",
+  "somme",
+  "client",
+  "suffire"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Oh non ! Excusez-moi, madame, j'ai cassé un verre.",
+   "rd": "오 농! 엑스뀌제 무아, 마담, 줴 까쎄 앵 베르.",
+   "ko": "아, 이런! 죄송합니다, 제가 유리잔을 깼어요.",
+   "emotion": "flustered",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Ne bougez pas ! Il y a des bouts de verre partout.",
+   "rd": "느 부제 빠! 일 리 아 데 부 드 베르 빠르뚜.",
+   "ko": "움직이지 마세요! 유리 조각이 사방에 있어요.",
+   "emotion": "shout",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Pardon, vraiment. Je l'ai seulement touché, et il est tombé.",
+   "rd": "빠르동, 브레망. 쥬 레 쐴르망 뚜셰, 에 일 레 똥베.",
+   "ko": "정말 죄송해요. 살짝 건드리기만 했는데 떨어졌어요.",
+   "emotion": "worried",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Ça arrive. Restez là, je m'en occupe.",
+   "rd": "싸 아리브. 레스떼 라, 쥬 망 노뀌쁘.",
+   "ko": "그럴 수 있어요. 거기 계세요, 제가 치울게요.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Il coûtait combien ? Je vais le payer, bien sûr.",
+   "rd": "일 꾸떼 꽁비앵? 쥬 베 르 뻬예, 비앵 쒸르.",
+   "ko": "얼마짜리였어요? 당연히 제가 물어 드릴게요.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Trente euros. C'était le dernier, en plus.",
+   "rd": "트랑뜨 외로. 쎄떼 르 데르니에, 앙 쁠뤼스.",
+   "ko": "삼십 유로요. 게다가 마지막 하나였어요.",
+   "emotion": "stiff",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Trente euros, pour un seul verre ? Ça fait une somme…",
+   "rd": "트랑뜨 외로, 뿌르 앵 쐴 베르? 싸 페 윈 쏨…",
+   "ko": "잔 하나에 삼십 유로요? 꽤 큰돈이네요…",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Je sais. Mais c'est pareil pour tous les clients.",
+   "rd": "쥬 쎄. 메 쎄 빠레이 뿌르 뚜 레 끌리앙.",
+   "ko": "알아요. 하지만 손님 누구나 마찬가지예요.",
+   "emotion": "polite",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Bon, d'accord.",
+   "rd": "봉, 다꼬르.",
+   "ko": "네, 알겠어요.",
+   "emotion": "sad",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Attendez… Regardez ce bout, là. Il était déjà cassé avant, ce verre.",
+   "rd": "아땅데… 르가르데 쓰 부, 라. 일 레떼 데쟈 까쎄 아방, 쓰 베르.",
+   "ko": "잠깐만요… 이 조각 좀 보세요. 이 잔, 원래부터 깨져 있었네요.",
+   "emotion": "surprised",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Ah bon ? Donc ce n'est pas ma faute ?",
+   "rd": "아 봉? 동끄 쓰 네 빠 마 포뜨?",
+   "ko": "그래요? 그럼 제 잘못이 아닌 거예요?",
+   "emotion": "excited",
+   "note": "",
+   "src": "draft"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Non, vous ne payez rien. Un pardon, ça suffit. Mais ne touchez plus à rien !",
+   "rd": "농, 부 느 뻬예 리앵. 앵 빠르동, 싸 쒸피. 메 느 뚜셰 쁠뤼 아 리앵!",
+   "ko": "네, 돈은 안 내셔도 돼요. 사과 한마디면 충분해요. 대신 이제 아무것도 만지지 마세요!",
+   "emotion": "teasing",
+   "note": "",
+   "src": "draft"
+  }
+ ],
+ "review": {
+  "pass": 12,
+  "edit": 0,
+  "drop": 0,
+  "draft_turns": 12,
+  "mode": "draft"
+ }
+}

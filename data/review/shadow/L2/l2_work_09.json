@@ -1,0 +1,161 @@
+{
+ "id": "l2_work_09",
+ "level": "L2",
+ "part": "work",
+ "title": "보고서를 쓰는 줄 알았던 위고가 사무실에서 살인 사건 이야기를 쓰고 있다",
+ "where": "사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "must": [
+  "juge",
+  "victime",
+  "meurtre",
+  "vérité",
+  "agent",
+  "sauver",
+  "devenir"
+ ],
+ "keys": [
+  {
+   "fr": "tomber amoureux de",
+   "turn": 2,
+   "ko": "~에게 반하다, 사랑에 빠지다",
+   "def": "commencer à aimer quelqu'un"
+  },
+  {
+   "fr": "personne le sait",
+   "turn": 8,
+   "ko": "아무도 몰라 — 비밀이라고 할 때",
+   "def": "c'est un secret"
+  },
+  {
+   "fr": "je te donne un rôle",
+   "turn": 10,
+   "ko": "너한테 역할 하나 줄게 — 끼워 주겠다고 꾈 때",
+   "def": "tu vas jouer dans mon histoire"
+  },
+  {
+   "fr": "Ça dépend",
+   "turn": 12,
+   "ko": "그건 봐서 — 조건에 달렸다고 할 때",
+   "def": "peut-être oui, peut-être non"
+  }
+ ],
+ "dictee": [
+  8,
+  12
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Hugo, t'as fini le rapport ? Le chef le veut à midi.",
+   "rd": "위고, 따 피니 르 라뽀르? 르 셰프 르 뵈 아 미디.",
+   "ko": "위고, 보고서 다 했어? 팀장님이 열두 시까지 달래.",
+   "emotion": "worried",
+   "note": "rapport = 보고서"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Presque. Dis, un juge, ça peut tomber amoureux de la victime ?",
+   "rd": "프레스끄. 디, 앵 쥐쥬, 싸 뾔 똥베 아무뢰 들 라 빅띰?",
+   "ko": "거의. 있잖아, 판사가 피해자한테 반할 수도 있나?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Quoi ?",
+   "rd": "꾸아?",
+   "ko": "뭐?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Dans mon histoire. Y a un meurtre, et le juge…",
+   "rd": "당 모 니스뚜아르. 야 앵 뫼르트르, 에 르 쥐쥬…",
+   "ko": "내 이야기에서. 살인 사건이 있고, 판사가…",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Attends. T'écris une histoire de meurtre au bureau ?",
+   "rd": "아땅. 떼크리 윈 이스뚜아르 드 뫼르트르 오 뷔로?",
+   "ko": "잠깐. 너 사무실에서 살인 사건 이야기를 쓰고 있어?",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Chut ! Ouais. Le juge cherche la vérité, mais la victime est pas vraiment morte.",
+   "rd": "슈뜨! 웨. 르 쥐쥬 셰르슈 라 베리떼, 메 라 빅띰 에 빠 브레망 모르뜨.",
+   "ko": "쉿! 응. 판사는 진실을 찾는데, 피해자가 사실은 안 죽었어.",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Elle est pas morte ? C'est plus un meurtre, alors.",
+   "rd": "엘 레 빠 모르뜨? 쎄 쁠뤼 앵 뫼르트르, 알로르.",
+   "ko": "안 죽었어? 그럼 살인이 아니잖아.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Si, mais ça, personne le sait. Sauf un agent secret, qui l'a sauvée.",
+   "rd": "씨, 메 싸, 뻬르쏜 르 쎄. 쏘프 앵 나쟝 쓰크레, 끼 라 쏘베.",
+   "ko": "맞는데, 그걸 아무도 몰라. 그 여자를 구한 비밀 요원만 빼고.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Et le rapport, qui va le sauver ?",
+   "rd": "에 르 라뽀르, 끼 바 르 쏘베?",
+   "ko": "그럼 보고서는 누가 구해 주는데?",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Toi ? Allez, je te donne un rôle. Tu deviens le chef de la police.",
+   "rd": "뚜아? 알레, 쥬 뜨 돈 앵 롤. 뛰 드비앵 르 셰프 들 라 뽈리쓰.",
+   "ko": "네가? 자, 너한테 역할 하나 줄게. 넌 경찰서장이 되는 거야.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Le chef ? Bon… Mais je meurs pas à la fin, hein ?",
+   "rd": "르 셰프? 봉… 메 쥬 뫼르 빠 아 라 팽, 앵?",
+   "ko": "서장? 음… 근데 나 마지막에 죽는 건 아니지?",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Ça dépend. Tu finis le rapport avant midi ?",
+   "rd": "싸 데빵. 뛰 피니 르 라뽀르 아방 미디?",
+   "ko": "그건 봐서. 열두 시 전에 보고서 끝내 줄 거야?",
+   "emotion": "teasing",
+   "note": ""
+  }
+ ]
+}

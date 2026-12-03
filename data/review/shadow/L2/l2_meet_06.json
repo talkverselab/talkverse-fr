@@ -1,0 +1,175 @@
+{
+ "id": "l2_meet_06",
+ "level": "L2",
+ "part": "meet",
+ "title": "저녁 역사 강좌 첫날, 옆자리 카미유와 같은 발표 주제를 두고 서로 물러서지 않는다",
+ "where": "강의실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "tout à l'heure",
+   "turn": 3,
+   "ko": "아까, 조금 전에 — 오늘 조금 앞선 때를 말할 때",
+   "def": "il y a quelques minutes"
+  },
+  {
+   "fr": "Pas encore",
+   "turn": 5,
+   "ko": "아직은 아니야 — 아직 안 된 일을 말할 때",
+   "def": "non, mais ça va venir"
+  },
+  {
+   "fr": "Non merci",
+   "turn": 8,
+   "ko": "아니, 됐어 — 권하는 것을 거절할 때",
+   "def": "je n'en veux pas"
+  },
+  {
+   "fr": "Pourquoi pas",
+   "turn": 11,
+   "ko": "그것도 괜찮겠네 — 제안을 받아들일 때",
+   "def": "oui, c'est une idée"
+  },
+  {
+   "fr": "À propos",
+   "turn": 12,
+   "ko": "그건 그렇고, 참 — 생각난 다른 이야기를 꺼낼 때",
+   "def": "je pense à une chose"
+  }
+ ],
+ "dictee": [
+  5,
+  10
+ ],
+ "must": [
+  "histoire",
+  "peuple",
+  "juif",
+  "dont",
+  "président",
+  "propos"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Salut. Toi aussi, tu dois choisir un sujet pour la semaine prochaine ?",
+   "rd": "쌀뤼. 뚜아 오씨, 뛰 두아 슈아지르 앵 쒸졔 뿌르 라 쓰멘 프로셴?",
+   "ko": "안녕. 너도 다음 주까지 주제 골라야 하지?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ouais. Je pense à l'histoire du peuple juif en France.",
+   "rd": "웨. 쥬 빵쓰 아 리스뚜아르 뒤 뾔쁠 쥐이프 앙 프랑쓰.",
+   "ko": "응. 프랑스의 유대 민족 역사로 할까 해.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Ah non ! C'est mon sujet, ça. Je l'ai demandé au prof tout à l'heure.",
+   "rd": "아 농! 쎄 몽 쒸졔, 싸. 쥬 레 드망데 오 프로프 뚜 따 뢰르.",
+   "ko": "아, 안 돼! 그거 내 주제야. 아까 선생님한테 말씀드렸어.",
+   "emotion": "annoyed",
+   "note": "prof = 선생님"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Sérieux ? Et il a dit oui ?",
+   "rd": "쎄리외? 에 일 라 디 위?",
+   "ko": "진짜? 그래서 된대?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Pas encore. Mais c'est le sujet dont je rêve depuis des mois.",
+   "rd": "빠 장꼬르. 메 쎄 르 쒸졔 동 쥬 레브 드쀠 데 무아.",
+   "ko": "아직은. 근데 몇 달 전부터 꼭 하고 싶던 주제란 말이야.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Moi aussi ! Mon grand-père m'en a parlé toute ma vie.",
+   "rd": "무아 오씨! 몽 그랑 뻬르 망 나 빠를레 뚯뜨 마 비.",
+   "ko": "나도야! 우리 할아버지가 평생 그 이야기를 해 주셨다고.",
+   "emotion": "excited",
+   "note": "grand-père = 할아버지"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Bon. Sinon, tu peux prendre les présidents. C'est bien aussi, les présidents.",
+   "rd": "봉. 씨농, 뛰 뾔 프랑드르 레 프레지당. 쎄 비앵 오씨, 레 프레지당.",
+   "ko": "그래. 아니면 대통령들로 하면 되잖아. 대통령들도 괜찮아.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Les présidents ? Non merci. Prends-les, toi.",
+   "rd": "레 프레지당? 농 메르씨. 프랑 레, 뚜아.",
+   "ko": "대통령? 아니, 됐어. 네가 해.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Et maintenant ?",
+   "rd": "에 맹뜨낭?",
+   "ko": "그럼 이제 어떡해?",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "On le fait à deux. Chacun sa part, et tout le monde est content.",
+   "rd": "옹 르 페 아 되. 샤깽 싸 빠르, 에 뚜 르 몽드 에 꽁땅.",
+   "ko": "둘이 같이 하자. 각자 자기 몫을 맡으면 다들 좋잖아.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "À deux… Pourquoi pas. Mais c'est moi qui parle en premier.",
+   "rd": "아 되… 뿌르꾸아 빠. 메 쎄 무아 끼 빠를르 앙 프르미에.",
+   "ko": "둘이서… 그것도 괜찮겠네. 대신 발표는 내가 먼저 해.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Ça marche. À propos, tu t'appelles comment ?",
+   "rd": "싸 마르슈. 아 프로뽀, 뛰 따뻴 꼬망?",
+   "ko": "좋아. 그건 그렇고, 넌 이름이 뭐야?",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Camille. Et je parle beaucoup, je te préviens.",
+   "rd": "까미유. 에 쥬 빠를르 보꾸, 쥬 뜨 프레비앵.",
+   "ko": "카미유. 그리고 미리 말해 두는데, 나 말 많아.",
+   "emotion": "teasing",
+   "note": "prévenir = 미리 알리다"
+  }
+ ]
+}

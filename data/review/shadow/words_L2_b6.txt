@@ -1,0 +1,55 @@
+205	devenir	되다
+223	tant	그만큼
+228	prêt	준비된
+231	sous	~아래에
+242	retrouver	되찾다
+251	semaine	주
+264	terre	땅, 지구
+271	envoyer	보내다
+278	partie	부분
+283	train	기차
+308	vers	~쪽으로
+317	guerre	전쟁
+326	con	바보
+333	sauver	구하다
+354	film	영화
+357	mademoiselle	아가씨
+370	vérité	진실
+388	bientôt	곧
+391	descendre	내려가다
+412	sinon	그렇지 않으면
+426	lettre	편지, 글자
+443	facile	쉬운
+447	amour	사랑
+463	sécurité	안전
+470	parfois	가끔
+490	bois	나무, 숲
+496	cul	엉덩이(속어)
+501	libre	자유로운
+511	montre	시계
+516	colonel	대령
+529	sale	더러운
+538	expliquer	설명하다
+547	régler	해결하다
+552	salle	방/홀
+564	bienvenu	환영받는
+579	victime	피해자
+588	bordel	엉망
+595	meurtre	살인
+602	agent	요원
+608	bête	어리석은
+617	parole	말
+621	loi	법
+629	ouvert	열린
+633	traiter	다루다
+640	rose	장미
+645	cheveu	머리카락
+652	blesser	다치게 하다
+658	brûler	태우다
+664	majesté	폐하
+670	juge	판사
+682	reposer	쉬다
+693	politique	정치
+702	discuter	의논하다
+712	sonner	울리다
+717	lancer	던지다

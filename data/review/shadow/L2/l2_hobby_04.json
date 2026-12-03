@@ -1,0 +1,179 @@
+{
+ "id": "l2_hobby_04",
+ "level": "L2",
+ "part": "hobby",
+ "title": "위고와 우주선 게임을 같이 하는데 내가 자꾸 우리 편을 쏜다",
+ "where": "위고네 거실, 게임 화면 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "c'est simple",
+   "turn": 1,
+   "ko": "간단해 — 설명을 시작할 때",
+   "def": "ce n'est pas difficile"
+  },
+  {
+   "fr": "Tu viens de",
+   "turn": 5,
+   "ko": "너 방금 ~했어 — venir de + 동사: 막 끝난 일",
+   "def": "tu as fait ça il y a un instant"
+  },
+  {
+   "fr": "La voie est libre",
+   "turn": 9,
+   "ko": "길이 비었어, 가도 돼 — 막는 것이 없을 때",
+   "def": "il n'y a personne devant, on peut passer"
+  },
+  {
+   "fr": "le bon côté",
+   "turn": 12,
+   "ko": "좋은 면 — 나쁜 일에서 좋은 점을 찾을 때",
+   "def": "ce qui est bien dans une mauvaise chose"
+  },
+  {
+   "fr": "de mieux en mieux",
+   "turn": 12,
+   "ko": "점점 더 잘",
+   "def": "mieux chaque fois"
+  }
+ ],
+ "dictee": [
+  5,
+  9
+ ],
+ "must": [
+  "tirer",
+  "vaisseau",
+  "bleu",
+  "gros",
+  "face",
+  "camp",
+  "détruire",
+  "importer",
+  "ligne",
+  "voie"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Bon, c'est simple. Tu tires sur les vaisseaux rouges, pas sur les bleus.",
+   "rd": "봉, 쎄 쌩쁠. 뛰 띠르 쉬르 레 베쏘 루쥬, 빠 쉬르 레 블뢰.",
+   "ko": "자, 간단해. 빨간 우주선만 쏴, 파란 건 쏘지 말고.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Rouges, compris. Et le gros, juste en face ?",
+   "rd": "루쥬, 꽁프리. 에 르 그로, 쥐스뜨 앙 파쓰?",
+   "ko": "빨간 것, 알았어. 바로 앞에 있는 저 큰 건?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Celui-là, non ! C'est notre camp !",
+   "rd": "쓸뤼 라, 농! 쎄 노트르 깡!",
+   "ko": "그건 안 돼! 우리 진영이야!",
+   "emotion": "shout",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Trop tard.",
+   "rd": "트로 따르.",
+   "ko": "너무 늦었어.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Tu viens de détruire notre camp. En une minute. Personne n'a jamais fait ça.",
+   "rd": "뛰 비앵 드 데트뤼르 노트르 깡. 앙 윈 미뉘뜨. 뻬르쏜 나 쟈메 페 싸.",
+   "ko": "너 방금 우리 진영을 부쉈어. 일 분 만에. 그런 사람은 지금껏 없었어.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Il était pas bleu, il était presque vert !",
+   "rd": "일 레떼 빠 블뢰, 일 레떼 프레스끄 베르!",
+   "ko": "파란색 아니었어, 거의 초록색이었다고!",
+   "emotion": "annoyed",
+   "note": "vert = 초록색"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Peu importe la couleur, y avait notre nom écrit dessus !",
+   "rd": "뾔 앵뽀르뜨 라 꿀뢰르, 야베 노트르 농 에크리 드쒸!",
+   "ko": "색깔이 무슨 상관이야, 우리 이름이 쓰여 있었잖아!",
+   "emotion": "tsukkomi",
+   "note": "couleur = 색깔"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Bon, encore une fois. Je reste derrière toi, sur la même ligne.",
+   "rd": "봉, 앙꼬르 윈 푸아. 쥬 레스뜨 데리에르 뚜아, 쉬르 라 멤 리뉴.",
+   "ko": "자, 한 번 더. 네 뒤에, 같은 줄에 붙어 있을게.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Voilà. La voie est libre, avance doucement... Mais pourquoi tu tires ?",
+   "rd": "부알라. 라 부아 에 리브르, 아방쓰 두쓰망… 메 뿌르꾸아 뛰 띠르?",
+   "ko": "그렇지. 길 비었어, 천천히 가… 근데 왜 쏴?",
+   "emotion": "surprised",
+   "note": "avancer = 앞으로 가다"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Y avait un truc qui bougeait devant moi !",
+   "rd": "야베 앵 트뤽 끼 부제 드방 무아!",
+   "ko": "내 앞에서 뭐가 움직였단 말이야!",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "C'était moi ! Tu m'as tiré dans le dos !",
+   "rd": "쎄떼 무아! 뛰 마 띠레 당 르 도!",
+   "ko": "그게 나야! 네가 내 등을 쐈다고!",
+   "emotion": "shout",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Pardon. Regarde le bon côté : je tire de mieux en mieux.",
+   "rd": "빠르동. 르가르드 르 봉 꼬떼, 쥬 띠르 드 미외 장 미외.",
+   "ko": "미안. 좋게 생각해, 나 점점 더 잘 쏘잖아.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Donne-moi cette manette.",
+   "rd": "돈 무아 쎄뜨 마네뜨.",
+   "ko": "그 조종기 이리 내.",
+   "emotion": "annoyed",
+   "note": "manette = 게임 조종기"
+  }
+ ]
+}

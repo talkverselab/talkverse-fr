@@ -1,0 +1,55 @@
+202	putain	젠장
+220	sens	의미, 감각
+226	tirer	당기다, 쏘다
+230	mois	달, 월
+240	gros	뚱뚱한, 큰
+246	oeil	눈
+259	loin	멀리
+268	foutre	하다(속어)
+276	mot	단어
+282	cœur	심장, 마음
+304	sort	운명
+312	genre	종류
+325	plaisir	즐거움
+331	apprendre	배우다
+351	près	가까이
+356	cacher	숨기다
+368	chien	개
+384	battre	때리다
+390	présent	현재의
+407	préparer	준비하다
+420	exactement	정확히
+433	flic	경찰관
+446	cours	수업, 흐름
+462	pleurer	울다
+469	faux	틀린, 가짜의
+484	tel	그러한
+494	prison	감옥
+500	doux	부드러운
+508	second	두 번째의
+515	seigneur	영주/주님
+521	amener	데려오다
+537	face	정면
+541	début	시작
+550	camp	캠프
+562	amoureux	사랑에 빠진
+573	vaisseau	함선
+585	couper	자르다
+594	soldat	군인
+601	effet	효과
+607	connerie	헛소리
+614	américain	미국의
+620	recherche	연구/수색
+627	vérifier	확인하다
+632	baiser	키스
+637	ligne	선
+644	détruire	파괴하다
+651	pute	창녀
+655	chasser	사냥하다
+663	exemple	예
+669	boîte	상자
+672	voie	길
+688	signer	서명하다
+701	importer	중요하다
+710	surveiller	감시하다
+714	bleu	파란

@@ -1,0 +1,189 @@
+{
+ "id": "l2_travel_10",
+ "level": "L2",
+ "part": "travel",
+ "title": "사진과 딴판인 지저분한 숙소, 카미유는 한밤중에 주인에게 따지겠다 하고 나는 그냥 자고 싶다",
+ "where": "여행지 숙소",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "must": [
+  "bienvenu",
+  "salle",
+  "sale",
+  "cheveu",
+  "ouvert",
+  "envoyer",
+  "expliquer",
+  "reposer",
+  "facile",
+  "régler"
+ ],
+ "keys": [
+  {
+   "fr": "Tu parles",
+   "turn": 1,
+   "ko": "퍽이나, 웃기시네 — 말과 실제가 다를 때 비꼬는 말",
+   "def": "c'est pas vrai du tout"
+  },
+  {
+   "fr": "Et alors ?",
+   "turn": 7,
+   "ko": "그래서 뭐? — 그게 무슨 상관이냐고 받아칠 때",
+   "def": "ça change quoi ?"
+  },
+  {
+   "fr": "Trop facile",
+   "turn": 9,
+   "ko": "그건 너무 쉽게 넘어가는 거지 — 상대가 편한 쪽만 고를 때",
+   "def": "tu choisis ce qui t'arrange"
+  },
+  {
+   "fr": "c'est parti",
+   "turn": 11,
+   "ko": "이미 보냈어, 시작됐어 — 벌써 일이 벌어졌을 때",
+   "def": "c'est déjà fait"
+  },
+  {
+   "fr": "tout de suite",
+   "turn": 13,
+   "ko": "지금 바로, 당장",
+   "def": "maintenant, sans attendre"
+  }
+ ],
+ "dictee": [
+  7,
+  8
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Bienvenue, qu'il disait ! Tu parles. Regarde la salle de bain.",
+   "rd": "비앵브뉘, 낄 디제! 뛰 빠를르. 르가르드 라 쌀 드 뱅.",
+   "ko": "환영한다더니! 퍽이나. 욕실 좀 봐.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Elle est un peu sale, ouais.",
+   "rd": "엘 레 땅 뾔 쌀, 웨.",
+   "ko": "좀 더럽긴 하네, 응.",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Un peu ? Y a des cheveux partout ! Et la porte reste ouverte, elle ferme pas.",
+   "rd": "앵 뾔? 야 데 슈뵈 빠르뚜! 에 라 뽀르뜨 레스뜨 우베르뜨, 엘 페름 빠.",
+   "ko": "좀? 사방에 머리카락이야! 문도 열린 채로 안 닫혀.",
+   "emotion": "shout",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "C'est juste pour deux nuits, Camille.",
+   "rd": "쎄 쥐스뜨 뿌르 되 뉘이, 까미유.",
+   "ko": "딱 이틀 밤이잖아, 카미유.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Non. J'envoie un message au propriétaire. Il va nous expliquer ça.",
+   "rd": "농. 쟝부아 앵 메싸쥬 오 프로프리에떼르. 일 바 누 젝스쁠리께 싸.",
+   "ko": "안 돼. 주인한테 메시지 보낼 거야. 이게 뭔지 설명을 들어야겠어.",
+   "emotion": "annoyed",
+   "note": "propriétaire = 집주인"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Il est une heure du matin. Il dort.",
+   "rd": "일 레 뛴 외르 뒤 마땡. 일 도르.",
+   "ko": "지금 새벽 한 시야. 자고 있을걸.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Et alors ? Nous, on peut pas dormir.",
+   "rd": "에 알로르? 누, 옹 뾔 빠 도르미르.",
+   "ko": "그래서 뭐? 우리는 못 자잖아.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Moi, si. J'ai conduit toute la journée, je veux juste me reposer.",
+   "rd": "무아, 씨. 줴 꽁뒤이 뚜뜨 라 쥬르네, 쥬 뵈 쥐스뜨 므 르뽀제.",
+   "ko": "난 잘 수 있어. 하루 종일 운전했어, 그냥 쉬고 싶다고.",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Trop facile. Et demain, tu vas dire que t'as mal dormi.",
+   "rd": "트로 파씰. 에 드맹, 뛰 바 디르 끄 따 말 도르미.",
+   "ko": "그건 너무 쉽게 넘어가는 거지. 그래 놓고 내일은 잠 못 잤다고 할 거잖아.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bon, envoie ton message. Mais sois gentille.",
+   "rd": "봉, 앙부아 똥 메싸쥬. 메 쑤아 쟝띠유.",
+   "ko": "알았어, 메시지 보내. 대신 좋게 말해.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Trop tard, c'est parti. Oh… il répond déjà.",
+   "rd": "트로 따르, 쎄 빠르띠. 오… 일 레뽕 데쟈.",
+   "ko": "늦었어, 이미 보냈어. 어… 벌써 답이 오네.",
+   "emotion": "teasing",
+   "segs": [
+    [
+     "teasing",
+     "Trop tard, c'est parti."
+    ],
+    [
+     "surprised",
+     "Oh… il répond déjà."
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Il dit quoi ?",
+   "rd": "일 디 꾸아?",
+   "ko": "뭐래?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Qu'il monte régler ça tout de suite. Il vit juste en bas.",
+   "rd": "낄 몽뜨 레글레 싸 뚜 드 쒸이뜨. 일 비 쥐스뜨 앙 바.",
+   "ko": "지금 바로 올라와서 해결해 주겠대. 바로 아래층에 산대.",
+   "emotion": "flustered",
+   "note": ""
+  }
+ ]
+}

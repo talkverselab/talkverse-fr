@@ -1,0 +1,177 @@
+{
+ "id": "l2_shop_07",
+ "level": "L2",
+ "part": "shop",
+ "title": "영화관 매점 줄에서 위고가 오늘 볼 영화의 결말을 큰 소리로 말해 버린다",
+ "where": "영화관 매점 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "dont je t'ai parlé",
+   "turn": 2,
+   "ko": "내가 말했던 (그것) — 전에 이야기한 것을 다시 가리킬 때",
+   "def": "je t'ai déjà parlé de ça"
+  },
+  {
+   "fr": "Tu viens de",
+   "turn": 7,
+   "ko": "너 방금 ~했잖아 — 바로 조금 전에 한 일을 말할 때",
+   "def": "tu l'as fait il y a une seconde"
+  },
+  {
+   "fr": "Tout le monde t'entend",
+   "turn": 9,
+   "ko": "다들 네 말 듣고 있어 — 목소리를 낮추라고 할 때",
+   "def": "tu parles trop fort"
+  },
+  {
+   "fr": "J'ai honte",
+   "turn": 11,
+   "ko": "창피해 — 남 앞에서 부끄러울 때",
+   "def": "je me sens mal devant les gens"
+  },
+  {
+   "fr": "pour me faire pardonner",
+   "turn": 12,
+   "ko": "미안하니까, 사과하는 뜻으로 — 잘못을 갚으려고 무언가 해 줄 때",
+   "def": "parce que je regrette"
+  }
+ ],
+ "dictee": [
+  7,
+  11
+ ],
+ "must": [
+  "place",
+  "dont",
+  "capitaine",
+  "public",
+  "scène",
+  "voler",
+  "arme",
+  "honte"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "T'as les places ?",
+   "rd": "따 레 쁠라쓰?",
+   "ko": "표 샀어?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Ouais, deux places au milieu. Tu vas voir, c'est le film dont je t'ai parlé.",
+   "rd": "웨, 되 쁠라쓰 오 밀리외. 뛰 바 부아르, 쎄 르 필므 동 쥬 떼 빠를레.",
+   "ko": "응, 가운데 두 자리. 두고 봐, 내가 말했던 그 영화야.",
+   "emotion": "excited",
+   "note": "milieu = 가운데"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Celui avec le capitaine ? Tu me racontes rien, hein.",
+   "rd": "쓸뤼 아베끄 르 까삐뗀? 뛰 므 라꽁뜨 리앵, 앵.",
+   "ko": "선장 나오는 그거? 나한테 아무 말도 하지 마, 알았지?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Promis. Je te dis juste que le public adore la dernière scène.",
+   "rd": "프로미. 쥬 뜨 디 쥐스뜨 끄 르 쀠블리끄 아도르 라 데르니에르 쎈.",
+   "ko": "약속. 사람들이 마지막 장면을 엄청 좋아한다는 것만 말할게.",
+   "emotion": "amused",
+   "note": "adorer = 아주 좋아하다"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Hugo…",
+   "rd": "위고…",
+   "ko": "위고…",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Quoi ? Je dis pas que c'est le capitaine qui vole l'arme !",
+   "rd": "꾸아? 쥬 디 빠 끄 쎄 르 까삐뗀 끼 볼 라름!",
+   "ko": "왜? 무기를 훔친 게 선장이라는 말은 안 했잖아!",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Mais non ! Tu viens de me raconter la fin !",
+   "rd": "메 농! 뛰 비앵 드 므 라꽁떼 라 팽!",
+   "ko": "아, 진짜! 너 방금 결말 다 말했잖아!",
+   "emotion": "shout",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Oups. Mais attends, c'est pas le plus important. Il y a aussi sa sœur qui…",
+   "rd": "웁쓰. 메 아땅, 쎄 빠 르 쁠뤼 쟁뽀르땅. 일 리 아 오씨 싸 쐬르 끼…",
+   "ko": "앗. 근데 잠깐, 그게 제일 중요한 건 아니야. 그 사람 여동생도 있는데…",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Stop ! Tout le monde t'entend. Regarde derrière nous.",
+   "rd": "스똡! 뚜 르 몽드 땅땅. 르가르드 데리에르 누.",
+   "ko": "그만! 다들 네 말 듣고 있어. 우리 뒤 좀 봐.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Ah ouais… Pardon, tout le monde ! J'ai rien dit, le capitaine est très gentil !",
+   "rd": "아 웨… 빠르동, 뚜 르 몽드! 졔 리앵 디, 르 까삐뗀 에 트레 쟝띠!",
+   "ko": "아, 그러네… 여러분, 죄송합니다! 저 아무 말도 안 했어요, 선장은 아주 착한 사람이에요!",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "J'ai honte. J'ai vraiment honte.",
+   "rd": "졔 옹뜨. 졔 브레망 옹뜨.",
+   "ko": "창피해. 진짜 창피하다.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Allez, je t'offre le pop-corn. Un grand, pour me faire pardonner.",
+   "rd": "알레, 쥬 또프르 르 뽑꼬른. 앵 그랑, 뿌르 므 페르 빠르도네.",
+   "ko": "자, 팝콘은 내가 살게. 미안하니까 큰 걸로.",
+   "emotion": "gentle",
+   "note": "pop-corn = 팝콘"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Un très grand. Et tu dis plus un mot jusqu'à la fin.",
+   "rd": "앵 트레 그랑. 에 뛰 디 쁠뤼 장 모 쥐스까 라 팽.",
+   "ko": "아주 큰 걸로. 그리고 끝날 때까지 한마디도 하지 마.",
+   "emotion": "annoyed",
+   "note": ""
+  }
+ ]
+}

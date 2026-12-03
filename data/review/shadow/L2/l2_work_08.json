@@ -1,0 +1,168 @@
+{
+ "id": "l2_work_08",
+ "level": "L2",
+ "part": "work",
+ "title": "점심시간, 새 법 뉴스를 꺼낸 카미유와 또 정치 얘기로 붙을 뻔한다",
+ "where": "회사 휴게실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "must": [
+  "loi",
+  "bête",
+  "politique",
+  "libre",
+  "discuter",
+  "traiter",
+  "vérité",
+  "parole"
+ ],
+ "keys": [
+  {
+   "fr": "Tu m'as traitée d'enfant",
+   "turn": 5,
+   "ko": "네가 나를 애 취급했잖아 — 상대가 나를 뭐라고 불렀는지 따질 때",
+   "def": "tu as dit que j'étais une enfant"
+  },
+  {
+   "fr": "C'est pas pareil",
+   "turn": 6,
+   "ko": "그건 다르지 — 같은 얘기가 아니라고 받아칠 때",
+   "def": "c'est pas la même chose"
+  },
+  {
+   "fr": "pour ou contre",
+   "turn": 7,
+   "ko": "찬성이야 반대야 — 어느 쪽인지 물을 때",
+   "def": "d'accord ou pas d'accord"
+  },
+  {
+   "fr": "Pour une fois",
+   "turn": 10,
+   "ko": "웬일로, 이번만은 — 드문 일이라고 놀랄 때",
+   "def": "ça arrive pas souvent"
+  },
+  {
+   "fr": "Je te donne ma parole",
+   "turn": 12,
+   "ko": "내가 약속할게 — 꼭 그렇게 된다고 장담할 때",
+   "def": "je te le promets"
+  }
+ ],
+ "dictee": [
+  6,
+  10
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "T'as vu la nouvelle loi ? Franchement, c'est bête.",
+   "rd": "따 뷔 라 누벨 루아? 프랑슈망, 쎄 벳.",
+   "ko": "새로 나온 법 봤어? 솔직히 바보 같아.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ah non. On parle pas de politique au travail.",
+   "rd": "아 농. 옹 빠를르 빠 드 뽈리띠끄 오 트라바이.",
+   "ko": "아, 안 돼. 회사에서 정치 얘기는 안 하기로 했잖아.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Pourquoi ? On est libres de discuter, non ?",
+   "rd": "뿌르꾸아? 오 네 리브르 드 디스뀌떼, 농?",
+   "ko": "왜? 얘기하는 건 우리 자유잖아, 아니야?",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Parce que la dernière fois, tu m'as plus parlé pendant deux jours.",
+   "rd": "빠르쓰 끄 라 데르니에르 푸아, 뛰 마 쁠뤼 빠를레 빵당 되 쥬르.",
+   "ko": "지난번에 네가 이틀 동안 나한테 말도 안 했으니까.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Normal. Tu m'as traitée d'enfant !",
+   "rd": "노르말. 뛰 마 트레떼 당팡!",
+   "ko": "당연하지. 네가 나를 애 취급했잖아!",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "J'ai dit que t'écoutais pas. C'est pas pareil.",
+   "rd": "줴 디 끄 떼꾸떼 빠. 쎄 빠 빠레이.",
+   "ko": "난 네가 안 듣는다고 했지. 그건 다르지.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Je t'écoute, là. Vas-y, dis-moi la vérité : t'es pour ou contre ?",
+   "rd": "쥬 떼꾸뜨, 라. 바 지, 디 무아 라 베리떼, 떼 뿌르 우 꽁트르?",
+   "ko": "지금 듣고 있잖아. 자, 솔직히 말해 봐. 찬성이야 반대야?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Contre.",
+   "rd": "꽁트르.",
+   "ko": "반대.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Sérieux ? Moi aussi !",
+   "rd": "쎄리외? 무아 오씨!",
+   "ko": "진짜? 나도!",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Attends… On est d'accord ? Pour une fois ?",
+   "rd": "아땅… 오 네 다꼬르? 뿌르 윈 푸아?",
+   "ko": "잠깐… 우리 의견이 같아? 웬일로?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Ouais. C'est un peu triste, non ? J'avais plein de choses à te dire.",
+   "rd": "웨. 쎄 땅 뾔 트리스뜨, 농? 쟈베 쁠랭 드 쇼즈 아 뜨 디르.",
+   "ko": "응. 좀 허무하지 않아? 너한테 할 말 잔뜩 준비했는데.",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "T'inquiète. Je te donne ma parole : demain, on sera pas d'accord.",
+   "rd": "땡끼에뜨. 쥬 뜨 돈 마 빠롤, 드맹, 옹 쓰라 빠 다꼬르.",
+   "ko": "걱정 마. 내가 약속할게, 내일은 또 안 맞을 거야.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

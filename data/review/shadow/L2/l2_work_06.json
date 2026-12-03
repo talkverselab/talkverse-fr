@@ -1,0 +1,178 @@
+{
+ "id": "l2_work_06",
+ "level": "L2",
+ "part": "work",
+ "title": "역사 발표 전날, 테오는 자기가 맡은 대령의 편지를 아직 읽지도 않았다",
+ "where": "학교 도서관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "must": [
+  "prêt",
+  "guerre",
+  "lettre",
+  "colonel",
+  "expliquer",
+  "bientôt",
+  "vérité",
+  "semaine",
+  "envoyer"
+ ],
+ "keys": [
+  {
+   "fr": "au moins",
+   "turn": 3,
+   "ko": "적어도 — 최소한 이것만은 했냐고 따질 때",
+   "def": "c'est le minimum"
+  },
+  {
+   "fr": "Pas encore",
+   "turn": 4,
+   "ko": "아직 — 아직 안 했다고 할 때",
+   "def": "pas pour le moment"
+  },
+  {
+   "fr": "du coup",
+   "turn": 8,
+   "ko": "그러면, 그러니까 — 앞말을 받아 결론을 말할 때",
+   "def": "alors, donc"
+  },
+  {
+   "fr": "Ça fait une semaine que",
+   "turn": 9,
+   "ko": "~한 지 일주일 됐어 — 얼마나 오래됐는지 따질 때",
+   "def": "depuis une semaine"
+  },
+  {
+   "fr": "Ça marche",
+   "turn": 12,
+   "ko": "그럼 됐지? 좋아 — 제안하거나 받아들일 때",
+   "def": "d'accord"
+  }
+ ],
+ "dictee": [
+  3,
+  9
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Théo, t'es prêt pour demain ? On parle de la guerre à dix heures.",
+   "rd": "떼오, 떼 프레 뿌르 드맹? 옹 빠를르 들 라 게르 아 디 죄르.",
+   "ko": "테오, 내일 준비됐어? 우리 열 시에 전쟁 발표야.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Presque.",
+   "rd": "프레스끄.",
+   "ko": "거의.",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Presque ? Ta partie, c'est la lettre du colonel. Tu l'as lue, au moins ?",
+   "rd": "프레스끄? 따 빠르띠, 쎄 라 레트르 뒤 꼴로넬. 뛰 라 뤼, 오 무앵?",
+   "ko": "거의? 네 부분은 대령의 편지잖아. 읽기는 했어, 적어도?",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Pas encore. Mais je vais tout expliquer sans papier, c'est plus vivant.",
+   "rd": "빠 장꼬르. 메 쥬 베 뚜 떽스쁠리께 쌍 빠삐에, 쎄 쁠뤼 비방.",
+   "ko": "아직. 근데 난 종이 없이 다 설명할 거야, 그게 더 생생하잖아.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Sans papier ? Tu sais même pas pourquoi il écrit cette lettre !",
+   "rd": "쌍 빠삐에? 뛰 쎄 멤 빠 뿌르꾸아 일 레크리 쎗 레트르!",
+   "ko": "종이 없이? 넌 그 사람이 왜 그 편지를 쓰는지도 모르잖아!",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Si. Il écrit à sa femme parce que la guerre est bientôt finie.",
+   "rd": "씨. 일 레크리 아 싸 팜 빠르쓰 끄 라 게르 에 비앵또 피니.",
+   "ko": "알아. 전쟁이 곧 끝나니까 아내한테 쓰는 거지.",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Non ! Il lui dit la vérité : il va pas rentrer.",
+   "rd": "농! 일 뤼이 디 라 베리떼, 일 바 빠 랑트레.",
+   "ko": "아니거든! 아내한테 사실대로 말하는 거야, 자긴 못 돌아간다고.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Ah ouais… C'est pas la même histoire, du coup.",
+   "rd": "아 웨… 쎄 빠 라 멤 이스뚜아르, 뒤 꾸.",
+   "ko": "아 그래… 그러면 얘기가 완전 다르네.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Ça fait une semaine que je t'ai tout envoyé !",
+   "rd": "싸 페 윈 쓰멘 끄 쥬 떼 뚜 땅부아예!",
+   "ko": "내가 너한테 다 보내 준 지 일주일이야!",
+   "emotion": "shout",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Je sais. Je lis tout ce soir, promis.",
+   "rd": "쥬 쎄. 쥬 리 뚜 쓰 쑤아르, 프로미.",
+   "ko": "알아. 오늘 저녁에 다 읽을게, 약속.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Ce soir, tu sors avec Hugo.",
+   "rd": "쓰 쑤아르, 뛰 쏘르 아벡 위고.",
+   "ko": "오늘 저녁엔 너 위고랑 나가잖아.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Bon, alors tu fais ma partie, et moi je tiens la lettre. Ça marche ?",
+   "rd": "봉, 알로르 뛰 페 마 빠르띠, 에 무아 쥬 띠앵 라 레트르. 싸 마르슈?",
+   "ko": "좋아, 그럼 내 부분은 네가 하고, 난 편지를 들고 있을게. 됐지?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Tu tiens la lettre… D'accord. Mais dans le bon sens, s'il te plaît.",
+   "rd": "뛰 띠앵 라 레트르… 다꼬르. 메 당 르 봉 쌍스, 씰 뜨 쁠레.",
+   "ko": "편지를 들고 있겠다… 그래. 대신 거꾸로 들지나 마, 제발.",
+   "emotion": "tsukkomi",
+   "note": ""
+  }
+ ]
+}

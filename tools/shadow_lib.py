@@ -19,7 +19,7 @@ FORMS = {'as': 'avoir', 'ai': 'avoir', 'a': 'avoir', 'ont': 'avoir', 'avez': 'av
          'sors': 'sortir', 'sort': 'sortir', 'dors': 'dormir', 'dort': 'dormir', 'dis': 'dire', 'dit': 'dire', 'dites': 'dire', 'vois': 'voir', 'voit': 'voir', 'vu': 'voir',
          'crois': 'croire', 'croit': 'croire', 'mets': 'mettre', 'met': 'mettre', 'mis': 'mettre', 'attends': 'attendre', 'attend': 'attendre', 'entends': 'entendre',
          'réponds': 'répondre', 'perds': 'perdre', 'perdu': 'perdre', 'connais': 'connaître', 'connaît': 'connaître', 'lis': 'lire', 'lit': 'lire', 'écris': 'écrire',
-         'bois': 'boire', 'boit': 'boire', 'reçois': 'recevoir', 'sens': 'sentir', 'sent': 'sentir', 'ouvre': 'ouvrir', 'ouvert': 'ouvrir', 'eu': 'avoir', 'tu': 'tu', 'pu': 'pouvoir', 'parce': 'parce que', 'rends': 'rendre', 'rend': 'rendre', 'rendu': 'rendre', 'reviens': 'revenir', 'revient': 'revenir', 'fini': 'finir', 'finis': 'finir', 'finit': 'finir', 'tues': 'tuer', 'tue': 'tuer', 'arrête': 'arrêter', 'arrêtes': 'arrêter', 'essaie': 'essayer', 'essaies': 'essayer', 'dieu': 'dieu',
+         'bois': 'boire', 'boit': 'boire', 'reçois': 'recevoir', 'sens': 'sentir', 'sent': 'sentir', 'ouvre': 'ouvrir', 'ouvert': 'ouvrir', 'eu': 'avoir', 'tu': 'tu', 'pu': 'pouvoir', 'parce': 'parce que', 'œil': 'oeil', 'yeux': 'oeil', 'cœur': 'coeur', 'sœur': 'soeur', 'rends': 'rendre', 'rend': 'rendre', 'rendu': 'rendre', 'reviens': 'revenir', 'revient': 'revenir', 'fini': 'finir', 'finis': 'finir', 'finit': 'finir', 'tues': 'tuer', 'tue': 'tuer', 'arrête': 'arrêter', 'arrêtes': 'arrêter', 'essaie': 'essayer', 'essaies': 'essayer', 'dieu': 'dieu',
          'belle': 'beau', 'bel': 'beau', 'nouvelle': 'nouveau', 'nouvel': 'nouveau', 'vieille': 'vieux', 'folle': 'fou', 'bonne': 'bon', 'gentille': 'gentil', 'toute': 'tout', 'tous': 'tout', 'toutes': 'tout'}
 
 
@@ -51,7 +51,8 @@ def toks(s):
             continue
         if w in INTJ:                      # 감탄사는 순위표에서 뺐지만 구어에 쓰는 말 — 아는 낱말(1위)로 친다
             out.append((w, 1)); continue
-        cands = [FORMS.get(w), x.lemma_.lower(), FIX.get(w), w, FIX.get(x.lemma_.lower())] + guess(w)
+        noun = [w] if x.pos_ == 'NOUN' and w in RANK and w not in ('est', 'a', 'as', 'es', 'suis', 'fait', 'dit', 'vu', 'pu', 'tu') else []   # 명사로 쓰인 lit·bois·part·sens·partie 는 동사 활용형으로 보지 않는다
+        cands = noun + [FORMS.get(w), x.lemma_.lower(), FIX.get(w), w, FIX.get(x.lemma_.lower())] + guess(w)
         k = next((RANK[c] for c in cands if c and c in RANK), 0)
         if x.pos_ == 'PROPN' and not (k and (x.is_sent_start or x.text.islower() or w in FORMS)):   # 문장 첫 낱말이 고유명사로 잘못 잡히는 것은 살린다
             continue

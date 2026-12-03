@@ -1,0 +1,180 @@
+{
+ "id": "l2_shop_05",
+ "level": "L2",
+ "part": "shop",
+ "title": "꽃집에서 부모님께 드릴 크리스마스 꽃을 사려는데 주인은 자꾸 사랑 이야기로 몰고 간다",
+ "where": "꽃집",
+ "speakers": {
+  "A": "{name}",
+  "C": "Fleuriste"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "Je peux vous aider",
+   "turn": 1,
+   "ko": "도와드릴까요? — 가게에서 손님을 맞을 때",
+   "def": "vous cherchez quelque chose ?"
+  },
+  {
+   "fr": "pas trop cher",
+   "turn": 2,
+   "ko": "너무 비싸지 않은 — 값을 정해 두고 찾을 때",
+   "def": "avec un petit prix"
+  },
+  {
+   "fr": "Je les prends",
+   "turn": 6,
+   "ko": "이걸로 할게요 — 살 물건을 정했을 때",
+   "def": "je veux acheter ça"
+  },
+  {
+   "fr": "Ça vous va",
+   "turn": 10,
+   "ko": "이러면 괜찮으세요? — 상대 마음에 드는지 물을 때",
+   "def": "vous êtes d'accord ?"
+  },
+  {
+   "fr": "Je vous dois combien",
+   "turn": 12,
+   "ko": "얼마 드리면 돼요? — 값을 치르려고 물을 때",
+   "def": "combien je paie ?"
+  }
+ ],
+ "dictee": [
+  6,
+  12
+ ],
+ "must": [
+  "aider",
+  "fleur",
+  "noël",
+  "parent",
+  "plutôt",
+  "blanc",
+  "tenir",
+  "magnifique",
+  "content",
+  "triste",
+  "histoire"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonjour ! Je peux vous aider ?",
+   "rd": "봉쥬르! 쥬 뾔 부 제데?",
+   "ko": "어서 오세요! 도와드릴까요?",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonjour. Je cherche des fleurs pour Noël. Quelque chose de joli, mais pas trop cher.",
+   "rd": "봉쥬르. 쥬 셰르슈 데 플뢰르 뿌르 노엘. 껠끄 쇼즈 드 죨리, 메 빠 트로 셰르.",
+   "ko": "안녕하세요. 크리스마스에 줄 꽃을 찾는데요. 예쁘면서 너무 비싸지 않은 걸로요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Pour Noël ? Alors des roses rouges ! L'amour à Noël, c'est tellement beau.",
+   "rd": "뿌르 노엘? 알로르 데 로즈 루쥬! 라무르 아 노엘, 쎄 뗄망 보.",
+   "ko": "크리스마스요? 그럼 빨간 장미죠! 크리스마스의 사랑, 얼마나 아름다워요.",
+   "emotion": "excited",
+   "note": "rose = 장미"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Pour mes parents.",
+   "rd": "뿌르 메 빠랑.",
+   "ko": "부모님 드릴 건데요.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Ah, pardon ! Alors plutôt ces fleurs blanches. Elles tiennent deux semaines.",
+   "rd": "아, 빠르동! 알로르 쁠뤼또 쎄 플뢰르 블랑슈. 엘 띠엔 되 쓰멘.",
+   "ko": "아, 죄송해요! 그럼 이 흰 꽃이 낫겠네요. 이 주일은 가요.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Elles sont magnifiques. Je les prends.",
+   "rd": "엘 쏭 마니피끄. 쥬 레 프랑.",
+   "ko": "정말 예쁘네요. 이걸로 할게요.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Très bien. Et sur la carte, j'écris quoi ? Avec tout mon amour ?",
+   "rd": "트레 비앵. 에 쒸르 라 까르뜨, 졔크리 꾸아? 아베끄 뚜 모 나무르?",
+   "ko": "좋아요. 카드에는 뭐라고 쓸까요? 내 모든 사랑을 담아?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Non ! Juste joyeux Noël, s'il vous plaît.",
+   "rd": "농! 쥐스뜨 쥬아이외 노엘, 씰 부 쁠레.",
+   "ko": "아니요! 그냥 메리 크리스마스라고만 써 주세요.",
+   "emotion": "tsukkomi",
+   "note": "joyeux = 즐거운"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Vraiment ? C'est un peu triste, pour des parents.",
+   "rd": "브레망? 쎄 땡 뾔 트리스뜨, 뿌르 데 빠랑.",
+   "ko": "정말요? 부모님께 드리는 건데 좀 쓸쓸하네요.",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bon… Joyeux Noël, je vous aime. Ça vous va ?",
+   "rd": "봉… 쥬아이외 노엘, 쥬 부 젬. 싸 부 바?",
+   "ko": "그럼… 메리 크리스마스, 사랑해요. 이러면 됐어요?",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Parfait ! Ils vont être contents. Vous voyez, c'est quand même une histoire d'amour.",
+   "rd": "빠르페! 일 봉 떼트르 꽁땅. 부 부아예, 쎄 깡 멤 윈 니스뚜아르 다무르.",
+   "ko": "딱 좋아요! 기뻐하실 거예요. 보세요, 그래도 결국 사랑 이야기잖아요.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Si vous voulez. Je vous dois combien ?",
+   "rd": "씨 부 불레. 쥬 부 두아 꽁비앵?",
+   "ko": "그렇다고 해 두죠. 얼마 드리면 돼요?",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Vingt euros. Et la carte, c'est cadeau.",
+   "rd": "뱅 뙤로. 에 라 까르뜨, 쎄 까도.",
+   "ko": "이십 유로요. 카드는 그냥 드릴게요.",
+   "emotion": "gentle",
+   "note": "cadeau = 선물, 공짜 · vingt = 스물"
+  }
+ ]
+}

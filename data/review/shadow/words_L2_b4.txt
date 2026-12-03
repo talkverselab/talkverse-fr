@@ -1,0 +1,56 @@
+199	tenir	쥐다
+217	part	몫
+225	chance	행운
+229	aider	돕다
+233	place	자리, 광장
+244	compte	계좌, 계산
+255	attention	주의
+266	chéri	자기, 사랑하는
+272	possible	가능한
+281	histoire	이야기, 역사
+301	mauvais	나쁜
+310	corps	몸
+323	retourner	돌아가다
+328	content	기쁜
+336	dont	그것의
+355	plutôt	오히려
+367	arme	무기
+377	voler	날다, 훔치다
+389	parent	부모
+399	lit	침대
+414	gueule	주둥이(속어)
+427	blanc	흰
+444	dessus	위에
+458	terminer	끝내다
+467	humain	인간의
+479	reprendre	다시 잡다
+493	capitaine	선장, 대위
+497	ordre	명령, 질서
+507	utiliser	사용하다
+512	réussir	성공하다
+517	propos	화제
+533	marcher	걷다
+540	tranquille	조용한
+548	conduire	운전하다
+558	maître	주인/스승
+567	président	대통령
+583	ceci	이것
+593	mission	임무
+600	dossier	서류철
+603	triste	슬픈
+611	groupe	그룹
+619	magnifique	훌륭한
+625	dégager	치우다
+630	scène	장면/무대
+635	peuple	민족
+641	système	시스템
+649	fermer	닫다
+654	public	대중
+662	juif	유대인의
+665	noël	크리스마스
+671	honte	부끄러움
+684	mener	이끌다
+699	reine	여왕
+707	chier	똥 싸다
+713	fleur	꽃
+718	saint	성인

@@ -1,0 +1,180 @@
+{
+ "id": "l2_hobby_05",
+ "level": "L2",
+ "part": "hobby",
+ "title": "저녁 역사 강좌에서 영화에서 본 대로 대답했다가 선생님께 바로잡힌다",
+ "where": "시민 강좌 교실, 저녁",
+ "speakers": {
+  "A": "{name}",
+  "C": "Professeur"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "au fond",
+   "turn": 1,
+   "ko": "뒤쪽에, 안쪽에 — 교실·방의 맨 뒤",
+   "def": "à l'arrière de la salle"
+  },
+  {
+   "fr": "Je vois",
+   "turn": 5,
+   "ko": "알겠네요, 그렇군요 — 사정을 알아챘을 때",
+   "def": "je comprends maintenant"
+  },
+  {
+   "fr": "du début à la fin",
+   "turn": 5,
+   "ko": "처음부터 끝까지",
+   "def": "tout, sans exception"
+  },
+  {
+   "fr": "Sans doute",
+   "turn": 9,
+   "ko": "아마 그렇겠죠",
+   "def": "c'est probablement vrai"
+  },
+  {
+   "fr": "C'est dommage",
+   "turn": 10,
+   "ko": "아쉽네요, 안타깝네요",
+   "def": "c'est triste, on aimerait autre chose"
+  }
+ ],
+ "dictee": [
+  5,
+  7
+ ],
+ "must": [
+  "soldat",
+  "américain",
+  "apprendre",
+  "exemple",
+  "faux",
+  "début",
+  "cours",
+  "vérifier",
+  "recherche",
+  "plaisir",
+  "mois"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Alors, qui peut me dire comment cette guerre a commencé ? Vous, au fond ?",
+   "rd": "알로르, 끼 뾔 므 디르 꼬망 쎄뜨 게르 아 꼬망쎄? 부, 오 퐁?",
+   "ko": "자, 이 전쟁이 어떻게 시작됐는지 말해 볼 분? 뒤에 계신 분?",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Moi ? Euh... Un soldat américain a volé une carte, je crois.",
+   "rd": "무아? 외… 앵 쏠다 아메리깽 아 볼레 윈 까르뜨, 쥬 크루아.",
+   "ko": "저요? 어… 미국 병사가 지도를 훔쳐서였던 것 같은데요.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Une carte. Vous avez appris ça où ?",
+   "rd": "윈 까르뜨. 부 자베 자프리 싸 우?",
+   "ko": "지도라. 그건 어디서 배우셨죠?",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Dans un film. Un très bon film.",
+   "rd": "당 장 필므. 앵 트레 봉 필므.",
+   "ko": "영화에서요. 아주 좋은 영화였어요.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Je vois. C'est un bel exemple, mais c'est faux du début à la fin.",
+   "rd": "쥬 부아. 쎄 땡 벨 에그장쁠, 메 쎄 포 뒤 데뷔 아 라 팽.",
+   "ko": "그렇군요. 좋은 예이긴 한데, 처음부터 끝까지 틀렸습니다.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Même le soldat ?",
+   "rd": "멤 르 쏠다?",
+   "ko": "병사도요?",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Surtout le soldat. Dans ce cours, on vérifie d'abord, on parle après.",
+   "rd": "쉬르뚜 르 쏠다. 당 쓰 꾸르, 옹 베리피 다보르, 옹 빠를 아프레.",
+   "ko": "병사가 특히요. 이 수업에서는 먼저 확인하고, 말은 그다음에 합니다.",
+   "emotion": "stiff",
+   "note": "d'abord = 먼저"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Mais le film était plus simple que vos livres...",
+   "rd": "메 르 필므 에떼 쁠뤼 쌩쁠 끄 보 리브르…",
+   "ko": "그래도 선생님 책보다는 영화가 쉬웠는데요…",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Sans doute. Mes livres n'ont pas de musique, et personne ne s'embrasse à la fin.",
+   "rd": "쌍 두뜨. 메 리브르 농 빠 드 뮈지끄, 에 뻬르쏜 느 쌍브라쓰 아 라 팽.",
+   "ko": "그렇겠죠. 제 책에는 음악도 없고, 끝에 입 맞추는 사람도 없으니까요.",
+   "emotion": "teasing",
+   "note": "s'embrasser = 입 맞추다"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "C'est dommage. Avec ça, on apprend plus vite.",
+   "rd": "쎄 도마쥬. 아베끄 싸, 옹 나프랑 쁠뤼 비뜨.",
+   "ko": "아쉽네요. 그런 게 있으면 더 빨리 배우는데.",
+   "emotion": "amused",
+   "note": "dommage = 아쉬운 일"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Très bien. Pour la semaine prochaine, vous me faites une recherche sur ce film.",
+   "rd": "트레 비앵. 뿌르 라 쓰멘 프로셴, 부 므 페뜨 윈 르셰르슈 쉬르 쓰 필므.",
+   "ko": "좋습니다. 다음 주까지 그 영화에 대해 조사를 해 오세요.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Sur le film ? Avec plaisir !",
+   "rd": "쉬르 르 필므? 아베끄 쁠레지르!",
+   "ko": "영화에 대해서요? 기꺼이요!",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Sur tout ce qui est faux dedans. Ça va vous prendre un mois.",
+   "rd": "쉬르 뚜 쓰 끼 에 포 드당. 싸 바 부 프랑드르 앵 무아.",
+   "ko": "그 안에서 틀린 것 전부에 대해서요. 한 달은 걸리실 겁니다.",
+   "emotion": "teasing",
+   "note": "dedans = 그 안에"
+  }
+ ]
+}

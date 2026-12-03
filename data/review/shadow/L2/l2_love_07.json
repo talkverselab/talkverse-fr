@@ -1,0 +1,172 @@
+{
+ "id": "l2_love_07",
+ "level": "L2",
+ "part": "love",
+ "title": "박물관에서 그림 이야기를 들려주던 낯선 사람이 알고 보니 직원이 아니다",
+ "where": "박물관 전시실, 옛 그림 앞",
+ "speakers": {
+  "A": "{name}",
+  "C": "Inconnu"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "à cause d'",
+   "turn": 1,
+   "ko": "~ 때문에 — 안 좋은 일의 원인을 말할 때",
+   "def": "parce qu'il y a eu"
+  },
+  {
+   "fr": "en effet",
+   "turn": 7,
+   "ko": "과연, 정말로 그렇죠 — 상대 말을 받아 그렇다고 할 때",
+   "def": "c'est vrai, oui"
+  },
+  {
+   "fr": "pour le plaisir",
+   "turn": 8,
+   "ko": "재미로, 그냥 좋아서",
+   "def": "juste parce que ça vous amuse"
+  },
+  {
+   "fr": "Vous aviez l'air de",
+   "turn": 9,
+   "ko": "~하시는 것처럼 보였어요 — avoir l'air de",
+   "def": "on voyait que, je crois"
+  },
+  {
+   "fr": "à présent",
+   "turn": 10,
+   "ko": "이제, 지금은",
+   "def": "maintenant"
+  }
+ ],
+ "dictee": [
+  9,
+  11
+ ],
+ "must": [
+  "seigneur",
+  "face",
+  "faux",
+  "camp",
+  "tel",
+  "effet",
+  "vérifier",
+  "importer",
+  "plaisir",
+  "exactement",
+  "présent",
+  "exemple"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Vous voyez le seigneur, en face de vous ? Il a perdu cette guerre à cause d'une lettre.",
+   "rd": "부 부아예 르 쎄녀르, 앙 파쓰 드 부? 일 라 뻬르뒤 쎄뜨 게르 아 꼬즈 뒨 레트르.",
+   "ko": "앞에 있는 저 영주 보이시죠? 편지 한 통 때문에 이 전쟁에서 졌답니다.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Une lettre ?",
+   "rd": "윈 레트르?",
+   "ko": "편지요?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Une fausse lettre d'amour. Il est parti retrouver la dame, et son camp est resté vide.",
+   "rd": "윈 포쓰 레트르 다무르. 일 레 빠르띠 르트루베 라 담, 에 쏭 깡 에 레스떼 비드.",
+   "ko": "가짜 연애편지였죠. 그 부인을 만나러 떠났고, 진영은 텅 비어 버렸어요.",
+   "emotion": "amused",
+   "note": "vide = 텅 빈"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "C'est fou, une telle histoire. Vous travaillez ici depuis longtemps ?",
+   "rd": "쎄 푸, 윈 뗄 이스뚜아르. 부 트라바예 이씨 드쀠 롱땅?",
+   "ko": "그런 이야기가 있다니 놀랍네요. 여기서 일하신 지 오래되셨어요?",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Moi ? Je ne travaille pas ici.",
+   "rd": "무아? 쥬 느 트라바유 빠 이씨.",
+   "ko": "저요? 저 여기서 일 안 하는데요.",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Pardon ? Mais alors, tout ce que vous m'avez raconté...",
+   "rd": "빠르동? 메 알로르, 뚜 쓰 끄 부 마베 라꽁떼…",
+   "ko": "네? 그럼 저한테 해 주신 얘기는 전부…",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Est peut-être faux, en effet. Je n'ai rien vérifié.",
+   "rd": "에 뾔 떼트르 포, 앙 네페. 쥬 네 리앵 베리피에.",
+   "ko": "틀렸을 수도 있죠, 정말로. 확인해 본 건 하나도 없어요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Vous racontez n'importe quoi aux gens, comme ça, pour le plaisir ?",
+   "rd": "부 라꽁떼 냉뽀르뜨 꾸아 오 쟝, 꼼 싸, 뿌르 르 쁠레지르?",
+   "ko": "사람들한테 그냥 재미로 아무 말이나 지어내서 하세요?",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Pas à tout le monde. Vous aviez l'air de vous ennuyer devant ce tableau.",
+   "rd": "빠 아 뚜 르 몽드. 부 자비에 레르 드 부 장뉘예 드방 쓰 따블로.",
+   "ko": "아무한테나 그러진 않아요. 이 그림 앞에서 심심해 보이셔서요.",
+   "emotion": "shy",
+   "note": "avoir l'air = ~처럼 보이다 · s'ennuyer = 심심해하다 · tableau = 그림"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Exactement. Et à présent, je veux connaître la suite de l'histoire.",
+   "rd": "에그작뜨망. 에 아 프레장, 쥬 뵈 꼬네트르 라 쉬뜨 드 리스뚜아르.",
+   "ko": "맞아요. 그런데 이제는 그 이야기 뒷부분이 궁금하네요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "La suite, je la raconte seulement autour d'un café.",
+   "rd": "라 쉬뜨, 쥬 라 라꽁뜨 쐴망 오뚜르 댕 까페.",
+   "ko": "뒷이야기는 커피 한잔하면서만 해 드려요.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Celui d'en face, par exemple ? Je crois qu'un seigneur y a perdu une guerre.",
+   "rd": "쓸뤼 당 파쓰, 빠 레그장쁠? 쥬 크루아 깽 쎄녀르 이 아 뻬르뒤 윈 게르.",
+   "ko": "예를 들면 길 건너 카페요? 어떤 영주가 거기서 전쟁에 졌다던데요.",
+   "emotion": "teasing",
+   "note": ""
+  }
+ ]
+}

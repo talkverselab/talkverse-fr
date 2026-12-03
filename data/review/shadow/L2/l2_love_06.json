@@ -1,0 +1,178 @@
+{
+ "id": "l2_love_06",
+ "level": "L2",
+ "part": "love",
+ "title": "테오가 처음으로 저녁을 차려 준다는데 부엌에서 우는 소리가 난다",
+ "where": "테오네 집, 부엌 문 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Ça fait une heure que",
+   "turn": 3,
+   "ko": "~한 지 한 시간째야 — ça fait + 시간 + que",
+   "def": "depuis une heure"
+  },
+  {
+   "fr": "d'en face",
+   "turn": 7,
+   "ko": "맞은편의 — le restaurant d'en face: 길 건너 식당",
+   "def": "de l'autre côté de la rue"
+  },
+  {
+   "fr": "au cas où",
+   "turn": 8,
+   "ko": "혹시 몰라서 — 만일을 대비할 때",
+   "def": "si jamais il y a un problème"
+  },
+  {
+   "fr": "te faire plaisir",
+   "turn": 10,
+   "ko": "너를 기쁘게 해 주다 — faire plaisir à",
+   "def": "te rendre content"
+  },
+  {
+   "fr": "Pas du tout",
+   "turn": 11,
+   "ko": "전혀 아니야 — 세게 아니라고 할 때",
+   "def": "non, vraiment pas"
+  }
+ ],
+ "dictee": [
+  3,
+  10
+ ],
+ "must": [
+  "pleurer",
+  "couper",
+  "préparer",
+  "apprendre",
+  "gros",
+  "boîte",
+  "cacher",
+  "face",
+  "plaisir"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Théo ? Tu pleures ?",
+   "rd": "떼오? 뛰 쁠뢰르?",
+   "ko": "테오? 너 울어?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Non ! Je suis en train de couper des oignons. Reste pas là, c'est une surprise !",
+   "rd": "농! 쥬 쉬 장 트랭 드 꾸뻬 데 조뇽. 레스뜨 빠 라, 쎄 뛴 쉬르프리즈!",
+   "ko": "아니! 양파 써는 중이야. 거기 있지 마, 깜짝 선물이란 말이야!",
+   "emotion": "flustered",
+   "note": "oignon = 양파"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Ça fait une heure que tu prépares cette surprise. T'es sûr que ça va ?",
+   "rd": "싸 페 윈 뇌르 끄 뛰 프레빠르 쎄뜨 쉬르프리즈. 떼 쉬르 끄 싸 바?",
+   "ko": "그 깜짝 선물 준비한 지 한 시간째야. 정말 괜찮은 거 맞아?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Tout va très bien. J'ai tout appris hier soir, sur mon téléphone.",
+   "rd": "뚜 바 트레 비앵. 줴 뚜 따프리 이에르 쑤아르, 쉬르 몽 뗄레폰.",
+   "ko": "아주 잘되고 있어. 어젯밤에 휴대폰으로 다 배웠거든.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Et la grosse boîte cachée derrière la porte, c'est quoi ?",
+   "rd": "에 라 그로쓰 부아뜨 까셰 데리에르 라 뽀르뜨, 쎄 꾸아?",
+   "ko": "그럼 문 뒤에 숨겨 놓은 저 큰 상자는 뭐야?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Quelle boîte ?",
+   "rd": "껠 부아뜨?",
+   "ko": "무슨 상자?",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Celle-là. Avec le nom du restaurant d'en face écrit dessus.",
+   "rd": "쎌 라. 아베끄 르 농 뒤 레스또랑 당 파쓰 에크리 드쒸.",
+   "ko": "저거. 길 건너 식당 이름이 쓰여 있는 거.",
+   "emotion": "tsukkomi",
+   "note": "restaurant = 식당"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Bon, ça va. J'ai tout brûlé, deux fois. Alors j'ai commandé, au cas où.",
+   "rd": "봉, 싸 바. 줴 뚜 브륄레, 되 푸아. 알로르 줴 꼬망데, 오 까 우.",
+   "ko": "그래, 됐어. 다 태웠어, 두 번이나. 그래서 혹시 몰라서 시켜 놨어.",
+   "emotion": "sad",
+   "note": "commander = 주문하다"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "T'as fait tout ça pour moi ? C'est trop gentil.",
+   "rd": "따 페 뚜 싸 뿌르 무아? 쎄 트로 쟝띠.",
+   "ko": "이걸 다 나 때문에 한 거야? 너무 다정하다.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Je voulais te faire plaisir. C'est pas terrible, non ?",
+   "rd": "쥬 불레 뜨 페르 쁠레지르. 쎄 빠 떼리블, 농?",
+   "ko": "널 기쁘게 해 주고 싶었는데. 별로지, 그치?",
+   "emotion": "shy",
+   "note": "pas terrible = 별로다"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Pas du tout. Tu as pleuré pour moi devant des oignons, c'est beau.",
+   "rd": "빠 뒤 뚜. 뛰 아 쁠뢰레 뿌르 무아 드방 데 조뇽, 쎄 보.",
+   "ko": "전혀. 날 위해 양파 앞에서 울어 줬잖아, 멋있어.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Alors on mange ce qui est dans la boîte, et on dit que c'est moi ?",
+   "rd": "알로르 옹 망쥬 쓰 끼 에 당 라 부아뜨, 에 옹 디 끄 쎄 무아?",
+   "ko": "그럼 상자에 든 걸 먹고, 내가 한 걸로 칠까?",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Avec plaisir, chef.",
+   "rd": "아베끄 쁠레지르, 셰프.",
+   "ko": "기꺼이요, 셰프.",
+   "emotion": "cheerful",
+   "note": ""
+  }
+ ]
+}

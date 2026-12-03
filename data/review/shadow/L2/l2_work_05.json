@@ -1,0 +1,185 @@
+{
+ "id": "l2_work_05",
+ "level": "L2",
+ "part": "work",
+ "title": "옆자리 테오가 종일 큰 소리로 통화해서 일을 못 하겠다",
+ "where": "여럿이 쓰는 사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "must": [
+  "fil",
+  "quatre",
+  "appel",
+  "cri",
+  "souffrir",
+  "autour",
+  "paix",
+  "silence",
+  "tellement",
+  "boulot",
+  "proposer",
+  "endroit",
+  "calme",
+  "bureau",
+  "dormir",
+  "évidemment"
+ ],
+ "keys": [
+  {
+   "fr": "parler moins fort",
+   "turn": 1,
+   "ko": "좀 작게 말하다 — 시끄러운 사람에게 부탁할 때",
+   "def": "faire moins de bruit avec sa voix"
+  },
+  {
+   "fr": "c'est ça ?",
+   "turn": 6,
+   "ko": "그런 거지? — 상대 뜻을 내가 맞게 알았는지 확인할 때",
+   "def": "j'ai bien compris ?"
+  },
+  {
+   "fr": "tellement de",
+   "turn": 7,
+   "ko": "~이 너무 많은 — 양이 벅찰 만큼 많을 때",
+   "def": "vraiment beaucoup de"
+  },
+  {
+   "fr": "je te propose un truc",
+   "turn": 8,
+   "ko": "내가 하나 제안할게 — 타협안을 꺼낼 때",
+   "def": "j'ai une idée pour nous deux"
+  },
+  {
+   "fr": "Tu ferais ça pour moi",
+   "turn": 11,
+   "ko": "날 위해 그렇게 해 주겠다고? — 뜻밖의 호의에 놀랄 때",
+   "def": "t'es d'accord de m'aider comme ça ?"
+  }
+ ],
+ "dictee": [
+  1,
+  7
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Théo, s'il te plaît. Tu peux parler moins fort ?",
+   "rd": "떼오, 씰 뜨 쁠레. 뛰 뾔 빠를레 무앵 포르?",
+   "ko": "테오, 부탁인데 좀 작게 말해 줄래?",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Pardon, c'était un coup de fil important.",
+   "rd": "빠르동, 쎄떼 땡 꾸 드 필 앵뽀르땅.",
+   "ko": "미안, 중요한 전화였어.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Quatre appels depuis ce matin ! Avec tes cris et tes rires, je souffre, moi.",
+   "rd": "까트라뻴 드쀠 쓰 마땡! 아베끄 떼 크리 에 떼 리르, 쥬 쑤프르, 무아.",
+   "ko": "아침부터 전화가 네 통이야! 네가 소리 지르고 웃을 때마다 난 괴롭다고.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Mes cris ?",
+   "rd": "메 크리?",
+   "ko": "내가 소리를 질러?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Tout le monde t'entend, ici. Regarde autour de toi.",
+   "rd": "뚜 르 몽드 땅땅, 이씨. 르가르드 오뚜르 드 뚜아.",
+   "ko": "여기 사람들 다 네 목소리 들어. 주위 좀 봐.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Bon, d'accord. Tu veux la paix, c'est ça ?",
+   "rd": "봉, 다꼬르. 뛰 뵈 라 뻬, 쎄 싸?",
+   "ko": "그래, 알았어. 조용히 좀 있고 싶다는 거지?",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Juste un peu de silence. J'ai tellement de boulot.",
+   "rd": "쥐스뜨 앵 뾔 드 씰랑쓰. 졔 뗄망 드 불로.",
+   "ko": "그냥 좀 조용했으면 해. 일이 너무 많아.",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Alors je te propose un truc. Y a un endroit super calme, juste à côté.",
+   "rd": "알로르 쥬 뜨 프로뽀즈 앵 트뤼끄. 야 앵 낭드루아 쒸뻬르 깔므, 쥐스뜨 아 꼬떼.",
+   "ko": "그럼 내가 하나 제안할게. 바로 옆에 엄청 조용한 데가 있잖아.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Le petit bureau ? Y a toujours quelqu'un qui dort là-bas.",
+   "rd": "르 쁘띠 뷔로? 야 뚜쥬르 껠꾕 끼 도르 라바.",
+   "ko": "그 작은 사무실? 거긴 맨날 누가 자고 있던데.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Pas aujourd'hui. Je vais y passer mes appels, moi.",
+   "rd": "빠 오쥬르뒤. 쥬 베 이 빠쎄 메 자뻴, 무아.",
+   "ko": "오늘은 아니야. 내가 거기 가서 통화할게.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Sérieux ? Tu ferais ça pour moi ?",
+   "rd": "쎄리외? 뛰 프레 싸 뿌르 무아?",
+   "ko": "진짜? 날 위해 그렇게 해 주겠다고?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Évidemment. Et là-bas, personne me dit de me taire.",
+   "rd": "에비다망. 에 라바, 뻬르쏜 므 디 드 므 떼르.",
+   "ko": "당연하지. 게다가 거기선 아무도 나더러 조용히 하라고 안 하거든.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Ferme bien la porte, surtout.",
+   "rd": "페름 비앵 라 뽀르뜨, 쒸르뚜.",
+   "ko": "문이나 꼭 닫아.",
+   "emotion": "teasing",
+   "note": ""
+  }
+ ]
+}

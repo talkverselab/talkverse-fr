@@ -1,0 +1,144 @@
+{
+ "id": "l1_life_01",
+ "level": "L1",
+ "part": "life",
+ "title": "새벽 한 시, 안 들어온 나에게 엄마가 전화한다",
+ "where": "전화 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Maman"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "T'es où",
+   "turn": 1,
+   "ko": "어디야? — 전화로 가장 먼저 묻는 말",
+   "def": ""
+  },
+  {
+   "fr": "tout va bien",
+   "turn": 4,
+   "ko": "아무 일 없어, 다 괜찮아 — 걱정하는 사람을 안심시킬 때",
+   "def": "y a pas de problème"
+  },
+  {
+   "fr": "j'ai plus dix ans",
+   "turn": 6,
+   "ko": "나 이제 열 살 아니야 — 애 취급하지 말라고 할 때",
+   "def": "je suis grand maintenant"
+  },
+  {
+   "fr": "c'est juste un ami",
+   "turn": 9,
+   "ko": "그냥 친구야 — 사귀는 사이가 아니라고 할 때",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  4,
+  9
+ ],
+ "must": [
+  "maman",
+  "papa",
+  "où",
+  "ami",
+  "ton",
+  "rentrer",
+  "toujours",
+  "ok"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "T'es où ? Il est déjà une heure du matin !",
+   "rd": "떼 우? 일 레 데쟈 윈 외르 뒤 마땡!",
+   "ko": "어디니? 벌써 새벽 한 시야!",
+   "emotion": "worried",
+   "note": "matin = 아침, 오전"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Je suis chez un ami, maman.",
+   "rd": "쥬 쒸이 셰 쟁 나미, 마망.",
+   "ko": "나 친구 집이야, 엄마.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Chez un ami ? Quel ami ?",
+   "rd": "셰 쟁 나미? 껠 라미?",
+   "ko": "친구 집? 어떤 친구?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Tu le connais pas. Mais tout va bien !",
+   "rd": "뛰 르 꼬네 빠. 메 뚜 바 비앵!",
+   "ko": "엄마는 모르는 애야. 근데 아무 일 없어!",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Ton papa et moi, on s'inquiète ! Tu rentres quand ?",
+   "rd": "똥 빠빠 에 무아, 옹 쌩끼에뜨! 뛰 랑트르 깡?",
+   "ko": "아빠랑 엄마는 걱정돼 죽겠어! 언제 들어올 거야?",
+   "emotion": "annoyed",
+   "note": "s'inquiéter = 걱정하다"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Demain. Maman, j'ai plus dix ans !",
+   "rd": "드맹. 마망, 줴 쁠뤼 디 장!",
+   "ko": "내일. 엄마, 나 이제 열 살 아니야!",
+   "emotion": "annoyed",
+   "note": "dix = 열"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Pour ta maman, tu es toujours un enfant.",
+   "rd": "뿌르 따 마망, 뛰 에 뚜쥬르 앵 낭팡.",
+   "ko": "엄마한테 넌 언제나 애야.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Je sais. Bon, je t'appelle demain, ok ?",
+   "rd": "쥬 쎄. 봉, 쥬 따뻴 드맹, 오께?",
+   "ko": "알아. 그럼 내일 전화할게, 응?",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Ok. Et cet ami… c'est juste un ami ?",
+   "rd": "오께. 에 쎄 따미… 쎄 쥐스뜨 앵 나미?",
+   "ko": "그래. 근데 그 친구… 그냥 친구 맞아?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Maman !",
+   "rd": "마망!",
+   "ko": "엄마!",
+   "emotion": "flustered",
+   "note": ""
+  }
+ ]
+}

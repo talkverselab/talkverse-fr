@@ -1,0 +1,185 @@
+{
+ "id": "l2_love_01",
+ "level": "L2",
+ "part": "love",
+ "title": "첫 데이트 장소를 서로 미루다가 레아가 강가를 고른다",
+ "where": "저녁 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "t'as un plan",
+   "turn": 1,
+   "ko": "계획 있어? — 뭘 할지 정했는지 물을 때",
+   "def": "tu sais ce qu'on va faire"
+  },
+  {
+   "fr": "C'est toi qui choisis",
+   "turn": 3,
+   "ko": "네가 골라 — 결정을 상대에게 넘길 때",
+   "def": "tu décides"
+  },
+  {
+   "fr": "je te laisse le choix",
+   "turn": 4,
+   "ko": "선택은 너한테 맡길게",
+   "def": "choisis, toi"
+  },
+  {
+   "fr": "il paraît",
+   "turn": 5,
+   "ko": "~라더라 — 남에게 들은 얘기를 전할 때",
+   "def": "on m'a dit ça"
+  },
+  {
+   "fr": "ça suffit",
+   "turn": 13,
+   "ko": "그거면 충분해 — 더는 필요 없다고 할 때",
+   "def": "c'est assez"
+  }
+ ],
+ "dictee": [
+  4,
+  13
+ ],
+ "must": [
+  "plan",
+  "marché",
+  "bord",
+  "préférer",
+  "lequel",
+  "choix",
+  "contrôle",
+  "soleil",
+  "vue",
+  "paraître",
+  "chaque",
+  "lieu",
+  "ensuite",
+  "chaud",
+  "froid",
+  "normal"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Alors, pour samedi, t'as un plan ?",
+   "rd": "알로르, 뿌르 쌈디, 따 앵 쁠랑?",
+   "ko": "그래서, 토요일에 계획 있어?",
+   "emotion": "excited",
+   "note": "samedi = 토요일"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ouais, deux idées. Le marché du matin, ou le bord de l'eau. Tu préfères lequel ?",
+   "rd": "웨, 되 지데. 르 마르셰 뒤 마땡, 우 르 보르 드 로. 뛰 프레페르 르껠?",
+   "ko": "응, 두 가지 생각했어. 아침 시장, 아니면 강가. 어느 쪽이 좋아?",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Euh, les deux me vont. C'est toi qui choisis.",
+   "rd": "외, 레 되 므 봉. 쎄 뚜아 끼 슈아지.",
+   "ko": "음, 둘 다 좋아. 네가 골라.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Ah non, je te laisse le choix. C'est pas un contrôle, hein.",
+   "rd": "아 농, 쥬 뜨 레쓰 르 슈아. 쎄 빠 앵 꽁트롤, 앵.",
+   "ko": "아니야, 선택은 너한테 맡길게. 시험 보는 거 아니잖아.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Alors le bord de l'eau. Y a du soleil, et la vue est belle, il paraît.",
+   "rd": "알로르 르 보르 드 로. 야 뒤 쏠레이, 에 라 뷔 에 벨, 일 빠레.",
+   "ko": "그럼 강가. 해도 잘 들고, 경치도 예쁘대.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Sérieux ? Je pensais que tu préférais le marché.",
+   "rd": "쎄리외? 쥬 빵쎄 끄 뛰 프레페레 르 마르셰.",
+   "ko": "진짜? 난 네가 시장을 더 좋아하는 줄 알았는데.",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Le marché, j'y vais chaque samedi avec ma mère. Avec toi, je veux un lieu… nouveau.",
+   "rd": "르 마르셰, 지 베 샤끄 쌈디 아베끄 마 메르. 아베끄 뚜아, 쥬 뵈 앵 리외… 누보.",
+   "ko": "시장은 토요일마다 엄마랑 가. 너랑은… 새로운 곳에 가고 싶어.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Ça me plaît.",
+   "rd": "싸 므 쁠레.",
+   "ko": "마음에 든다.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Et ensuite, s'il fait trop chaud, on prend une glace ?",
+   "rd": "에 앙쉬뜨, 씰 페 트로 쇼, 옹 프랑 윈 글라쓰?",
+   "ko": "그다음에 너무 더우면 아이스크림 먹을까?",
+   "emotion": "excited",
+   "note": "glace = 아이스크림"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Et s'il fait froid ?",
+   "rd": "에 씰 페 프루아?",
+   "ko": "추우면?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Alors tu me prêtes ta veste. C'est normal, non ?",
+   "rd": "알로르 뛰 므 프레뜨 따 베스뜨. 쎄 노르말, 농?",
+   "ko": "그럼 네 겉옷을 나한테 빌려줘야지. 당연한 거 아니야?",
+   "emotion": "teasing",
+   "note": "prêter = 빌려주다 · veste = 겉옷"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Je prends deux vestes, alors. Une pour toi, une pour moi.",
+   "rd": "쥬 프랑 되 베스뜨, 알로르. 윈 뿌르 뚜아, 윈 뿌르 무아.",
+   "ko": "그럼 겉옷 두 벌 챙길게. 네 거 하나, 내 거 하나.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Non. Une seule, ça suffit.",
+   "rd": "농. 윈 쐴, 싸 쉬피.",
+   "ko": "아니. 한 벌이면 충분해.",
+   "emotion": "shy",
+   "note": ""
+  }
+ ]
+}

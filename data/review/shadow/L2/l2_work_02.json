@@ -1,0 +1,177 @@
+{
+ "id": "l2_work_02",
+ "level": "L2",
+ "part": "work",
+ "title": "아파서 못 나간다고 전화했는데 책임자 목소리도 이상하다",
+ "where": "아침, 전화 통화",
+ "speakers": {
+  "A": "{name}",
+  "C": "Responsable"
+ },
+ "register": "polite",
+ "must": [
+  "déranger",
+  "malade",
+  "prévenir",
+  "médecin",
+  "quatre",
+  "rappeler",
+  "certain",
+  "peine",
+  "santé",
+  "projet",
+  "remercier",
+  "tellement",
+  "état",
+  "répondre",
+  "bureau",
+  "sauf",
+  "chef"
+ ],
+ "keys": [
+  {
+   "fr": "excusez-moi de vous déranger",
+   "turn": 1,
+   "ko": "방해해서 죄송합니다 — 전화나 말을 걸며 양해를 구할 때",
+   "def": "pardon de vous prendre du temps"
+  },
+  {
+   "fr": "Qu'est-ce qui se passe",
+   "turn": 2,
+   "ko": "무슨 일이에요? — 상황을 물을 때",
+   "def": "qu'est-ce qu'il y a ?"
+  },
+  {
+   "fr": "Ce n'est pas la peine",
+   "turn": 6,
+   "ko": "그럴 필요 없어요 — 상대의 수고를 말릴 때",
+   "def": "vous n'avez pas besoin de le faire"
+  },
+  {
+   "fr": "Ça s'entend",
+   "turn": 8,
+   "ko": "(목소리로) 티가 나요 — 들으면 알 수 있을 때",
+   "def": "on le sait quand on écoute"
+  },
+  {
+   "fr": "dans le même état que",
+   "turn": 10,
+   "ko": "~와 같은 상태로 — 몸이나 사정이 똑같을 때",
+   "def": "comme vous, pas mieux"
+  }
+ ],
+ "dictee": [
+  2,
+  6
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour madame, excusez-moi de vous déranger si tôt.",
+   "rd": "봉쥬르 마담, 엑스뀌제 무아 드 부 데랑졔 씨 또.",
+   "ko": "안녕하세요, 이렇게 일찍 전화드려 죄송합니다.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Vous ne me dérangez pas. Qu'est-ce qui se passe ?",
+   "rd": "부 느 므 데랑졔 빠. 께스 끼 쓰 빠쓰?",
+   "ko": "괜찮아요. 무슨 일이에요?",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Je suis malade depuis hier soir. Je voulais vous prévenir, je ne peux pas venir aujourd'hui.",
+   "rd": "쥬 쒸 말라드 드쀠 이에르 쑤아르. 쥬 불레 부 프레브니르, 쥬 느 뾔 빠 브니르 오쥬르뒤.",
+   "ko": "어제저녁부터 아파서요. 오늘 못 나간다고 미리 말씀드리려고요.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Vous avez vu un médecin ?",
+   "rd": "부 자베 뷔 앵 메드쌩?",
+   "ko": "병원에는 가 봤어요?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Pas encore, j'y vais à quatre heures. Je vous rappelle juste après, c'est certain.",
+   "rd": "빠 장꼬르, 쥐 베 아 까트뢰르. 쥬 부 라뻴 쥐스뜨 아프레, 쎄 쎄르땡.",
+   "ko": "아직요, 네 시에 가요. 끝나자마자 꼭 다시 전화드릴게요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Ce n'est pas la peine. La santé d'abord, le projet peut attendre.",
+   "rd": "쓰 네 빠 라 뻰. 라 쌍떼 다보르, 르 프로졔 뾔 아땅드르.",
+   "ko": "그럴 필요 없어요. 건강이 먼저죠, 프로젝트는 기다려도 돼요.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Je vous remercie. Mais… vous avez une drôle de voix, vous aussi.",
+   "rd": "쥬 부 르메르씨. 메… 부 자베 윈 드롤 드 부아, 부 오씨.",
+   "ko": "감사합니다. 그런데… 목소리가 좀 이상하신데요.",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Ça s'entend tellement ?",
+   "rd": "싸 쌍땅 뗄망?",
+   "ko": "그렇게 티가 나요?",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Un peu, oui.",
+   "rd": "앵 뾔, 위.",
+   "ko": "네, 조금요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Je suis dans mon lit, dans le même état que vous.",
+   "rd": "쥬 쒸 당 몽 리, 당 르 멤 에따 끄 부.",
+   "ko": "저도 침대에 누워 있어요, 똑같은 상태로요.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Alors personne ne répond au bureau, ce matin ?",
+   "rd": "알로르 뻬르쏜 느 레뽕 오 뷔로, 쓰 마땡?",
+   "ko": "그럼 오늘 아침엔 사무실에 전화 받을 사람이 없네요?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Personne, sauf le chef. Surtout, ne lui dites rien !",
+   "rd": "뻬르쏜, 쏘프 르 셰프. 쒸르뚜, 느 뤼 디뜨 리앵!",
+   "ko": "팀장님 빼고는 아무도요. 절대 아무 말도 하지 마세요!",
+   "emotion": "teasing",
+   "note": ""
+  }
+ ]
+}

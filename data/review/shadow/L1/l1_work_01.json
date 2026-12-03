@@ -1,0 +1,146 @@
+{
+ "id": "l1_work_01",
+ "level": "L1",
+ "part": "work",
+ "title": "출근 첫날, 찾던 사람이 바로 눈앞에 있었다",
+ "where": "사무실 문 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "bien sûr",
+   "turn": 2,
+   "ko": "물론이지 — 부탁이나 물음에 기꺼이 그렇다고 할 때",
+   "def": "oui, tu peux"
+  },
+  {
+   "fr": "il est comment",
+   "turn": 4,
+   "ko": "어떻게 생겼어? 어떤 사람이야? — 사람의 생김새나 됨됨이를 물을 때",
+   "def": ""
+  },
+  {
+   "fr": "on se dit tu",
+   "turn": 8,
+   "ko": "우리 말 놓자 — vous 말고 tu 로 편하게 부르자고 할 때",
+   "def": "on se parle comme des amis"
+  },
+  {
+   "fr": "comme tout le monde",
+   "turn": 10,
+   "ko": "남들처럼, 다들 그러듯이",
+   "def": "comme les autres"
+  }
+ ],
+ "dictee": [
+  7,
+  8
+ ],
+ "must": [
+  "nouveau",
+  "entrer",
+  "ici",
+  "commencer",
+  "monsieur",
+  "appeler",
+  "comment",
+  "devoir",
+  "comme",
+  "monde"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour. Je peux entrer ?",
+   "rd": "봉쥬르. 쥬 뾔 앙트레?",
+   "ko": "안녕하세요. 들어가도 돼요?",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Bien sûr, entre ! C'est ton premier jour, non ?",
+   "rd": "비앵 쒸르, 앙트르! 쎄 똥 프르미에 쥬르, 농?",
+   "ko": "그럼, 들어와! 오늘 첫날이지?",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Oui. Je dois voir un monsieur, mais j'ai perdu son nom.",
+   "rd": "위. 쥬 두아 부아르 앵 므씨외, 메 줴 뻬르뒤 쏭 농.",
+   "ko": "네. 어떤 분을 만나야 하는데, 이름을 잊어버렸어요.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Il est comment ?",
+   "rd": "일 레 꼬망?",
+   "ko": "어떻게 생긴 사람인데?",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Je sais pas. On m'a dit, grand, et il parle beaucoup.",
+   "rd": "쥬 쎄 빠. 옹 마 디, 그랑, 에 일 빠를르 보꾸.",
+   "ko": "몰라요. 키 크고 말이 많다고만 들었어요.",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Grand, et il parle beaucoup… C'est moi, ça !",
+   "rd": "그랑, 에 일 빠를르 보꾸… 쎄 무아, 싸!",
+   "ko": "키 크고 말 많다… 그거 나잖아!",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Pardon, monsieur ! Comment je dois vous appeler ?",
+   "rd": "빠르동, 므씨외! 꼬망 쥬 두아 부 자쁠레?",
+   "ko": "죄송합니다! 뭐라고 불러야 할까요?",
+   "emotion": "flustered",
+   "note": "pardon = 죄송합니다"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Hugo. Et ici, on se dit tu, même avec les nouveaux.",
+   "rd": "위고. 에 이씨, 옹 쓰 디 뛰, 멤 아벡 레 누보.",
+   "ko": "위고. 그리고 여기선 다 말 놔, 새로 온 사람하고도.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Ok… Hugo. Je commence par quoi ?",
+   "rd": "오께… 위고. 쥬 꼬망쓰 빠르 꾸아?",
+   "ko": "알았어… 위고. 나 뭐부터 하면 돼?",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Par un café, comme tout le monde. Viens !",
+   "rd": "빠르 앵 까페, 꼼 뚜 르 몽드. 비앵!",
+   "ko": "커피부터지, 다들 그러듯이. 가자!",
+   "emotion": "cheerful",
+   "note": "café = 커피"
+  }
+ ]
+}

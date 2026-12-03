@@ -1,0 +1,144 @@
+{
+ "id": "l1_travel_05",
+ "level": "L1",
+ "part": "travel",
+ "title": "여행 첫날 밤, 카미유는 나가자 하고 나는 쉬고 싶다",
+ "where": "여행지 숙소",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "j'en peux plus",
+   "turn": 2,
+   "ko": "더는 못 해, 나 녹초야 — 지쳤을 때",
+   "def": "je peux plus rien faire"
+  },
+  {
+   "fr": "y a du monde",
+   "turn": 3,
+   "ko": "사람이 많아",
+   "def": "y a beaucoup de gens"
+  },
+  {
+   "fr": "tu peux me croire",
+   "turn": 7,
+   "ko": "내 말 믿어도 돼",
+   "def": "je dis vrai"
+  },
+  {
+   "fr": "ça commence bien",
+   "turn": 10,
+   "ko": "시작부터 이 모양이네 — 처음부터 꼬일 때 비꼬는 말",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  2,
+  5
+ ],
+ "must": [
+  "jouer",
+  "monde",
+  "quelque",
+  "toi",
+  "avec",
+  "demain",
+  "commencer",
+  "ou"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Viens, on sort ! Y a quelque chose dans la rue.",
+   "rd": "비앵, 옹 쏘르! 야 껠끄 쇼즈 당 라 뤼.",
+   "ko": "가자, 나가자! 거리에서 뭐 하나 봐.",
+   "emotion": "excited",
+   "note": "rue = 거리"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Maintenant ? J'en peux plus.",
+   "rd": "맹뜨낭? 쟝 뾔 쁠뤼.",
+   "ko": "지금? 나 녹초야.",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Y a du monde, des gens qui jouent de la musique !",
+   "rd": "야 뒤 몽드, 데 쟝 끼 쥬 드 라 뮈지끄!",
+   "ko": "사람도 많고, 음악 연주하는 사람들도 있어!",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Demain, on part à six heures.",
+   "rd": "드맹, 옹 빠르 아 씨 죄르.",
+   "ko": "우리 내일 여섯 시에 출발이야.",
+   "emotion": "annoyed",
+   "note": "six = 여섯"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Juste une heure. Avec toi, c'est mieux.",
+   "rd": "쥐스뜨 윈 뇌르. 아벡 뚜아, 쎄 미외.",
+   "ko": "딱 한 시간만. 너랑 가야 더 좋단 말이야.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Une heure, pas plus ?",
+   "rd": "윈 뇌르, 빠 쁠뤼스?",
+   "ko": "한 시간, 그 이상은 안 돼?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Une heure. Tu peux me croire.",
+   "rd": "윈 뇌르. 뛰 뾔 므 크루아르.",
+   "ko": "한 시간. 믿어도 돼.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Bon, ok. Une heure, et on rentre.",
+   "rd": "봉, 오께. 윈 뇌르, 에 옹 랑트르.",
+   "ko": "그래, 알았어. 한 시간만 있다 들어오는 거다.",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Ou deux. On va voir.",
+   "rd": "우 되. 옹 바 부아르.",
+   "ko": "아니면 두 시간. 가 보고.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Ça commence bien…",
+   "rd": "싸 꼬망쓰 비앵…",
+   "ko": "시작부터 이러네…",
+   "emotion": "tsukkomi",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "id": "l3_work_04",
+ "level": "L3",
+ "part": "work",
+ "title": "프랑스어 수업에서 '혀를 고양이에게 준다'는 말을 배운다",
+ "where": "어학원 교실",
+ "speakers": {
+  "A": "{name}",
+  "C": "Professeure"
+ },
+ "register": "formal",
+ "must": [
+  "signifier",
+  "langue",
+  "chat",
+  "répéter",
+  "animal",
+  "selon",
+  "spécial",
+  "loup"
+ ],
+ "keys": [
+  {
+   "fr": "Aucune idée",
+   "turn": 4,
+   "ko": "전혀 모르겠어요",
+   "def": "je ne sais pas du tout"
+  },
+  {
+   "fr": "Vous pouvez répéter",
+   "turn": 4,
+   "ko": "다시 말씀해 주실 수 있어요? — 못 알아들었을 때",
+   "def": "dites-le encore une fois"
+  },
+  {
+   "fr": "donner sa langue au chat",
+   "turn": 5,
+   "ko": "(답 찾기를) 포기하다, 모르겠다고 손들다",
+   "def": "arrêter de chercher la réponse"
+  },
+  {
+   "fr": "quand même",
+   "turn": 10,
+   "ko": "그래도, 아무튼 — 그렇다 쳐도 내 생각은 이렇다고 할 때",
+   "def": "malgré tout"
+  },
+  {
+   "fr": "une faim de loup",
+   "turn": 10,
+   "ko": "배가 엄청 고픔 — avoir 와 함께",
+   "def": "une très grande faim"
+  },
+  {
+   "fr": "ça veut dire",
+   "turn": 11,
+   "ko": "그건 ~라는 뜻이다",
+   "def": "ça signifie"
+  },
+  {
+   "fr": "d'ailleurs",
+   "turn": 12,
+   "ko": "그러고 보니, 말이 나와서 말인데",
+   "def": "en plus, à ce sujet"
+  }
+ ],
+ "dictee": [
+  4,
+  6
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Alors, {name}, que signifie « donner sa langue au chat » ?",
+   "rd": "알로르, {name}, 끄 씨니피 도네 싸 랑그 오 샤?",
+   "ko": "자, {name} 씨, 「혀를 고양이에게 준다」는 무슨 뜻일까요?",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Euh… donner sa langue ? À un chat ? C'est horrible, non ?",
+   "rd": "외… 도네 싸 랑그? 아 앵 샤? 쎄 또리블, 농?",
+   "ko": "어… 혀를 줘요? 고양이한테요? 끔찍한데요, 아닌가요?",
+   "emotion": "surprised",
+   "note": "horrible = 끔찍한"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Mais non ! Cherchez un peu. Quand est-ce qu'on dit ça ?",
+   "rd": "메 농! 셰르셰 앵 뾔. 깡 떼스 꽁 디 싸?",
+   "ko": "아니에요! 좀 생각해 봐요. 언제 이 말을 쓸까요?",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Aucune idée. Vous pouvez répéter, s'il vous plaît ?",
+   "rd": "오뀐 이데. 부 뿌베 레뻬떼, 씰 부 쁠레?",
+   "ko": "전혀 모르겠어요. 다시 말씀해 주실 수 있어요?",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Donner sa langue au chat. On le dit quand on ne trouve pas la réponse et qu'on arrête de chercher.",
+   "rd": "도네 싸 랑그 오 샤. 옹 르 디 깡 똥 느 트루브 빠 라 레뽕스 에 꽁 나레뜨 드 셰르셰.",
+   "ko": "혀를 고양이에게 준다. 답을 못 찾아서 그만 찾기로 할 때 쓰는 말이에요.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Ah, d'accord ! Donc là, maintenant, je donne ma langue au chat ?",
+   "rd": "아, 다꼬르! 동끄 라, 맹뜨낭, 쥬 돈 마 랑그 오 샤?",
+   "ko": "아, 그렇군요! 그럼 저 지금 혀를 고양이한테 주는 거네요?",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Exactement !",
+   "rd": "에그작뜨망!",
+   "ko": "바로 그거예요!",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Mais pourquoi un chat ? Pourquoi pas un chien, ou un autre animal ?",
+   "rd": "메 뿌르꾸아 앵 샤? 뿌르꾸아 빠 앵 시앵, 우 앵 노트르 아니말?",
+   "ko": "그런데 왜 고양이예요? 왜 개나 다른 동물이 아니고요?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Bonne question. Selon certains, le chat garde bien les secrets. Mais personne n'en est vraiment sûr.",
+   "rd": "본 께스띠옹. 슬롱 쎄르땡, 르 샤 가르드 비앵 레 스크레. 메 뻬르쏜 낭 네 브레망 쒸르.",
+   "ko": "좋은 질문이에요. 어떤 사람들 말로는 고양이가 비밀을 잘 지킨대요. 하지만 아무도 확실히는 몰라요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Votre langue est quand même spéciale. Hier, c'était « avoir une faim de loup ».",
+   "rd": "보트르 랑그 에 깡 멤 스뻬씨알. 이에르, 쎄떼 아부아르 윈 팽 드 루.",
+   "ko": "프랑스어는 아무튼 참 특이해요. 어제는 「늑대의 배고픔이 있다」였잖아요.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Et vous vous en souvenez ! Alors, qu'est-ce que ça veut dire ?",
+   "rd": "에 부 부 장 쑤브네! 알로르, 께스 끄 싸 뵈 디르?",
+   "ko": "그걸 기억하시네요! 그럼 그건 무슨 뜻이죠?",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Avoir très, très faim. Comme moi en ce moment, d'ailleurs.",
+   "rd": "아부아르 트레, 트레 팽. 꼼 무아 앙 스 모망, 다이외르.",
+   "ko": "배가 아주아주 고프다. 그러고 보니 지금 제가 딱 그래요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Message reçu. Encore une question, et on va déjeuner.",
+   "rd": "메싸주 르쒸. 앙꼬르 윈 께스띠옹, 에 옹 바 데죄네.",
+   "ko": "알아들었어요. 질문 하나만 더 하고 점심 먹으러 가죠.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Une question ? Alors je donne ma langue au chat tout de suite !",
+   "rd": "윈 께스띠옹? 알로르 쥬 돈 마 랑그 오 샤 뚜 드 쉬뜨!",
+   "ko": "질문이요? 그럼 저 바로 혀를 고양이한테 줄게요!",
+   "emotion": "teasing",
+   "note": ""
+  }
+ ]
+}

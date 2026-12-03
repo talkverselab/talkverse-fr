@@ -1,0 +1,146 @@
+{
+ "id": "l1_love_05",
+ "level": "L1",
+ "part": "love",
+ "title": "파티에서 눈길이 가는 키 큰 남자가 알고 보니 까미유의 오빠다",
+ "where": "친구 집 파티",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "comme ça",
+   "turn": 1,
+   "ko": "그렇게, 그런 식으로",
+   "def": ""
+  },
+  {
+   "fr": "va lui parler",
+   "turn": 5,
+   "ko": "가서 말 걸어 봐 — 등을 떠밀 때",
+   "def": ""
+  },
+  {
+   "fr": "je sais pas quoi dire",
+   "turn": 6,
+   "ko": "무슨 말을 해야 할지 모르겠어",
+   "def": ""
+  },
+  {
+   "fr": "c'est tout",
+   "turn": 7,
+   "ko": "그게 다야, 그러면 돼",
+   "def": "et rien de plus"
+  }
+ ],
+ "dictee": [
+  5,
+  6
+ ],
+ "must": [
+  "grand",
+  "beau",
+  "gens",
+  "beaucoup",
+  "moins",
+  "y",
+  "quoi",
+  "salut",
+  "maintenant",
+  "parler"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Tu regardes qui, comme ça ?",
+   "rd": "뛰 르갸르드 끼, 꼼 싸?",
+   "ko": "누굴 그렇게 쳐다봐?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Personne… Bon, le grand, là, à la porte.",
+   "rd": "뻬르쏜… 봉, 르 그랑, 라, 알 라 뽀르뜨.",
+   "ko": "아무도 아니야… 그래, 저기 문 옆에 키 큰 사람.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Lui ? Vraiment ?",
+   "rd": "뤼이? 브레망?",
+   "ko": "쟤? 진짜로?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Oui. Il est très beau. Mais il parle avec beaucoup de gens.",
+   "rd": "위. 일 레 트레 보. 메 일 빠를르 아벡 보꾸 드 쟝.",
+   "ko": "응. 엄청 잘생겼어. 근데 사람들이랑 계속 얘기 중이야.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Va lui parler ! Y a moins de gens maintenant.",
+   "rd": "바 뤼이 빠를레! 야 무앵 드 쟝 맹뜨낭.",
+   "ko": "가서 말 걸어 봐! 지금은 사람이 좀 빠졌어.",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Non, non. Je sais pas quoi dire.",
+   "rd": "농, 농. 쥬 쎄 빠 꾸아 디르.",
+   "ko": "아니, 아니야. 무슨 말을 해야 할지 모르겠어.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Tu dis salut, c'est tout.",
+   "rd": "뛰 디 쌀뤼, 쎄 뚜.",
+   "ko": "안녕 한마디면 돼.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Et toi, tu le connais ?",
+   "rd": "에 뚜아, 뛰 르 꼬네?",
+   "ko": "근데 너, 쟤 알아?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Un peu, oui. C'est mon frère.",
+   "rd": "앵 뾔, 위. 쎄 몽 프레르.",
+   "ko": "조금, 응. 우리 오빠야.",
+   "emotion": "teasing",
+   "note": "frère = 남자 형제"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Ton frère ? Et tu me le dis maintenant ?",
+   "rd": "똥 프레르? 에 뛰 므 르 디 맹뜨낭?",
+   "ko": "너희 오빠? 그걸 이제 말해?",
+   "emotion": "shout",
+   "note": ""
+  }
+ ]
+}

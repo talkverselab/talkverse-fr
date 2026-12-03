@@ -1,0 +1,167 @@
+{
+ "id": "l2_friends_03",
+ "level": "L2",
+ "part": "friends",
+ "title": "위고네 집에 갔더니 위고는 없고 어머니가 어릴 적 사진 이야기를 해 주신다",
+ "where": "위고네 집 거실",
+ "speakers": {
+  "A": "{name}",
+  "C": "Mère de Hugo"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "comme d'habitude",
+   "turn": 2,
+   "ko": "늘 그렇듯이 — 자주 있는 일이라고 할 때",
+   "def": "comme toujours"
+  },
+  {
+   "fr": "je vous en prie",
+   "turn": 4,
+   "ko": "천만에요, 어서요 — 사양하는 사람에게 공손히 권할 때",
+   "def": "ce n'est rien, faites-le"
+  },
+  {
+   "fr": "Il vous ressemble",
+   "turn": 7,
+   "ko": "그는 당신을 닮았어요 — ressembler à + 사람",
+   "def": "il est comme vous"
+  },
+  {
+   "fr": "Ça ne m'étonne pas",
+   "turn": 10,
+   "ko": "놀랍지도 않네요 — 그럴 줄 알았다고 할 때",
+   "def": "c'est normal pour moi"
+  }
+ ],
+ "dictee": [
+  7,
+  10
+ ],
+ "must": [
+  "prier",
+  "recevoir",
+  "gamin",
+  "âge",
+  "ferme",
+  "naître",
+  "village",
+  "ressembler",
+  "paraître",
+  "heureux",
+  "pousser",
+  "sœur",
+  "fier"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour madame. Hugo est là ? On devait se voir à trois heures.",
+   "rd": "봉쥬르 마담. 위고 에 라? 옹 드베 쓰 부아르 아 트루아 죄르.",
+   "ko": "안녕하세요. 위고 있어요? 세 시에 보기로 했거든요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Ah, vous êtes {name} ! Hugo n'est pas encore rentré, comme d'habitude.",
+   "rd": "아, 부 제뜨 {name}! 위고 네 빠 장꼬르 랑트레, 꼼 다비뛰드.",
+   "ko": "아, {name} 씨군요! 위고는 아직 안 들어왔어요, 늘 그렇듯이.",
+   "emotion": "cheerful",
+   "note": "habitude = 습관"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Ah bon ?",
+   "rd": "아 봉?",
+   "ko": "아, 그래요?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Mais entrez, je vous en prie ! On reçoit si peu ses amis, ici.",
+   "rd": "메 장트레, 쥬 부 장 프리! 옹 르쑤아 씨 뾔 쎄 자미, 이씨.",
+   "ko": "어서 들어와요! 우리 집엔 그 애 친구들이 통 안 와서요.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Merci. Oh, ce gamin sur la photo, c'est lui ? Il avait quel âge ?",
+   "rd": "메르씨. 오, 쓰 가맹 쉬르 라 포또, 쎄 뤼? 일 라베 껠 라쥬?",
+   "ko": "감사합니다. 어, 사진 속 이 꼬마가 위고예요? 몇 살 때예요?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Cinq ans. C'était l'été, à la ferme de mon père. Hugo est né dans ce village.",
+   "rd": "쌩 깡. 쎄떼 레떼, 아 라 페름 드 몽 뻬르. 위고 에 네 당 쓰 빌라쥬.",
+   "ko": "다섯 살요. 여름이었고, 우리 아버지 농장이에요. 위고는 그 마을에서 태어났어요.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Il vous ressemble beaucoup. Et il paraît très heureux.",
+   "rd": "일 부 르쌍블 보꾸. 에 일 빠레 트레 죄뢰.",
+   "ko": "어머니를 많이 닮았네요. 그리고 아주 행복해 보여요.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Heureux ? Il venait de pousser sa sœur dans l'eau.",
+   "rd": "외뢰? 일 브네 드 뿌쎄 싸 쐬르 당 로.",
+   "ko": "행복요? 방금 자기 누나를 물에 밀어 넣은 참이었어요.",
+   "emotion": "amused",
+   "note": "eau = 물"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Sérieux ? Il ne m'a jamais raconté ça.",
+   "rd": "쎄리외? 일 느 마 자메 라꽁떼 싸.",
+   "ko": "진짜요? 그런 얘긴 한 번도 안 했는데요.",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Ça ne m'étonne pas. Il n'en est pas très fier.",
+   "rd": "싸 느 메똔 빠. 일 낭 네 빠 트레 피에르.",
+   "ko": "놀랍지도 않네요. 별로 자랑스러운 일이 아니니까요.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Je peux prendre la photo en photo ? Juste pour moi.",
+   "rd": "쥬 뾔 프랑드르 라 포또 앙 포또? 쥐스뜨 뿌르 무아.",
+   "ko": "이 사진, 사진으로 찍어 가도 돼요? 저만 볼게요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Bien sûr. Mais ce n'est pas moi qui vous l'ai montrée, d'accord ?",
+   "rd": "비앵 쉬르. 메 쓰 네 빠 무아 끼 부 레 몽트레, 다꼬르?",
+   "ko": "그럼요. 근데 내가 보여 준 건 아닌 걸로 해요, 알았죠?",
+   "emotion": "teasing",
+   "note": ""
+  }
+ ]
+}

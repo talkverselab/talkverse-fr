@@ -1,0 +1,111 @@
+204	vieux	늙은
+208	assez	충분히
+212	dormir	자다
+222	souvenir	기억하다
+232	idée	생각
+237	cas	경우
+246	oeil	눈
+263	ville	도시
+267	rappeler	다시 전화하다
+270	certain	확실한
+285	manquer	놓치다, 그립다
+288	leur	그들의
+291	répondre	대답하다
+294	car	왜냐하면
+297	sentir	느끼다, 냄새 맡다
+302	envie	욕구
+307	calme	조용한
+311	boire	마시다
+316	roi	왕
+319	tellement	너무나
+327	garde	경비, 보호
+337	pauvre	가난한
+342	chef	우두머리, 요리사
+347	voici	여기 있다
+357	mademoiselle	아가씨
+361	permettre	허락하다
+365	peine	고통, 수고
+371	bébé	아기
+376	boulot	일(구어)
+380	malade	아픈
+383	noir	검은
+386	jeu	놀이, 게임
+393	marier	결혼시키다
+396	rêve	꿈
+402	endroit	장소
+406	valoir	가치가 있다
+410	disparaître	사라지다
+415	bureau	사무실, 책상
+421	grâce	은혜, 덕분
+425	sauf	~을 제외하고
+431	force	힘
+434	quatre	넷
+440	jeter	던지다
+451	doute	의심
+454	lever	들어올리다
+457	mariage	결혼
+461	remettre	다시 놓다
+465	cri	외침
+468	protéger	보호하다
+473	impossible	불가능한
+477	retour	귀환
+482	risque	위험
+487	bras	팔
+490	bois	나무, 숲
+493	capitaine	선장, 대위
+496	cul	엉덩이(속어)
+503	déranger	방해하다
+506	prévenir	알리다, 예방하다
+510	différent	다른
+516	colonel	대령
+521	amener	데려오다
+526	paix	평화
+531	sujet	주제
+535	bravo	브라보
+542	offrir	선물하다
+545	médecin	의사
+551	dîner	저녁 식사
+557	six	여섯(6)
+561	remercier	감사하다
+566	papier	종이
+569	preuve	증거
+572	bateau	배
+575	accepter	받아들이다
+578	situation	상황
+581	gauche	왼쪽
+587	cheval	말
+590	complètement	완전히
+593	mission	임무
+596	pourtant	그렇지만
+599	dangereux	위험한
+605	sauter	뛰다
+609	supposer	추측하다
+613	état	상태
+616	idiot	바보
+620	recherche	연구/수색
+623	fil	실
+626	réponse	대답
+632	baiser	키스
+635	peuple	민족
+639	mer	바다
+643	souffrir	고통받다
+647	silence	침묵
+650	absolument	절대적으로
+653	lâcher	놓다
+656	évidemment	물론
+660	espèce	종류
+664	majesté	폐하
+667	visite	방문
+673	capable	할 수 있는
+676	proposer	제안하다
+679	argent	돈
+683	incroyable	믿을 수 없는
+686	autour	주위에
+689	poste	자리/우체국
+692	instant	순간
+695	projet	계획
+698	justement	바로
+703	appel	전화/부름
+706	détester	싫어하다
+709	avion	비행기
+715	santé	건강

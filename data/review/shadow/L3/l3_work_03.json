@@ -1,0 +1,199 @@
+{
+ "id": "l3_work_03",
+ "level": "L3",
+ "part": "work",
+ "title": "카미유가 십 년 다닌 회사를 그만두고 동네에 카페를 열겠다고 한다",
+ "where": "회사 옥상 휴게실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "must": [
+  "métier",
+  "liberté",
+  "quartier",
+  "adorer",
+  "charge",
+  "rôle",
+  "regretter",
+  "bonheur",
+  "hors"
+ ],
+ "keys": [
+  {
+   "fr": "ça suffit",
+   "turn": 3,
+   "ko": "이제 됐어, 그만하면 충분해 — 더는 못 참겠을 때",
+   "def": "c'est assez, je n'en veux plus"
+  },
+  {
+   "fr": "J'ai besoin de",
+   "turn": 3,
+   "ko": "~이 필요해",
+   "def": "il me faut"
+  },
+  {
+   "fr": "C'est pas pareil",
+   "turn": 6,
+   "ko": "그건 다르지, 같은 게 아니야",
+   "def": "ce n'est pas la même chose"
+  },
+  {
+   "fr": "C'est pas mon rôle",
+   "turn": 8,
+   "ko": "내가 할 일은 아니지만 — 참견하기 전에 까는 말",
+   "def": "ce n'est pas à moi de faire ça"
+  },
+  {
+   "fr": "enfin, je crois",
+   "turn": 11,
+   "ko": "뭐, 아마도 — 말해 놓고 자신이 없을 때",
+   "def": "je pense, mais je ne suis pas sûr"
+  },
+  {
+   "fr": "Hors de question",
+   "turn": 14,
+   "ko": "절대 안 돼, 말도 안 돼 — 딱 잘라 거절할 때",
+   "def": "non, jamais, pas possible"
+  },
+  {
+   "fr": "Par contre",
+   "turn": 14,
+   "ko": "대신에, 그건 그렇고 — 앞말과 다른 쪽을 꺼낼 때",
+   "def": "mais, d'un autre côté"
+  }
+ ],
+ "dictee": [
+  3,
+  6
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "{name}, j'ai un truc à te dire. Je quitte mon boulot.",
+   "rd": "{name}, 줴 앵 트뤼끄 아 뜨 디르. 쥬 끼뜨 몽 불로.",
+   "ko": "{name}, 나 할 말 있어. 나 회사 그만둬.",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Quoi ?",
+   "rd": "꾸아?",
+   "ko": "뭐?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Je veux changer de métier. Dix ans dans un bureau, ça suffit. J'ai besoin de liberté.",
+   "rd": "쥬 뵈 샹제 드 메띠에. 디 장 당 쟁 뷔로, 싸 쒸피. 줴 브주앵 드 리베르떼.",
+   "ko": "직업을 바꾸고 싶어. 사무실에서 십 년이면 됐어. 난 자유가 필요해.",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Et tu vas faire quoi, exactement ?",
+   "rd": "에 뛰 바 페르 꾸아, 에그작뜨망?",
+   "ko": "그래서 정확히 뭘 할 건데?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Ouvrir un petit café, dans mon quartier. J'adore faire la cuisine, tu le sais bien.",
+   "rd": "우브리르 앵 쁘띠 까페, 당 몽 까르띠에. 자도르 페르 라 뀌진, 뛰 르 쎄 비앵.",
+   "ko": "우리 동네에 작은 카페를 열 거야. 나 요리하는 거 엄청 좋아하잖아, 너도 알지.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Camille, tu adores manger. C'est pas pareil.",
+   "rd": "까미유, 뛰 아도르 망제. 쎄 빠 빠레유.",
+   "ko": "카미유, 넌 먹는 걸 좋아하는 거지. 그건 다르잖아.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Très drôle. Je suis sérieuse ! Ici, j'ai toute la charge de l'équipe et personne me dit merci.",
+   "rd": "트레 드롤. 쥬 쒸이 쎄리외즈! 이씨, 줴 뚜뜨 라 샤르주 드 레끼쁘 에 뻬르쏜 므 디 메르씨.",
+   "ko": "참 웃기네. 나 진지해! 여기선 팀 일을 내가 다 짊어지는데 아무도 고맙단 말을 안 해.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Je comprends. C'est pas mon rôle de te faire peur, mais un café, c'est se lever à cinq heures, même le dimanche.",
+   "rd": "쥬 꽁프랑. 쎄 빠 몽 롤 드 뜨 페르 뾔르, 메 앵 까페, 쎄 스 르베 아 쌩 꾀르, 멤 르 디망슈.",
+   "ko": "이해해. 내가 겁줄 일은 아니지만, 카페는 일요일에도 다섯 시에 일어나야 하는 거야.",
+   "emotion": "gentle",
+   "note": "dimanche = 일요일"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Je préfère ça que de regretter toute ma vie. Le bonheur, c'est pas juste de l'argent.",
+   "rd": "쥬 프레페르 싸 끄 드 르그레떼 뚜뜨 마 비. 르 보뇌르, 쎄 빠 쥐스뜨 드 라르장.",
+   "ko": "평생 후회하느니 그게 나아. 행복이 돈만은 아니잖아.",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "D'accord, d'accord. Et ton chef, il a dit quoi ?",
+   "rd": "다꼬르, 다꼬르. 에 똥 셰프, 일 라 디 꾸아?",
+   "ko": "알았어, 알았어. 팀장님은 뭐래?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Rien encore. Je lui parle demain matin… enfin, je crois.",
+   "rd": "리앵 앙꼬르. 쥬 뤼이 빠를르 드맹 마땡… 앙팽, 쥬 크루아.",
+   "ko": "아직 아무 말도. 내일 아침에 말할 거야… 뭐, 아마도.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Tu crois ? La semaine dernière, c'était déjà demain.",
+   "rd": "뛰 크루아? 라 스멘 데르니에르, 쎄떼 데자 드맹.",
+   "ko": "아마도? 지난주에도 내일이라고 했잖아.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Bon, d'accord, j'ai un peu peur. Tu viens avec moi ?",
+   "rd": "봉, 다꼬르, 줴 앵 뾔 뾔르. 뛰 비앵 아베끄 무아?",
+   "ko": "그래, 알았어, 좀 무서워. 나랑 같이 가 줄래?",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Hors de question. Par contre, le premier café, il est pour moi.",
+   "rd": "오르 드 께스띠옹. 빠르 꽁트르, 르 프르미에 까페, 일 레 뿌르 무아.",
+   "ko": "절대 안 돼. 대신 첫 커피는 내 거야.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

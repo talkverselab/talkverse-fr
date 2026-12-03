@@ -1,0 +1,147 @@
+{
+ "id": "l1_travel_01",
+ "level": "L1",
+ "part": "travel",
+ "title": "기차역 창구에 갔더니 막차가 이미 떠났다",
+ "where": "기차역 매표소",
+ "speakers": {
+  "A": "{name}",
+  "C": "Guichetier"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "je voudrais",
+   "turn": 1,
+   "ko": "~을 주세요, ~하고 싶은데요 — 가게·창구에서 공손하게 청할 때",
+   "def": "je veux, s'il vous plaît"
+  },
+  {
+   "fr": "est déjà parti",
+   "turn": 4,
+   "ko": "벌써 떠났어요",
+   "def": "il est plus là"
+  },
+  {
+   "fr": "je vais prendre ça",
+   "turn": 7,
+   "ko": "그걸로 할게요 — 고른 것을 정할 때",
+   "def": ""
+  },
+  {
+   "fr": "toute la nuit",
+   "turn": 10,
+   "ko": "밤새, 밤 내내",
+   "def": "du soir au matin"
+  }
+ ],
+ "dictee": [
+  4,
+  9
+ ],
+ "must": [
+  "prendre",
+  "ou",
+  "demain",
+  "monsieur",
+  "demander",
+  "petit",
+  "déjà",
+  "quelque",
+  "devoir",
+  "ici",
+  "nuit"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour monsieur. Je voudrais un billet pour Lyon.",
+   "rd": "봉쥬르 므씨외. 쥬 부드레 앵 비예 뿌르 리옹.",
+   "ko": "안녕하세요. 리옹 가는 표 한 장 주세요.",
+   "emotion": "polite",
+   "note": "billet = 표"
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Pour maintenant ou pour demain ?",
+   "rd": "뿌르 맹뜨낭 우 뿌르 드맹?",
+   "ko": "지금 걸로요, 내일 걸로요?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Pour maintenant. Je dois être à Lyon ce soir.",
+   "rd": "뿌르 맹뜨낭. 쥬 두아 에트르 아 리옹 쓰 쑤아르.",
+   "ko": "지금요. 오늘 저녁에 리옹에 있어야 해요.",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Le dernier train est déjà parti.",
+   "rd": "르 데르니에 트랭 에 데쟈 빠르띠.",
+   "ko": "막차는 벌써 떠났습니다.",
+   "emotion": "stiff",
+   "note": "train = 기차"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Quoi ? Déjà ?",
+   "rd": "꾸아? 데쟈?",
+   "ko": "네? 벌써요?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Oui. Mais vous pouvez prendre le premier, demain.",
+   "rd": "위. 메 부 뿌베 프랑드르 르 프르미에, 드맹.",
+   "ko": "네. 하지만 내일 첫차를 타실 수 있어요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Bon… Je vais prendre ça. Je peux vous demander quelque chose ?",
+   "rd": "봉… 쥬 베 프랑드르 싸. 쥬 뾔 부 드망데 껠끄 쇼즈?",
+   "ko": "그럼… 그걸로 할게요. 뭐 하나 여쭤봐도 돼요?",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Oui, bien sûr.",
+   "rd": "위, 비앵 쒸르.",
+   "ko": "네, 물론이죠.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Vous connaissez un petit hôtel ici ?",
+   "rd": "부 꼬네쎄 앵 쁘띠 또뗄 이씨?",
+   "ko": "이 근처에 작은 호텔 아세요?",
+   "emotion": "worried",
+   "note": "hôtel = 호텔"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Un hôtel, non. Mais vous pouvez rester ici toute la nuit.",
+   "rd": "앵 노뗄, 농. 메 부 뿌베 레스떼 이씨 뚜뜨 라 뉘.",
+   "ko": "호텔은 모르겠네요. 그래도 여기서 밤새 계셔도 됩니다.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

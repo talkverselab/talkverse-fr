@@ -1,0 +1,197 @@
+{
+ "id": "l3_work_01",
+ "level": "L3",
+ "part": "work",
+ "title": "아침 아홉 시도 안 됐는데 사무실 커피 머신이 또 안 나온다",
+ "where": "사무실 탕비실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "must": [
+  "machine",
+  "neuf",
+  "répéter",
+  "solution",
+  "remarquer",
+  "dingue",
+  "seconde"
+ ],
+ "keys": [
+  {
+   "fr": "marche plus",
+   "turn": 1,
+   "ko": "이제 안 돼, 고장 났어 — 기계가 멈췄을 때",
+   "def": "ne fonctionne plus"
+  },
+  {
+   "fr": "On se calme",
+   "turn": 2,
+   "ko": "진정하자, 워워 — 흥분한 사람을 달랠 때",
+   "def": "du calme, pas de panique"
+  },
+  {
+   "fr": "je sers à rien",
+   "turn": 5,
+   "ko": "난 아무 쓸모가 없어 — 제구실을 못 한다고 투덜댈 때",
+   "def": "je ne peux rien faire de bien"
+  },
+  {
+   "fr": "au lieu de",
+   "turn": 7,
+   "ko": "~하는 대신에 — 그러지 말고 이걸 하라고 할 때",
+   "def": "à la place de"
+  },
+  {
+   "fr": "Dis donc",
+   "turn": 8,
+   "ko": "야, 근데 말이야 — 뭔가 눈에 띄어 말을 꺼낼 때",
+   "def": "eh, écoute"
+  },
+  {
+   "fr": "C'est dingue",
+   "turn": 11,
+   "ko": "말도 안 돼, 미쳤네 — 어이없거나 놀랐을 때",
+   "def": "c'est fou, c'est incroyable"
+  },
+  {
+   "fr": "c'est reparti",
+   "turn": 12,
+   "ko": "다시 된다, 다시 시작이야 — 멈췄던 게 다시 움직일 때",
+   "def": "ça marche de nouveau"
+  }
+ ],
+ "dictee": [
+  7,
+  12
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "La machine à café marche plus. Encore !",
+   "rd": "라 마신 아 까페 마르슈 쁠뤼. 앙꼬르!",
+   "ko": "커피 머신 안 돼. 또야!",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "On se calme, il est même pas neuf heures. T'as essayé combien de fois ?",
+   "rd": "옹 스 깔므, 일 레 멤 빠 뇌 뵈르. 따 에쎄예 꽁비앵 드 푸아?",
+   "ko": "진정해, 아직 아홉 시도 안 됐어. 몇 번 해 봤는데?",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Trois fois. J'ai répété exactement ce que tu m'as montré hier, et y a rien qui sort.",
+   "rd": "트루아 푸아. 줴 레뻬떼 에그작뜨망 스 끄 뛰 마 몽트레 이에르, 에 야 리앵 끼 쏘르.",
+   "ko": "세 번. 어제 네가 보여 준 그대로 똑같이 했는데 아무것도 안 나와.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Bizarre. Hier, elle marchait très bien.",
+   "rd": "비자르. 이에르, 엘 마르셰 트레 비앵.",
+   "ko": "이상하네. 어제는 잘만 됐는데.",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Ouais, hier, c'est fini. Moi, sans café, je sers à rien le matin.",
+   "rd": "우에, 이에르, 쎄 피니. 무아, 쌍 까페, 쥬 쎄르 아 리앵 르 마땡.",
+   "ko": "그래, 어제는 어제고. 난 커피 없으면 아침엔 아무 쓸모가 없단 말이야.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Seulement le matin ? Je croyais que c'était toute la journée.",
+   "rd": "쇨망 르 마땡? 쥬 크루아예 끄 쎄떼 뚜뜨 라 주르네.",
+   "ko": "아침에만? 난 하루 종일 그런 줄 알았는데.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Très drôle. Tu peux trouver une solution, au lieu de rire ?",
+   "rd": "트레 드롤. 뛰 뾔 트루베 윈 쏠뤼씨옹, 오 리외 드 리르?",
+   "ko": "참 웃기네. 웃지만 말고 해결책 좀 찾아 줄래?",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Fais voir. Dis donc, t'as rien remarqué derrière ?",
+   "rd": "페 부아르. 디 동, 따 리앵 르마르께 데리에르?",
+   "ko": "어디 봐. 야, 근데 뒤쪽에 뭐 못 봤어?",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Derrière ? Non, pourquoi ?",
+   "rd": "데리에르? 농, 뿌르꾸아?",
+   "ko": "뒤쪽? 아니, 왜?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Regarde. La prise est par terre. Quelqu'un l'a enlevée pour son téléphone.",
+   "rd": "르가르드. 라 프리즈 에 빠르 떼르. 껠꽹 라 앙르베 뿌르 쏭 뗄레폰.",
+   "ko": "봐. 플러그가 바닥에 떨어져 있잖아. 누가 자기 휴대폰 꽂으려고 뽑아 놨네.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Sérieux ? C'est dingue, ça. J'allais appeler le chef pour ça !",
+   "rd": "쎄리외? 쎄 댕그, 싸. 잘레 아쁠레 르 셰프 뿌르 싸!",
+   "ko": "진짜? 말도 안 돼. 이것 때문에 팀장님 부를 뻔했잖아!",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Voilà, c'est reparti. Deux secondes et t'as ton café.",
+   "rd": "부알라, 쎄 르빠르띠. 되 스공드 에 따 똥 까페.",
+   "ko": "자, 다시 된다. 이 초만 기다리면 네 커피 나와.",
+   "emotion": "cheerful",
+   "note": "repartir = 다시 움직이다"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Merci. Tu dis rien aux autres, promis ?",
+   "rd": "메르씨. 뛰 디 리앵 오 조트르, 프로미?",
+   "ko": "고마워. 다른 사람들한테는 말 안 하는 거다, 약속?",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "Trop tard, je l'ai déjà écrit à toute l'équipe. Avec une photo.",
+   "rd": "트로 따르, 쥬 레 데자 에크리 아 뚜뜨 레끼쁘. 아베끄 윈 포또.",
+   "ko": "늦었어, 벌써 팀 전체한테 써서 보냈어. 사진도 같이.",
+   "emotion": "teasing",
+   "note": ""
+  }
+ ]
+}

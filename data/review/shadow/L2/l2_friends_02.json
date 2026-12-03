@@ -1,0 +1,187 @@
+{
+ "id": "l2_friends_02",
+ "level": "L2",
+ "part": "friends",
+ "title": "카미유 몰래 생일 파티를 준비하다가 내 입으로 다 불어 버린다",
+ "where": "동네 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Dis donc",
+   "turn": 1,
+   "ko": "야, 있잖아 — 따지거나 놀라서 말을 꺼낼 때",
+   "def": "écoute, j'ai une question"
+  },
+  {
+   "fr": "pour rien",
+   "turn": 2,
+   "ko": "아무것도 아니야 — 이유를 숨기거나 별일 아니라고 할 때",
+   "def": "sans raison"
+  },
+  {
+   "fr": "par erreur",
+   "turn": 5,
+   "ko": "실수로 — 일부러 그런 게 아니라고 할 때",
+   "def": "sans le vouloir"
+  },
+  {
+   "fr": "c'est pas ma faute",
+   "turn": 7,
+   "ko": "내 잘못 아니야 — 책임이 없다고 할 때",
+   "def": "je n'ai rien fait de mal"
+  },
+  {
+   "fr": "fais comme si",
+   "turn": 12,
+   "ko": "~인 척해 — faire comme si 뒤에 반과거",
+   "def": "montre que… même si c'est faux"
+  }
+ ],
+ "dictee": [
+  5,
+  7
+ ],
+ "must": [
+  "sœur",
+  "simplement",
+  "avis",
+  "téléphone",
+  "mentir",
+  "plusieurs",
+  "erreur",
+  "presque",
+  "poser",
+  "faute",
+  "découvrir",
+  "soirée",
+  "lieu",
+  "fête",
+  "ni",
+  "imaginer",
+  "surtout",
+  "crier"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Dis donc, pourquoi ma sœur t'appelle tous les soirs ?",
+   "rd": "디 동끄, 뿌르꾸아 마 쐬르 따뻴 뚜 레 수아르?",
+   "ko": "야, 우리 언니가 왜 너한테 매일 저녁 전화해?",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ta sœur ? Euh… pour rien. Elle voulait simplement un avis.",
+   "rd": "따 쐬르? 외… 뿌르 리앵. 엘 불레 쌩쁠르망 앵 나비.",
+   "ko": "너희 언니? 어… 별거 아니야. 그냥 의견 좀 물어본 거야.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Un avis sur quoi ?",
+   "rd": "앵 나비 쉬르 꾸아?",
+   "ko": "무슨 의견?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Sur… un téléphone. Elle veut en acheter un.",
+   "rd": "쉬르… 앵 뗄레폰. 엘 뵈 앙 나슈떼 앵.",
+   "ko": "그… 휴대폰. 하나 사고 싶대.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Arrête, tu sais pas mentir. J'ai vu plusieurs messages par erreur.",
+   "rd": "아레뜨, 뛰 쎄 빠 망띠르. 줴 뷔 쁠뤼지외르 메싸쥬 빠르 에뢰르.",
+   "ko": "그만해, 너 거짓말 못하잖아. 나 실수로 메시지 몇 개 봤어.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Par erreur ? Sérieux ?",
+   "rd": "빠르 에뢰르? 쎄리외?",
+   "ko": "실수로? 진짜?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Bon, presque. Son téléphone était posé sur la table, c'est pas ma faute.",
+   "rd": "봉, 프레스끄. 쏭 뗄레폰 에떼 뽀제 쉬르 라 따블, 쎄 빠 마 포뜨.",
+   "ko": "뭐, 거의. 언니 폰이 탁자 위에 놓여 있었어. 내 잘못 아니야.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Alors tu as tout découvert. La soirée de samedi, le lieu, tout ?",
+   "rd": "알로르 뛰 아 뚜 데꾸베르. 라 수아레 드 쌈디, 르 리외, 뚜?",
+   "ko": "그럼 다 알아낸 거네. 토요일 파티, 장소, 전부?",
+   "emotion": "worried",
+   "note": "samedi = 토요일"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Une fête ? Je savais rien, ni le jour ni le lieu ! J'ai lu « ne lui dis rien ».",
+   "rd": "윈 페뜨? 쥬 싸베 리앵, 니 르 쥬르 니 르 리외! 줴 뤼 느 뤼 디 리앵.",
+   "ko": "파티? 난 아무것도 몰랐어, 날짜도 장소도! 「걔한테 말하지 마」만 읽었거든.",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Oh non. Je viens de tout te dire, là.",
+   "rd": "오 농. 쥬 비앵 드 뚜 뜨 디르, 라.",
+   "ko": "아, 안 돼. 내가 방금 다 말해 버렸네.",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Ouais. Et moi qui imaginais un truc grave !",
+   "rd": "웨. 에 무아 끼 이마지네 앵 트뤽 그라브!",
+   "ko": "응. 난 또 무슨 심각한 일인 줄 알았잖아!",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Surtout, fais comme si tu savais rien, samedi.",
+   "rd": "쉬르뚜, 페 꼼 씨 뛰 싸베 리앵, 쌈디.",
+   "ko": "토요일에 꼭 아무것도 모르는 척해 줘.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "T'inquiète. Samedi, je crie très fort, et tout le monde me croit.",
+   "rd": "땡끼에뜨. 쌈디, 쥬 크리 트레 포르, 에 뚤 르 몽드 므 크루아.",
+   "ko": "걱정 마. 토요일에 내가 엄청 크게 소리 지르면 다들 믿을 거야.",
+   "emotion": "cheerful",
+   "note": ""
+  }
+ ]
+}

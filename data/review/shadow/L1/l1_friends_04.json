@@ -1,0 +1,147 @@
+{
+ "id": "l1_friends_04",
+ "level": "L1",
+ "part": "friends",
+ "title": "집에 있고 싶은 나를 떼오가 모임에 부른다",
+ "where": "전화 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Y a tout le monde",
+   "turn": 1,
+   "ko": "다들 와 있어 — 사람이 다 모였다고 할 때",
+   "def": "Tous les amis sont là."
+  },
+  {
+   "fr": "Je sais pas trop",
+   "turn": 2,
+   "ko": "글쎄, 잘 모르겠어 — 내키지 않아 망설일 때",
+   "def": "Je suis pas sûr."
+  },
+  {
+   "fr": "Ça veut dire quoi",
+   "turn": 8,
+   "ko": "그게 무슨 뜻인데? — 말뜻을 따져 물을 때",
+   "def": ""
+  },
+  {
+   "fr": "je passe",
+   "turn": 10,
+   "ko": "잠깐 들를게 — 오래 안 있고 얼굴만 비칠 때",
+   "def": "je viens un peu"
+  }
+ ],
+ "dictee": [
+  2,
+  10
+ ],
+ "must": [
+  "venir",
+  "rien",
+  "alors",
+  "toujours",
+  "passer",
+  "moment",
+  "deux",
+  "ok",
+  "rentrer",
+  "trop",
+  "aimer"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Tu viens chez moi ce soir ? Y a tout le monde !",
+   "rd": "뛰 비앵 셰 무아 쓰 쑤아르? 야 뚜 르 몽드!",
+   "ko": "오늘 저녁에 우리 집 올래? 다들 와!",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ce soir ? Je sais pas trop…",
+   "rd": "쓰 쑤아르? 쥬 쎄 빠 뜨로…",
+   "ko": "오늘 저녁? 글쎄…",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Pourquoi ? T'as un truc à faire ?",
+   "rd": "뿌르꾸아? 따 앵 트뤼끄 아 페르?",
+   "ko": "왜? 뭐 할 일 있어?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Non, rien.",
+   "rd": "농, 리앵.",
+   "ko": "아니, 없어.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Alors viens ! Tu restes toujours chez toi.",
+   "rd": "알로르 비앵! 뛰 레스뜨 뚜쥬르 셰 뚜아.",
+   "ko": "그럼 와! 넌 맨날 집에만 있잖아.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Parce que j'aime bien ça ! Et je connais personne, là.",
+   "rd": "빠르쓰 끄 쥄 비앵 싸! 에 쥬 꼬네 뻬르쏜, 라.",
+   "ko": "난 그게 좋으니까! 그리고 거기 아는 사람도 없어.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Tu me connais, moi. Passe juste un moment, et après tu pars.",
+   "rd": "뛰 므 꼬네, 무아. 빠쓰 쥐스뜨 앵 모망, 에 아프레 뛰 빠르.",
+   "ko": "나 알잖아. 잠깐만 들렀다가 가면 돼.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Un moment… Ça veut dire quoi, pour toi ?",
+   "rd": "앵 모망… 싸 뵈 디르 꾸아, 뿌르 뚜아?",
+   "ko": "잠깐이라… 너한테 잠깐이 얼만데?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Une heure. Bon, deux.",
+   "rd": "윈 외르. 봉, 되.",
+   "ko": "한 시간. 아니, 두 시간.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bon, ok, je passe. Mais dans deux heures, je rentre !",
+   "rd": "봉, 오께, 쥬 빠쓰. 메 당 되 죄르, 쥬 랑트르!",
+   "ko": "그래, 알았어, 들를게. 근데 두 시간 뒤엔 집에 간다!",
+   "emotion": "cheerful",
+   "note": ""
+  }
+ ]
+}

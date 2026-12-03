@@ -1,0 +1,177 @@
+{
+ "id": "l2_shop_02",
+ "level": "L2",
+ "part": "shop",
+ "title": "옷가게에서 까미유가 내가 고른 재킷을 혹평한다",
+ "where": "옷가게 거울 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "me va bien",
+   "turn": 1,
+   "ko": "나한테 잘 어울리다 — 옷이 어울리는지 말할 때(aller bien à)",
+   "def": "c'est beau sur moi"
+  },
+  {
+   "fr": "Vas-y",
+   "turn": 3,
+   "ko": "해 봐, 말해 봐 — 상대에게 어서 하라고 할 때",
+   "def": "tu peux le faire, je t'écoute"
+  },
+  {
+   "fr": "Ça fait jeune",
+   "turn": 7,
+   "ko": "젊어 보인다 — ça fait + 형용사로 주는 느낌을 말할 때",
+   "def": "ça donne un air jeune"
+  },
+  {
+   "fr": "c'est toi qui choisis",
+   "turn": 10,
+   "ko": "네가 정하는 거지 — 결정을 상대에게 넘길 때",
+   "def": "c'est à toi de décider"
+  },
+  {
+   "fr": "Tu vois",
+   "turn": 12,
+   "ko": "거봐 — 내 말이 맞았을 때",
+   "def": "je te l'avais dit"
+  }
+ ],
+ "dictee": [
+  1,
+  7
+ ],
+ "must": [
+  "forme",
+  "génial",
+  "pire",
+  "porter",
+  "jeune",
+  "conseil",
+  "décider",
+  "choisir"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Alors, cette veste ? Elle me va bien, non ?",
+   "rd": "알로르, 쎄뜨 베스뜨? 엘 므 바 비앵, 농?",
+   "ko": "어때, 이 재킷? 나한테 잘 어울리지?",
+   "emotion": "cheerful",
+   "note": "veste = 재킷"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Euh… Tu veux vraiment mon avis ?",
+   "rd": "으… 뛰 뵈 브레망 모 나비?",
+   "ko": "어… 진짜 내 의견이 듣고 싶어?",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Vas-y.",
+   "rd": "바 지.",
+   "ko": "말해 봐.",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Enlève-la. Tout de suite. Elle a une forme bizarre, on dirait un sac.",
+   "rd": "앙레브 라. 뚜 드 쒸뜨. 엘 아 윈 포름 비자르, 옹 디레 앵 싹.",
+   "ko": "벗어. 지금 당장. 모양이 이상해, 꼭 자루 같아.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "T'es dure ! Moi je la trouve géniale.",
+   "rd": "떼 뒤르! 무아 쥬 라 트루브 제니알.",
+   "ko": "너무하네! 난 완전 멋지다고 생각하는데.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Et la couleur, c'est encore pire. Tu vas vraiment porter ça au bureau ?",
+   "rd": "에 라 꿀뢰르, 쎄 땅꼬르 삐르. 뛰 바 브레망 뽀르떼 싸 오 뷔로?",
+   "ko": "색은 더 심각해. 진짜 그걸 회사에 입고 갈 거야?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Pourquoi pas ? Ça fait jeune.",
+   "rd": "뿌르꾸아 빠? 싸 페 죈.",
+   "ko": "왜 안 돼? 젊어 보이잖아.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Ça fait surtout peur. Mon conseil, prends la noire, elle est plus simple.",
+   "rd": "싸 페 쒸르뚜 뾔르. 몽 꽁쎄이, 프랑 라 누아르, 엘 레 쁠뤼 쌩쁠.",
+   "ko": "무서워 보이는 게 더 커. 내 조언은, 검은 걸로 해, 그게 더 무난해.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "La noire, tout le monde a la même. J'ai décidé, je prends celle-là.",
+   "rd": "라 누아르, 뚤 르 몽드 아 라 멤. 줴 데씨데, 쥬 프랑 쎌 라.",
+   "ko": "검은 건 다들 똑같은 거 입잖아. 결정했어, 이걸로 살래.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Bon, c'est toi qui choisis. Mais je marche pas à côté de toi.",
+   "rd": "봉, 쎄 뚜아 끼 슈아지. 메 쥬 마르슈 빠 아 꼬떼 드 뚜아.",
+   "ko": "그래, 네가 정하는 거지. 대신 난 네 옆에서 안 걸어.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Attends, je regarde le prix… Ah oui, quand même.",
+   "rd": "아땅, 쥬 르가르드 르 프리… 아 위, 깡 멤.",
+   "ko": "잠깐, 가격 좀 보고… 아, 이건 좀 심하네.",
+   "segs": [
+    [
+     "neutral",
+     "Attends, je regarde le prix…"
+    ],
+    [
+     "surprised",
+     "Ah oui, quand même."
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Tu vois. Même le prix est d'accord avec moi.",
+   "rd": "뛰 부아. 멤 르 프리 에 다꼬르 아베끄 무아.",
+   "ko": "거봐. 가격까지 내 편이잖아.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

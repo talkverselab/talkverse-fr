@@ -1,0 +1,185 @@
+{
+ "id": "l2_hobby_01",
+ "level": "L2",
+ "part": "hobby",
+ "title": "일요일 축구에서 크게 진 뒤, 경기 내내 소리만 지른 테오와 서로 탓한다",
+ "where": "동네 축구장 벤치",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "en plus",
+   "turn": 1,
+   "ko": "게다가, 그것도 — 더 기막힌 점을 덧붙일 때",
+   "def": "et aussi, ce qui est pire"
+  },
+  {
+   "fr": "J'ai mal au dos",
+   "turn": 4,
+   "ko": "허리가 아파 — avoir mal à + 몸 부위",
+   "def": "mon dos me fait mal"
+  },
+  {
+   "fr": "en avaient marre",
+   "turn": 6,
+   "ko": "지긋지긋해했어 — en avoir marre",
+   "def": "ils ne pouvaient plus le supporter"
+  },
+  {
+   "fr": "plus ou moins",
+   "turn": 8,
+   "ko": "대충, 어느 정도는",
+   "def": "un peu, pas tout à fait"
+  },
+  {
+   "fr": "Tu peux répéter",
+   "turn": 10,
+   "ko": "다시 말해 줄래? — 못 들었거나 믿기지 않을 때",
+   "def": "dis-le encore une fois"
+  }
+ ],
+ "dictee": [
+  4,
+  6
+ ],
+ "must": [
+  "sang",
+  "contre",
+  "équipe",
+  "gamin",
+  "presque",
+  "âge",
+  "dos",
+  "crier",
+  "avis",
+  "gars",
+  "chacun",
+  "lâche",
+  "faute",
+  "fier",
+  "enfin",
+  "pareil"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Bon sang, quatre à zéro ! Contre une équipe de gamins, en plus !",
+   "rd": "봉 쌍, 까트르 아 제로! 꽁트르 윈 에끼쁘 드 가맹, 앙 쁠뤼쓰!",
+   "ko": "아오, 사 대 영이라니! 그것도 꼬맹이들 팀한테!",
+   "emotion": "annoyed",
+   "note": "zéro = 영"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ils avaient presque notre âge, Théo.",
+   "rd": "일 자베 프레스끄 노트르 아쥬, 떼오.",
+   "ko": "걔네 우리랑 나이 거의 같았어, 테오.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Peut-être. Mais toi, sur la dernière balle, pourquoi t'as pas bougé ?",
+   "rd": "뾔 떼트르. 메 뚜아, 쉬르 라 데르니에르 발, 뿌르꾸아 따 빠 부제?",
+   "ko": "그럴지도. 근데 넌 마지막 공에 왜 꼼짝도 안 했어?",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "J'ai mal au dos depuis hier. Et toi, t'as crié pendant tout le match.",
+   "rd": "줴 말 오 도 드쀠 이에르. 에 뚜아, 따 크리에 빵당 뚜 르 마치.",
+   "ko": "어제부터 허리가 아파. 그러는 넌 경기 내내 소리만 질렀잖아.",
+   "emotion": "annoyed",
+   "note": "match = 경기"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Je crie pas, je donne mon avis à l'équipe.",
+   "rd": "쥬 크리 빠, 쥬 돈 모 나비 아 레끼쁘.",
+   "ko": "소리 지르는 거 아니야. 팀한테 내 의견을 주는 거지.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Très fort, alors. Les gars en avaient marre.",
+   "rd": "트레 포르, 알로르. 레 가 앙 나베 마르.",
+   "ko": "그럼 아주 큰 소리로 주는 거네. 애들 다 질렸어.",
+   "emotion": "tsukkomi",
+   "note": "en avoir marre = 지긋지긋하다"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Ah ouais ? Qui a dit ça ?",
+   "rd": "아 웨? 끼 아 디 싸?",
+   "ko": "아, 그래? 누가 그래?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Chacun, plus ou moins. On est juste trop lâches pour te le dire.",
+   "rd": "샤꾕, 쁠뤼 우 무앵. 옹 네 쥐스뜨 트로 라슈 뿌르 뜨 르 디르.",
+   "ko": "다들 조금씩은. 우리가 겁이 많아서 너한테 말을 못 했을 뿐이야.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Bon. C'est peut-être un peu ma faute aussi. Je suis pas fier de moi.",
+   "rd": "봉. 쎄 뾔 떼트르 앵 뾔 마 포뜨 오씨. 쥬 쉬 빠 피에르 드 무아.",
+   "ko": "그래. 내 잘못도 조금은 있겠지. 나도 내가 좀 부끄럽다.",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Tu peux répéter ?",
+   "rd": "뛰 뾔 레뻬떼?",
+   "ko": "다시 말해 줄래?",
+   "emotion": "teasing",
+   "note": "répéter = 되풀이해 말하다"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Non. La prochaine fois, je crie plus, c'est promis.",
+   "rd": "농. 라 프로셴 푸아, 쥬 크리 쁠뤼, 쎄 프로미.",
+   "ko": "싫어. 다음번엔 소리 안 지를게, 약속해.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Et moi, je cours. Enfin, si mon dos le veut bien.",
+   "rd": "에 무아, 쥬 꾸르. 앙팽, 씨 몽 도 르 뵈 비앵.",
+   "ko": "난 뛸게. 뭐, 내 허리가 허락하면.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Pareil pour ma grande bouche.",
+   "rd": "빠레이 뿌르 마 그랑드 부슈.",
+   "ko": "내 큰 입도 마찬가지야.",
+   "emotion": "amused",
+   "note": "bouche = 입"
+  }
+ ]
+}

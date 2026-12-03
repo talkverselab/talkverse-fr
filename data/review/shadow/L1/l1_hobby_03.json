@@ -1,0 +1,156 @@
+{
+ "id": "l1_hobby_03",
+ "level": "L1",
+ "part": "hobby",
+ "title": "까미유랑 게임을 하는데 계속 져서 약이 오른다",
+ "where": "집 거실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "et voilà",
+   "turn": 1,
+   "ko": "자, 끝! — 일이 딱 끝났을 때",
+   "def": "c'est fait"
+  },
+  {
+   "fr": "je comprends rien à",
+   "turn": 2,
+   "ko": "~은 하나도 모르겠어",
+   "def": ""
+  },
+  {
+   "fr": "encore une fois",
+   "turn": 4,
+   "ko": "한 번 더",
+   "def": ""
+  },
+  {
+   "fr": "si tu veux",
+   "turn": 9,
+   "ko": "네가 원하면, 그러든가 — 상대 뜻에 맡길 때",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  1,
+  4
+ ],
+ "must": [
+  "perdre",
+  "comprendre",
+  "jamais",
+  "fois",
+  "depuis",
+  "heure",
+  "autre",
+  "juste",
+  "voir",
+  "musique"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Et voilà ! T'as encore perdu !",
+   "rd": "에 부알라! 따 앙꼬르 뻬르뒤!",
+   "ko": "자, 끝! 너 또 졌어!",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Non… Je comprends rien à ce jeu !",
+   "rd": "농… 쥬 꽁프랑 리앵 아 쓰 죄!",
+   "ko": "아 진짜… 이 게임 하나도 모르겠어!",
+   "emotion": "annoyed",
+   "note": "jeu = 게임, 놀이"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "On arrête ?",
+   "rd": "옹 나레뜨?",
+   "ko": "그만할까?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Jamais ! Encore une fois.",
+   "rd": "쟈메! 앙꼬르 윈 푸아.",
+   "ko": "절대 안 해! 한 번 더.",
+   "emotion": "shout",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Tu dis ça depuis une heure.",
+   "rd": "뛰 디 싸 드쀠이 윈 외르.",
+   "ko": "너 그 말 한 시간째 하고 있어.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Cette fois, tu vas perdre. Tu vas voir !",
+   "rd": "쎗 푸아, 뛰 바 뻬르드르. 뛰 바 부아르!",
+   "ko": "이번엔 네가 질 거야. 두고 봐!",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Et… perdu ! Désolée.",
+   "rd": "에… 뻬르뒤! 데졸레.",
+   "ko": "자… 졌네! 미안.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "T'es pas désolée ! Bon, on fait un autre jeu ?",
+   "rd": "떼 빠 데졸레! 봉, 옹 페 앵 노트르 죄?",
+   "ko": "미안하긴 뭐가 미안해! 됐어, 다른 게임 할까?",
+   "segs": [
+    [
+     "tsukkomi",
+     "T'es pas désolée !"
+    ],
+    [
+     "neutral",
+     "Bon, on fait un autre jeu ?"
+    ]
+   ],
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Si tu veux. Mais tu vas encore perdre.",
+   "rd": "씨 뛰 뵈. 메 뛰 바 앙꼬르 뻬르드르.",
+   "ko": "그러든가. 근데 너 또 질걸.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Bon. Alors on va juste écouter de la musique.",
+   "rd": "봉. 알로르 옹 바 쥐스뜨 에꾸떼 들 라 뮈지끄.",
+   "ko": "그래. 그럼 그냥 음악이나 듣자.",
+   "emotion": "annoyed",
+   "note": ""
+  }
+ ]
+}

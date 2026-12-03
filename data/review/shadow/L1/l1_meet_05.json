@@ -1,0 +1,139 @@
+{
+ "id": "l1_meet_05",
+ "level": "L1",
+ "part": "meet",
+ "title": "공원에서 엄마를 잃어버린 아이가 모르는 사람 손은 안 잡겠다고 버틴다",
+ "where": "공원",
+ "speakers": {
+  "A": "{name}",
+  "C": "Petit garçon"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "tout seul",
+   "turn": 2,
+   "ko": "혼자서 — 곁에 아무도 없을 때(여자는 toute seule)",
+   "def": "avec personne"
+  },
+  {
+   "fr": "par là",
+   "turn": 3,
+   "ko": "저쪽으로 — 손으로 방향을 가리키며",
+   "def": ""
+  },
+  {
+   "fr": "Donne-moi la main",
+   "turn": 4,
+   "ko": "손 줘, 손 잡자 — 아이에게 손을 내밀며",
+   "def": ""
+  },
+  {
+   "fr": "Je te connais pas",
+   "turn": 5,
+   "ko": "난 널 몰라 — 모르는 사람이라고 선을 그을 때",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  4,
+  5
+ ],
+ "must": [
+  "seul",
+  "par",
+  "croire",
+  "chercher",
+  "donner",
+  "main",
+  "connaître",
+  "nom",
+  "femme",
+  "moi",
+  "là",
+  "bon"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Dis, t'as vu ma maman ?",
+   "rd": "디, 따 뷔 마 마망?",
+   "ko": "저기, 우리 엄마 봤어?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ta maman ? Non. Tu es tout seul ?",
+   "rd": "따 마망? 농. 뛰 에 뚜 쐴?",
+   "ko": "너희 엄마? 아니. 너 혼자야?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Oui. Elle est partie par là, je crois.",
+   "rd": "위. 엘 레 빠르띠 빠르 라, 쥬 크루아.",
+   "ko": "응. 저쪽으로 간 것 같아.",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "OK, on va la chercher. Donne-moi la main.",
+   "rd": "오께, 옹 바 라 셰르셰. 돈 무아 라 맹.",
+   "ko": "좋아, 같이 찾으러 가자. 손 줘.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Non ! Je te connais pas. C'est quoi, ton nom ?",
+   "rd": "농! 쥬 뜨 꼬네 빠. 쎄 꾸아, 똥 농?",
+   "ko": "싫어! 난 너 몰라. 이름이 뭐야?",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "{name}. Et toi ?",
+   "rd": "{name}. 에 뚜아?",
+   "ko": "{name}. 너는?",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Moi, c'est Léo. Bon, maintenant, je te connais.",
+   "rd": "무아, 쎄 레오. 봉, 맹뜨낭, 쥬 뜨 꼬네.",
+   "ko": "난 레오. 됐어, 이제 아는 사람이야.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Regarde ! La femme, là… c'est ta maman ?",
+   "rd": "르가르드! 라 팜, 라… 쎄 따 마망?",
+   "ko": "저기 봐! 저 아주머니… 너희 엄마야?",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Maman ! Tu es partie où ? Je t'ai cherchée, moi !",
+   "rd": "마망! 뛰 에 빠르띠 우? 쥬 떼 셰르셰, 무아!",
+   "ko": "엄마! 어디 갔었어? 내가 얼마나 찾았는데!",
+   "emotion": "annoyed",
+   "note": ""
+  }
+ ]
+}

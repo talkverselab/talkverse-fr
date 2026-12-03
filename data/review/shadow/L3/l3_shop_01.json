@@ -1,0 +1,205 @@
+{
+ "id": "l3_shop_01",
+ "level": "L3",
+ "part": "shop",
+ "title": "은행에서 달러를 바꾸려는데 지폐에 얼룩이 있어서 기계가 안 받는다",
+ "where": "은행 창구",
+ "speakers": {
+  "A": "{name}",
+  "C": "Employé"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "Je voudrais changer",
+   "turn": 2,
+   "ko": "~을 바꾸고 싶은데요 — 환전·교환을 부탁할 때",
+   "def": "j'aimerais avoir autre chose à la place"
+  },
+  {
+   "fr": "Tant mieux",
+   "turn": 4,
+   "ko": "잘됐네요, 다행이에요",
+   "def": "c'est une bonne nouvelle"
+  },
+  {
+   "fr": "On dirait",
+   "turn": 7,
+   "ko": "~인 것 같네요, ~처럼 보여요",
+   "def": "ça ressemble à"
+  },
+  {
+   "fr": "en fait",
+   "turn": 8,
+   "ko": "사실은, 실은 — 앞말을 바로잡을 때",
+   "def": "pour dire la vérité"
+  },
+  {
+   "fr": "Ce n'est pas ma décision",
+   "turn": 9,
+   "ko": "제가 정하는 게 아니에요 — 규정 탓이라고 할 때",
+   "def": "ce n'est pas moi qui choisis"
+  },
+  {
+   "fr": "j'en fais quoi",
+   "turn": 12,
+   "ko": "이건 어떻게 하죠? — 처리할 방법을 물을 때",
+   "def": "qu'est-ce que je dois faire avec ça ?"
+  }
+ ],
+ "dictee": [
+  9,
+  2
+ ],
+ "must": [
+  "banque",
+  "dollar",
+  "cent",
+  "mise",
+  "trace",
+  "étrange",
+  "celui-ci",
+  "coin",
+  "probablement",
+  "thé",
+  "décision",
+  "vacances"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Bonjour. C'est à vous. Je vous écoute.",
+   "rd": "봉쥬르. 쎄 따 부. 쥬 부 제꾸뜨.",
+   "ko": "안녕하세요. 손님 차례입니다. 말씀하세요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Bonjour. Je voudrais changer des dollars, s'il vous plaît. On m'a dit que votre banque le faisait.",
+   "rd": "봉쥬르. 쥬 부드레 샹제 데 돌라르, 씰 부 쁠레. 옹 마 디 끄 보트르 방끄 르 프제.",
+   "ko": "안녕하세요. 달러를 좀 바꾸고 싶은데요. 이 은행에서 해 준다고 들었어요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Bien sûr. Vous avez de la chance, on vient de finir la mise à jour du système. Ce matin, rien ne marchait.",
+   "rd": "비앵 쒸르. 부 자베 들 라 샹쓰, 옹 비앵 드 피니르 라 미즈 아 쥬르 뒤 씨스뗌. 쓰 마땡, 리앵 느 마르셰.",
+   "ko": "물론이죠. 운이 좋으시네요, 방금 시스템 업데이트가 끝났거든요. 오전에는 아무것도 안 됐어요.",
+   "emotion": "cheerful",
+   "note": "mise à jour = 업데이트"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Tant mieux. Voilà, un billet de cent.",
+   "rd": "땅 미외. 부알라, 앵 비예 드 쌍.",
+   "ko": "다행이네요. 여기요, 백 달러짜리 한 장이에요.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Merci. Attendez... Il y a une trace étrange sur celui-ci.",
+   "rd": "메르씨. 아땅데… 일 리 아 윈 트라쓰 에트랑쥬 쒸르 쓸뤼 씨.",
+   "ko": "감사합니다. 잠깐만요… 이 지폐에 이상한 자국이 있네요.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Une trace ? Où ça ?",
+   "rd": "윈 트라쓰? 우 싸?",
+   "ko": "자국이요? 어디요?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Là, dans le coin. On dirait du café.",
+   "rd": "라, 당 르 꾸앵. 옹 디레 뒤 까페.",
+   "ko": "여기, 귀퉁이에요. 커피 같은데요.",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "C'est probablement du thé, en fait. Mais c'est un vrai billet, je vous le promets !",
+   "rd": "쎄 프로바블르망 뒤 떼, 앙 페뜨. 메 쎄 땡 브레 비예, 쥬 불 르 프로메!",
+   "ko": "사실 아마 홍차일 거예요. 그래도 진짜 지폐예요, 정말이에요!",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Je vous crois. Mais avec une trace comme ça, la machine le refuse. Ce n'est pas ma décision, vous savez.",
+   "rd": "쥬 부 크루아. 메 아벡 윈 트라쓰 꼼 싸, 라 마신 르 르퓌즈. 쓰 네 빠 마 데씨지옹, 부 싸베.",
+   "ko": "믿어요. 그런데 이런 자국이 있으면 기계가 안 받아요. 제가 정하는 게 아니라서요.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Et si j'en ai un autre ? Un instant... Voilà. Celui-ci est propre.",
+   "rd": "에 씨 쟝 네 앵 노트르? 앵 냉스땅… 부알라. 쓸뤼 씨 에 프로프르.",
+   "ko": "다른 게 있으면요? 잠시만요… 여기요. 이건 깨끗해요.",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Parfait, la machine le prend. Signez ici, s'il vous plaît.",
+   "rd": "빠르페, 라 마신 르 프랑. 씨녜 이씨, 씰 부 쁠레.",
+   "ko": "좋습니다, 기계가 받네요. 여기 서명해 주세요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Merci. Et l'autre billet, j'en fais quoi ?",
+   "rd": "메르씨. 에 로트르 비예, 쟝 페 꾸아?",
+   "ko": "감사합니다. 그럼 다른 지폐는 어떻게 하죠?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Gardez-le pour vos prochaines vacances. Là-bas, personne ne regardera le coin.",
+   "rd": "가르데 르 뿌르 보 프로셴 바깡쓰. 라 바, 뻬르쏜 느 르가르드라 르 꾸앵.",
+   "ko": "다음 휴가 때 쓰세요. 거기서는 아무도 귀퉁이를 안 볼 거예요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Bonne idée. Et la prochaine fois, je bois mon thé loin de mon argent.",
+   "rd": "본 이데. 에 라 프로셴 푸아, 쥬 부아 몽 떼 루앵 드 모 나르쟝.",
+   "ko": "좋은 생각이네요. 다음부터는 차를 돈에서 멀찍이 떨어져서 마실게요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "fr": "Très bien.",
+   "rd": "트레 비앵.",
+   "ko": "잘 생각하셨어요.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

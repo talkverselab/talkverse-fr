@@ -1,0 +1,144 @@
+{
+ "id": "l1_shop_03",
+ "level": "L1",
+ "part": "shop",
+ "title": "카페에서 계산하려는데 레아도 나도 돈을 안 가져왔다",
+ "where": "카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa",
+  "C": "Serveur"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "C'est pour moi",
+   "turn": 4,
+   "ko": "내가 낼게 — 계산을 맡겠다고 할 때",
+   "def": ""
+  },
+  {
+   "fr": "c'est sûr",
+   "turn": 5,
+   "ko": "확실해, 꼭이야 — 틀림없다고 다짐할 때",
+   "def": "c'est vrai, tu vas voir"
+  },
+  {
+   "fr": "Ça fait",
+   "turn": 7,
+   "ko": "(값이) ~입니다 — 계산할 금액을 말할 때",
+   "def": ""
+  },
+  {
+   "fr": "Moi aussi",
+   "turn": 8,
+   "ko": "나도 — 상대와 같은 처지일 때",
+   "def": "comme toi"
+  }
+ ],
+ "dictee": [
+  4,
+  8
+ ],
+ "must": [
+  "dernier",
+  "aussi",
+  "moi",
+  "soir",
+  "donner",
+  "connaître",
+  "bon"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Attends… J'ai pas mon argent ! Il est à la maison.",
+   "rd": "아땅… 줴 빠 몽 나르쟝! 일 레 아 라 메종.",
+   "ko": "잠깐… 나 돈이 없어! 집에 두고 왔나 봐.",
+   "emotion": "flustered",
+   "note": "argent = 돈"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Encore ? La dernière fois aussi !",
+   "rd": "앙꼬르? 라 데르니에르 푸아 오씨!",
+   "ko": "또? 지난번에도 그랬잖아!",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Je sais, je sais. Désolée !",
+   "rd": "쥬 쎄, 쥬 쎄. 데졸레!",
+   "ko": "알아, 알아. 미안!",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Bon, laisse. C'est pour moi, ce soir.",
+   "rd": "봉, 레쓰. 쎄 뿌르 무아, 쓰 쑤아르.",
+   "ko": "됐어, 놔둬. 오늘 저녁은 내가 낼게.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Merci ! Je te donne tout demain, c'est sûr.",
+   "rd": "메르씨! 쥬 뜨 돈 뚜 드맹, 쎄 쒸르.",
+   "ko": "고마워! 내일 다 줄게, 진짜로.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Tu dis toujours ça.",
+   "rd": "뛰 디 뚜쥬르 싸.",
+   "ko": "맨날 그 소리.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Ça fait douze euros, s'il vous plaît.",
+   "rd": "싸 페 두 죄로, 씰 부 쁠레.",
+   "ko": "12유로입니다.",
+   "emotion": "polite",
+   "note": "douze = 열둘 · euro = 유로"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Attendez… Mon Dieu. Moi aussi, j'ai rien !",
+   "rd": "아땅데… 몽 디외. 무아 오씨, 줴 리앵!",
+   "ko": "잠깐만요… 맙소사. 나도 아무것도 없어!",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Quoi ? Toi aussi ?",
+   "rd": "꾸아? 뚜아 오씨?",
+   "ko": "뭐? 너도?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "C'est rien. Vous revenez demain, je vous connais bien.",
+   "rd": "쎄 리앵. 부 르브네 드맹, 쥬 부 꼬네 비앵.",
+   "ko": "괜찮아요. 내일 다시 오세요, 두 분 잘 아니까요.",
+   "emotion": "gentle",
+   "note": ""
+  }
+ ]
+}

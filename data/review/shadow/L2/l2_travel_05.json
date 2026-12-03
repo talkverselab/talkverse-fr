@@ -1,0 +1,182 @@
+{
+ "id": "l2_travel_05",
+ "level": "L2",
+ "part": "travel",
+ "title": "여행 마지막 저녁, 현금만 받는 바닷가 식당 앞에서 지갑이 비었다",
+ "where": "바닷가 식당 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "must": [
+  "sentir",
+  "tellement",
+  "dîner",
+  "leur",
+  "ville",
+  "espèce",
+  "argent",
+  "bateau",
+  "pauvre",
+  "offrir",
+  "boire",
+  "retour",
+  "santé"
+ ],
+ "keys": [
+  {
+   "fr": "Ça sent tellement bon",
+   "turn": 1,
+   "ko": "냄새 진짜 좋다 — 맛있는 냄새에 끌릴 때",
+   "def": "j'aime beaucoup cette odeur"
+  },
+  {
+   "fr": "Que les espèces",
+   "turn": 4,
+   "ko": "현금만 (받아) — 카드가 안 될 때",
+   "def": "seulement l'argent en papier et en pièces"
+  },
+  {
+   "fr": "je t'offre",
+   "turn": 7,
+   "ko": "내가 살게 — 밥이나 마실 것을 대접할 때",
+   "def": "c'est moi qui paie pour toi"
+  },
+  {
+   "fr": "Ça veut dire quoi",
+   "turn": 10,
+   "ko": "그게 무슨 뜻이야? — 수상한 말을 캐물을 때",
+   "def": "qu'est-ce que tu veux dire ?"
+  },
+  {
+   "fr": "On verra",
+   "turn": 11,
+   "ko": "두고 보자 — 답을 미룰 때",
+   "def": "je te dis ça plus tard"
+  }
+ ],
+ "dictee": [
+  1,
+  7
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Ça sent tellement bon ici ! On dîne là, non ?",
+   "rd": "싸 쌍 뗄망 봉 이씨! 옹 딘 라, 농?",
+   "ko": "여기 냄새 진짜 좋다! 저녁은 여기서 먹자, 응?",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Attends, je regarde leurs prix… C'est cher, quand même.",
+   "rd": "아땅, 쥬 르가르드 뢰르 프리… 쎄 셰르, 깡 멤.",
+   "ko": "잠깐, 가격 좀 보고… 그래도 좀 비싼데.",
+   "emotion": "worried",
+   "note": "prix = 가격"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Et alors ? C'est notre dernier soir dans cette ville. On va pas manger un sandwich !",
+   "rd": "에 알로르? 쎄 노트르 데르니에 쑤아르 당 쎗 빌. 옹 바 빠 망졔 앵 쌍드위치!",
+   "ko": "그게 뭐? 이 도시에서 마지막 저녁이잖아. 샌드위치나 먹을 순 없지!",
+   "emotion": "tsukkomi",
+   "note": "sandwich = 샌드위치"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "D'accord. Mais ils prennent pas la carte, ici. Que les espèces.",
+   "rd": "다꼬르. 메 일 프렌 빠 라 까르뜨, 이씨. 끄 레 제스뻬쓰.",
+   "ko": "알았어. 근데 여기 카드를 안 받네. 현금만 된대.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "C'est grave ?",
+   "rd": "쎄 그라브?",
+   "ko": "그게 문제야?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Oui ! J'ai plus d'argent sur moi. J'ai tout donné pour le bateau, ce matin.",
+   "rd": "위! 졔 쁠뤼 다르쟝 쒸르 무아. 졔 뚜 도네 뿌르 르 바또, 쓰 마땡.",
+   "ko": "응! 나 지금 현금이 하나도 없어. 오늘 아침에 뱃삯으로 다 냈거든.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Pauvre {name} ! Bon, je t'offre le dîner.",
+   "rd": "뽀브르 {name}! 봉, 쥬 또프르 르 디네.",
+   "ko": "불쌍한 {name}! 좋아, 저녁은 내가 살게.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Sérieux ? T'es sûre ?",
+   "rd": "쎄리외? 떼 쒸르?",
+   "ko": "진짜? 정말이야?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Oui. Et à boire aussi. Mais au retour, c'est toi qui paies tout.",
+   "rd": "위. 에 아 부아르 오씨. 메 오 르뚜르, 쎄 뚜아 끼 뻬 뚜.",
+   "ko": "응. 마실 것도. 대신 돌아가면 네가 전부 사는 거야.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Tout ? Ça veut dire quoi, tout ?",
+   "rd": "뚜? 싸 뵈 디르 꾸아, 뚜?",
+   "ko": "전부? 전부라는 게 무슨 뜻이야?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "On verra. Allez, on entre !",
+   "rd": "옹 베라. 알레, 옹 낭트르!",
+   "ko": "두고 보면 알아. 자, 들어가자!",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "En fait, un sandwich, c'était pas mal non plus.",
+   "rd": "앙 페뜨, 앵 쌍드위치, 쎄떼 빠 말 농 쁠뤼.",
+   "ko": "사실 샌드위치도 나쁘지 않았는데.",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Trop tard. Allez, santé !",
+   "rd": "트로 따르. 알레, 쌍떼!",
+   "ko": "이미 늦었어. 자, 건배!",
+   "emotion": "cheerful",
+   "note": ""
+  }
+ ]
+}

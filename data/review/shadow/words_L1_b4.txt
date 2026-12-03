@@ -1,0 +1,39 @@
+43	avec	~와 함께
+47	devoir	해야 하다
+51	comme	~처럼
+55	toi	너
+59	ici	여기
+63	quelque	어떤
+67	prendre	잡다
+71	comment	어떻게
+75	ou	또는
+79	petit	작은
+83	monsieur	~씨, 신사
+87	celui	그것(사람)
+91	regarder	바라보다
+95	attendre	기다리다
+99	sûr	확실한
+103	demander	묻다
+107	sans	~없이
+111	monde	세상
+115	an	해, 년
+119	vrai	진짜의
+123	fille	딸, 소녀
+127	ça	그것
+131	mal	나쁘게, 아픔
+135	ouais	응
+139	nouveau	새로운
+143	déjà	이미
+147	entrer	들어가다
+151	désolé	미안한
+155	plaire	마음에 들다
+159	nuit	밤
+163	fou	미친
+167	mourir	죽다
+171	appeler	부르다, 전화하다
+175	jouer	놀다
+179	raison	이유
+183	problème	문제
+187	changer	바꾸다
+191	demain	내일
+195	commencer	시작하다

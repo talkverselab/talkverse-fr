@@ -1,0 +1,181 @@
+{
+ "id": "l2_hobby_02",
+ "level": "L2",
+ "part": "hobby",
+ "title": "레아와 산길을 걷다 길을 잃었는데 레아는 해만 따라가면 된다고 한다",
+ "where": "산속 오솔길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "T'inquiète",
+   "turn": 2,
+   "ko": "걱정 마 — ne t'inquiète pas 의 구어 줄임",
+   "def": "tout va bien"
+  },
+  {
+   "fr": "T'es pas drôle",
+   "turn": 6,
+   "ko": "너 재미없다 — 분위기를 깨는 사람에게",
+   "def": "tu n'es pas amusant"
+  },
+  {
+   "fr": "on fait demi-tour",
+   "turn": 8,
+   "ko": "되돌아가자 — faire demi-tour",
+   "def": "on retourne d'où on vient"
+  },
+  {
+   "fr": "Quelle vue",
+   "turn": 11,
+   "ko": "경치 좀 봐! — Quel(le) + 명사로 감탄",
+   "def": "c'est très beau à voir"
+  },
+  {
+   "fr": "avait raison",
+   "turn": 12,
+   "ko": "(그 말이) 맞았어 — avoir raison",
+   "def": "ce n'était pas une erreur"
+  }
+ ],
+ "dictee": [
+  8,
+  12
+ ],
+ "must": [
+  "suivre",
+  "soleil",
+  "plan",
+  "plusieurs",
+  "pierre",
+  "poser",
+  "respirer",
+  "trou",
+  "froid",
+  "compter",
+  "bord",
+  "vue"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Léa, on est où, là ? Je vois plus le chemin.",
+   "rd": "레아, 옹 네 우, 라? 쥬 부아 쁠뤼 르 슈맹.",
+   "ko": "레아, 우리 지금 어디야? 길이 안 보여.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "T'inquiète. On suit le soleil, et on arrive en haut.",
+   "rd": "땡끼에뜨. 옹 쉬 르 쏠레이, 에 옹 나리브 앙 오.",
+   "ko": "걱정 마. 해를 따라가면 꼭대기에 도착해.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Suivre le soleil ? C'est ça, ton plan ?",
+   "rd": "쉬브르 르 쏠레이? 쎄 싸, 똥 쁠랑?",
+   "ko": "해를 따라간다고? 그게 네 계획이야?",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Ben oui. Regarde, y a plusieurs pierres posées là. Quelqu'un est passé avant nous.",
+   "rd": "뱅 위. 르가르드, 야 쁠뤼지외르 삐에르 뽀제 라. 껠꾕 에 빠쎄 아방 누.",
+   "ko": "그럼. 봐, 저기 돌이 여러 개 놓여 있잖아. 누가 우리보다 먼저 지나간 거야.",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Ou alors c'est juste des pierres.",
+   "rd": "우 알로르 쎄 쥐스뜨 데 삐에르.",
+   "ko": "아니면 그냥 돌이든가.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "T'es pas drôle. Respire, écoute… C'est beau, non ?",
+   "rd": "떼 빠 드롤. 레스삐르, 에꾸뜨… 쎄 보, 농?",
+   "ko": "너 재미없다. 숨 쉬어 봐, 들어 봐… 좋지 않아?",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "C'est beau, mais j'ai un trou dans ma chaussure et j'ai froid aux pieds.",
+   "rd": "쎄 보, 메 줴 앵 트루 당 마 쇼쒸르 에 줴 프루아 오 삐에.",
+   "ko": "좋긴 한데, 신발에 구멍이 나서 발이 시려.",
+   "emotion": "annoyed",
+   "note": "chaussure = 신발"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Encore dix minutes. Si y a rien, on fait demi-tour, promis.",
+   "rd": "앙꼬르 디 미뉘뜨. 씨 야 리앵, 옹 페 드미 뚜르, 프로미.",
+   "ko": "십 분만 더. 아무것도 없으면 돌아가자, 약속.",
+   "emotion": "gentle",
+   "note": "demi-tour = 되돌아감"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Dix minutes, pas plus. Je vais compter.",
+   "rd": "디 미뉘뜨, 빠 쁠뤼쓰. 쥬 베 꽁떼.",
+   "ko": "딱 십 분이야. 나 센다.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Oh ! Viens voir ! Viens au bord, mais doucement.",
+   "rd": "오! 비앵 부아르! 비앵 오 보르, 메 두쓰망.",
+   "ko": "어! 와서 봐! 끝으로 와 봐, 근데 천천히.",
+   "emotion": "excited",
+   "note": "doucement = 천천히, 살살"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Quelle vue !",
+   "rd": "껠 뷔!",
+   "ko": "경치 좀 봐!",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Tu vois ? Le soleil avait raison.",
+   "rd": "뛰 부아? 르 쏠레이 아베 레종.",
+   "ko": "봤지? 해가 맞았잖아.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Ouais. Mais pour le retour, c'est moi qui choisis le chemin.",
+   "rd": "웨. 메 뿌르 르 르뚜르, 쎄 무아 끼 슈아지 르 슈맹.",
+   "ko": "그래. 근데 돌아가는 길은 내가 고를 거야.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

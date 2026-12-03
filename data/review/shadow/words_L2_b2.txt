@@ -1,0 +1,112 @@
+203	vivre	살다
+207	travail	일
+211	jusque	~까지
+221	enfin	마침내
+227	contre	~에 반대하여
+236	ni	~도 아니다
+241	gars	녀석
+262	police	경찰
+266	chéri	자기, 사랑하는
+269	sang	피
+277	prier	기도하다
+287	chaque	각각의
+290	quitter	떠나다
+293	servir	봉사하다
+296	poser	놓다
+300	suivre	따라가다
+305	recevoir	받다
+310	corps	몸
+314	heureux	행복한
+318	sœur	자매
+324	téléphone	전화
+333	sauver	구하다
+339	rencontrer	만나다
+345	confiance	신뢰
+353	pays	나라
+359	préférer	선호하다
+364	vue	시야, 경치
+369	ferme	농장
+374	tourner	돌다
+379	surtout	특히
+382	vendre	팔다
+385	service	서비스, 부탁
+390	présent	현재의
+395	journée	하루
+400	plan	계획, 지도
+404	presque	거의
+409	lieu	장소
+414	gueule	주둥이(속어)
+419	pareil	같은
+424	général	장군, 일반적인
+430	faute	잘못
+433	flic	경찰관
+439	rue	거리
+450	choix	선택
+453	moyen	수단
+456	normal	보통의
+460	coucher	눕히다, 자다
+463	sécurité	안전
+467	humain	인간의
+472	lâche	비겁한
+476	lequel	어느 것
+481	pousser	밀다
+485	fête	파티, 축제
+489	dès	~부터 곧
+492	mentir	거짓말하다
+495	pierre	돌
+502	million	백만
+505	froid	추운
+509	réfléchir	생각하다
+515	seigneur	영주/주님
+520	découvrir	발견하다
+525	ressembler	닮다
+529	sale	더러운
+534	ensuite	그 다음에
+539	chaud	뜨거운
+544	fond	바닥
+550	camp	캠프
+556	crier	소리치다
+560	marché	시장
+565	patron	사장
+568	âge	나이
+571	paraître	~처럼 보이다
+574	pardonner	용서하다
+577	compter	세다
+580	allemand	독일의
+583	ceci	이것
+589	soirée	저녁 파티
+592	dépêcher	서두르다
+595	meurtre	살인
+598	gamin	꼬마
+604	soleil	해
+607	connerie	헛소리
+612	chacun	각자
+615	journal	신문
+618	été	여름
+622	naître	태어나다
+625	dégager	치우다
+631	mont	산
+634	erreur	실수
+638	équipe	팀
+642	plusieurs	여러
+646	contrôle	통제
+649	fermer	닫다
+652	blesser	다치게 하다
+655	chasser	사냥하다
+659	ancien	옛
+662	juif	유대인의
+666	dos	등
+670	juge	판사
+675	accident	사고
+678	cool	멋진
+681	avis	의견
+685	imaginer	상상하다
+688	signer	서명하다
+691	village	마을
+694	trou	구멍
+697	respirer	숨쉬다
+700	fier	자랑스러운
+705	bord	가장자리
+708	fatigué	피곤한
+711	simplement	단순히
+718	saint	성인

@@ -1,0 +1,226 @@
+{
+ "id": "l3_life_05",
+ "level": "L3",
+ "part": "life",
+ "title": "아침마다 마당에서 들리는 노래를 관리인에게 항의했는데 부른 사람이 관리인이다",
+ "where": "건물 관리실 앞",
+ "speakers": {
+  "A": "{name}",
+  "C": "Gardienne"
+ },
+ "register": "polite",
+ "must": [
+  "souci",
+  "concerner",
+  "cour",
+  "chant",
+  "âme",
+  "don",
+  "contact",
+  "cesser",
+  "respecter"
+ ],
+ "keys": [
+  {
+   "fr": "à propos de",
+   "turn": 3,
+   "ko": "…에 관해서",
+   "def": "au sujet de"
+  },
+  {
+   "fr": "ça vous dérange ?",
+   "turn": 4,
+   "ko": "그게 불편하세요?",
+   "def": "c'est un problème pour vous ?"
+  },
+  {
+   "fr": "donne sur",
+   "turn": 5,
+   "ko": "…쪽으로 나 있다 — 창·방이 어디를 향하는지",
+   "def": "est du côté de, a la vue sur"
+  },
+  {
+   "fr": "au moins",
+   "turn": 6,
+   "ko": "적어도",
+   "def": "si rien d'autre"
+  },
+  {
+   "fr": "prendre contact avec",
+   "turn": 9,
+   "ko": "…와 연락하다, 이야기해 보다",
+   "def": "parler ou écrire à quelqu'un pour la première fois"
+  },
+  {
+   "fr": "Il faut que ça cesse",
+   "turn": 9,
+   "ko": "이건 그만돼야 해요",
+   "def": "ça doit s'arrêter"
+  },
+  {
+   "fr": "Trop tard",
+   "turn": 14,
+   "ko": "이미 늦었어요",
+   "def": "ce n'est plus possible maintenant"
+  }
+ ],
+ "dictee": [
+  4,
+  9
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour madame. Je peux vous parler deux minutes ?",
+   "rd": "봉쥬르 마담. 쥬 뾔 부 빠를레 되 미뉘뜨?",
+   "ko": "안녕하세요. 잠깐 말씀 좀 드려도 될까요?",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Bien sûr. Un souci qui concerne l'appartement ?",
+   "rd": "비앵 쒸르. 앵 쑤씨 끼 꽁쎄른 라빠르뜨망?",
+   "ko": "그럼요. 집에 무슨 문제라도 있어요?",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Pas vraiment. C'est à propos de la cour. Tous les matins, vers six heures, quelqu'un chante.",
+   "rd": "빠 브레망. 쎄 따 프로뽀 들 라 꾸르. 뚜 레 마땡, 베르 씨 죄르, 껠꺵 샹뜨.",
+   "ko": "그건 아니고요. 마당 얘긴데요. 매일 아침 여섯 시쯤에 누가 노래를 불러요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Ah bon ? Et ça vous dérange ?",
+   "rd": "아 봉? 에 싸 부 데랑쥬?",
+   "ko": "그래요? 그게 불편하세요?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Un peu, oui. Ma chambre donne sur la cour, et le chant me réveille. Je ne dors plus.",
+   "rd": "앵 뾔, 위. 마 샹브르 돈 쒸르 라 꾸르, 에 르 샹 므 레베이. 쥬 느 도르 쁠뤼.",
+   "ko": "네, 좀요. 제 침실이 마당 쪽이라 노랫소리에 깨요. 잠을 못 자요.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Je vois. Et il chante bien, au moins ?",
+   "rd": "쥬 부아. 에 일 샹뜨 비앵, 오 무앵?",
+   "ko": "그렇군요. 적어도 노래는 잘해요?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Honnêtement ? Non. Il y met toute son âme, mais il n'a aucun don.",
+   "rd": "오네뜨망? 농. 일 리 메 뚜뜨 쏜 남, 메 일 나 오껭 동.",
+   "ko": "솔직히요? 아니요. 온 영혼을 쏟긴 하는데, 재능은 전혀 없어요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Aucun don…",
+   "rd": "오껭 동…",
+   "ko": "재능이 전혀 없다…",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Vous savez qui c'est ? J'aimerais prendre contact avec lui, gentiment. Il faut que ça cesse.",
+   "rd": "부 싸베 끼 쎄? 쥄므레 프랑드르 꽁딱뜨 아벡 뤼, 쟝띠망. 일 포 끄 싸 쎄쓰.",
+   "ko": "누군지 아세요? 좋게 한번 이야기해 보고 싶어서요. 이건 그만돼야 해요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Oui, je sais qui c'est. C'est moi.",
+   "rd": "위, 쥬 쎄 끼 쎄. 쎄 무아.",
+   "ko": "네, 누군지 알아요. 저예요.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Pardon ?",
+   "rd": "빠르동?",
+   "ko": "네?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Je chante en nettoyant la cour. Ça fait trente ans, et personne ne m'a jamais rien dit.",
+   "rd": "쥬 샹뜨 앙 네뚜아양 라 꾸르. 싸 페 트랑 땅, 에 뻬르쏜 느 마 쟈메 리앵 디.",
+   "ko": "마당 청소하면서 노래해요. 삼십 년째인데, 여태 아무도 뭐라고 한 적 없어요.",
+   "emotion": "annoyed",
+   "note": "nettoyer = 청소하다"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Oh. Excusez-moi, je ne savais pas. Ce n'est pas si mal, en fait.",
+   "rd": "오. 엑쓰뀌제 무아, 쥬 느 싸베 빠. 쓰 네 빠 씨 말, 앙 페뜨.",
+   "ko": "아. 죄송해요, 몰랐어요. 사실 그렇게 나쁘진 않아요.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "fr": "Trop tard. Mais je vous respecte, vous êtes honnête, vous. Demain, je commencerai à sept heures.",
+   "rd": "트로 따르. 메 쥬 부 레스뻭뜨, 부 제뜨 오네뜨, 부. 드맹, 쥬 꼬망쓰레 아 쎄 뙤르.",
+   "ko": "이미 늦었어요. 그래도 솔직해서 존중해요. 내일부터는 일곱 시에 시작할게요.",
+   "segs": [
+    [
+     "stiff",
+     "Trop tard."
+    ],
+    [
+     "gentle",
+     "Mais je vous respecte, vous êtes honnête, vous. Demain, je commencerai à sept heures."
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Sept heures et demie ?",
+   "rd": "쎄 뙤르 에 드미?",
+   "ko": "일곱 시 반은요?",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 16,
+   "speaker": "C",
+   "fr": "N'exagérez pas.",
+   "rd": "네그자졔레 빠.",
+   "ko": "너무 나가지 마세요.",
+   "emotion": "tsukkomi",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "l1_work_02",
+ "level": "L1",
+ "part": "work",
+ "title": "카미유가 내일까지 낼 일을 또 같이 하자고 조른다",
+ "where": "사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "sans toi",
+   "turn": 3,
+   "ko": "너 없이는 — 상대가 꼭 필요하다고 조를 때",
+   "def": "si tu es pas là"
+  },
+  {
+   "fr": "la dernière fois",
+   "turn": 4,
+   "ko": "지난번에 — 바로 앞서 있었던 때를 말할 때",
+   "def": ""
+  },
+  {
+   "fr": "t'es folle ou quoi",
+   "turn": 8,
+   "ko": "너 미쳤어? — 말도 안 되는 소리에 받아칠 때(남자한테는 t'es fou)",
+   "def": "ça va pas, non"
+  },
+  {
+   "fr": "un coup de main",
+   "turn": 9,
+   "ko": "도움, 거들어 주기 — donner un coup de main 은 일을 거들다",
+   "def": "faire quelque chose pour un ami"
+  }
+ ],
+ "dictee": [
+  3,
+  10
+ ],
+ "must": [
+  "devoir",
+  "demain",
+  "sans",
+  "toi",
+  "problème",
+  "déjà",
+  "nuit",
+  "fou",
+  "vrai",
+  "ou",
+  "ouais",
+  "ça"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "{name}, t'as un moment ?",
+   "rd": "{name}, 따 앵 모망?",
+   "ko": "{name}, 잠깐 시간 돼?",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Pour toi ? Non.",
+   "rd": "뿌르 뚜아? 농.",
+   "ko": "너한테? 없어.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Je dois finir ce truc pour demain. Sans toi, je peux pas.",
+   "rd": "쥬 두아 피니르 쓰 트뤽 뿌르 드맹. 쌍 뚜아, 쥬 뾔 빠.",
+   "ko": "이거 내일까지 끝내야 해. 너 없으면 못 해.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Encore ? T'as déjà dit ça la dernière fois.",
+   "rd": "앙꼬르? 따 데쟈 디 싸 라 데르니에르 푸아.",
+   "ko": "또? 지난번에도 그 소리 했잖아.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Oui, mais là, j'ai un vrai problème.",
+   "rd": "위, 메 라, 줴 앵 브레 프로블렘.",
+   "ko": "응, 근데 이번엔 진짜 큰일이야.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Bon. On fait ça quand ?",
+   "rd": "봉. 옹 페 싸 깡?",
+   "ko": "알았어. 언제 할 건데?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Ce soir. Et peut-être un peu cette nuit.",
+   "rd": "쓰 쑤아르. 에 뾔떼트르 앵 뾔 쎗 뉘.",
+   "ko": "오늘 저녁. 그리고 어쩌면 밤에도 조금.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Cette nuit ? T'es folle ou quoi ?",
+   "rd": "쎗 뉘? 떼 폴 우 꾸아?",
+   "ko": "밤에? 너 미쳤어?",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Allez. Demain, c'est moi qui te donne un coup de main.",
+   "rd": "알레. 드맹, 쎄 무아 끼 뜨 돈 앵 꾸 드 맹.",
+   "ko": "에이, 내일은 내가 너 도와줄게.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Ouais, ouais. Tu dis toujours ça.",
+   "rd": "웨, 웨. 뛰 디 뚜쥬르 싸.",
+   "ko": "그래, 그래. 넌 맨날 그렇게 말하지.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

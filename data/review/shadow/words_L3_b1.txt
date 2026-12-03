@@ -1,0 +1,54 @@
+719	dollar	달러
+723	coin	구석
+727	classe	교실/학급
+731	peau	피부
+735	prouver	증명하다
+739	décision	결정
+743	épouser	결혼하다
+747	oncle	삼촌
+751	riche	부유한
+755	doigt	손가락
+759	chanson	노래
+763	patient	환자
+767	esprit	정신
+771	franc	솔직한
+775	foutu	망한
+779	liste	목록
+783	rater	놓치다
+787	cousin	사촌
+791	banque	은행
+795	étrange	이상한
+799	partager	나누다
+803	recommencer	다시 시작하다
+807	vacances	휴가
+811	bain	목욕
+815	mise	놓기
+819	base	기지/기초
+823	libérer	풀어주다
+827	celui-ci	이것
+831	compagnie	회사/동행
+835	sentiment	감정
+839	société	사회/회사
+843	ministre	장관
+847	mémoire	기억
+851	profiter	즐기다
+855	trace	흔적
+859	marre	지긋지긋함
+863	nature	자연
+867	pitié	동정
+871	sept	일곱(7)
+875	probablement	아마
+879	camarade	동지
+883	thé	차
+887	russe	러시아의
+891	pis	더 나쁘게
+895	ennemi	적
+899	cent	백(100)
+903	dépendre	달려 있다
+907	empêcher	막다
+911	mériter	받을 만하다
+915	bar	바
+919	chanter	노래하다
+923	commissaire	경찰서장
+927	salope	나쁜 년
+931	joie	기쁨

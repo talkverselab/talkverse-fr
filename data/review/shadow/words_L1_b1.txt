@@ -1,0 +1,40 @@
+40	plus	더
+44	moi	나
+48	là	거기
+52	votre	당신의
+56	bon	좋은
+60	pourquoi	왜
+64	par	~에 의해
+68	chose	것
+72	croire	믿다
+76	notre	우리의
+80	aussi	또한
+84	peu	조금
+88	donner	주다
+92	quel	어떤
+96	femme	여자, 아내
+100	connaître	알다
+104	seul	혼자의
+108	vraiment	정말
+112	personne	사람
+116	père	아버지
+120	arrêter	멈추다
+124	homme	남자
+128	voilà	여기 있다
+132	dieu	신
+136	avant	~전에
+140	après	~후에
+144	chercher	찾다
+148	mieux	더 잘
+152	enfant	아이
+156	soir	저녁
+160	nom	이름
+164	porte	문
+168	coup	타격, 한 번
+172	dernier	마지막의
+176	fils	아들
+180	travailler	일하다
+184	aucun	아무 ~도
+188	main	손
+192	truc	물건
+196	famille	가족

@@ -1,0 +1,185 @@
+{
+ "id": "l2_friends_01",
+ "level": "L2",
+ "part": "friends",
+ "title": "이삿날, 돕기로 한 위고가 한 시간 늦게 나타난다",
+ "where": "새집 앞 길가",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Ça fait une heure que",
+   "turn": 1,
+   "ko": "~한 지 한 시간째야 — 얼마나 오래 그랬는지 따질 때",
+   "def": "depuis une heure"
+  },
+  {
+   "fr": "Très drôle",
+   "turn": 5,
+   "ko": "참 웃기네 — 농담이 하나도 안 웃길 때 비꼬는 말",
+   "def": "ce n'est pas drôle du tout"
+  },
+  {
+   "fr": "dépêche-toi",
+   "turn": 7,
+   "ko": "서둘러 — 상대를 재촉할 때",
+   "def": "fais vite"
+  },
+  {
+   "fr": "me rendre service",
+   "turn": 11,
+   "ko": "나를 도와주다 — rendre service 는 부탁을 들어주다",
+   "def": "m'aider"
+  },
+  {
+   "fr": "Ça marche",
+   "turn": 13,
+   "ko": "좋아, 그렇게 하자 — 제안을 받아들일 때",
+   "def": "d'accord"
+  }
+ ],
+ "dictee": [
+  1,
+  13
+ ],
+ "must": [
+  "enfin",
+  "coucher",
+  "fatigué",
+  "presque",
+  "cool",
+  "pousser",
+  "chacun",
+  "bord",
+  "dépêcher",
+  "dos",
+  "respirer",
+  "compter",
+  "chaque",
+  "service",
+  "journée",
+  "ensuite"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Enfin ! Ça fait une heure que je t'attends, Hugo.",
+   "rd": "앙팽! 싸 페 윈 뇌르 끄 쥬 따땅, 위고.",
+   "ko": "드디어 왔네! 나 너 한 시간째 기다렸어, 위고.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Désolé, je me suis couché tard hier. Je suis encore fatigué.",
+   "rd": "데졸레, 쥬 므 쉬 꾸셰 따르 이에르. 쥬 쉬 장꼬르 파띠게.",
+   "ko": "미안, 어제 늦게 잤어. 아직도 피곤해.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Sérieux ? Moi, j'ai presque tout fait sans toi.",
+   "rd": "쎄리외? 무아, 줴 프레스끄 뚜 페 쌍 뚜아.",
+   "ko": "진짜? 난 너 없이 거의 다 했거든.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Presque tout ? Alors y a plus rien à faire, c'est cool.",
+   "rd": "프레스끄 뚜? 알로르 야 쁠뤼 리앵 아 페르, 쎄 꿀.",
+   "ko": "거의 다? 그럼 할 일 없네, 잘됐다.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Très drôle. Il reste le canapé, et je peux pas le porter sans toi.",
+   "rd": "트레 드롤. 일 레스뜨 르 까나뻬, 에 쥬 뾔 빠 르 뽀르떼 쌍 뚜아.",
+   "ko": "참 웃기네. 소파가 남았어. 그건 너 없이 못 들어.",
+   "emotion": "tsukkomi",
+   "note": "canapé = 소파"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Bon, ça va. Je pousse, et toi tu regardes ?",
+   "rd": "봉, 싸 바. 쥬 뿌쓰, 에 뚜아 뛰 르가르드?",
+   "ko": "그래, 알았어. 내가 밀 테니까 넌 구경할래?",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Non, chacun prend un bord. Et dépêche-toi, je dois rendre le camion dans une heure.",
+   "rd": "농, 샤꾕 프랑 앵 보르. 에 데뻬슈 뚜아, 쥬 두아 랑드르 르 까미옹 당 쥔 뇌르.",
+   "ko": "아니, 각자 한쪽 끝을 들어. 그리고 서둘러, 한 시간 뒤에 트럭 돌려줘야 해.",
+   "emotion": "annoyed",
+   "note": "camion = 트럭"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Mon dos ! Attends, je respire un peu.",
+   "rd": "몽 도! 아땅, 쥬 레스삐르 앵 뾔.",
+   "ko": "내 허리! 잠깐, 숨 좀 돌리고.",
+   "emotion": "shout",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Deux mètres, Hugo.",
+   "rd": "되 메트르, 위고.",
+   "ko": "이 미터 왔어, 위고.",
+   "emotion": "tsukkomi",
+   "note": "mètre = 미터"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Justement. Mon dos sait compter, et il sent chaque mètre.",
+   "rd": "쥐스뜨망. 몽 도 쎄 꽁떼, 에 일 쌍 샤끄 메트르.",
+   "ko": "그러니까. 내 허리는 셀 줄 알아. 일 미터마다 다 느끼거든.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "T'es venu me rendre service ou me faire perdre ma journée ?",
+   "rd": "떼 브뉘 므 랑드르 쎄르비스 우 므 페르 뻬르드르 마 쥬르네?",
+   "ko": "너 나 도와주러 온 거야, 내 하루 날리러 온 거야?",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Les deux. Allez, on pousse, et ensuite tu me paies une pizza.",
+   "rd": "레 되. 알레, 옹 뿌쓰, 에 앙쉬뜨 뛰 므 뻬 윈 삐자.",
+   "ko": "둘 다. 자, 밀자. 그다음엔 네가 피자 사는 거다.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Ça marche. Mais avant, le canapé.",
+   "rd": "싸 마르슈. 메 아방, 르 까나뻬.",
+   "ko": "좋아. 근데 소파부터.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

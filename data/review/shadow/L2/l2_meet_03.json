@@ -1,0 +1,169 @@
+{
+ "id": "l2_meet_03",
+ "level": "L2",
+ "part": "meet",
+ "title": "카페에서 약속 상대인 줄 알고 앉았는데 서로 다른 사람을 기다리고 있었다",
+ "where": "카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "fait signe",
+   "turn": 2,
+   "ko": "손짓하다, 신호를 보내다 — 멀리서 나 여기 있다고 알릴 때(faire signe)",
+   "def": "appeler quelqu'un avec la main"
+  },
+  {
+   "fr": "tous les deux",
+   "turn": 6,
+   "ko": "둘 다 — 두 사람이 똑같을 때",
+   "def": "toi et moi, l'un et l'autre"
+  },
+  {
+   "fr": "Aucune idée",
+   "turn": 8,
+   "ko": "전혀 모르겠어요 — 짐작도 안 갈 때",
+   "def": "je ne sais pas du tout"
+  },
+  {
+   "fr": "on se dit tu",
+   "turn": 10,
+   "ko": "말 놓을까요? — vous 에서 tu 로 바꾸자고 할 때",
+   "def": "on arrête de se dire vous"
+  },
+  {
+   "fr": "Je veux bien",
+   "turn": 11,
+   "ko": "좋아요, 그럴게요 — 제안을 기꺼이 받을 때",
+   "def": "oui, avec plaisir"
+  }
+ ],
+ "dictee": [
+  6,
+  10
+ ],
+ "must": [
+  "rendez-vous",
+  "signe",
+  "type",
+  "anglais",
+  "clair",
+  "puisque",
+  "génial",
+  "continuer",
+  "table"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour ! C'est vous, pour le rendez-vous ?",
+   "rd": "봉쥬르! 쎄 부, 뿌르 르 랑데부?",
+   "ko": "안녕하세요! 약속하신 분 맞죠?",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Oui, c'est moi ! Asseyez-vous. Je vous ai fait signe, vous ne m'avez pas vue ?",
+   "rd": "위, 쎄 무아! 아쎄예 부. 쥬 부 제 페 씬, 부 느 마베 빠 뷔?",
+   "ko": "네, 저예요! 앉으세요. 제가 손짓했는데, 못 보셨어요?",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Pardon, je cherchais un type avec un sac rouge.",
+   "rd": "빠르동, 쥬 셰르셰 앵 띱 아베끄 앵 싹 루쥬.",
+   "ko": "죄송해요, 빨간 가방 든 남자를 찾고 있었거든요.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Un type ? Moi j'attends quelqu'un pour parler anglais.",
+   "rd": "앵 띱? 무아 쟈땅 껠깽 뿌르 빠를레 앙글레.",
+   "ko": "남자요? 전 영어로 대화할 사람을 기다리는데요.",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Anglais ? Ah non, moi c'est pour une chambre à louer.",
+   "rd": "앙글레? 아 농, 무아 쎄 뿌르 윈 샹브르 아 루에.",
+   "ko": "영어요? 아니에요, 전 방 구하는 일로 왔어요.",
+   "emotion": "surprised",
+   "note": "louer = 세놓다, 빌리다"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Oh. Donc on s'est trompés de table, tous les deux.",
+   "rd": "오. 동끄 옹 쎄 트롱뻬 드 따블, 뚜 레 되.",
+   "ko": "아. 그럼 우리 둘 다 자리를 잘못 찾았네요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "C'est clair, oui. Et il est où, votre Anglais ?",
+   "rd": "쎄 끌레르, 위. 에 일 레 우, 보트르 앙글레?",
+   "ko": "확실히 그러네요. 그런데 그 영국 분은 어디 있어요?",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Aucune idée.",
+   "rd": "오뀐 이데.",
+   "ko": "전혀 모르겠어요.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Le mien a déjà vingt minutes de retard. Je crois qu'il ne va pas venir.",
+   "rd": "르 미앵 아 데쟈 뱅 미뉘뜨 드 르따르. 쥬 크루아 낄 느 바 빠 브니르.",
+   "ko": "제 쪽은 벌써 이십 분이나 늦었어요. 안 올 것 같아요.",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Bon, on se dit tu ? Puisque personne vient, reste un peu.",
+   "rd": "봉, 옹 쓰 디 뛰? 쀠스끄 뻬르쏜 비앵, 레스뜨 앵 뿌.",
+   "ko": "저기, 우리 말 놓을까? 어차피 아무도 안 오니까, 좀 있다 가.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Je veux bien. Mais mon anglais est vraiment nul.",
+   "rd": "쥬 뵈 비앵. 메 모 낭글레 에 브레망 뉠.",
+   "ko": "좋아. 근데 나 영어 진짜 못해.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Génial, le mien aussi. On continue en français, alors.",
+   "rd": "제니알, 르 미앵 오씨. 옹 꽁띠뉘 앙 프랑쎄, 알로르.",
+   "ko": "잘됐다, 나도 그래. 그럼 계속 프랑스어로 하자.",
+   "emotion": "cheerful",
+   "note": ""
+  }
+ ]
+}

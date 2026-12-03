@@ -1,0 +1,211 @@
+{
+ "id": "l3_hobby_01",
+ "level": "L3",
+ "part": "hobby",
+ "title": "십 킬로미터 달리기 대회 출발선에서 위고가 겁을 먹는다",
+ "where": "일요일 아침, 대회 출발선",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "rappelle-moi",
+   "turn": 1,
+   "ko": "다시 말해 줘, 상기시켜 줘 — 투덜대며 이유를 되물을 때도 쓴다",
+   "def": "dis-moi encore une fois"
+  },
+  {
+   "fr": "tu te rends compte",
+   "turn": 3,
+   "ko": "그게 어떤 건지 알아? 실감이 나? — se rendre compte",
+   "def": "tu comprends ce que ça veut dire"
+  },
+  {
+   "fr": "Trop tard pour",
+   "turn": 4,
+   "ko": "~하기엔 너무 늦었어",
+   "def": "on ne peut plus"
+  },
+  {
+   "fr": "au moins",
+   "turn": 5,
+   "ko": "적어도, 최소한",
+   "def": "au minimum"
+  },
+  {
+   "fr": "Très drôle",
+   "turn": 9,
+   "ko": "퍽이나 웃기네 — 농담이 안 웃길 때 비꼬는 말",
+   "def": "ce n'est pas amusant"
+  },
+  {
+   "fr": "C'est parti",
+   "turn": 13,
+   "ko": "시작이다, 출발! — 뭔가를 막 시작할 때",
+   "def": "on commence, allez"
+  }
+ ],
+ "dictee": [
+  4,
+  13
+ ],
+ "must": [
+  "debout",
+  "course",
+  "kilomètre",
+  "départ",
+  "abandonner",
+  "secours",
+  "vert",
+  "survivre"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "{name}, rappelle-moi pourquoi on est debout à sept heures un dimanche.",
+   "rd": "{name}, 라뻴 무아 뿌르꾸아 옹 네 드부 아 쎄 뙤르 앵 디망슈.",
+   "ko": "{name}, 우리가 왜 일요일 아침 일곱 시에 일어나 있는지 다시 말해 줘.",
+   "emotion": "annoyed",
+   "note": "dimanche = 일요일"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Parce que tu t'es inscrit à cette course. C'est toi qui as eu l'idée !",
+   "rd": "빠르쓰 끄 뛰 떼 쟁스크리 아 쎄뜨 꾸르쓰. 쎄 뚜아 끼 아 위 리데!",
+   "ko": "네가 이 대회에 신청했으니까. 네 생각이었잖아!",
+   "emotion": "tsukkomi",
+   "note": "s'inscrire = 신청하다, 등록하다"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "C'était une blague ! Dix kilomètres, tu te rends compte ? J'ai pas couru depuis dix ans.",
+   "rd": "쎄떼 뛴 블라그! 디 낄로메트르, 뛰 뜨 랑 꽁뜨? 줴 빠 꾸뤼 드쀠 디 장.",
+   "ko": "그건 농담이었지! 십 킬로미터라고, 그게 어떤 건지 알아? 나 십 년 동안 뛰어 본 적이 없어.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Le départ est dans cinq minutes. Trop tard pour abandonner.",
+   "rd": "르 데빠르 에 당 쌩 미뉘뜨. 트로 따르 뿌르 아방도네.",
+   "ko": "출발이 오 분 뒤야. 포기하기엔 너무 늦었어.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Et si je tombe ? Y a des secours, au moins ?",
+   "rd": "에 씨 쥬 똥브? 야 데 쓰꾸르, 오 무앵?",
+   "ko": "쓰러지면 어떡해? 구조대는 있는 거지, 적어도?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Oui, regarde, le camion vert, juste là. Ils t'attendent déjà.",
+   "rd": "위, 르가르드, 르 까미옹 베르, 쥐스뜨 라. 일 따땅드 데쟈.",
+   "ko": "응, 봐, 저기 초록색 트럭. 벌써 널 기다리고 있네.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Super. Je sens que je vais finir dedans.",
+   "rd": "쒸뻬르. 쥬 쌍 끄 쥬 베 피니르 드당.",
+   "ko": "잘됐네. 난 저 안에서 끝날 것 같은 예감이 든다.",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Arrête. Tu cours tous les matins derrière ton bus, t'es prêt.",
+   "rd": "아레뜨. 뛰 꾸르 뚜 레 마땡 데리에르 똥 뷔쓰, 떼 프레.",
+   "ko": "그만해. 너 매일 아침 버스 쫓아 뛰잖아, 준비 다 됐어.",
+   "emotion": "teasing",
+   "note": "bus = 버스"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Très drôle.",
+   "rd": "트레 드롤.",
+   "ko": "퍽이나 웃기네.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Allez, respire. On part ensemble, on arrive ensemble. Et si on survit, je t'offre le déjeuner.",
+   "rd": "알레, 레스삐르. 옹 빠르 앙쌍블, 옹 나리브 앙쌍블. 에 씨 옹 쒸르비, 쥬 또프르 르 데쥬네.",
+   "ko": "자, 숨 쉬어. 같이 출발해서 같이 들어오는 거야. 살아남으면 내가 점심 살게.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Tu jures ? Tu m'abandonnes pas au troisième kilomètre ?",
+   "rd": "뛰 쥐르? 뛰 마방돈 빠 오 트루아지엠 낄로메트르?",
+   "ko": "맹세해? 삼 킬로미터 지점에서 나 버리고 가는 거 아니지?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Juré. Je reste à côté de toi jusqu'au bout.",
+   "rd": "쥐레. 쥬 레스뜨 아 꼬떼 드 뚜아 쥐스꼬 부.",
+   "ko": "맹세. 끝까지 네 옆에 있을게.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Bon. C'est parti… Mais pourquoi tu marches ? Cours !",
+   "rd": "봉. 쎄 빠르띠… 메 뿌르꾸아 뛰 마르슈? 꾸르!",
+   "ko": "좋아. 출발이다… 근데 넌 왜 걸어? 뛰어!",
+   "segs": [
+    [
+     "neutral",
+     "Bon. C'est parti…"
+    ],
+    [
+     "excited",
+     "Mais pourquoi tu marches ? Cours !"
+    ]
+   ],
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Hugo, attends-moi ! T'avais dit ensemble !",
+   "rd": "위고, 아땅 무아! 따베 디 앙쌍블!",
+   "ko": "위고, 기다려! 같이 간다며!",
+   "emotion": "shout",
+   "note": ""
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "On se retrouve au déjeuner ! Et c'est toi qui paies !",
+   "rd": "옹 쓰 르트루브 오 데쥬네! 에 쎄 뚜아 끼 뻬!",
+   "ko": "점심 때 보자! 계산은 네가 하는 거다!",
+   "emotion": "cheerful",
+   "note": ""
+  }
+ ]
+}

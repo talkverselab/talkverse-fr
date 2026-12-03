@@ -1,0 +1,132 @@
+{
+ "id": "l1_meet_04",
+ "level": "L1",
+ "part": "meet",
+ "title": "새 직장 첫날, 처음 본 동료에게 사장 흉을 봤는데 그 사람이 사장이다",
+ "where": "사무실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "je crois",
+   "turn": 2,
+   "ko": "~인 것 같아 — 확실하지 않을 때 말끝에 붙인다",
+   "def": "c'est pas sûr"
+  },
+  {
+   "fr": "Pas encore",
+   "turn": 4,
+   "ko": "아직 — 아직 안 했다고 할 때",
+   "def": ""
+  },
+  {
+   "fr": "J'ai rien dit",
+   "turn": 8,
+   "ko": "나 아무 말도 안 했어 — 방금 한 말을 없던 일로 하고 싶을 때",
+   "def": ""
+  },
+  {
+   "fr": "t'as raison",
+   "turn": 9,
+   "ko": "네 말이 맞아 — 상대 말을 인정할 때",
+   "def": "c'est vrai"
+  }
+ ],
+ "dictee": [
+  2,
+  8
+ ],
+ "must": [
+  "travailler",
+  "croire",
+  "notre",
+  "peu",
+  "moi"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Salut ! C'est ton premier jour ?",
+   "rd": "쌀뤼! 쎄 똥 프르미에 쥬르?",
+   "ko": "안녕! 오늘 첫날이야?",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui. Moi, c'est {name}. Je travaille avec toi, je crois.",
+   "rd": "위. 무아, 쎄 {name}. 쥬 트라바유 아베끄 뚜아, 쥬 크루아.",
+   "ko": "응. 난 {name}. 너랑 같이 일하는 것 같아.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Moi, c'est Théo. Alors, tu as déjà vu notre patron ?",
+   "rd": "무아, 쎄 떼오. 알로르, 뛰 아 데쟈 뷔 노트르 빠트롱?",
+   "ko": "난 테오. 그래, 우리 사장님은 벌써 봤어?",
+   "emotion": "teasing",
+   "note": "patron = 사장"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Pas encore. Mais on dit qu'il parle un peu trop.",
+   "rd": "빠 장꼬르. 메 옹 디 낄 빠를르 앵 쁘 트로.",
+   "ko": "아직. 근데 말이 좀 많다던데.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Qui dit ça ?",
+   "rd": "끼 디 싸?",
+   "ko": "누가 그래?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Tout le monde. Une heure pour dire bonjour !",
+   "rd": "뚜 르 몽드. 위 뇌르 뿌르 디르 봉쥬르!",
+   "ko": "다들. 인사 한 번에 한 시간이래!",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "C'est vrai. Et le patron, c'est moi.",
+   "rd": "쎄 브레. 에 르 빠트롱, 쎄 무아.",
+   "ko": "맞아. 그리고 그 사장이 나야.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Toi ? Pardon… J'ai rien dit !",
+   "rd": "뚜아? 빠르동… 줴 리앵 디!",
+   "ko": "너라고? 죄송… 저 아무 말도 안 했어요!",
+   "emotion": "flustered",
+   "note": "pardon = 죄송합니다"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Mais t'as raison, je parle trop. Viens, on va travailler.",
+   "rd": "메 따 레종, 쥬 빠를르 트로. 비앵, 옹 바 트라바예.",
+   "ko": "네 말이 맞긴 해, 내가 말이 많지. 가자, 일하러.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

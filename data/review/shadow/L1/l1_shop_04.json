@@ -1,0 +1,149 @@
+{
+ "id": "l1_shop_04",
+ "level": "L1",
+ "part": "shop",
+ "title": "옷 가게에서 테오는 내가 고른 옷마다 별로라 하고, 겨우 고른 건 너무 비싸다",
+ "where": "옷 가게",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo",
+  "C": "Vendeur"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Pas vraiment",
+   "turn": 2,
+   "ko": "별로, 그다지 — 아니라는 말을 조금 부드럽게",
+   "def": "non, pas trop"
+  },
+  {
+   "fr": "Tu vas arrêter, oui ?",
+   "turn": 5,
+   "ko": "그만 좀 할래? — 상대의 장난이나 잔소리를 멈추게 할 때",
+   "def": ""
+  },
+  {
+   "fr": "C'est mieux",
+   "turn": 6,
+   "ko": "그게 더 낫네 — 앞의 것보다 낫다고 할 때",
+   "def": "c'est plus beau"
+  },
+  {
+   "fr": "quelque chose",
+   "turn": 8,
+   "ko": "무언가, 뭔가 — 정해지지 않은 것 하나",
+   "def": "un truc"
+  }
+ ],
+ "dictee": [
+  6,
+  8
+ ],
+ "must": [
+  "vraiment",
+  "pourquoi",
+  "enfant",
+  "arrêter",
+  "mieux",
+  "peu",
+  "chercher",
+  "chose",
+  "porte",
+  "par",
+  "là",
+  "bon"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Elle est bien, cette veste, non ?",
+   "rd": "엘 레 비앵, 쎄뜨 베스뜨, 농?",
+   "ko": "이 재킷 괜찮지?",
+   "emotion": "excited",
+   "note": "veste = 재킷"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Pas vraiment, non.",
+   "rd": "빠 브레망, 농.",
+   "ko": "별로인데.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Pourquoi ?",
+   "rd": "뿌르꾸아?",
+   "ko": "왜?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Elle est trop petite. C'est pour un enfant, ça !",
+   "rd": "엘 레 트로 쁘띠뜨. 쎄 뿌르 앵 낭팡, 싸!",
+   "ko": "너무 작아. 그거 애들 옷이잖아!",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Tu vas arrêter, oui ? Bon, et l'autre, là ?",
+   "rd": "뛰 바 아레떼, 위? 봉, 에 로트르, 라?",
+   "ko": "너 그만 좀 할래? 그럼 저기 저건?",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "C'est mieux. Un peu. Mais t'as vu le prix ?",
+   "rd": "쎄 미외. 앵 쁘. 메 따 뷔 르 프리?",
+   "ko": "그게 낫네. 조금. 근데 가격 봤어?",
+   "emotion": "teasing",
+   "note": "prix = 가격"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Quoi ? C'est quoi, ce prix ? Ils sont fous !",
+   "rd": "꾸아? 쎄 꾸아, 쓰 프리? 일 쏭 푸!",
+   "ko": "뭐? 이 가격 뭐야? 미쳤나 봐!",
+   "emotion": "shout",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Bonjour ! Vous cherchez quelque chose ?",
+   "rd": "봉쥬르! 부 셰르셰 껠끄 쇼즈?",
+   "ko": "안녕하세요! 뭐 찾으시는 거 있으세요?",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Oui, oui… On cherche la porte.",
+   "rd": "위, 위… 옹 셰르슈 라 뽀르뜨.",
+   "ko": "네, 네… 문을 찾고 있어요.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Elle est par là. Viens, on sort vite !",
+   "rd": "엘 레 빠르 라. 비앵, 옹 쏘르 비뜨!",
+   "ko": "저쪽이야. 가자, 얼른 나가자!",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

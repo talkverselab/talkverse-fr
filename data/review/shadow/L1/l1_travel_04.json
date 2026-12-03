@@ -1,0 +1,144 @@
+{
+ "id": "l1_travel_04",
+ "level": "L1",
+ "part": "travel",
+ "title": "바로 저기라던 위고 말을 믿고 한 시간째 걷는다",
+ "where": "여행지 길 위",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "à pied",
+   "turn": 2,
+   "ko": "걸어서",
+   "def": ""
+  },
+  {
+   "fr": "j'ai mal aux pieds",
+   "turn": 3,
+   "ko": "발이 아파",
+   "def": ""
+  },
+  {
+   "fr": "je vais mourir",
+   "turn": 5,
+   "ko": "나 죽겠어 — 힘들다고 엄살 부릴 때",
+   "def": "j'en peux plus"
+  },
+  {
+   "fr": "t'as raison",
+   "turn": 8,
+   "ko": "네 말이 맞아",
+   "def": "tu dis vrai"
+  }
+ ],
+ "dictee": [
+  3,
+  8
+ ],
+ "must": [
+  "mourir",
+  "mal",
+  "ou",
+  "prendre",
+  "ouais",
+  "raison",
+  "vrai",
+  "ici"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "On prend un taxi ou on y va à pied ?",
+   "rd": "옹 프랑 앵 딱씨 우 옹 니 바 아 삐에?",
+   "ko": "택시 탈까, 걸어갈까?",
+   "emotion": "neutral",
+   "note": "taxi = 택시 · pied = 발"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "À pied ! C'est juste là.",
+   "rd": "아 삐에! 쎄 쥐스뜨 라.",
+   "ko": "걸어가자! 바로 저기야.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Hugo, ça fait une heure. J'ai mal aux pieds.",
+   "rd": "위고, 싸 페 윈 뇌르. 줴 말 오 삐에.",
+   "ko": "위고, 한 시간째야. 발 아파.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Mais non. On arrive.",
+   "rd": "메 농. 옹 나리브.",
+   "ko": "에이, 아니야. 다 왔어.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Tu dis ça depuis une heure. Je vais mourir ici.",
+   "rd": "뛰 디 싸 드쀠 윈 뇌르. 쥬 베 무리르 이씨.",
+   "ko": "그 말만 한 시간째잖아. 나 여기서 죽겠다.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Bon, ouais, c'est vrai. C'est un peu plus loin.",
+   "rd": "봉, 웨, 쎄 브레. 쎄 땅 뾔 쁠뤼 루앵.",
+   "ko": "음, 그래, 맞아. 조금 더 멀긴 해.",
+   "emotion": "flustered",
+   "note": "loin = 먼"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Un peu ?",
+   "rd": "앵 뾔?",
+   "ko": "조금?",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Bon, t'as raison. On prend un taxi.",
+   "rd": "봉, 따 레종. 옹 프랑 앵 딱씨.",
+   "ko": "알았어, 네 말이 맞아. 택시 타자.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Merci ! Et il est où, le taxi ?",
+   "rd": "메르씨! 에 일 레 우, 르 딱씨?",
+   "ko": "고맙다! 근데 택시는 어디 있는데?",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Bonne question.",
+   "rd": "본 께스띠옹.",
+   "ko": "좋은 질문이야.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

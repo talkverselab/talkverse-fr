@@ -1,0 +1,208 @@
+{
+ "id": "l3_life_03",
+ "level": "L3",
+ "part": "life",
+ "title": "냉장고에 넣어 둔 내 점심 도시락을 룸메이트 카미유가 먹었다",
+ "where": "같이 사는 집 부엌",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "must": [
+  "déjeuner",
+  "marquer",
+  "dedans",
+  "cuisine",
+  "moitié",
+  "ficher",
+  "coupable",
+  "priver",
+  "bière"
+ ],
+ "keys": [
+  {
+   "fr": "Ça avait l'air bon",
+   "turn": 6,
+   "ko": "맛있어 보이더라 — avoir l'air = …해 보이다",
+   "def": "ça semblait bon"
+  },
+  {
+   "fr": "j'avais trop faim",
+   "turn": 8,
+   "ko": "너무 배고팠어",
+   "def": "j'avais très envie de manger"
+  },
+  {
+   "fr": "rien d'autre",
+   "turn": 8,
+   "ko": "다른 건 아무것도",
+   "def": "pas une autre chose"
+  },
+  {
+   "fr": "en gros",
+   "turn": 9,
+   "ko": "큼직하게 — 글씨가 클 때",
+   "def": "en grandes lettres"
+  },
+  {
+   "fr": "si ça peut t'aider",
+   "turn": 10,
+   "ko": "위로가 될진 모르겠지만 — 변명 끝에 덧붙이는 말",
+   "def": "si ça te fait du bien de le savoir"
+  },
+  {
+   "fr": "pas du tout",
+   "turn": 11,
+   "ko": "전혀",
+   "def": "absolument pas"
+  },
+  {
+   "fr": "me faire pardonner",
+   "turn": 12,
+   "ko": "용서를 받다, 만회하다",
+   "def": "faire quelque chose pour que tu ne sois plus fâché"
+  }
+ ],
+ "dictee": [
+  6,
+  11
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Camille, t'as pas vu ma boîte dans le frigo ? La bleue.",
+   "rd": "까미유, 따 빠 뷔 마 부아뜨 당 르 프리고? 라 블뢰.",
+   "ko": "카미유, 냉장고에 있던 내 통 못 봤어? 파란 거.",
+   "emotion": "neutral",
+   "note": "frigo = 냉장고"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Quelle boîte ?",
+   "rd": "껠 부아뜨?",
+   "ko": "무슨 통?",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Mon déjeuner de demain. J'avais même marqué mon nom dessus.",
+   "rd": "몽 데죄네 드 드맹. 쟈베 멤 마르께 몽 농 드쒸.",
+   "ko": "내일 내 점심. 위에 내 이름까지 써 놨는데.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Ah. Y avait quoi dedans ?",
+   "rd": "아. 야베 꾸아 드당?",
+   "ko": "아. 안에 뭐 들었는데?",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Du riz avec du poulet. J'ai passé une heure dans la cuisine hier soir.",
+   "rd": "뒤 리 아벡 뒤 뿔레. 줴 빠쎄 윈 뇌르 당 라 뀌진 이에르 쑤아르.",
+   "ko": "닭고기 넣은 밥. 어젯밤에 부엌에서 한 시간을 보냈다고.",
+   "emotion": "annoyed",
+   "note": "riz = 밥 · poulet = 닭고기"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Ça avait l'air bon, oui.",
+   "rd": "싸 아베 레르 봉, 위.",
+   "ko": "응, 맛있어 보이더라.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Ça avait l'air… Attends. C'est toi qui l'as mangé ?",
+   "rd": "싸 아베 레르… 아땅. 쎄 뚜아 끼 라 망졔?",
+   "ko": "보이더라… 잠깐. 네가 먹었어?",
+   "segs": [
+    [
+     "neutral",
+     "Ça avait l'air…"
+    ],
+    [
+     "surprised",
+     "Attends. C'est toi qui l'as mangé ?"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Juste la moitié ! Je suis rentrée tard, j'avais trop faim, et y avait rien d'autre.",
+   "rd": "쥐스뜨 라 무아띠에! 쥬 쒸 랑트레 따르, 쟈베 트로 팽, 에 야베 리앵 도트르.",
+   "ko": "딱 절반만! 늦게 들어왔는데 너무 배고프고, 다른 건 아무것도 없었단 말이야.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Mais tu t'en fiches, de mon nom ? C'était écrit en gros !",
+   "rd": "메 뛰 땅 피슈, 드 몽 농? 쎄떼 에크리 앙 그로!",
+   "ko": "내 이름은 신경도 안 써? 큼직하게 써 놨잖아!",
+   "emotion": "shout",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Je sais, je sais, je suis coupable. Mais c'était vraiment bon, si ça peut t'aider.",
+   "rd": "쥬 쎄, 쥬 쎄, 쥬 쒸 꾸빠블. 메 쎄떼 브레망 봉, 씨 싸 뾔 떼데.",
+   "ko": "알아, 알아, 내가 범인이야. 근데 진짜 맛있었어, 위로가 될진 모르겠지만.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Ça m'aide pas du tout. Tu me prives de déjeuner, là.",
+   "rd": "싸 메드 빠 뒤 뚜. 뛰 므 프리브 드 데죄네, 라.",
+   "ko": "전혀 위로 안 돼. 너 지금 내 점심을 뺏은 거야.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Bon, je te prépare un truc ce soir. Et je t'offre une bière pour me faire pardonner.",
+   "rd": "봉, 쥬 뜨 프레빠르 앵 트뤽 쓰 쑤아르. 에 쥬 또프르 윈 비에르 뿌르 므 페르 빠르도네.",
+   "ko": "알았어, 오늘 저녁에 내가 뭐 만들어 줄게. 그리고 사과하는 뜻으로 맥주도 한 병 줄게.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "La bière qui est dans le frigo ? C'est la mienne aussi.",
+   "rd": "라 비에르 끼 에 당 르 프리고? 쎄 라 미엔 오씨.",
+   "ko": "냉장고에 있는 그 맥주? 그것도 내 거야.",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "Ah… Alors je vais faire des courses. Tout de suite.",
+   "rd": "아… 알로르 쥬 베 페르 데 꾸르쓰. 뚜 드 쒸뜨.",
+   "ko": "아… 그럼 장 보러 갔다 올게. 지금 당장.",
+   "emotion": "flustered",
+   "note": ""
+  }
+ ]
+}

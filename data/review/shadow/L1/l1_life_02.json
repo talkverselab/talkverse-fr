@@ -1,0 +1,146 @@
+{
+ "id": "l1_life_02",
+ "level": "L1",
+ "part": "life",
+ "title": "열쇠를 또 잃어버린 내가 위고에게 묻는다",
+ "where": "같이 사는 집 현관",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "Je les trouve pas",
+   "turn": 1,
+   "ko": "못 찾겠어 — 물건이 안 보일 때",
+   "def": "Je sais pas où elles sont."
+  },
+  {
+   "fr": "Je perds la tête",
+   "turn": 5,
+   "ko": "나 정신이 나갔나 봐 — 깜빡깜빡해서 스스로 어이없을 때",
+   "def": "Je deviens fou."
+  },
+  {
+   "fr": "Viens voir",
+   "turn": 8,
+   "ko": "와서 봐 — 직접 보여 주려고 부를 때",
+   "def": "Viens ici et regarde."
+  },
+  {
+   "fr": "la tête en l'air",
+   "turn": 10,
+   "ko": "덜렁이, 정신을 딴 데 두는 사람",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  1,
+  8
+ ],
+ "must": [
+  "encore",
+  "toujours",
+  "rien",
+  "tête",
+  "laisser",
+  "passer",
+  "oui",
+  "mettre",
+  "venir",
+  "ton"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "T'as pas vu mes clés ? Je les trouve pas.",
+   "rd": "따 빠 뷔 메 끌레? 쥬 레 트루브 빠.",
+   "ko": "내 열쇠 못 봤어? 못 찾겠어.",
+   "emotion": "worried",
+   "note": "clé = 열쇠"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Encore ?",
+   "rd": "앙꼬르?",
+   "ko": "또?",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Oui, encore. Je les mets toujours ici, moi !",
+   "rd": "위, 앙꼬르. 쥬 레 메 뚜쥬르 이씨, 무아!",
+   "ko": "응, 또. 난 맨날 여기 두는데!",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Regarde dans ton sac.",
+   "rd": "르가르드 당 똥 싸끄.",
+   "ko": "가방 안 봐 봐.",
+   "emotion": "neutral",
+   "note": "sac = 가방"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Déjà fait. Rien du tout. Je perds la tête !",
+   "rd": "데쟈 페. 리앵 뒤 뚜. 쥬 뻬르 라 떼뜨!",
+   "ko": "벌써 봤지. 아무것도 없어. 나 정신이 나갔나 봐!",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Et la porte ? Tu as regardé sur la porte ?",
+   "rd": "에 라 뽀르뜨? 뛰 아 르가르데 쒸르 라 뽀르뜨?",
+   "ko": "문은? 문에 봤어?",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Sur la porte ? Pourquoi sur la porte ?",
+   "rd": "쒸르 라 뽀르뜨? 뿌르꾸아 쒸르 라 뽀르뜨?",
+   "ko": "문에? 왜 문에 있어?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Parce que tu les laisses toujours là. Viens voir.",
+   "rd": "빠르쓰 끄 뛰 레 레쓰 뚜쥬르 라. 비앵 부아르.",
+   "ko": "네가 맨날 거기 꽂아 두니까. 와서 봐.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Non… Elles ont passé toute la nuit là ?",
+   "rd": "농… 엘 종 빠쎄 뚜뜨 라 뉘이 라?",
+   "ko": "설마… 밤새 저기 꽂혀 있었다고?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Voilà. Et après, c'est moi, la tête en l'air ?",
+   "rd": "부알라. 에 아프레, 쎄 무아, 라 떼뜨 앙 레르?",
+   "ko": "거봐. 이래 놓고 나보고 덜렁이라고?",
+   "emotion": "teasing",
+   "note": "air = 공기 (la tête en l'air = 덜렁이)"
+  }
+ ]
+}

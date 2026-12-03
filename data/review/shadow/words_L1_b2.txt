@@ -1,0 +1,40 @@
+41	oui	네
+45	au	~에 (à+le)
+49	ton	너의
+53	venir	오다
+57	rien	아무것도
+61	où	어디
+65	alors	그러면
+69	passer	지나가다
+73	très	매우
+77	même	같은
+81	laisser	두다
+85	deux	둘
+89	encore	아직, 다시
+93	toujours	항상
+97	vie	삶
+101	jour	날
+105	mettre	놓다
+109	trop	너무
+113	arriver	도착하다
+117	partir	떠나다
+121	besoin	필요
+125	parce que	왜냐하면
+129	tuer	죽이다
+133	donc	그러므로
+137	ami	친구
+141	bonjour	안녕하세요
+145	ok	오케이
+149	écouter	듣다
+153	revenir	돌아오다
+157	finir	끝내다
+161	peur	두려움
+165	maman	엄마
+169	aimer	사랑하다
+173	premier	첫 번째의
+177	rentrer	돌아가다
+181	papa	아빠
+185	moment	순간
+189	tête	머리
+193	essayer	시도하다
+197	rendre	돌려주다

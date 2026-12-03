@@ -1,0 +1,179 @@
+{
+ "id": "l2_shop_01",
+ "level": "L2",
+ "part": "shop",
+ "title": "식당에서 내가 시키지 않은 요리가 나왔다",
+ "where": "식당",
+ "speakers": {
+  "A": "{name}",
+  "C": "Serveur"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "Bon appétit",
+   "turn": 1,
+   "ko": "맛있게 드세요 — 음식을 내주거나 식사를 시작할 때",
+   "def": "mangez bien"
+  },
+  {
+   "fr": "J'ai trop faim",
+   "turn": 8,
+   "ko": "너무 배고파요 — avoir faim(배고프다)을 세게 말할 때",
+   "def": "j'ai très envie de manger"
+  },
+  {
+   "fr": "a l'air",
+   "turn": 10,
+   "ko": "~해 보이다 — 겉으로 본 느낌을 말할 때(avoir l'air)",
+   "def": "il semble"
+  },
+  {
+   "fr": "en fait",
+   "turn": 10,
+   "ko": "사실은, 생각해 보니 — 마음이나 말을 바꿀 때",
+   "def": "en vrai, finalement"
+  },
+  {
+   "fr": "tout de suite",
+   "turn": 13,
+   "ko": "바로, 지금 당장",
+   "def": "maintenant, sans attendre"
+  }
+ ],
+ "dictee": [
+  8,
+  10
+ ],
+ "must": [
+  "excuser",
+  "choisir",
+  "table",
+  "sûrement",
+  "dame",
+  "ramener",
+  "client",
+  "faim",
+  "verre",
+  "refuser"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Et voilà pour vous, le poisson du jour. Bon appétit !",
+   "rd": "에 부알라 뿌르 부, 르 뿌아쏭 뒤 쥬르. 보 나뻬띠!",
+   "ko": "여기 나왔습니다, 오늘의 생선 요리예요. 맛있게 드세요!",
+   "emotion": "cheerful",
+   "note": "poisson = 생선"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Pardon, mais je n'ai pas choisi le poisson. J'ai pris le poulet.",
+   "rd": "빠르동, 메 쥬 네 빠 슈아지 르 뿌아쏭. 줴 프리 르 뿔레.",
+   "ko": "죄송한데, 전 생선 안 시켰어요. 닭고기를 시켰는데요.",
+   "emotion": "polite",
+   "note": "poulet = 닭고기"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Ah bon ? Pourtant j'ai écrit poisson pour cette table.",
+   "rd": "아 봉? 뿌르땅 줴 에크리 뿌아쏭 뿌르 쎄뜨 따블.",
+   "ko": "그래요? 이 테이블은 생선이라고 적었는데요.",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Non, le poulet.",
+   "rd": "농, 르 뿔레.",
+   "ko": "아니요, 닭고기요.",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "Oh, excusez-moi. C'est sûrement pour la dame à côté. Je vais le ramener.",
+   "rd": "오, 엑스뀌제 무아. 쎄 쒸르망 뿌르 라 담 아 꼬떼. 쥬 베 르 라므네.",
+   "ko": "아, 죄송합니다. 옆자리 부인 것인가 봐요. 다시 가져가겠습니다.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Attendez. Ça va prendre combien de temps, le poulet ?",
+   "rd": "아땅데. 싸 바 프랑드르 꽁비앵 드 땅, 르 뿔레?",
+   "ko": "잠깐만요. 닭고기는 얼마나 걸려요?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Un bon quart d'heure. On a beaucoup de clients ce soir.",
+   "rd": "앵 봉 까르 되르. 오 나 보꾸 드 끌리앙 쓰 쑤아르.",
+   "ko": "십오 분은 족히 걸려요. 오늘 저녁에 손님이 많아서요.",
+   "emotion": "polite",
+   "note": "quart d'heure = 십오 분"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Un quart d'heure ? J'ai trop faim, moi.",
+   "rd": "앵 까르 되르? 줴 트로 팽, 무아.",
+   "ko": "십오 분이요? 저 너무 배고픈데요.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Je comprends. Je peux vous offrir un verre pour attendre.",
+   "rd": "쥬 꽁프랑. 쥬 뾔 부 조프리르 앵 베르 뿌르 아땅드르.",
+   "ko": "이해합니다. 기다리시는 동안 음료 한 잔 서비스로 드릴게요.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Non, laissez. Il a l'air très bon, ce poisson, en fait.",
+   "rd": "농, 레쎄. 일 라 레르 트레 봉, 쓰 뿌아쏭, 앙 페뜨.",
+   "ko": "아니, 그냥 두세요. 생각해 보니 이 생선 되게 맛있어 보이네요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Vous le gardez, alors ? C'est un bon choix, vraiment.",
+   "rd": "부 르 가르데, 알로르? 쎄 땡 봉 슈아, 브레망.",
+   "ko": "그럼 그냥 드시겠어요? 잘 고르신 거예요, 정말로요.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Je le garde. Mais le verre, je ne le refuse pas.",
+   "rd": "쥬 르 가르드. 메 르 베르, 쥬 느 르 르퓌즈 빠.",
+   "ko": "이걸로 할게요. 그래도 음료는 사양 안 할게요.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Très bien, je vous l'apporte tout de suite.",
+   "rd": "트레 비앵, 쥬 부 라뽀르뜨 뚜 드 쒸뜨.",
+   "ko": "알겠습니다, 바로 가져다드릴게요.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

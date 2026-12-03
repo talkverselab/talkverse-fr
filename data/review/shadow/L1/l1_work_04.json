@@ -1,0 +1,144 @@
+{
+ "id": "l1_work_04",
+ "level": "L1",
+ "part": "work",
+ "title": "레아가 새로 온 사람을 신입인 줄 알고 챙기려 든다",
+ "where": "사무실 복도",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "je crois",
+   "turn": 4,
+   "ko": "~인 것 같아 — 확실하진 않지만 그렇게 생각할 때",
+   "def": "je pense que oui"
+  },
+  {
+   "fr": "comme moi",
+   "turn": 5,
+   "ko": "나처럼, 나랑 똑같이",
+   "def": ""
+  },
+  {
+   "fr": "t'es sûre",
+   "turn": 6,
+   "ko": "확실해? — 상대 말을 못 믿겠을 때(남자한테는 t'es sûr, 소리는 같다)",
+   "def": "c'est vrai, ça"
+  },
+  {
+   "fr": "c'est pas vrai",
+   "turn": 9,
+   "ko": "말도 안 돼! 설마! — 믿기 힘든 말을 들었을 때",
+   "def": "je peux pas le croire"
+  }
+ ],
+ "dictee": [
+  6,
+  9
+ ],
+ "must": [
+  "fille",
+  "celui",
+  "regarder",
+  "vrai",
+  "an",
+  "comme",
+  "nouveau",
+  "avec"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Tu vois la fille qui parle avec Hugo ?",
+   "rd": "뛰 부아 라 피유 끼 빠를르 아벡 위고?",
+   "ko": "위고랑 얘기하는 저 여자 보여?",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Celle avec le café ?",
+   "rd": "쎌 아벡 르 까페?",
+   "ko": "커피 든 사람?",
+   "emotion": "neutral",
+   "note": "café = 커피"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Oui. Elle est nouvelle. Elle a quoi, vingt ans ?",
+   "rd": "위. 엘 레 누벨. 엘 라 꾸아, 뱅 땅?",
+   "ko": "응. 새로 왔대. 몇 살일까, 스무 살?",
+   "emotion": "excited",
+   "note": "vingt = 스물"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Plus, je crois.",
+   "rd": "쁠뤼스, 쥬 크루아.",
+   "ko": "더 될걸.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Elle est comme moi, le premier jour. Elle connaît personne.",
+   "rd": "엘 레 꼼 무아, 르 프르미에 쥬르. 엘 꼬네 뻬르쏜.",
+   "ko": "첫날의 나 같아. 아는 사람이 아무도 없잖아.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "T'es sûre ?",
+   "rd": "떼 쒸르?",
+   "ko": "확실해?",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Mais oui. Je vais lui dire bonjour.",
+   "rd": "메 위. 쥬 베 뤼 디르 봉쥬르.",
+   "ko": "그렇다니까. 가서 인사해 줄래.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Oui, c'est vrai, elle est nouvelle. C'est notre nouvelle chef.",
+   "rd": "위, 쎄 브레, 엘 레 누벨. 쎄 노트르 누벨 쉐프.",
+   "ko": "응, 새로 온 건 맞아. 우리 새 팀장님이야.",
+   "emotion": "teasing",
+   "note": "chef = 상사, 팀장"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Quoi ? Notre chef ? C'est pas vrai !",
+   "rd": "꾸아? 노트르 쉐프? 쎄 빠 브레!",
+   "ko": "뭐? 팀장님? 말도 안 돼!",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Si. Et elle nous regarde, là.",
+   "rd": "씨. 에 엘 누 르가르드, 라.",
+   "ko": "맞아. 그리고 지금 우리 보고 있어.",
+   "emotion": "amused",
+   "note": ""
+  }
+ ]
+}

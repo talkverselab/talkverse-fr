@@ -1,0 +1,204 @@
+{
+ "id": "l3_meet_02",
+ "level": "L3",
+ "part": "meet",
+ "title": "첫 수업에 들어가 옆자리와 인사했는데 프랑스어 반이 아니라 러시아어 반이다",
+ "where": "어학원 교실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "faire attention",
+   "turn": 4,
+   "ko": "조심하다, 신경 쓰다",
+   "def": "ne pas faire d'erreur, bien regarder"
+  },
+  {
+   "fr": "juste à côté",
+   "turn": 9,
+   "ko": "바로 옆(에)",
+   "def": "tout près d'ici, la porte suivante"
+  },
+  {
+   "fr": "Il faut que j'y aille",
+   "turn": 12,
+   "ko": "나 가 봐야 해 — 자리를 뜰 때 하는 말",
+   "def": "je dois partir maintenant"
+  },
+  {
+   "fr": "Tant pis",
+   "turn": 13,
+   "ko": "어쩔 수 없지, 할 수 없네 — 아쉽지만 받아들일 때",
+   "def": "c'est dommage, mais ce n'est pas grave"
+  },
+  {
+   "fr": "t'en as marre",
+   "turn": 13,
+   "ko": "네가 질리면, 지긋지긋해지면",
+   "def": "tu n'en veux plus, c'est trop pour toi"
+  },
+  {
+   "fr": "Ça marche",
+   "turn": 15,
+   "ko": "좋아, 그렇게 하자 — 제안을 받아들일 때",
+   "def": "ok, je suis pour"
+  }
+ ],
+ "dictee": [
+  12,
+  9
+ ],
+ "must": [
+  "classe",
+  "mémoire",
+  "rater",
+  "russe",
+  "sept",
+  "liste",
+  "camarade",
+  "probablement",
+  "pis",
+  "recommencer",
+  "marre"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Salut ! On se connaît pas, non ? C'est la première fois que je te vois dans cette classe.",
+   "rd": "쌀뤼! 옹 쓰 꼬네 빠, 농? 쎄 라 프르미에르 푸아 끄 쥬 뜨 부아 당 쎗 끌라쓰.",
+   "ko": "안녕! 우리 처음 보지? 이 반에서 널 보는 건 처음인데.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Salut ! Ouais, c'est mon premier jour. Moi, c'est {name}.",
+   "rd": "쌀뤼! 웨, 쎄 몽 프르미에 쥬르. 무아, 쎄 {name}.",
+   "ko": "안녕! 응, 오늘이 첫날이야. 난 {name}.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Hugo. Le professeur est sympa, mais il a une mémoire incroyable. J'ai raté un cours une fois, et il s'en souvient encore.",
+   "rd": "위고. 르 프로페쐬르 에 쌩빠, 메 일 라 윈 메무아르 앵크루아야블르. 줴 라떼 앵 꾸르 윈 푸아, 에 일 쌍 쑤비앵 앙꼬르.",
+   "ko": "난 위고. 선생님은 좋은 분인데 기억력이 엄청나. 내가 수업 딱 한 번 빠졌는데 아직도 기억하셔.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Ah bon ? Je vais faire attention, alors.",
+   "rd": "아 봉? 쥬 베 페르 아땅씨옹, 알로르.",
+   "ko": "그래? 그럼 조심해야겠네.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Et t'as déjà fait du russe avant, ou c'est le début ?",
+   "rd": "에 따 데쟈 페 뒤 뤼쓰 아방, 우 쎄 르 데뷔?",
+   "ko": "근데 러시아어는 전에 해 봤어, 아니면 처음이야?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Du russe ?",
+   "rd": "뒤 뤼쓰?",
+   "ko": "러시아어?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Ben oui, du russe. On est en cours de russe, là.",
+   "rd": "뱅 위, 뒤 뤼쓰. 옹 네 땅 꾸르 드 뤼쓰, 라.",
+   "ko": "그럼, 러시아어지. 여기 지금 러시아어 수업이잖아.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Attends, c'est pas le cours de français, salle sept ?",
+   "rd": "아땅, 쎄 빠 르 꾸르 드 프랑쎄, 쌀 쎗?",
+   "ko": "잠깐, 여기 프랑스어 수업 아니야? 칠 번 교실?",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Ici, c'est la salle six. Le français, c'est juste à côté.",
+   "rd": "이씨, 쎄 라 쌀 씨쓰. 르 프랑쎄, 쎄 쥐스뜨 아 꼬떼.",
+   "ko": "여긴 육 번 교실이야. 프랑스어는 바로 옆이고.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Non, non, non... Et j'ai déjà signé la liste en entrant !",
+   "rd": "농, 농, 농… 에 줴 데쟈 씨녜 라 리스뜨 앙 낭트랑!",
+   "ko": "아, 안 돼… 들어오면서 출석 명단에 벌써 서명했는데!",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Sérieux ? Alors c'est trop tard. Camarade de classe un jour, camarade de classe toujours !",
+   "rd": "쎄리외? 알로르 쎄 트로 따르. 까마라드 드 끌라쓰 앵 쥬르, 까마라드 드 끌라쓰 뚜쥬르!",
+   "ko": "진짜? 그럼 이미 늦었네. 한번 같은 반 친구는 영원한 같은 반 친구지!",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Arrête, c'est pas drôle. Il faut que j'y aille, le cours a probablement commencé.",
+   "rd": "아렛, 쎄 빠 드롤. 일 포 끄 지 아이, 르 꾸르 아 프로바블르망 꼬망쎄.",
+   "ko": "그만해, 안 웃겨. 나 가 봐야 해, 수업 아마 시작했을 거야.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Tant pis. Mais si t'en as marre du français, tu sais où me trouver !",
+   "rd": "땅 삐. 메 씨 땅 나 마르 뒤 프랑쎄, 뛰 쎄 우 므 트루베!",
+   "ko": "아쉽네, 어쩔 수 없지. 그래도 프랑스어가 지긋지긋해지면 나 어디 있는지 알지!",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Promis. Et toi, si ton russe se passe mal, tu peux recommencer à côté, avec moi.",
+   "rd": "프로미. 에 뚜아, 씨 똥 뤼쓰 쓰 빠쓰 말, 뛰 쁘 르꼬망쎄 아 꼬떼, 아벡 무아.",
+   "ko": "약속할게. 너도 러시아어가 잘 안 되면 옆 반에서 나랑 다시 시작해도 돼.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Ça marche. Allez, cours !",
+   "rd": "싸 마르슈. 알레, 꾸르!",
+   "ko": "좋아. 자, 뛰어!",
+   "emotion": "excited",
+   "note": ""
+  }
+ ]
+}

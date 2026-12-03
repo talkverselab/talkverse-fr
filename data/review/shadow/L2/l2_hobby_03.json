@@ -1,0 +1,179 @@
+{
+ "id": "l2_hobby_03",
+ "level": "L2",
+ "part": "hobby",
+ "title": "벼룩시장에서 오래된 카메라를 두고 주인과 값을 흥정한다",
+ "where": "주말 벼룩시장",
+ "speakers": {
+  "A": "{name}",
+  "C": "Vendeur"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "tout est à vendre",
+   "turn": 2,
+   "ko": "전부 파는 거예요 — à + 동사: ~할 것",
+   "def": "on peut tout acheter"
+  },
+  {
+   "fr": "Je m'en suis servi",
+   "turn": 6,
+   "ko": "그걸 썼어요 — se servir de: ~을 쓰다",
+   "def": "je l'ai utilisé"
+  },
+  {
+   "fr": "ça irait",
+   "turn": 9,
+   "ko": "괜찮을까요? — 조심스럽게 제안할 때",
+   "def": "c'est possible pour vous"
+  },
+  {
+   "fr": "Pas moyen",
+   "turn": 10,
+   "ko": "안 돼요, 절대 못 해요",
+   "def": "c'est impossible"
+  },
+  {
+   "fr": "De toute façon",
+   "turn": 13,
+   "ko": "어차피, 어쨌든",
+   "def": "dans tous les cas"
+  }
+ ],
+ "dictee": [
+  6,
+  9
+ ],
+ "must": [
+  "vendre",
+  "lequel",
+  "ancien",
+  "allemand",
+  "presque",
+  "âge",
+  "servir",
+  "million",
+  "moyen",
+  "réfléchir"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour. Excusez-moi, vous vendez cet appareil photo ?",
+   "rd": "봉쥬르. 엑스뀌제 무아, 부 방데 쎄 따빠레이 포또?",
+   "ko": "안녕하세요. 실례지만 이 카메라 파시는 거예요?",
+   "emotion": "polite",
+   "note": "appareil photo = 카메라"
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "fr": "Bien sûr, tout est à vendre ici. Lequel ? Le noir ou le petit ?",
+   "rd": "비앵 쉬르, 뚜 떼 따 방드르 이씨. 르껠? 르 누아르 우 르 쁘띠?",
+   "ko": "그럼요, 여기 있는 건 다 팝니다. 어느 거요? 검은 거, 아니면 작은 거?",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Le petit. Il est ancien, non ?",
+   "rd": "르 쁘띠. 일 레 땅씨앵, 농?",
+   "ko": "작은 거요. 오래된 거죠?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Très ancien. C'est un appareil allemand, il a presque mon âge.",
+   "rd": "트레 장씨앵. 쎄 땅 나빠레이 알망, 일 라 프레스끄 몽 나쥬.",
+   "ko": "아주 오래됐죠. 독일제인데, 나이가 거의 나만큼 됩니다.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Il marche encore ?",
+   "rd": "일 마르슈 앙꼬르?",
+   "ko": "아직 작동해요?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "fr": "Il marche très bien. Je m'en suis servi tout l'été.",
+   "rd": "일 마르슈 트레 비앵. 쥬 망 쉬 쎄르비 뚜 레떼.",
+   "ko": "아주 잘 됩니다. 여름 내내 내가 썼어요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Vous le vendez combien ?",
+   "rd": "부 르 방데 꽁비앵?",
+   "ko": "얼마에 파세요?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "fr": "Soixante euros. À ce prix-là, c'est presque un cadeau.",
+   "rd": "수아쌍뜨 외로. 아 쓰 프리 라, 쎄 프레스끄 앵 까도.",
+   "ko": "육십 유로요. 그 값이면 거의 선물이죠.",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Soixante ? Je n'ai pas un million, moi. Quarante, ça irait ?",
+   "rd": "수아쌍뜨? 쥬 네 빠 앵 밀리옹, 무아. 까랑뜨, 싸 이레?",
+   "ko": "육십요? 저 백만장자 아니에요. 사십은 어때요?",
+   "emotion": "tsukkomi",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "fr": "Quarante ? Pas moyen ! Cinquante, et je vous donne le sac avec.",
+   "rd": "까랑뜨? 빠 무아앵! 쌩깡뜨, 에 쥬 부 돈 르 싸끄 아베끄.",
+   "ko": "사십요? 안 됩니다! 오십, 가방까지 드릴게요.",
+   "emotion": "shout",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Laissez-moi réfléchir. Quarante-cinq ? Il manque une pièce, là, regardez.",
+   "rd": "레쎄 무아 레플레쉬르. 까랑뜨 쌩끄? 일 망끄 윈 삐에쓰, 라, 르가르데.",
+   "ko": "생각 좀 해 볼게요. 사십오는요? 여기 부품 하나가 없잖아요, 보세요.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "fr": "Vous avez l'œil, dites donc. Bon, quarante-cinq, mais c'est mon dernier prix.",
+   "rd": "부 자베 뢰이, 디뜨 동끄. 봉, 까랑뜨 쌩끄, 메 쎄 몽 데르니에 프리.",
+   "ko": "눈썰미가 좋으시네. 좋아요, 사십오. 하지만 더는 못 깎아요.",
+   "emotion": "amused",
+   "note": "avoir l'œil = 눈썰미가 있다"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Ça marche. De toute façon, je n'avais que quarante-cinq euros sur moi.",
+   "rd": "싸 마르슈. 드 뚜뜨 파쏭, 쥬 나베 끄 까랑뜨 쌩 꾀로 쉬르 무아.",
+   "ko": "좋아요. 어차피 저 사십오 유로밖에 없었어요.",
+   "emotion": "cheerful",
+   "note": ""
+  }
+ ]
+}

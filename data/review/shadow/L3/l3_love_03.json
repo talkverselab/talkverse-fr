@@ -1,0 +1,210 @@
+{
+ "id": "l3_love_03",
+ "level": "L3",
+ "part": "love",
+ "title": "친구 결혼식에서 신부 쪽 증인과 처음 말을 섞다가 말을 놓게 된다",
+ "where": "결혼식장 테라스",
+ "speakers": {
+  "A": "{name}",
+  "C": "Témoin"
+ },
+ "register": "polite",
+ "keys": [
+  {
+   "fr": "pas du tout",
+   "turn": 2,
+   "ko": "전혀요 — 강하게 아니라고 할 때",
+   "def": "non, vraiment pas"
+  },
+  {
+   "fr": "Moi non plus",
+   "turn": 3,
+   "ko": "저도 아니에요 — 부정문에 맞장구칠 때(긍정이면 moi aussi)",
+   "def": "moi, pareil, je ne le fais pas"
+  },
+  {
+   "fr": "au contraire",
+   "turn": 9,
+   "ko": "오히려요, 그 반대예요",
+   "def": "c'est l'inverse"
+  },
+  {
+   "fr": "quand même",
+   "turn": 11,
+   "ko": "그래도, 어쨌든",
+   "def": "malgré tout"
+  },
+  {
+   "fr": "je vous préviens",
+   "turn": 14,
+   "ko": "미리 말해 두는데요 — 경고하거나 양해를 구할 때",
+   "def": "je vous le dis avant"
+  },
+  {
+   "fr": "se dire tu",
+   "turn": 16,
+   "ko": "말을 놓다, 서로 tu 로 부르다",
+   "def": "se parler comme des amis"
+  }
+ ],
+ "dictee": [
+  14,
+  16
+ ],
+ "must": [
+  "fumer",
+  "témoin",
+  "exact",
+  "contraire",
+  "rêver",
+  "prince",
+  "personnel",
+  "coupe"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "fr": "Excusez-moi, vous fumez ?",
+   "rd": "엑스뀌제 무아, 부 퓌메?",
+   "ko": "실례지만, 담배 피우세요?",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Non, pas du tout.",
+   "rd": "농, 빠 뒤 뚜.",
+   "ko": "아니요, 전혀요.",
+   "emotion": "polite",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "fr": "Moi non plus. Je cherchais juste une raison de sortir de la salle. Il fait trop chaud, là-dedans.",
+   "rd": "무아 농 쁠뤼. 쥬 셰르셰 쥐스뜨 윈 레종 드 쏘르띠르 들 라 쌀. 일 페 트로 쇼, 라 드당.",
+   "ko": "저도 안 피워요. 그냥 홀에서 나올 핑계를 찾고 있었어요. 안이 너무 더워서요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Je comprends. Vous êtes du côté de la mariée, non ?",
+   "rd": "쥬 꽁프랑. 부 제뜨 뒤 꼬떼 들 라 마리에, 농?",
+   "ko": "그러게요. 신부 쪽 손님이시죠?",
+   "emotion": "gentle",
+   "note": "la mariée = 신부, le marié = 신랑"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "fr": "C'est exact. Je suis son témoin. Et vous, le témoin du marié ? Vous avez pleuré pendant tout le discours, non ?",
+   "rd": "쎄 떼그작뜨. 쥬 쒸 쏭 떼무앵. 에 부, 르 떼무앵 뒤 마리에? 부 자베 쁠뢰레 빵당 뚜 르 디스꾸르, 농?",
+   "ko": "맞아요. 신부 증인이에요. 그쪽은 신랑 증인이시죠? 축사 내내 우셨잖아요, 맞죠?",
+   "emotion": "teasing",
+   "note": "discours = 연설, 축사"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Ça s'est vu tant que ça ?",
+   "rd": "싸 쎄 뷔 땅 끄 싸?",
+   "ko": "그렇게 티가 났어요?",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "fr": "Un peu, oui.",
+   "rd": "앵 쁘, 위.",
+   "ko": "네, 조금요.",
+   "emotion": "amused",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Ne riez pas. C'était très beau, ce qu'ils se sont dit.",
+   "rd": "느 리에 빠. 쎄떼 트레 보, 쓰 낄 쓰 쏭 디.",
+   "ko": "웃지 마세요. 두 사람이 서로 한 말이 정말 아름다웠잖아요.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Je ne ris pas, au contraire. Quand j'étais petite, je rêvais d'un mariage comme ça, avec un prince et tout.",
+   "rd": "쥬 느 리 빠, 오 꽁트레르. 깡 줴떼 쁘띠뜨, 쥬 레베 댕 마리아쥬 꼼 싸, 아벡 앵 프랭쓰 에 뚜.",
+   "ko": "안 웃어요, 오히려요. 어릴 땐 저도 이런 결혼식을 꿈꿨거든요, 왕자님도 나오고 그런.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Et maintenant ?",
+   "rd": "에 맹뜨낭?",
+   "ko": "지금은요?",
+   "emotion": "neutral",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "fr": "Maintenant, je cherche juste quelqu'un qui danse mal, mais qui danse quand même.",
+   "rd": "맹뜨낭, 쥬 셰르슈 쥐스뜨 껠꺙 끼 당쓰 말, 메 끼 당쓰 깡 멤.",
+   "ko": "지금은 그냥 춤은 못 춰도 그래도 추는 사람을 찾아요.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "C'est peut-être une question personnelle, mais… vous êtes venue seule ?",
+   "rd": "쎄 쁘떼트르 윈 께스띠옹 뻬르쏘넬, 메… 부 제뜨 브뉘 쐴?",
+   "ko": "개인적인 질문일지도 모르지만… 혼자 오셨어요?",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Oui. Et vous ?",
+   "rd": "위. 에 부?",
+   "ko": "네. 그쪽은요?",
+   "emotion": "cheerful",
+   "note": ""
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Pareil. Et je danse très mal, je vous préviens.",
+   "rd": "빠레이. 에 쥬 당쓰 트레 말, 쥬 부 프레비앵.",
+   "ko": "저도요. 그리고 미리 말해 두는데, 저 춤 정말 못 춰요.",
+   "emotion": "shy",
+   "note": ""
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "fr": "Parfait. Alors levez votre coupe : aux témoins qui pleurent !",
+   "rd": "빠르페. 알로르 르베 보트르 꾸쁘, 오 떼무앵 끼 쁠뢰르!",
+   "ko": "완벽하네요. 그럼 잔 드세요. 우는 증인들을 위하여!",
+   "emotion": "excited",
+   "note": ""
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Aux témoins qui dansent mal. On peut se dire tu, non ?",
+   "rd": "오 떼무앵 끼 당쓰 말. 옹 쁘 쓰 디르 뛰, 농?",
+   "ko": "춤 못 추는 증인들을 위하여. 우리 말 놓아도 되죠?",
+   "emotion": "cheerful",
+   "note": ""
+  }
+ ]
+}

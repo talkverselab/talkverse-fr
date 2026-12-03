@@ -1,0 +1,186 @@
+{
+ "id": "l2_love_02",
+ "level": "L2",
+ "part": "love",
+ "title": "하루 종일 연락이 안 된 테오와 저녁에 전화로 다툰다",
+ "where": "집, 저녁 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "toute la journée",
+   "turn": 1,
+   "ko": "하루 종일",
+   "def": "du matin au soir"
+  },
+  {
+   "fr": "au fond de",
+   "turn": 4,
+   "ko": "~의 맨 밑바닥에",
+   "def": "tout en bas, dans"
+  },
+  {
+   "fr": "Je te jure",
+   "turn": 4,
+   "ko": "맹세해, 진짜야 — 믿어 달라고 할 때",
+   "def": "c'est vrai, crois-moi"
+  },
+  {
+   "fr": "Te moque pas",
+   "turn": 9,
+   "ko": "놀리지 마 — se moquer 의 구어 명령",
+   "def": "ne ris pas de moi"
+  },
+  {
+   "fr": "Dès que",
+   "turn": 10,
+   "ko": "~하자마자",
+   "def": "tout de suite après"
+  }
+ ],
+ "dictee": [
+  4,
+  10
+ ],
+ "must": [
+  "enfin",
+  "journée",
+  "patron",
+  "jusque",
+  "téléphone",
+  "fond",
+  "mentir",
+  "confiance",
+  "imaginer",
+  "accident",
+  "police",
+  "pardonner",
+  "dès",
+  "quitter",
+  "travail",
+  "dépêcher",
+  "froid"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Allô ? Enfin ! J'ai essayé de t'appeler toute la journée.",
+   "rd": "알로? 앙팽! 줴 에쎄예 드 따쁠레 뚜뜨 라 쥬르네.",
+   "ko": "여보세요? 드디어 받네! 하루 종일 전화했잖아.",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Je sais, pardon. Mon patron m'a gardé jusqu'à huit heures.",
+   "rd": "쥬 쎄, 빠르동. 몽 빠트롱 마 가르데 쥐스까 위 뙤르.",
+   "ko": "알아, 미안. 사장님이 여덟 시까지 붙잡아 뒀어.",
+   "emotion": "flustered",
+   "note": ""
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Et t'avais pas une seule minute pour me répondre ?",
+   "rd": "에 따베 빠 윈 쐴 미뉘뜨 뿌르 므 레뽕드르?",
+   "ko": "답장할 시간이 일 분도 없었어?",
+   "emotion": "annoyed",
+   "note": ""
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Mon téléphone était au fond de mon sac. Je te jure que je mens pas.",
+   "rd": "몽 뗄레폰 에떼 오 퐁 드 몽 싸끄. 쥬 뜨 쥐르 끄 쥬 망 빠.",
+   "ko": "폰이 가방 맨 밑에 있었어. 맹세해, 거짓말 아니야.",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Ah ouais ?",
+   "rd": "아 웨?",
+   "ko": "아, 그래?",
+   "emotion": "stiff",
+   "note": ""
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Tu me fais pas confiance ?",
+   "rd": "뛰 므 페 빠 꽁피앙쓰?",
+   "ko": "나 못 믿어?",
+   "emotion": "sad",
+   "note": ""
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Si. Mais j'ai imaginé plein de choses, moi. Un accident, la police…",
+   "rd": "씨. 메 줴 이마지네 쁠랭 드 쇼즈, 무아. 앵 낙씨당, 라 뽈리쓰…",
+   "ko": "믿어. 근데 난 별생각을 다 했단 말이야. 사고, 경찰…",
+   "emotion": "worried",
+   "note": ""
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "La police ? Carrément ?",
+   "rd": "라 뽈리쓰? 까레망?",
+   "ko": "경찰? 그 정도까지?",
+   "emotion": "amused",
+   "note": "carrément = 아예, 그 정도까지"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Te moque pas. J'étais vraiment pas bien.",
+   "rd": "뜨 모끄 빠. 줴떼 브레망 빠 비앵.",
+   "ko": "놀리지 마. 나 진짜 마음이 안 좋았어.",
+   "emotion": "sad",
+   "note": "se moquer = 놀리다"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Pardonne-moi. Dès que j'ai quitté le travail, j'ai couru.",
+   "rd": "빠르돈 무아. 데 끄 줴 끼떼 르 트라바이, 줴 꾸뤼.",
+   "ko": "미안해. 퇴근하자마자 뛰었어.",
+   "emotion": "gentle",
+   "note": ""
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Couru ? Pour aller où ?",
+   "rd": "꾸뤼? 뿌르 알레 우?",
+   "ko": "뛰었다고? 어디로?",
+   "emotion": "surprised",
+   "note": ""
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Ouvre ta porte, tu vas voir. Et dépêche-toi, il fait froid dehors.",
+   "rd": "우브르 따 뽀르뜨, 뛰 바 부아르. 에 데뻬슈 뚜아, 일 페 프루아 드오르.",
+   "ko": "문 열어 봐, 그럼 알아. 그리고 빨리, 밖에 추워.",
+   "emotion": "teasing",
+   "note": ""
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Quoi ? T'es là ? Attends, j'arrive !",
+   "rd": "꾸아? 떼 라? 아땅, 자리브!",
+   "ko": "뭐? 너 여기 있어? 기다려, 나갈게!",
+   "emotion": "excited",
+   "note": ""
+  }
+ ]
+}

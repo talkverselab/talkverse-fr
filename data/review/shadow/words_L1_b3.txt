@@ -1,0 +1,40 @@
+42	voir	보다
+46	y	거기에
+50	quoi	무엇
+54	sur	~위에
+58	parler	말하다
+62	quand	언제
+66	falloir	필요하다
+70	penser	생각하다
+74	merci	고마워요
+78	jamais	결코
+82	trouver	찾다
+86	rester	머무르다
+90	temps	시간, 날씨
+94	maintenant	지금
+98	comprendre	이해하다
+102	juste	바로, 정당한
+106	autre	다른
+110	fois	번
+114	peut-être	아마
+118	mort	죽음
+122	chez	~의 집에
+126	heure	시간, 시
+130	beau	아름다운
+134	sortir	나가다
+138	grand	큰
+142	mère	어머니
+146	depuis	~이래로
+150	beaucoup	많이
+154	gens	사람들
+158	maison	집
+162	perdre	잃다
+166	musique	음악
+170	merde	젠장
+174	moins	덜
+178	vite	빨리
+182	entendre	듣다
+186	salut	안녕
+190	tien	너의 것
+194	question	질문
+198	revoir	다시 보다

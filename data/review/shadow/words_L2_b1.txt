@@ -1,0 +1,112 @@
+202	putain	젠장
+206	somme	합계
+209	frère	형제
+216	excuser	용서하다
+226	tirer	당기다, 쏘다
+234	jeune	젊은
+239	mec	녀석
+260	continuer	계속하다
+265	droit	권리, 곧은
+268	foutre	하다(속어)
+274	mari	남편
+286	type	유형, 녀석
+289	bouger	움직이다
+292	point	점
+295	seulement	단지
+299	gagner	이기다, 벌다
+303	raconter	이야기하다
+309	cause	원인
+313	garçon	소년
+317	guerre	전쟁
+322	sembler	~처럼 보이다
+330	dur	딱딱한, 어려운
+338	feu	불
+344	suffire	충분하다
+352	allô	여보세요
+358	bonsoir	안녕하세요(저녁)
+362	porter	들다, 입다
+367	arme	무기
+372	docteur	의사
+377	voler	날다, 훔치다
+381	décider	결정하다
+384	battre	때리다
+388	bientôt	곧
+394	casser	깨다
+397	choisir	고르다
+403	route	길, 도로
+408	réveiller	깨우다
+411	ramener	데려오다
+417	secret	비밀
+423	ainsi	이렇게
+428	propre	깨끗한
+432	clair	밝은, 분명한
+438	verre	유리잔
+447	amour	사랑
+452	rendez-vous	약속
+455	pire	더 나쁜
+459	reconnaître	알아보다
+462	pleurer	울다
+466	aide	도움
+469	faux	틀린, 가짜의
+475	emmener	데려가다
+480	frapper	때리다
+483	autant	그만큼
+488	voyage	여행
+491	vivant	살아 있는
+494	prison	감옥
+498	refuser	거절하다
+504	bout	끝, 조각
+508	second	두 번째의
+513	client	고객
+517	propos	화제
+524	enlever	벗다/치우다
+528	tôt	일찍
+532	faim	배고픔
+536	chemin	길
+543	génial	멋진
+546	sûrement	틀림없이
+553	visage	얼굴
+558	maître	주인/스승
+562	amoureux	사랑에 빠진
+567	président	대통령
+570	table	탁자
+573	vaisseau	함선
+576	lumière	빛
+579	victime	피해자
+582	balle	공/총알
+588	bordel	엉망
+591	rejoindre	합류하다
+594	soldat	군인
+597	dame	부인
+602	agent	요원
+606	bruit	소음
+610	signe	신호
+614	américain	미국의
+617	parole	말
+621	loi	법
+624	présenter	소개하다
+628	anglais	영국의/영어
+633	traiter	다루다
+636	droite	오른쪽
+641	système	시스템
+644	détruire	파괴하다
+648	jambe	다리
+651	pute	창녀
+654	public	대중
+657	conseil	조언
+661	forme	형태
+665	noël	크리스마스
+668	mur	벽
+674	vent	바람
+677	pote	친구
+680	surprise	놀람
+684	mener	이끌다
+687	puisque	~이니까
+690	bosser	일하다
+693	politique	정치
+696	copain	친구
+699	reine	여왕
+704	ciel	하늘
+707	chier	똥 싸다
+710	surveiller	감시하다
+716	durer	지속되다

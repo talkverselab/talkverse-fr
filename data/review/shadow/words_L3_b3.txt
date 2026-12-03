@@ -1,0 +1,53 @@
+721	danger	위험
+725	gosse	아이
+729	proche	가까운
+733	debout	서서
+737	vide	빈
+741	sympa	친절한
+745	vin	와인
+749	bouche	입
+753	connard	멍청이
+757	témoin	증인
+761	souhaiter	바라다
+765	personnel	개인적인
+769	manière	방식
+773	contraire	반대
+777	abandonner	포기하다
+781	fenêtre	창문
+785	responsable	책임 있는
+789	monstre	괴물
+793	directeur	국장/교장
+797	menacer	위협하다
+801	terrible	끔찍한
+805	retirer	빼내다
+809	lorsque	~할 때
+813	course	경주
+817	départ	출발
+821	sacré	신성한
+825	remonter	다시 올라가다
+829	professeur	선생님
+833	anniversaire	생일
+837	code	코드
+841	secours	구조
+845	kilomètre	킬로미터
+849	voisin	이웃
+853	note	메모/점수
+857	exister	존재하다
+861	position	위치
+865	vif	생생한
+869	tort	잘못
+873	bombe	폭탄
+877	soupir	한숨
+881	cerveau	뇌
+885	prince	왕자
+889	fumer	담배 피우다
+893	compliqué	복잡한
+897	survivre	살아남다
+901	rêver	꿈꾸다
+905	excellent	훌륭한
+909	attaquer	공격하다
+913	image	그림
+917	intérêt	관심/이자
+921	vert	초록색의
+925	exact	정확한
+929	coupe	잔/컵

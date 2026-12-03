@@ -1,0 +1,79 @@
+{
+ "id": "sense_L05",
+ "title": "언어감각 L5 예문",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu pars demain avec nous ?",
+   "rd": "튀 빠르 드맹 아벡 누",
+   "ko": "너 내일 가 우리랑?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, est-ce que tu es prêt ?",
+   "rd": "위 에스 크 튀 에 프레",
+   "ko": "응, 너 준비됐어?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Tu pars quand exactement ?",
+   "rd": "튀 빠르 캉 엑작트망",
+   "ko": "너 정확히 언제 가?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Vers dix heures, où c’est ?",
+   "rd": "베르 디 외르 우 세",
+   "ko": "열 시쯤, 어디야?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Au parc, pourquoi tu rigoles ?",
+   "rd": "오 빠르크 푸르콰 튀 리고",
+   "ko": "공원에, 왜 웃어?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Parce que c’est fun, comment on y va ?",
+   "rd": "빠르스 크 세 펑 코망 옹 이 바",
+   "ko": "재밌어서, 어떻게 가?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "À vélo, Voulez-vous un plan ?",
+   "rd": "아 벨로 불레 부 엉 플랑",
+   "ko": "자전거로, 원하세요 계획?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Voulez-vous ? C’est trop formel !",
+   "rd": "불레 부 세 트로 포르멜",
+   "ko": "원하세요? 너무 격식체야!"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Ah pardon, tu viens alors ?",
+   "rd": "아 빠르동 튀 비앵 알로",
+   "ko": "아 미안, 너 오는 거야 그럼?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Oui bien sûr, trop bien !",
+   "rd": "위 비앵 쉬르 트로 비앵",
+   "ko": "응 물론, 너무 좋아!"
+  }
+ ]
+}

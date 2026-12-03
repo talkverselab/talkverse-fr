@@ -1,0 +1,135 @@
+{
+ "id": "sense_L01",
+ "title": "언어감각 L1 예문",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu veux un café ou une limonade ?",
+   "rd": "튀 브 엉 까페 우 윈 리모나드",
+   "ko": "너는 커피 한 잔 아니면 레모네이드 한 잔 원해?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Un café, s’il te plaît.",
+   "rd": "엉 까페 실 트 쁠레",
+   "ko": "커피 한 잔, 부탁해."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Et le gâteau, tu le veux ?",
+   "rd": "에 르 가또 튀 르 브",
+   "ko": "그리고 그 케이크, 너 그거 원해?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Oui, le gâteau au chocolat.",
+   "rd": "위 르 가또 오 쇼콜라",
+   "ko": "응, 그 초콜릿 케이크."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Les cuillères sont là.",
+   "rd": "레 뀌예르 송 라",
+   "ko": "그 숟가락들 여기 있어."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "On prend les deux ?",
+   "rd": "옹 쁘랑 레 드",
+   "ko": "우리 그 두 개 가져갈까?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Oui, une pour toi et une pour moi.",
+   "rd": "위 윈 뿌르 뚜아 에 윈 뿌르 무아",
+   "ko": "응, 하나 너한테 그리고 하나 나한테."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Et l’ addition, on la partage ?",
+   "rd": "에 라디씨옹 옹 라 빠르따쥬",
+   "ko": "그리고 그 계산서, 우리 그걸 나눠 낼까?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Le total est super.",
+   "rd": "르 토탈 에 수페르",
+   "ko": "그 총액 완전 좋아."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Trop bien, j’adore les gâteaux !",
+   "rd": "트로 비앵 자돌 레 가또",
+   "ko": "너무 좋아, 나 그 케이크들 진짜 좋아해!"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "J’ai un frère.",
+   "rd": "줴 앙 프레르.",
+   "ko": "남동생(형)이 하나 있어."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "C’est une bonne idée.",
+   "rd": "쎄 윈 본 이데.",
+   "ko": "좋은 생각이야."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Le métro est là.",
+   "rd": "르 메트로 에 라.",
+   "ko": "지하철이 저기 있어."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "J’aime la musique.",
+   "rd": "쥄 라 뮈지끄.",
+   "ko": "음악을 좋아해."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Les enfants dorment.",
+   "rd": "레 장팡 도름.",
+   "ko": "애들이 자."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Je mange du pain.",
+   "rd": "쥬 망쥬 뒤 뺑.",
+   "ko": "빵을 먹어."
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "Tu veux de la soupe ?",
+   "rd": "뛰 뵈 들라 쑤쁘?",
+   "ko": "수프 좀 줄까?"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "fr": "Il n’y a pas de lait.",
+   "rd": "일 니 아 빠 드 레.",
+   "ko": "우유가 없어."
+  }
+ ]
+}

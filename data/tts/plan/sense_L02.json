@@ -1,0 +1,134 @@
+{
+ "ep": "sense_L02",
+ "cast": {},
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Tu es déjà là ? C’est cool !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Oui, je suis en avance."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Il y a des crêpes au coin."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Super, j’ai faim."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "On est deux, c’est parfait."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "C’est toi qui paie alors ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Non, tu as de la monnaie ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Oui, j’ai vingt-deux ans."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "C’est drôle, on est jeunes."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Trop bien, il y a des places !"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Nous sommes amis."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Vous êtes fatigué ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ils sont en retard."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "J’ai froid."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "neutral",
+     "Tu as raison."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "neutral",
+     "Elle a peur du chien."
+    ]
+   ]
+  }
+ }
+}

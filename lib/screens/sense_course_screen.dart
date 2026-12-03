@@ -16,7 +16,7 @@ import '../core/theme.dart';
 import '../data/access.dart';
 import '../data/entitlement.dart';
 import '../services/ko_reading.dart';
-import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../services/usage.dart';
 
 /// 언어감각 익히기 — 정규과정(2026-11-11 사용자 지시). L1~L10, 급마다 외울 대화 1회 + 참고(2026-11-17 전면 수정).
@@ -328,7 +328,7 @@ class _Point extends StatelessWidget {
               IconButton(
                 tooltip: tr('듣기'),
                 icon: const Icon(Icons.volume_up, color: AppColors.beni, size: 22),
-                onPressed: () => TtsService.instance.speak(s['fr'] as String),
+                onPressed: () => speakSentence(plainMarked(s['fr'] as String)),
               ),
             ]),
           ),
@@ -415,7 +415,7 @@ class _Memorize extends StatelessWidget {
             IconButton(
               tooltip: tr('듣기'),
               icon: const Icon(Icons.volume_up, color: AppColors.beni, size: 22),
-              onPressed: () => TtsService.instance.speak(plainMarked(sentences[i]['fr'] as String)),
+              onPressed: () => speakSentence(plainMarked(sentences[i]['fr'] as String)),
             ),
           ]),
         ),

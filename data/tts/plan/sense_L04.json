@@ -1,0 +1,86 @@
+{
+ "ep": "sense_L04",
+ "cast": {},
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Tu sais pas où c’est ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Non, je sais pas du tout."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "On n’a pas de plan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Je bois pas de café."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Moi, j’ai jamais faim le matin."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Il y a personne là-bas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Non, je vois rien."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "On mange pas alors ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Si, juste un truc, pas de souci."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Super, j’adore, trop cool !"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "sense_L06",
+ "title": "언어감각 L6 예문",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour, vous habitez ici ?",
+   "rd": "봉주르 부 자비테 이시",
+   "ko": "안녕하세요, 여기 사세요?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, vous êtes nouveau ?",
+   "rd": "위 부 제트 누보",
+   "ko": "응, 새로 오셨나요?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Oui, votre immeuble est joli.",
+   "rd": "위 보트르 이뫼블 에 졸리",
+   "ko": "응, 당신 건물 예뻐요."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Merci, on peut se dire tu ?",
+   "rd": "메르씨 옹 쁘 스 디르 튀",
+   "ko": "고마워요, 말 놓아도 돼요?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Oui bien sûr, tu habites depuis quand ?",
+   "rd": "위 비앵 쉬르 튀 아비트 드퓌 캉",
+   "ko": "응 물론, 너 언제부터 살아?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Depuis un an, et vous les autres ?",
+   "rd": "드퓌 엉 앙 에 부 레 조트르",
+   "ko": "일 년 전부터, 그리고 너희 다른 사람들?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Juste moi, tu veux un café ?",
+   "rd": "쥐스트 무아 튀 브 엉 까페",
+   "ko": "나 혼자야, 너 커피 마실래?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Oui, ton café est bon j’espère.",
+   "rd": "위 통 까페 에 봉 제스페르",
+   "ko": "응, 네 커피 맛있길 바라."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Oui, on se tutoie maintenant.",
+   "rd": "위 옹 스 튀투아 망트낭",
+   "ko": "응, 우리 이제 말 놓아."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Super, trop cool !",
+   "rd": "수페르 트로 쿨",
+   "ko": "좋아, 너무 쿨해!"
+  }
+ ]
+}

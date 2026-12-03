@@ -1,0 +1,79 @@
+{
+ "id": "sense_L10",
+ "title": "언어감각 L10 예문",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Il pleuvait hier soir.",
+   "rd": "일 플뢰베 이에르 수아",
+   "ko": "어제 저녁 비가 오고 있었어."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, j’étais à la maison.",
+   "rd": "위 제테 아 라 메종",
+   "ko": "응, 나 집에 있었어."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Et puis, tu as perdu tes clés ?",
+   "rd": "에 퓌 튀 아 페르뒤 테 클레",
+   "ko": "그리고 너 열쇠 잃어버렸어?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Oui, je cherchais partout.",
+   "rd": "위 쥬 셰르셰 빠르투",
+   "ko": "응, 나 여기저기 찾고 있었어."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Alors, elle est arrivée.",
+   "rd": "알로 엘 에 타리베",
+   "ko": "그러자 그녀 도착했어."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Oui, et on a trouvé les clés.",
+   "rd": "위 에 옹 아 트루베 레 클레",
+   "ko": "응, 그리고 우리 열쇠 찾았어."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Pendant qu’il pleuvait encore.",
+   "rd": "팡당 킬 플뢰베 앙코르",
+   "ko": "비가 아직 오고 있는 동안에."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Oui, c’était fou.",
+   "rd": "위 세테 푸",
+   "ko": "응, 정말 미쳤었어."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Mais on a ri après.",
+   "rd": "메 옹 아 리 아프레",
+   "ko": "하지만 우리 후에 웃었어."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Trop bien, j’adore cette histoire !",
+   "rd": "트로 비앵 자돌 세트 이스투아",
+   "ko": "너무 좋아, 나 이 이야기 진짜 좋아해!"
+  }
+ ]
+}

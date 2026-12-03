@@ -1,0 +1,72 @@
+{
+ "id": "sense_L09",
+ "title": "언어감각 L9 예문",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu vas venir demain ?",
+   "rd": "튀 바 브니르 드맹",
+   "ko": "너 내일 올 거야?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, s’il fait beau.",
+   "rd": "위 실 페 보",
+   "ko": "응, 날씨 좋으면."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Super, on va manger dehors.",
+   "rd": "수페르 옹 바 망제 드오",
+   "ko": "좋아, 우리 밖에서 먹을 거야."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Oui, je voudrais un café aussi.",
+   "rd": "위 쥬 부드레 엉 까페 오시",
+   "ko": "응, 나도 커피 하고 싶어."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "S’il pleut, on reste dedans.",
+   "rd": "실 플뢰 옹 레스트 드당",
+   "ko": "비 오면, 우리 안에 있어."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Oui, j’aimerais ça.",
+   "rd": "위 제메레 사",
+   "ko": "응, 나 그거 하고 싶어."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "On va regarder un film alors.",
+   "rd": "옹 바 르가르데 엉 필름 알로",
+   "ko": "우리 영화 볼 거야 그럼."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Parfait, tu vas faire quoi ?",
+   "rd": "빠르페 튀 바 페르 콰",
+   "ko": "완벽, 너 뭐 할 거야?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Rien, juste chill.",
+   "rd": "리앵 쥐스트 칠",
+   "ko": "아무것도, 그냥 쉬기."
+  }
+ ]
+}

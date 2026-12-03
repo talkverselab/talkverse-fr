@@ -37,7 +37,7 @@ class DialogueAudio {
     final want = LearnerPrefs.isFemale ? 'f' : 'm';
     AudioLine? other;
     for (final e in ContentSync.instance.audioIndex.entries) {
-      if (!e.key.startsWith('l0_')) continue;
+      if (!e.key.startsWith('l0_') && !e.key.startsWith('sense_')) continue; // L0 문장 · 언어감각 예문(2026-12-03)
       for (final voices in e.value.values) {
         for (final v in voices.entries) {
           if (!audioFitsScript(v.value.text, text)) continue;
@@ -97,7 +97,7 @@ Future<void> speakTurn(Dialogue d, DialogueTurn t, {double rate = 1.0}) async {
   await TtsService.instance.speakAs(s, gender: d.voiceGender(t.speaker), rate: rate * 0.45);
 }
 
-/// L0 문장 하나 읽기: 녹음이 있으면 그것, 없으면 기기 TTS.
+/// L0 문장·언어감각 예문 하나 읽기: 녹음이 있으면 그것, 없으면 기기 TTS.
 Future<void> speakSentence(String text) async {
   if (await DialogueAudio.instance.playLine(DialogueAudio.instance.sentenceLine(text), tag: 'l0')) return;
   await TtsService.instance.speak(text);

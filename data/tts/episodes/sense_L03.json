@@ -1,0 +1,128 @@
+{
+ "id": "sense_L03",
+ "title": "언어감각 L3 예문",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu manges quelque chose là ?",
+   "rd": "튀 망쥬 켈크 쇼즈 라",
+   "ko": "너 뭔가 먹어 거기?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, je mange une crêpe.",
+   "rd": "위 쥬 망쥬 윈 크레프",
+   "ko": "응, 나 크레프 먹어."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "On mange ensemble alors.",
+   "rd": "옹 망쥬 앙상블 알로",
+   "ko": "우리 같이 먹어 그럼."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Oui, on parle un peu aussi.",
+   "rd": "위 옹 빠르르 엉 쁘 오시",
+   "ko": "응, 우리 좀 얘기도 해."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Ils mangent déjà au fond.",
+   "rd": "일 망쥬 데자 오 퐁",
+   "ko": "그들 이미 먹어 안쪽에."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "On adore les crêpes, non ?",
+   "rd": "옹나도르 레 크레프 농",
+   "ko": "우리 크레프 좋아해, 맞지?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Oui, j’aide à choisir.",
+   "rd": "위 제드 아 쇼아지",
+   "ko": "응, 나 고르는 거 도와."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Super, on commande maintenant.",
+   "rd": "수페르 옹 코망드 망트낭",
+   "ko": "좋아, 우리 지금 주문해."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Vous mangez tous les deux ?",
+   "rd": "부 망제 투 레 드",
+   "ko": "너희 둘 다 먹어?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Oui, on mange avec toi ! Trop bien.",
+   "rd": "위 옹 망쥬 아벡 뚜아 트로 비앵",
+   "ko": "응, 우리 너랑 같이 먹어! 너무 좋아."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Je parle un peu français.",
+   "rd": "쥬 빠를 앙 뾔 프랑쎄.",
+   "ko": "프랑스어 조금 해요."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Vous parlez anglais ?",
+   "rd": "부 빠를레 앙글레?",
+   "ko": "영어 하세요?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Ils parlent trop vite.",
+   "rd": "일 빠를 트로 비뜨.",
+   "ko": "그 사람들 말이 너무 빨라."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Je vais au travail.",
+   "rd": "쥬 베 오 트라바이.",
+   "ko": "일하러 가."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Tu fais quoi ?",
+   "rd": "뛰 페 꾸아?",
+   "ko": "뭐 해?"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "On peut entrer ?",
+   "rd": "옹 뾔 땅트레?",
+   "ko": "들어가도 돼?"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "Je veux dormir.",
+   "rd": "쥬 뵈 도르미르.",
+   "ko": "자고 싶어."
+  }
+ ]
+}

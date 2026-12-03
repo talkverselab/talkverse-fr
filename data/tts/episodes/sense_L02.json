@@ -1,0 +1,121 @@
+{
+ "id": "sense_L02",
+ "title": "언어감각 L2 예문",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu es déjà là ? C’est cool !",
+   "rd": "튀 에 데자 라 세 쿨",
+   "ko": "너 이미 있어? 그거 쿨해!"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, je suis en avance.",
+   "rd": "위 쥬 쉬 앙 아방스",
+   "ko": "응, 나 일찍 왔어."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Il y a des crêpes au coin.",
+   "rd": "일 이 아 데 크레프 오 코앵",
+   "ko": "크레프가 있어 코너에."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Super, j’ai faim.",
+   "rd": "수페르 제 팽",
+   "ko": "좋아, 나 배고파."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "On est deux, c’est parfait.",
+   "rd": "옹 에 드 세 빠르페",
+   "ko": "우리 둘이야, 완벽해."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "C’est toi qui paie alors ?",
+   "rd": "세 뚜아 키 페 알로",
+   "ko": "너가 내는 거야 그럼?"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Non, tu as de la monnaie ?",
+   "rd": "농 튀 아 드 라 모네",
+   "ko": "아니, 너 잔돈 있어?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Oui, j’ai vingt-deux ans.",
+   "rd": "위 제 뱅트드 앙",
+   "ko": "응, 나 스물두 살이야."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "C’est drôle, on est jeunes.",
+   "rd": "세 드롤 옹 에 준",
+   "ko": "웃기다, 우리 젊어."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Trop bien, il y a des places !",
+   "rd": "트로 비앵 일 이 아 데 플라스",
+   "ko": "너무 좋아, 자리 있어!"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Nous sommes amis.",
+   "rd": "누 쏨 자미.",
+   "ko": "우린 친구야."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Vous êtes fatigué ?",
+   "rd": "부 제뜨 파띠게?",
+   "ko": "피곤하세요?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Ils sont en retard.",
+   "rd": "일 쏭 땅 르따르.",
+   "ko": "그들은 늦었어."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "J’ai froid.",
+   "rd": "줴 프루아.",
+   "ko": "추워."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Tu as raison.",
+   "rd": "뛰 아 레종.",
+   "ko": "네 말이 맞아."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Elle a peur du chien.",
+   "rd": "엘 라 뾔르 뒤 시앙.",
+   "ko": "그녀는 개를 무서워해."
+  }
+ ]
+}

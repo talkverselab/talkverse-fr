@@ -1,0 +1,79 @@
+{
+ "id": "sense_L04",
+ "title": "언어감각 L4 예문",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu sais pas où c’est ?",
+   "rd": "튀 세 빠 우 세",
+   "ko": "너 몰라 어디인지?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Non, je sais pas du tout.",
+   "rd": "농 쥬 세 빠 뒤 투",
+   "ko": "아니, 나 전혀 몰라."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "On n’a pas de plan.",
+   "rd": "옹 나 빠 드 플랑",
+   "ko": "우리 계획 없어."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Je bois pas de café.",
+   "rd": "쥬 브아 빠 드 까페",
+   "ko": "나 커피 안 마셔."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Moi, j’ai jamais faim le matin.",
+   "rd": "무아 제 자메 팽 르 마탱",
+   "ko": "나 아침엔 절대 배 안 고파."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Il y a personne là-bas.",
+   "rd": "일 이 아 페르손 라바",
+   "ko": "거기 아무도 없어."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Non, je vois rien.",
+   "rd": "농 쥬 브아 리앵",
+   "ko": "아니, 나 아무것도 안 보여."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "On mange pas alors ?",
+   "rd": "옹 망쥬 빠 알로",
+   "ko": "우리 안 먹어 그럼?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Si, juste un truc, pas de souci.",
+   "rd": "시 쥐스트 엉 트룩 빠 드 수시",
+   "ko": "아니, 그냥 뭐 하나, 괜찮아."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Super, j’adore, trop cool !",
+   "rd": "수페르 자돌 트로 쿨",
+   "ko": "좋아, 나 진짜 좋아해, 너무 쿨해!"
+  }
+ ]
+}

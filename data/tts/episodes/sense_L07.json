@@ -1,0 +1,79 @@
+{
+ "id": "sense_L07",
+ "title": "언어감각 L7 예문",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu le connais bien ?",
+   "rd": "튀 르 코네 비앵",
+   "ko": "너 그를 잘 알아?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, je lui parle souvent.",
+   "rd": "위 쥬 뤼 빠르르 수방",
+   "ko": "응, 나 그에게 자주 말해."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "On y va ensemble ?",
+   "rd": "옹 이 바 앙상블",
+   "ko": "우리 거기 가 같이?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Oui, j’en veux un aussi.",
+   "rd": "위 장 브 엉 오시",
+   "ko": "응, 나 그거 하나 원해 도."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Tu me donnes le numéro ?",
+   "rd": "튀 므 돈 르 누메로",
+   "ko": "너 나한테 번호 줘?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Oui, je te l’envoie maintenant.",
+   "rd": "위 쥬 트 랑부아 망트낭",
+   "ko": "응, 나 너한테 지금 보내."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Super, on y va vite.",
+   "rd": "수페르 옹 이 바 비트",
+   "ko": "좋아, 우리 거기 빨리 가."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Oui, j’en prends deux.",
+   "rd": "위 장 쁘랑 드",
+   "ko": "응, 나 그거 두 개 가져."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Tu les aimes bien ?",
+   "rd": "튀 레 젬 비앵",
+   "ko": "너 그것들을 잘 좋아해?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Oui, trop bien, j’adore !",
+   "rd": "위 트로 비앵 자돌",
+   "ko": "응, 너무 좋아, 나 진짜 좋아해!"
+  }
+ ]
+}

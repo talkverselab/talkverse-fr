@@ -1,0 +1,121 @@
+{
+ "id": "sense_L08",
+ "title": "언어감각 L8 예문",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu as vu le film hier ?",
+   "rd": "튀 아 뷔 르 필름 이에르",
+   "ko": "너 어제 영화 봤어?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Oui, j’ai adoré ça.",
+   "rd": "위 제 아도레 사",
+   "ko": "응, 나 그거 진짜 좋아했어."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "On est allés au cinéma.",
+   "rd": "옹 에 알레 오 시네마",
+   "ko": "우리 영화관에 갔어."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Oui, elle est partie tôt.",
+   "rd": "위 엘 에 빠르티 토",
+   "ko": "응, 그녀 일찍 떠났어."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Tu as pris des photos ?",
+   "rd": "튀 아 프리 데 포토",
+   "ko": "너 사진 찍었어?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Oui, j’en ai fait plein.",
+   "rd": "위 장 에 페 플랭",
+   "ko": "응, 나 많이 했어."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "On a mangé après.",
+   "rd": "옹 아 망제 아프레",
+   "ko": "우리 후에 먹었어."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Oui, on est rentrés tard.",
+   "rd": "위 옹 에 랑트레 타르",
+   "ko": "응, 우리 늦게 돌아왔어."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "C’a été super.",
+   "rd": "사 에테 수페르",
+   "ko": "진짜 좋았어."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Trop bien, j’adore !",
+   "rd": "트로 비앵 자돌",
+   "ko": "너무 좋아, 나 진짜 좋아해!"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "J’ai fini mon travail.",
+   "rd": "줴 피니 몽 트라바이.",
+   "ko": "일 다 끝냈어."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Tu as compris ?",
+   "rd": "뛰 아 꽁프리?",
+   "ko": "이해했어?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "On a fait la fête.",
+   "rd": "옹 나 페 라 페뜨.",
+   "ko": "우리 파티했어."
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Elle est arrivée en retard.",
+   "rd": "엘 레 따리베 앙 르따르.",
+   "ko": "그녀는 늦게 도착했어."
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Nous sommes restés à la maison.",
+   "rd": "누 쏨 레스떼 알라 메종.",
+   "ko": "우리는 집에 있었어."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Il est né en mai.",
+   "rd": "일 레 네 앙 메.",
+   "ko": "그는 5월에 태어났어."
+  }
+ ]
+}

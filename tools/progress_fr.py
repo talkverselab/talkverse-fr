@@ -32,16 +32,17 @@ allseen = set().union(*seen.values()); cum = set(); WS = {}
 for l in LV:
     a, b = RNG[l]; learn = [k for k in range(a, b + 1) if k not in EXC]; cum |= seen[l]
     WS[l] = dict(learn=len(learn), ex=b - a + 1 - len(learn), upto=sum(k in cum for k in learn), any=sum(k in allseen for k in learn))
-GOAL = {'L0': ('화자들이 가장 많이 쓰는 문장', '자주 쓰는 문장', None), 'L1': ('챗으로 갈 수 있는 교두보', '짧은 채팅(8줄)', 40), 'L2': ('친구를 만들 수 있는 교두보', '연애 위주의 긴 채팅·대화(8~12줄)', 30),
+GOAL = {'L0': ('화자들이 가장 많이 쓰는 문장', '자주 쓰는 문장', None), 'L1': ('챗으로 갈 수 있는 교두보', '짧은 채팅(8줄)', 40), 'L2': ('친구를 만들 수 있는 교두보', '연애 위주의 긴 채팅·대화(8~12줄)', 60),
         'L3': ('일상 회화 가능', '장면 회화(12~16줄)', 40), 'L4': ('원하는 분야의 이야기 가능', '다섯 주제로 나눔', None)}
 PCT = 95
+NEW = {'L1': (40, 0, 0), 'L2': (60, 0, 0), 'L3': (40, 0, 0)}   # 쓴 편, 리뷰 끝, 앱에 넣음
 meter = lambda a, b, c: f'<div class="mt"><span class="{c}" style="width:{(a / b * 100 if b else 0):.0f}%"></span></div><span class="mv">{a}/{b} · {(a / b * 100 if b else 0):.0f}%</span>'
 L0TXT = f'문장 {D["l0n"]}개'
 def drow(l):
     g = GOAL[l]
-    if l == 'L0': return f'<tr><th><span class="dot c0"></span>L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{L0TXT}</td><td class="m">—</td><td class="tx">앱에 넣음 · 녹음은 만드는 중(그 전까지 기기 음성)</td></tr>'
-    goal = meter(0, g[2], col[l]) if g[2] else '—'
-    return f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{cnt[l]}편<span class="sub">옛 {cnt[l]} · 새 0</span></td><td class="m">{goal}</td><td class="tx">옛 회화 65편 녹음 끝</td></tr>'
+    if l == 'L0': return f'<tr><th><span class="dot c0"></span>L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{L0TXT}</td><td class="m">—</td><td class="tx">앱에 넣음 · 녹음 430/438조각(나머지는 기기 음성)</td></tr>'
+    goal = meter(NEW[l][0], g[2], col[l]) + '<span class="sub">밑글 · 앱에는 아직</span>' if g[2] else '—'
+    return f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{cnt[l]}편<span class="sub">앱에 든 것</span></td><td class="m">{goal}</td><td class="tx">옛 회화 65편 녹음 끝</td></tr>'
 dn = lambda l: L0TXT if l == 'L0' else f'{cnt[l]}편'
 def plan(l):
     if l == 'L0': return L0TXT
@@ -110,15 +111,29 @@ lists += f'<details class="lv"><summary><span class="dot c4"></span><b>학습범
 nex = sum(1 for k in EXC if k <= END)
 # 새 회화 리뷰 진행(사용자 12-02 저녁). 리뷰 페이지가 생기면 REVIEW 에 (이름, 주소)를 넣고 숫자를 채운다.
 REVIEW = []
-NEW = {'L1': (0, 0, 0), 'L2': (0, 0, 0), 'L3': (0, 0, 0)}   # 쓴 편, 리뷰 끝, 앱에 넣음
-link = ' · '.join(f'<a href="{e(u)}">{e(n)}</a>' for n, u in REVIEW) if REVIEW else f'없음 — 초안 {sum(v[0] for v in NEW.values())}편'
+link = ' · '.join(f'<a href="{e(u)}">{e(n)}</a>' for n, u in REVIEW) if REVIEW else f'없음 — 밑글 {sum(v[0] for v in NEW.values())}편'
 rrows = ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{NEW[l][0]} / {GOAL[l][2]}</td><td>{NEW[l][1]}</td><td>{NEW[l][2]}</td><td class="tx">{link}</td></tr>' for l in ('L1', 'L2', 'L3'))
 BUND = [(f'L0 자주 쓰는 문장 {D["l0n"]}개', 'L0', D['l0n'], 'c3', '앱에 넣음 · 리뷰 없음', '사용자 방침(12-02) — 리뷰 없이 바로 게시, 세션이 한 번 훑어 고침. 녹음은 12-03 새벽 묶음'),
-        ('새 회화(절벽구간 낱말에 맞춰 새로 쓰는 것)', 'L1~L3', 0, 'c4', '아직 안 씀', 'Grok 사용 재개를 기다림 · 목표 110편'),
-        ('옛 회화 65편', 'L1~L4', 65, 'c4', '이번 리뷰 대상 아님', '11월에 Grok 으로 다시 쓰고 음성까지 끝난 편 · 쓸 만한 편만 L1~L3 에 남기고 나머지는 L4')]
+        ('새 회화 밑글(절벽구간 낱말에 맞춰 새로 쓴 것)', 'L1~L3', 140, 'c3', '밑글 140편 끝 · 바꿔쓰기와 검수 6편 끝', '따라 말하기용 두 사람 장면. 바꿔쓰기 모델이 줄마다 두 가지로 바꿔 쓰고 검수 모델이 골라 확정 — 바꿔쓰기 차례를 기다리는 중(134편 남음). 앱에는 아직 안 넣음'),
+        ('옛 회화 65편', 'L1~L4', 65, 'c4', '앱에 있음 · 이번 리뷰 대상 아님', '11월에 다시 쓰고 음성까지 끝난 편 · 쓸 만한 편만 L1~L3 에 남기고 나머지는 L4')]
 brows = ''.join(f'<tr><th>{e(a)}</th><td>{l}</td><td>{n}</td><td class="tx"><span class="dot {c}"></span>{e(s)}</td><td class="tx">{e(m)}</td></tr>' for a, l, n, c, s, m in BUND)
-REVIEW_LEAD = '새 회화는 아직 쓰지 않아 리뷰 페이지가 없습니다(초안 0편). 새 회화를 쓰면 편마다 판정·메모 칸이 있는 리뷰 페이지를 만들어 여기에 링크합니다.' if not REVIEW else '리뷰 페이지: ' + link
+REVIEW_LEAD = '새 회화는 밑글 140편을 썼고 그중 6편이 바꿔쓰기와 검수까지 끝났습니다. 리뷰 페이지는 아직 없습니다 — 확정본이 모이면 편마다 판정·메모 칸이 있는 리뷰 페이지를 만들어 여기에 링크합니다.' if not REVIEW else '리뷰 페이지: ' + link
 
+
+# 지금 상태(2026-12-03 저녁) — 수치가 바뀌면 여기를 고친다. 공개 페이지 규칙: 도구·자료 이름을 쓰지 않는다.
+DRAFT = {'L1': (158, 159), 'L2': (511, 520), 'L3': (211, 214)}   # 새 회화 밑글에 나온 구간 낱말 / 구간 낱말(제외 포함)
+STAT = [
+    ('① 구간별 낱말', ' · '.join(f'{l} {nf(RNG[l][1] - RNG[l][0] + 1)}' for l in LV) + f' = {nf(END)}개', '새 회화 밑글이 덮는 구간 낱말: ' + ' · '.join(f'{l} {a}/{b}({round(100 * a / b)}%)' for l, (a, b) in DRAFT.items()) + '. 못 넣은 것은 거의 비속어(「제외」로 표시)'),
+    ('② 회화 편 수', '앱에 든 것 65편 · 새로 쓴 밑글 140편(L1 40 · L2 60 · L3 40)', '새 회화는 6편만 바꿔쓰기와 검수가 끝남. 나머지 134편은 바꿔쓰기 차례 대기. 앱에는 아직 안 넣음'),
+    ('③ 무료 범위 · 화면 목록', '화면 91개 — 무료 42 · 이용권 49', '지금은 옛 규칙(1단계 회화 무료 · 언어감각 S5 까지). 새 규칙(L0 전부 · L1 절반 · L2~L4 다섯 편씩)은 새 회화를 앱에 넣을 때 구간 끝값과 함께 바꿈'),
+    ('④ 화면 언어', '화면 문구: 한국어 + 20개 언어(문구 933개 중 언어마다 773~796개)', '서버에 올림. 비운 것은 한글 독음과 개발용 기록. 학습 자료 뜻풀이 번역은 시작 전(영어부터)'),
+    ('⑤ 음성', '녹음 있는 줄 1,770(회화 65편 1,340 · L0 문장 430)', '기기 음성: L0 8조각(녹음 미달) · 언어감각 예문 · 문법 예문 · 낱말. 대기: 언어감각 예문 126문장 × 남·여 252조각(작업 파일 준비 끝, 생성 차례 대기)'),
+    ('⑥ 낱말 그림', '서버에 1,966장', '학습 낱말 1,238개와 하나씩 맞춰 본 수는 아직 세지 않음. L0 문장 그림은 없음(사용자 지시 전까지 안 그림)'),
+    ('⑦ 마지막 빌드', 'Android 빌드 14 · iOS 2611091216 (둘 다 11월 9일)', '그 뒤 바뀐 것(L0 문장 과정 · 달성률 · 화면 언어 · L0 표기 통합 등)은 저장소에만 있음. 개발 맥의 디스크 여유가 기준에 못 미쳐 빌드를 미룸'),
+]
+srows = ''.join(f'<tr><th>{e(a)}</th><td class="tx">{e(b)}</td><td class="tx">{e(c)}</td></tr>' for a, b, c in STAT)
+TODO = ['한글 독음(꾸아 · 빠를레)을 화면 언어가 한국어가 아닐 때 숨길지', '새 회화를 앱에 넣는 때 — 그때 구간 끝값 · L0~L4 이름 · 무료 범위를 한 번에 바꿈', '회화 주제 묶음 표와 부록(악센트 자판 연습)을 넣을지', '빌드 — 디스크 여유가 생기면 Android · iOS 를 함께 올림']
+trows = ''.join(f'<li>{e(x)}</li>' for x in TODO)
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 style = open(R / 'data/cliff/page_style.html', encoding='utf-8').read()
 page = f'''<!DOCTYPE html>
@@ -127,10 +142,13 @@ page = f'''<!DOCTYPE html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
 {style}</head><body><main>
 <header><h1>프랑스어 절벽구간과 진행률</h1>
-<p class="mut">{now} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~{E_["L0"]}위 · L1 ~{E_["L1"]} · L2 ~{E_["L2"]} · L3 ~{E_["L3"]} · L4 ~{nf(END)}위, 원형 낱말 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 65편입니다.</p></header>
+<p class="mut">{now} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~{E_["L0"]}위 · L1 ~{E_["L1"]} · L2 ~{E_["L2"]} · L3 ~{E_["L3"]} · L4 ~{nf(END)}위, 원형 낱말 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 앱의 회화는 65편이고 새 회화 밑글은 140편입니다.</p></header>
+<section><h2>지금 상태</h2>
+<div class="tw"><table><thead><tr><th>항목</th><th style="text-align:left">수치</th><th style="text-align:left">설명</th></tr></thead><tbody>{srows}</tbody></table></div>
+<h2 style="margin-top:22px">사용자가 정할 것</h2><ul class="mut" style="margin:8px 0 0 18px;line-height:1.7">{trows}</ul></section>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{''.join(drow(l) for l in LV)}</tbody></table></div>
-<p class="mut" style="margin-top:10px">옛 회화 65편은 장면을 먼저 정하고 쓴 것입니다. 대부분 L4에 두고, 쓸 만한 편만 L1~L3에 남겼습니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3는 절벽구간 낱말에 맞춰 새로 씁니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐입니다. 새 회화는 아직 쓰지 않았습니다.</p></section>
+<p class="mut" style="margin-top:10px">옛 회화 65편은 장면을 먼저 정하고 쓴 것입니다. 대부분 L4에 두고, 쓸 만한 편만 L1~L3에 남겼습니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3는 절벽구간 낱말에 맞춰 새로 씁니다. 목표 편 수(L1 40 · L2 60 · L3 40)는 기준일 뿐입니다. 새 회화는 밑글 140편을 썼고 앱에는 아직 넣지 않았습니다.</p></section>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{''.join(wrow(l) for l in LV)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {WS["L1"]["learn"]}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 L0 문장과 앱의 어느 회화에든 나오는 낱말 수입니다. 활용형은 자동 분석기로 원형을 잡아 셌습니다.</p></section>

@@ -4,8 +4,8 @@ const List<int> kWordCliffs = [44, 61, 146, 491];
 const int kWordCap = 2000;
 const double kWordCapPct = 88.8;
 
-/// 화면 이름(2026-12-01 사용자, VI_STANDARD §1): 절벽 구간 R1~R5 → L0A·L0B·L1·L2·L3. 내부 키는 R1~R5 그대로.
-const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+/// 화면 이름(2026-12-01 사용자, VI_STANDARD §1): 절벽 구간 R1~R5 → L0·L1·L2·L3(R1·R2 는 둘 다 L0). 내부 키는 R1~R5 그대로.
+const kCliffNames = ['L0', 'L0', 'L1', 'L2', 'L3']; // L0A·L0B 는 L0 하나로(사용자 2026-12-03). 내부 구간 R1·R2 와 기록 키는 그대로 — 옛 기록이 L0 로 합쳐 보인다
 String cliffLabel(String region) {
   final m = RegExp(r'^R([1-5])$').firstMatch(region);
   return m == null ? region : kCliffNames[int.parse(m.group(1)!) - 1];

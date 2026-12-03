@@ -1,0 +1,878 @@
+[
+{
+"ko": "네. · 응.",
+"fr": "Oui."
+},
+{
+"ko": "아니요. · 아니.",
+"fr": "Non."
+},
+{
+"ko": "고마워요.",
+"fr": "Merci."
+},
+{
+"ko": "정말 고마워요.",
+"fr": "Merci beaucoup."
+},
+{
+"ko": "천만에요.",
+"fr": "De rien."
+},
+{
+"ko": "안녕하세요.",
+"fr": "Bonjour."
+},
+{
+"ko": "안녕!",
+"fr": "Salut !"
+},
+{
+"ko": "잘 지내?",
+"fr": "Ça va ?"
+},
+{
+"ko": "잘 지내, 너는?",
+"fr": "Ça va bien, et toi ?"
+},
+{
+"ko": "아주 좋아요, 고마워요.",
+"fr": "Très bien, merci."
+},
+{
+"ko": "죄송해요. · 실례합니다.",
+"fr": "Pardon."
+},
+{
+"ko": "실례합니다.",
+"fr": "Excusez-moi."
+},
+{
+"ko": "부탁합니다.",
+"fr": "S'il vous plaît."
+},
+{
+"ko": "알겠어요. · 좋아요.",
+"fr": "D'accord."
+},
+{
+"ko": "됐어요. · 괜찮아요.",
+"fr": "C'est bon."
+},
+{
+"ko": "좋네요. · 잘됐네요.",
+"fr": "C'est bien."
+},
+{
+"ko": "그게 다예요.",
+"fr": "C'est tout."
+},
+{
+"ko": "맞아요, 그거예요.",
+"fr": "C'est ça."
+},
+{
+"ko": "괜찮아요, 별일 아니에요.",
+"fr": "C'est pas grave."
+},
+{
+"ko": "안녕히 가세요.",
+"fr": "Au revoir."
+},
+{
+"ko": "알아.",
+"fr": "Je sais."
+},
+{
+"ko": "몰라.",
+"fr": "Je sais pas."
+},
+{
+"ko": "이해가 안 돼.",
+"fr": "Je comprends pas."
+},
+{
+"ko": "좋아요, 그럴게요.",
+"fr": "Je veux bien."
+},
+{
+"ko": "해도 돼요?",
+"fr": "Je peux ?"
+},
+{
+"ko": "나 좀 도와줄 수 있어?",
+"fr": "Tu peux m'aider ?"
+},
+{
+"ko": "뭐 원해?",
+"fr": "Tu veux quoi ?"
+},
+{
+"ko": "뭐 해?",
+"fr": "Tu fais quoi ?"
+},
+{
+"ko": "어디 가?",
+"fr": "Tu vas où ?"
+},
+{
+"ko": "올 거야? · 같이 갈래?",
+"fr": "Tu viens ?"
+},
+{
+"ko": "금방 갈게.",
+"fr": "J'arrive."
+},
+{
+"ko": "나 갈게.",
+"fr": "J'y vais."
+},
+{
+"ko": "갈까?",
+"fr": "On y va ?"
+},
+{
+"ko": "가자!",
+"fr": "On y va !"
+},
+{
+"ko": "해 봐. · 먼저 가.",
+"fr": "Vas-y."
+},
+{
+"ko": "이리 와.",
+"fr": "Viens ici."
+},
+{
+"ko": "나 여기 있어.",
+"fr": "Je suis là."
+},
+{
+"ko": "어디야?",
+"fr": "T'es où ?"
+},
+{
+"ko": "나 여기야.",
+"fr": "Je suis ici."
+},
+{
+"ko": "그 사람 있어요?",
+"fr": "Il est là ?"
+},
+{
+"ko": "그게 뭐야?",
+"fr": "C'est quoi ?"
+},
+{
+"ko": "누구야?",
+"fr": "C'est qui ?"
+},
+{
+"ko": "나야.",
+"fr": "C'est moi."
+},
+{
+"ko": "이거 네 거야?",
+"fr": "C'est à toi ?"
+},
+{
+"ko": "내 거야.",
+"fr": "C'est à moi."
+},
+{
+"ko": "너한테 주는 거야.",
+"fr": "C'est pour toi."
+},
+{
+"ko": "나 주는 거야?",
+"fr": "C'est pour moi ?"
+},
+{
+"ko": "원래 그런 거야.",
+"fr": "C'est comme ça."
+},
+{
+"ko": "그게 아니야.",
+"fr": "C'est pas ça."
+},
+{
+"ko": "내가 한 거 아니야.",
+"fr": "C'est pas moi."
+},
+{
+"ko": "뭐 하고 있어?",
+"fr": "Qu'est-ce que tu fais ?"
+},
+{
+"ko": "이게 뭐예요?",
+"fr": "Qu'est-ce que c'est ?"
+},
+{
+"ko": "뭘 원하는데?",
+"fr": "Qu'est-ce que tu veux ?"
+},
+{
+"ko": "무슨 말이야?",
+"fr": "Qu'est-ce que tu dis ?"
+},
+{
+"ko": "무슨 일이야?",
+"fr": "Qu'est-ce qu'il y a ?"
+},
+{
+"ko": "우리 뭐 할까?",
+"fr": "Qu'est-ce qu'on fait ?"
+},
+{
+"ko": "뭐가 있는데?",
+"fr": "Il y a quoi ?"
+},
+{
+"ko": "아무것도 없어.",
+"fr": "Il y a rien."
+},
+{
+"ko": "문제없어.",
+"fr": "Y a pas de problème."
+},
+{
+"ko": "여기 다 있어.",
+"fr": "Il y a tout ici."
+},
+{
+"ko": "하기 싫어.",
+"fr": "Je veux pas."
+},
+{
+"ko": "못 해.",
+"fr": "Je peux pas."
+},
+{
+"ko": "시간이 없어.",
+"fr": "J'ai pas le temps."
+},
+{
+"ko": "난 아무 말도 안 했어.",
+"fr": "J'ai rien dit."
+},
+{
+"ko": "난 아무것도 안 했어.",
+"fr": "J'ai rien fait."
+},
+{
+"ko": "다 봤어.",
+"fr": "J'ai tout vu."
+},
+{
+"ko": "그거 봤어.",
+"fr": "Je l'ai vu."
+},
+{
+"ko": "내가 말했잖아.",
+"fr": "Je te l'ai dit."
+},
+{
+"ko": "나한테 말 안 했잖아.",
+"fr": "Tu me l'as pas dit."
+},
+{
+"ko": "그 사람한테 안 된다고 했어.",
+"fr": "Je lui ai dit non."
+},
+{
+"ko": "네 말이 맞아.",
+"fr": "Tu as raison."
+},
+{
+"ko": "확실해?",
+"fr": "Tu es sûr ?"
+},
+{
+"ko": "잘 모르겠어, 확실하지 않아.",
+"fr": "Je suis pas sûr."
+},
+{
+"ko": "그런 것 같아.",
+"fr": "Je pense que oui."
+},
+{
+"ko": "아닌 것 같아.",
+"fr": "Je pense que non."
+},
+{
+"ko": "된 것 같아.",
+"fr": "Je crois que c'est bon."
+},
+{
+"ko": "너 거기 있는 거 알아.",
+"fr": "Je sais que tu es là."
+},
+{
+"ko": "뭐라고 말해야 할지 모르겠어.",
+"fr": "Je sais pas quoi dire."
+},
+{
+"ko": "뭘 해야 할지 모르겠어.",
+"fr": "Je sais pas quoi faire."
+},
+{
+"ko": "있잖아.",
+"fr": "Tu sais quoi ?"
+},
+{
+"ko": "알겠지? · 봤지?",
+"fr": "Tu vois ?"
+},
+{
+"ko": "그렇구나.",
+"fr": "Je vois."
+},
+{
+"ko": "두고 보자.",
+"fr": "On va voir."
+},
+{
+"ko": "어디 봐.",
+"fr": "Fais voir."
+},
+{
+"ko": "말해 봐.",
+"fr": "Dis-moi."
+},
+{
+"ko": "다 말해 봐.",
+"fr": "Dis-moi tout."
+},
+{
+"ko": "그 사람한테 오라고 해.",
+"fr": "Dis-lui de venir."
+},
+{
+"ko": "나한테 말해 줘.",
+"fr": "Parle-moi."
+},
+{
+"ko": "얘기 좀 할 수 있을까?",
+"fr": "Je peux te parler ?"
+},
+{
+"ko": "우리 얘기 좀 할까?",
+"fr": "On peut parler ?"
+},
+{
+"ko": "너 보고 싶어.",
+"fr": "Je veux te voir."
+},
+{
+"ko": "거기 가고 싶어.",
+"fr": "Je veux y aller."
+},
+{
+"ko": "거기 가기 싫어.",
+"fr": "Je veux pas y aller."
+},
+{
+"ko": "나 가 봐야 해.",
+"fr": "Je dois y aller."
+},
+{
+"ko": "너 꼭 와야 해.",
+"fr": "Tu dois venir."
+},
+{
+"ko": "우리 뭘 해야 해?",
+"fr": "On doit faire quoi ?"
+},
+{
+"ko": "너한테 할 말이 있어.",
+"fr": "Je dois te dire un truc."
+},
+{
+"ko": "나랑 같이 가 줄 수 있어?",
+"fr": "Tu peux venir avec moi ?"
+},
+{
+"ko": "나도 너랑 같이 갈게.",
+"fr": "Je viens avec toi."
+},
+{
+"ko": "우리랑 같이 갈래?",
+"fr": "Tu viens avec nous ?"
+},
+{
+"ko": "나랑 같이 가자.",
+"fr": "Viens avec moi."
+},
+{
+"ko": "나 그 사람이랑 있어.",
+"fr": "Je suis avec lui."
+},
+{
+"ko": "그 사람 누구랑 있어?",
+"fr": "Il est avec qui ?"
+},
+{
+"ko": "누구랑 있어?",
+"fr": "Tu es avec qui ?"
+},
+{
+"ko": "난 잘 지내.",
+"fr": "Je vais bien."
+},
+{
+"ko": "다 괜찮아.",
+"fr": "Tout va bien."
+},
+{
+"ko": "괜찮아질 거야.",
+"fr": "Ça va aller."
+},
+{
+"ko": "다 잘될 거야.",
+"fr": "Tout va bien se passer."
+},
+{
+"ko": "난 좋아.",
+"fr": "Ça me va."
+},
+{
+"ko": "너는 괜찮아?",
+"fr": "Ça te va ?"
+},
+{
+"ko": "너 좋을 대로.",
+"fr": "Comme tu veux."
+},
+{
+"ko": "원하시는 대로요.",
+"fr": "Comme vous voulez."
+},
+{
+"ko": "네가 원하면.",
+"fr": "Si tu veux."
+},
+{
+"ko": "원하시면요.",
+"fr": "Si vous voulez."
+},
+{
+"ko": "할 수 있으면.",
+"fr": "Si on peut."
+},
+{
+"ko": "아니라니까!",
+"fr": "Mais non !"
+},
+{
+"ko": "그럼, 당연하지!",
+"fr": "Mais oui !"
+},
+{
+"ko": "아니, 맞다니까!",
+"fr": "Mais si !"
+},
+{
+"ko": "응, 근데 여기서는 말고.",
+"fr": "Oui, mais pas ici."
+},
+{
+"ko": "전혀 아니에요.",
+"fr": "Pas du tout."
+},
+{
+"ko": "문제없어요.",
+"fr": "Pas de problème."
+},
+{
+"ko": "괜찮네.",
+"fr": "Pas mal."
+},
+{
+"ko": "아직이야.",
+"fr": "Pas encore."
+},
+{
+"ko": "지금은 안 돼.",
+"fr": "Pas maintenant."
+},
+{
+"ko": "나도 아니야.",
+"fr": "Moi non plus."
+},
+{
+"ko": "나도.",
+"fr": "Moi aussi."
+},
+{
+"ko": "너는?",
+"fr": "Et toi ?"
+},
+{
+"ko": "당신은요?",
+"fr": "Et vous ?"
+},
+{
+"ko": "그 사람은?",
+"fr": "Et lui ?"
+},
+{
+"ko": "저도 같은 걸로요.",
+"fr": "Pour moi aussi."
+},
+{
+"ko": "커피 한 잔 주세요.",
+"fr": "Un café, s'il vous plaît."
+},
+{
+"ko": "이걸로 주세요.",
+"fr": "Je voudrais ça."
+},
+{
+"ko": "이거 있어요?",
+"fr": "Vous avez ça ?"
+},
+{
+"ko": "좀 도와주실 수 있어요?",
+"fr": "Vous pouvez m'aider ?"
+},
+{
+"ko": "영어 하세요?",
+"fr": "Vous parlez anglais ?"
+},
+{
+"ko": "프랑스어 조금 해요.",
+"fr": "Je parle un peu français."
+},
+{
+"ko": "프랑스어를 잘 못해요.",
+"fr": "Je parle pas bien français."
+},
+{
+"ko": "좀 더 천천히 말해 주실 수 있어요?",
+"fr": "Vous pouvez parler plus lentement ?"
+},
+{
+"ko": "어디인지 알려 주실 수 있어요?",
+"fr": "Vous pouvez me dire où c'est ?"
+},
+{
+"ko": "어디예요?",
+"fr": "C'est où ?"
+},
+{
+"ko": "여기예요.",
+"fr": "C'est ici."
+},
+{
+"ko": "저기예요.",
+"fr": "C'est là."
+},
+{
+"ko": "탁자 위에 있어.",
+"fr": "C'est sur la table."
+},
+{
+"ko": "내 가방 안에 있어.",
+"fr": "C'est dans mon sac."
+},
+{
+"ko": "그 사람 침대에 있어.",
+"fr": "Il est dans son lit."
+},
+{
+"ko": "우리 카페에 있어.",
+"fr": "On est au café."
+},
+{
+"ko": "나 일하러 가.",
+"fr": "Je vais au travail."
+},
+{
+"ko": "우리 영화 보러 갈까?",
+"fr": "On va au cinéma ?"
+},
+{
+"ko": "당신 가방이에요?",
+"fr": "C'est votre sac ?"
+},
+{
+"ko": "네 친구야?",
+"fr": "C'est ton ami ?"
+},
+{
+"ko": "우리 아빠야.",
+"fr": "C'est mon père."
+},
+{
+"ko": "그 사람 형제야.",
+"fr": "C'est son frère."
+},
+{
+"ko": "내 친구야.",
+"fr": "C'est un ami à moi."
+},
+{
+"ko": "저 사람은 누구야?",
+"fr": "C'est qui, lui ?"
+},
+{
+"ko": "그 사람이 뭐래?",
+"fr": "Il dit quoi ?"
+},
+{
+"ko": "그 사람이 뭘 원하는데?",
+"fr": "Il veut quoi ?"
+},
+{
+"ko": "그 사람이 아니라고 했어.",
+"fr": "Il a dit que non."
+},
+{
+"ko": "그 사람은 나한테 아무 말도 안 했어.",
+"fr": "Il m'a rien dit."
+},
+{
+"ko": "그 사람은 다 알아.",
+"fr": "Il sait tout."
+},
+{
+"ko": "그 사람은 내가 여기 있는 줄 몰라.",
+"fr": "Il sait pas que je suis là."
+},
+{
+"ko": "그 사람 올 거야.",
+"fr": "Il va venir."
+},
+{
+"ko": "그 사람은 못 와.",
+"fr": "Il peut pas venir."
+},
+{
+"ko": "그 여자는 없어.",
+"fr": "Elle est pas là."
+},
+{
+"ko": "이따 보자.",
+"fr": "On se voit plus tard."
+},
+{
+"ko": "거기서 보자.",
+"fr": "On se voit là-bas."
+},
+{
+"ko": "우린 서로 다 말해.",
+"fr": "On se dit tout."
+},
+{
+"ko": "우린 이제 서로 말 안 해.",
+"fr": "On se parle plus."
+},
+{
+"ko": "네가 이제 안 보여.",
+"fr": "Je te vois plus."
+},
+{
+"ko": "이제 그만 먹을래. · 더는 필요 없어.",
+"fr": "J'en veux plus."
+},
+{
+"ko": "나 하나 줘.",
+"fr": "J'en veux un."
+},
+{
+"ko": "난 없어.",
+"fr": "J'en ai pas."
+},
+{
+"ko": "너도 줄까?",
+"fr": "Tu en veux ?"
+},
+{
+"ko": "이제 다 떨어졌어.",
+"fr": "Il y en a plus."
+},
+{
+"ko": "더는 못 하겠어.",
+"fr": "J'en peux plus."
+},
+{
+"ko": "난 전혀 몰라.",
+"fr": "J'en sais rien."
+},
+{
+"ko": "넌 어떻게 생각해?",
+"fr": "Qu'est-ce que tu en dis ?"
+},
+{
+"ko": "내가 한 거 아니라니까.",
+"fr": "Je te dis que c'est pas moi."
+},
+{
+"ko": "전부 알고 싶어.",
+"fr": "Je veux tout savoir."
+},
+{
+"ko": "알고 싶지 않아.",
+"fr": "Je veux pas le savoir."
+},
+{
+"ko": "너는 알고 있어야 해.",
+"fr": "Tu dois le savoir."
+},
+{
+"ko": "넌 할 수 있어.",
+"fr": "Tu peux le faire."
+},
+{
+"ko": "내가 대신 해 줄 수 있어.",
+"fr": "Je peux le faire pour toi."
+},
+{
+"ko": "내가 할게.",
+"fr": "Je vais le faire."
+},
+{
+"ko": "너를 위해서 한 거야.",
+"fr": "Je l'ai fait pour toi."
+},
+{
+"ko": "네 마음대로 해.",
+"fr": "Fais comme tu veux."
+},
+{
+"ko": "나처럼 해 봐.",
+"fr": "Fais comme moi."
+},
+{
+"ko": "그러지 마.",
+"fr": "Fais pas ça."
+},
+{
+"ko": "그런 말 하지 마.",
+"fr": "Dis pas ça."
+},
+{
+"ko": "모른다고 하지 마.",
+"fr": "Me dis pas que tu sais pas."
+},
+{
+"ko": "나는 그걸로 됐어.",
+"fr": "C'est bon pour moi."
+},
+{
+"ko": "됐어, 다 챙겼어.",
+"fr": "C'est bon, j'ai tout."
+},
+{
+"ko": "내가 아는 건 그게 다야.",
+"fr": "C'est tout ce que je sais."
+},
+{
+"ko": "내가 가진 건 그게 다야.",
+"fr": "C'est tout ce que j'ai."
+},
+{
+"ko": "내가 원하는 게 그거야.",
+"fr": "C'est ce que je veux."
+},
+{
+"ko": "내 말이 그 말이야.",
+"fr": "C'est ce que je dis."
+},
+{
+"ko": "내가 한 말은 그게 아니야.",
+"fr": "C'est pas ce que j'ai dit."
+},
+{
+"ko": "이제 예전 같지 않아.",
+"fr": "C'est plus comme avant."
+},
+{
+"ko": "이대로가 좋아.",
+"fr": "C'est bien comme ça."
+},
+{
+"ko": "자, 이제 뭐 할까?",
+"fr": "Bon, on fait quoi ?"
+},
+{
+"ko": "그럼, 나 갈게.",
+"fr": "Bon, j'y vais."
+},
+{
+"ko": "아무 말도 하지 마.",
+"fr": "Ne dis rien."
+},
+{
+"ko": "걱정하지 마세요.",
+"fr": "Ne vous en faites pas."
+},
+{
+"ko": "잘 모르겠습니다, 선생님.",
+"fr": "Je ne sais pas, monsieur."
+},
+{
+"ko": "거기 누구세요?",
+"fr": "Qui est là ?"
+},
+{
+"ko": "누가 그런 말을 했어?",
+"fr": "Qui a dit ça ?"
+},
+{
+"ko": "우리랑 같이 갈 사람?",
+"fr": "Qui veut venir avec nous ?"
+},
+{
+"ko": "우리 왔어!",
+"fr": "C'est nous !"
+},
+{
+"ko": "저희 왔습니다.",
+"fr": "Nous sommes là."
+},
+{
+"ko": "제 이름은 알렉스예요.",
+"fr": "Je m'appelle Alex."
+},
+{
+"ko": "저는 스텔라예요.",
+"fr": "Moi, c'est Stella."
+},
+{
+"ko": "어디에서 왔어?",
+"fr": "Tu viens d'où ?"
+},
+{
+"ko": "성함이 어떻게 되세요?",
+"fr": "Votre nom, s'il vous plaît ?"
+},
+{
+"ko": "다들 왔어?",
+"fr": "Tout le monde est là ?"
+},
+{
+"ko": "사랑해.",
+"fr": "Je t'aime."
+},
+{
+"ko": "나도 사랑해.",
+"fr": "Moi aussi, je t'aime."
+},
+{
+"ko": "보고 싶어.",
+"fr": "Tu me manques."
+},
+{
+"ko": "이따 봐.",
+"fr": "À plus tard."
+},
+{
+"ko": "조금 이따 봐요.",
+"fr": "À tout à l'heure."
+},
+{
+"ko": "잘 자요.",
+"fr": "Bonne nuit."
+}
+]

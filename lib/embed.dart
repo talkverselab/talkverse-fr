@@ -76,6 +76,7 @@ Future<void> embedInit({bool standalone = false}) async {
     await script.timeout(ScriptSync.startupWait);
   } catch (_) {}
   await UiLang.init(); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받는다
+  await KoReadingPrefs.load(); // 화면 언어가 한국어가 아니면 독음 숨김
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;

@@ -11,12 +11,16 @@ class KoReadingPrefs {
   static const _key = 'show_ko_reading_v2'; // v2 = 기본 미표시로 바뀐 뒤의 값
   static final ValueNotifier<bool> show = ValueNotifier<bool>(false);
 
+  /// 화면 언어가 한국어가 아니면 한글 독음을 숨긴다(읽을 수 없는 글자, 2026-12-03 베트남어앱 방식).
+  static bool get available => UiLang.code == 'ko';
+
   static Future<void> load() async {
     final p = await Prefs.getInstance();
-    show.value = p.getBool(_key) ?? false;
+    show.value = available && (p.getBool(_key) ?? false);
   }
 
   static Future<void> toggle() async {
+    if (!available) return;
     show.value = !show.value;
     final p = await Prefs.getInstance();
     await p.setBool(_key, show.value);
@@ -39,6 +43,7 @@ class KoReadingToggleAction extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (!KoReadingPrefs.available) return const SizedBox.shrink();
     final base = IconTheme.of(context).color ??
         Theme.of(context).colorScheme.onSurface;
     return ValueListenableBuilder<bool>(

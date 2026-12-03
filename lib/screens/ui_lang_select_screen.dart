@@ -2,6 +2,7 @@ import 'package:flutter/material.dart' hide Text;
 
 import '../core/theme.dart';
 import '../core/tr_text.dart';
+import '../services/ko_reading.dart';
 
 /// 화면 언어 고르기 — 앱을 처음 켤 때 한 번(이 앱은 로그인이 선택이라 로그인 앞에서 묻는다), 그 뒤에는 프로필 설정에서(사용자 지시 2026-12-03).
 /// [onDone] 이 있으면 고른 뒤 그것을 부르고(첫 실행), 없으면 고르는 즉시 앱 전체가 새 언어로 다시 뜬다.
@@ -23,11 +24,14 @@ class _UiLangSelectScreenState extends State<UiLangSelectScreen> {
     if (first) {
       // 첫 실행: 묶음만 읽고 다음 화면으로(앱을 다시 띄우지 않는다)
       await UiLang.set(_pick, restart: false);
+      await KoReadingPrefs.load();
       if (mounted) widget.onDone!();
     } else {
       final nav = Navigator.of(context, rootNavigator: true);
       nav.popUntil((r) => r.isFirst);
-      await UiLang.set(_pick); // main 이 듣고 앱을 처음부터 다시 그린다
+      await UiLang.set(_pick, restart: false);
+      await KoReadingPrefs.load(); // 한국어가 아니면 독음 숨김
+      UiLang.notifier.value++; // 앱을 처음부터 다시 그린다
     }
   }
 

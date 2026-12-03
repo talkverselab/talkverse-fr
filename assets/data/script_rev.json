@@ -65,8 +65,9 @@
 "dialogues/R5/travel/r5_travel_d1.json": "fc91093708cb",
 "dialogues/R5/work/r5_work_b1.json": "c70d046df847",
 "dialogues/R5/work/r5_work_d1.json": "100a965714b1",
-"grammar/lesson1.json": "b1c4a8a562f3",
-"grammar/sense_course.json": "29cd35319c36"
+"grammar/lesson1.json": "b0b53e12051a",
+"grammar/sense_course.json": "29cd35319c36",
+"sentences/fr_l0_sentences.json": "d0cf370c142d"
 },
-"rev": 7
+"rev": 8
 }

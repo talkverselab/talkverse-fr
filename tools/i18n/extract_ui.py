@@ -92,6 +92,12 @@ def main():
                     nonlocal k; k += 1; return '{%d}' % (k - 1)
                 tpl = re.sub('\0', rep, text)
                 if HAN.search(re.sub(r'\{\d+\}', '', tpl)): T.setdefault(tpl, Path(p).name)
+    # 보간 식 안의 tr('…')·trf('…')·ta('…')·taf('…') 는 위에서 건너뛰므로 따로 줍는다
+    for p in sorted(glob.glob(str(ROOT / 'lib/**/*.dart'), recursive=True)):
+        if Path(p).name in ('l10n_dict.dart', 'l10n_account.dart'): continue
+        for m in re.finditer(r"\b(?:trf?|taf?)\(\s*'((?:[^'\\$]|\\.)*)'", Path(p).read_text(encoding='utf-8')):
+            text = re.sub(r"\\(.)", lambda x: {'n': '\n', 't': '\t'}.get(x[1], x[1]), m[1])
+            if HAN.search(text): S.setdefault(text, Path(p).name)
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({'s': sorted(S), 't': sorted(T)}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')

@@ -1,0 +1,1132 @@
+[
+{
+"ko": "du / de la / des  조금, 몇"
+},
+{
+"ko": "셀 수 없는 것의 「조금」(du pain, de la soupe), 여러 개의 「몇」(des amis). 부정 뒤에선 de 로 (pas de pain)."
+},
+{
+"ko": "빵을 먹어.",
+"fr": "Je mange du pain."
+},
+{
+"ko": "수프 좀 줄까?",
+"fr": "Tu veux de la soupe ?"
+},
+{
+"ko": "우유가 없어.",
+"fr": "Il n’y a pas de lait."
+},
+{
+"ko": "서술어 익히기 (être·avoir)"
+},
+{
+"ko": "서술어 익히기 (être·avoir·il y a)"
+},
+{
+"ko": "레아",
+"fr": "Tu {es|1} déjà là ? {C’est|4} cool !"
+},
+{
+"ko": "너 {이미 있어|1}? {그거 쿨해|4}!",
+"fr": "Tu {es|1} déjà là ? {C’est|4} cool !"
+},
+{
+"ko": "응, 나 {일찍 왔어|1}.",
+"fr": "Oui, je {suis|1} en avance."
+},
+{
+"ko": "{크레프가 있어|3} 코너에.",
+"fr": "{Il y a|3} des crêpes au coin."
+},
+{
+"ko": "좋아, 나 {배고파|2}.",
+"fr": "Super, j’{ai|2} faim."
+},
+{
+"ko": "우리 {둘이야|1}, 완벽해.",
+"fr": "On {est|1} deux, c’est parfait."
+},
+{
+"ko": "{너가 내는 거야|4} 그럼?",
+"fr": "{C’est|4} toi qui paie alors ?"
+},
+{
+"ko": "아니, 너 {잔돈 있어|2}?",
+"fr": "Non, tu {as|2} de la monnaie ?"
+},
+{
+"ko": "응, 나 {스물두 살이야|2}.",
+"fr": "Oui, j’{ai|2} vingt-deux ans."
+},
+{
+"ko": "{웃기다|4}, 우리 {젊어|1}.",
+"fr": "{C’est|4} drôle, on {est|1} jeunes."
+},
+{
+"ko": "너무 좋아, {자리 있어|3}!",
+"fr": "Trop bien, {il y a|3} des places !"
+},
+{
+"ko": "être — 「~이다 / ~에 있다」: je suis, tu es, il·elle·on est, ils·elles sont."
+},
+{
+"ko": "avoir — 「가지다」: j’ai, tu as, il·elle·on a. 나이·배고픔·추위도 avoir 로 말해요 (J’ai 22 ans = 스물두 살이야, J’ai faim = 배고파)."
+},
+{
+"ko": "il y a — 「~이 있다」. 무엇이 있는지 말할 때 (Il y a des crêpes)."
+},
+{
+"ko": "c’est — 「그건 ~야」. 가장 많이 쓰는 덩어리 (C’est drôle, C’est moi)."
+},
+{
+"ko": "être·avoir 한눈에"
+},
+{
+"ko": "être  ~이다"
+},
+{
+"ko": "신분·출신·상태. 형용사는 주어 성·수에 맞춰요 (il est content / elle est contente)."
+},
+{
+"ko": "우린 친구야.",
+"fr": "Nous sommes amis."
+},
+{
+"ko": "피곤하세요?",
+"fr": "Vous êtes fatigué ?"
+},
+{
+"ko": "그들은 늦었어.",
+"fr": "Ils sont en retard."
+},
+{
+"ko": "avoir  가지다"
+},
+{
+"ko": "한국어로 「~하다·~이다」인데 프랑스어는 avoir: avoir faim(배고프다)·soif(목마르다)·froid(춥다)·peur(무섭다)·raison(맞다)."
+},
+{
+"ko": "추워.",
+"fr": "J’ai froid."
+},
+{
+"ko": "그녀는 개를 무서워해.",
+"fr": "Elle a peur du chien."
+},
+{
+"ko": "동사 끝 익히기 (현재형)"
+},
+{
+"ko": "동사 끝 익히기 (-er 동사 현재형)"
+},
+{
+"ko": "테오",
+"fr": "Tu {manges|1} quelque chose là ?"
+},
+{
+"ko": "너 {뭔가 먹어|1} 거기?",
+"fr": "Tu {manges|1} quelque chose là ?"
+},
+{
+"ko": "응, 나 {크레프 먹어|1}.",
+"fr": "Oui, je {mange|1} une crêpe."
+},
+{
+"ko": "우리 {같이 먹어|3} 그럼.",
+"fr": "On {mange|3} ensemble alors."
+},
+{
+"ko": "응, 우리 {좀 얘기도 해|3}.",
+"fr": "Oui, on {parle|3} un peu aussi."
+},
+{
+"ko": "그들 {이미 먹어|2} 안쪽에.",
+"fr": "Ils {mangent|2} déjà au fond."
+},
+{
+"ko": "우리 {크레프 좋아해|4}, 맞지?",
+"fr": "On {adore|4} les crêpes, non ?"
+},
+{
+"ko": "응, 나 {고르는 거 도와|4}.",
+"fr": "Oui, j’{aide|4} à choisir."
+},
+{
+"ko": "좋아, 우리 {지금 주문해|3}.",
+"fr": "Super, on {commande|3} maintenant."
+},
+{
+"ko": "위고",
+"fr": "Vous {mangez|2} tous les deux ?"
+},
+{
+"ko": "너희 {둘 다 먹어|2}?",
+"fr": "Vous {mangez|2} tous les deux ?"
+},
+{
+"ko": "응, 우리 {너랑 같이 먹어|3}! 너무 좋아.",
+"fr": "Oui, on {mange|3} avec toi ! Trop bien."
+},
+{
+"ko": "-er 동사: je mange, tu manges, il·elle·on mange — 셋 다 소리는 [망쥬]. 끝의 -e·-es 는 소리가 안 나요."
+},
+{
+"ko": "nous mangeons [망종], vous mangez [망제], ils mangent [망쥬] — -ent 도 소리 안 나요."
+},
+{
+"ko": "on — 「우리」라는 뜻으로 아주 많이 써요. 동사는 il 과 같은 꼴 (on mange, on parle)."
+},
+{
+"ko": "모음 앞의 je 는 j’ 로 (j’aide), on 뒤 모음은 이어서 읽어요 (on adore [옹나도르])."
+},
+{
+"ko": "현재형 동사 끝 한눈에"
+},
+{
+"ko": "-er 동사 (parler 말하다)"
+},
+{
+"ko": "je parle · tu parles · il parle · nous parlons · vous parlez · ils parlent. 소리로는 [빠를] [빠를롱] [빠를레] 세 가지뿐."
+},
+{
+"ko": "그 사람들 말이 너무 빨라.",
+"fr": "Ils parlent trop vite."
+},
+{
+"ko": "꼭 외울 불규칙 넷"
+},
+{
+"ko": "aller(가다) je vais · faire(하다) je fais · pouvoir(할 수 있다) je peux · vouloir(원하다) je veux."
+},
+{
+"ko": "일하러 가.",
+"fr": "Je vais au travail."
+},
+{
+"ko": "들어가도 돼?",
+"fr": "On peut entrer ?"
+},
+{
+"ko": "자고 싶어.",
+"fr": "Je veux dormir."
+},
+{
+"ko": "부정 익히기 (ne … pas)"
+},
+{
+"ko": "부정 익히기 (ne … pas·rien·jamais·personne)"
+},
+{
+"ko": "너 {몰라|2} 어디인지?",
+"fr": "Tu {sais pas|2} où c’est ?"
+},
+{
+"ko": "아니, 나 {전혀 몰라|2}.",
+"fr": "Non, je {sais pas|2} du tout."
+},
+{
+"ko": "우리 {계획 없어|1}.",
+"fr": "On {n’a pas|1} de plan."
+},
+{
+"ko": "나 {커피 안 마셔|2}.",
+"fr": "Je {bois pas|2} de café."
+},
+{
+"ko": "나 {아침엔 절대 배 안 고파|3}.",
+"fr": "Moi, j’{ai jamais|3} faim le matin."
+},
+{
+"ko": "거기 {아무도 없어|3}.",
+"fr": "Il y a {personne|3} là-bas."
+},
+{
+"ko": "아니, 나 {아무것도 안 보여|3}.",
+"fr": "Non, je {vois rien|3}."
+},
+{
+"ko": "우리 {안 먹어|2} 그럼?",
+"fr": "On {mange pas|2} alors ?"
+},
+{
+"ko": "아니, 그냥 뭐 하나, 괜찮아.",
+"fr": "Si, juste un truc, pas de souci."
+},
+{
+"ko": "좋아, 나 진짜 좋아해, 너무 쿨해!",
+"fr": "Super, j’adore, trop cool !"
+},
+{
+"ko": "ne … pas — 동사를 앞뒤로 감싸요 (je ne dors pas). 모음 앞 ne 는 n’ (je n’ai pas)."
+},
+{
+"ko": "말할 때는 ne 를 자주 빼요 — Je sais pas, Tu sais pas ? 글이나 격식 있는 자리에선 ne 를 살려요."
+},
+{
+"ko": "pas 대신 rien(아무것도) · jamais(절대, 한 번도) · personne(아무도) 를 넣으면 뜻이 바뀌어요."
+},
+{
+"ko": "부정 뒤에선 un·une·du·de la 가 de 로 (je bois du café → je ne bois pas de café)."
+},
+{
+"ko": "묻기 익히기 (의문문)"
+},
+{
+"ko": "묻기 익히기 (억양·est-ce que·의문사)"
+},
+{
+"ko": "너 {내일 가|1} 우리랑?",
+"fr": "Tu {pars demain|1} avec nous ?"
+},
+{
+"ko": "응, {너 준비됐어|2}?",
+"fr": "Oui, {est-ce que tu es|2} prêt ?"
+},
+{
+"ko": "너 {정확히 언제 가|3}?",
+"fr": "Tu {pars quand|3} exactement ?"
+},
+{
+"ko": "열 시쯤, {어디야|3}?",
+"fr": "Vers dix heures, {où c’est|3} ?"
+},
+{
+"ko": "공원에, {왜 웃어|3}?",
+"fr": "Au parc, {pourquoi tu rigoles|3} ?"
+},
+{
+"ko": "재밌어서, {어떻게 가|3}?",
+"fr": "Parce que c’est fun, {comment on y va|3} ?"
+},
+{
+"ko": "자전거로, {원하세요|4} 계획?",
+"fr": "À vélo, {Voulez-vous|4} un plan ?"
+},
+{
+"ko": "원하세요? 너무 격식체야!",
+"fr": "Voulez-vous ? C’est trop formel !"
+},
+{
+"ko": "아 미안, 너 {오는 거야|1} 그럼?",
+"fr": "Ah pardon, tu {viens alors|1} ?"
+},
+{
+"ko": "응 물론, 너무 좋아!",
+"fr": "Oui bien sûr, trop bien !"
+},
+{
+"ko": "가장 쉬운 물음 — 끝만 올리기: Tu pars demain ?"
+},
+{
+"ko": "est-ce que — 문장 앞에 붙이면 물음 (Est-ce que tu viens ?). 순서는 그대로."
+},
+{
+"ko": "의문사 quand(언제) · où(어디) · pourquoi(왜) · comment(어떻게, 뭐라고?) — 말할 땐 끝에 둬도 돼요 (Tu pars quand ?)."
+},
+{
+"ko": "주어와 동사를 뒤집는 꼴(Voulez-vous ?)은 격식체. 친구끼리는 잘 안 써서 위고가 당황했어요."
+},
+{
+"ko": "tu 와 vous 익히기 (높임)"
+},
+{
+"ko": "tu 와 vous 익히기 — 프랑스어의 높임"
+},
+{
+"ko": "안녕하세요, {여기 사세요|2}?",
+"fr": "Bonjour, {vous habitez|2} ici ?"
+},
+{
+"ko": "이웃",
+"fr": "Oui, {vous êtes|2} nouveau ?"
+},
+{
+"ko": "응, {새로 오셨나요|2}?",
+"fr": "Oui, {vous êtes|2} nouveau ?"
+},
+{
+"ko": "응, {당신 건물|2} 예뻐요.",
+"fr": "Oui, {votre|2} immeuble est joli."
+},
+{
+"ko": "고마워요, {말 놓아도 돼요|3}?",
+"fr": "Merci, {on peut se dire tu|3} ?"
+},
+{
+"ko": "응 물론, {너 언제부터 살아|1}?",
+"fr": "Oui bien sûr, {tu habites|1} depuis quand ?"
+},
+{
+"ko": "일 년 전부터, 그리고 {너희|4} 다른 사람들?",
+"fr": "Depuis un an, et {vous|4} les autres ?"
+},
+{
+"ko": "나 혼자야, {너 커피 마실래|1}?",
+"fr": "Juste moi, {tu veux|1} un café ?"
+},
+{
+"ko": "응, {네 커피|1} 맛있길 바라.",
+"fr": "Oui, {ton|1} café est bon j’espère."
+},
+{
+"ko": "응, 우리 {이제 말 놓아|3}.",
+"fr": "Oui, on {se tutoie|3} maintenant."
+},
+{
+"ko": "좋아, 너무 쿨해!",
+"fr": "Super, trop cool !"
+},
+{
+"ko": "프랑스어 높임은 어미가 아니라 「너」를 바꿔요: 친한 사이 tu, 처음 보는 사람·윗사람 vous."
+},
+{
+"ko": "vous 와 짝인 동사 끝은 -ez (vous voulez, vous habitez). 「너의」도 ton → votre 로 바뀌어요."
+},
+{
+"ko": "말을 놓자는 말: On peut se dire tu ? / On se tutoie ? — 보통 윗사람이 먼저 제안해요."
+},
+{
+"ko": "vous 는 「너희」(여럿)도 돼요. 한 사람인지 여럿인지는 장면으로 알아요."
+},
+{
+"ko": "대명사 익히기 (le·lui·y·en)"
+},
+{
+"ko": "대명사 익히기 (le·la·lui·y·en)"
+},
+{
+"ko": "너 {그를 잘 알아|1}?",
+"fr": "Tu {le connais|1} bien ?"
+},
+{
+"ko": "응, 나 {그에게 자주 말해|2}.",
+"fr": "Oui, je {lui parle|2} souvent."
+},
+{
+"ko": "우리 {거기 가|3} 같이?",
+"fr": "On {y va|3} ensemble ?"
+},
+{
+"ko": "응, 나 {그거 하나 원해|4} 도.",
+"fr": "Oui, j’{en veux|4} un aussi."
+},
+{
+"ko": "너 {나한테 번호 줘|2}?",
+"fr": "Tu {me donnes|2} le numéro ?"
+},
+{
+"ko": "응, 나 {너한테 지금 보내|2}.",
+"fr": "Oui, je {te l’envoie|2} maintenant."
+},
+{
+"ko": "좋아, 우리 {거기 빨리 가|3}.",
+"fr": "Super, on {y va|3} vite."
+},
+{
+"ko": "응, 나 {그거 두 개 가져|4}.",
+"fr": "Oui, j’{en prends|4} deux."
+},
+{
+"ko": "너 {그것들을 잘 좋아해|2}?",
+"fr": "Tu {les aimes|2} bien ?"
+},
+{
+"ko": "응, 너무 좋아, 나 진짜 좋아해!",
+"fr": "Oui, trop bien, j’adore !"
+},
+{
+"ko": "대명사는 동사 앞에 와요: je le connais(그를 알아), tu lui parles(그에게 말해)."
+},
+{
+"ko": "le·la·les = 그를·그녀를·그것들을 / lui·leur = 그(녀)에게·그들에게 / me·te = 나를(에게)·너를(에게)."
+},
+{
+"ko": "y — 「거기」(à + 장소를 대신): tu y vas ? · on y va(가자)는 덩어리로 외워요."
+},
+{
+"ko": "en — 「그것(몇 개)」(de + 명사, 수량을 대신): j’en veux un = 그거 하나 원해."
+},
+{
+"ko": "지난 일 말하기 (복합과거)"
+},
+{
+"ko": "지난 일 말하기 (avoir·être + 과거분사)"
+},
+{
+"ko": "너 {어제 영화 봤어|1}?",
+"fr": "Tu {as vu|1} le film hier ?"
+},
+{
+"ko": "응, 나 {그거 진짜 좋아했어|1}.",
+"fr": "Oui, j’{ai adoré|1} ça."
+},
+{
+"ko": "우리 {영화관에 갔어|2}.",
+"fr": "On {est allés|2} au cinéma."
+},
+{
+"ko": "응, 그녀 {일찍 떠났어|3}.",
+"fr": "Oui, elle {est partie|3} tôt."
+},
+{
+"ko": "너 {사진 찍었어|4}?",
+"fr": "Tu {as pris|4} des photos ?"
+},
+{
+"ko": "응, 나 {많이 했어|4}.",
+"fr": "Oui, j’{en ai fait|4} plein."
+},
+{
+"ko": "우리 {후에 먹었어|1}.",
+"fr": "On {a mangé|1} après."
+},
+{
+"ko": "응, 우리 {늦게 돌아왔어|3}.",
+"fr": "Oui, on {est rentrés|3} tard."
+},
+{
+"ko": "{진짜 좋았어|4}.",
+"fr": "C’{a été|4} super."
+},
+{
+"ko": "너무 좋아, 나 진짜 좋아해!",
+"fr": "Trop bien, j’adore !"
+},
+{
+"ko": "대부분 avoir + 과거분사: j’ai visité, tu as vu, on a mangé. -er 동사의 과거분사는 -é [에]."
+},
+{
+"ko": "오고 가기·머물기 동사(aller, venir, partir, rentrer, monter, rester…)는 être + 과거분사."
+},
+{
+"ko": "être 와 쓸 때는 주어에 맞춰 끝이 바뀌어요: elle est partie(-e 여성), vous êtes rentrés(-s 복수). 소리는 거의 같아요."
+},
+{
+"ko": "불규칙 과거분사는 덩어리로: vu(보다) · pris(잡다·찍다) · fait(하다) · été(이다)."
+},
+{
+"ko": "복합과거 한눈에"
+},
+{
+"ko": "avoir + 과거분사"
+},
+{
+"ko": "거의 모든 동사. 「~했다」."
+},
+{
+"ko": "일 다 끝냈어.",
+"fr": "J’ai fini mon travail."
+},
+{
+"ko": "이해했어?",
+"fr": "Tu as compris ?"
+},
+{
+"ko": "우리 파티했어.",
+"fr": "On a fait la fête."
+},
+{
+"ko": "être + 과거분사"
+},
+{
+"ko": "이동·상태 변화 동사와 대명동사(se lever…). 주어 성·수에 맞춰 -e/-s."
+},
+{
+"ko": "그녀는 늦게 도착했어.",
+"fr": "Elle est arrivée en retard."
+},
+{
+"ko": "우리는 집에 있었어.",
+"fr": "Nous sommes restés à la maison."
+},
+{
+"ko": "그는 5월에 태어났어.",
+"fr": "Il est né en mai."
+},
+{
+"ko": "앞일과 조건 말하기"
+},
+{
+"ko": "앞일과 조건 말하기 (aller + 동사원형·si·je voudrais)"
+},
+{
+"ko": "너 {내일 올 거야|1}?",
+"fr": "Tu {vas venir|1} demain ?"
+},
+{
+"ko": "응, {날씨 좋으면|2}.",
+"fr": "Oui, {s’il fait|2} beau."
+},
+{
+"ko": "좋아, 우리 {밖에서 먹을 거야|1}.",
+"fr": "Super, on {va manger|1} dehors."
+},
+{
+"ko": "응, {나도 커피 하고 싶어|3}.",
+"fr": "Oui, {je voudrais|3} un café aussi."
+},
+{
+"ko": "{비 오면|2}, 우리 안에 있어.",
+"fr": "{S’il pleut|2}, on reste dedans."
+},
+{
+"ko": "응, 나 {그거 하고 싶어|3}.",
+"fr": "Oui, j’{aimerais|3} ça."
+},
+{
+"ko": "우리 {영화 볼 거야|1} 그럼.",
+"fr": "On {va regarder|1} un film alors."
+},
+{
+"ko": "완벽, {너 뭐 할 거야|1}?",
+"fr": "Parfait, {tu vas faire|1} quoi ?"
+},
+{
+"ko": "아무것도, 그냥 쉬기.",
+"fr": "Rien, juste chill."
+},
+{
+"ko": "aller + 동사원형 = 「~할 거야」. je vais, tu vas, il va + regarder·faire·venir."
+},
+{
+"ko": "si + 현재형 = 「~하면」. si il → s’il (s’il pleut = 비가 오면)."
+},
+{
+"ko": "je voudrais · j’aimerais = 「~하고 싶어요」 부드럽게. 가게에서 Je voudrais un café 처럼 덩어리로 써요."
+},
+{
+"ko": "관점 바꾸기 (반과거·복합과거)"
+},
+{
+"ko": "관점 바꾸기 — 배경(반과거)과 사건(복합과거)"
+},
+{
+"ko": "어제 저녁 {비가 오고 있었어|1}.",
+"fr": "Il {pleuvait|1} hier soir."
+},
+{
+"ko": "응, 나 {집에 있었어|1}.",
+"fr": "Oui, j’{étais|1} à la maison."
+},
+{
+"ko": "그리고 너 {열쇠 잃어버렸어|2}?",
+"fr": "Et puis, tu {as perdu|2} tes clés ?"
+},
+{
+"ko": "응, 나 {여기저기 찾고 있었어|1}.",
+"fr": "Oui, je {cherchais|1} partout."
+},
+{
+"ko": "그러자 그녀 {도착했어|2}.",
+"fr": "Alors, elle {est arrivée|2}."
+},
+{
+"ko": "응, 그리고 우리 {열쇠 찾았어|2}.",
+"fr": "Oui, et on {a trouvé|2} les clés."
+},
+{
+"ko": "{비가 아직 오고 있는|1} 동안에.",
+"fr": "Pendant qu’il {pleuvait|1} encore."
+},
+{
+"ko": "응, {정말 미쳤었어|1}.",
+"fr": "Oui, c’{était|1} fou."
+},
+{
+"ko": "하지만 우리 {후에 웃었어|2}.",
+"fr": "Mais on {a ri|2} après."
+},
+{
+"ko": "너무 좋아, 나 이 이야기 진짜 좋아해!",
+"fr": "Trop bien, j’adore cette histoire !"
+},
+{
+"ko": "반과거(-ais·-ait, 소리는 [에]) = 배경·상태·진행: il pleuvait(비가 오고 있었다), j’étais(있었다)."
+},
+{
+"ko": "복합과거 = 그때 일어난 일: j’ai perdu(잃어버렸다), elle est arrivée(도착했다)."
+},
+{
+"ko": "이야기는 반과거로 무대를 깔고, 복합과거로 사건을 놓아요. 한국어 「~고 있었는데 / ~했어」와 비슷해요."
+},
+{
+"ko": "핵심 동사 — 프랑스어 콘텐츠 준비 중"
+},
+{
+"ko": "그 (정관사)",
+"fr": "le"
+},
+{
+"ko": "~의",
+"fr": "de"
+},
+{
+"ko": "이것",
+"fr": "ce"
+},
+{
+"ko": "하나의",
+"fr": "un"
+},
+{
+"ko": "~이다",
+"fr": "être"
+},
+{
+"ko": "~라는 것",
+"fr": "que"
+},
+{
+"ko": "아니다",
+"fr": "pas"
+},
+{
+"ko": "가지다",
+"fr": "avoir"
+},
+{
+"ko": "당신",
+"fr": "vous"
+},
+{
+"ko": "~않다",
+"fr": "ne"
+},
+{
+"ko": "너",
+"fr": "tu"
+},
+{
+"ko": "그",
+"fr": "il"
+},
+{
+"ko": "~에",
+"fr": "à"
+},
+{
+"ko": "그리고",
+"fr": "et"
+},
+{
+"ko": "가다",
+"fr": "aller"
+},
+{
+"ko": "그것",
+"fr": "cela"
+},
+{
+"ko": "너를",
+"fr": "te"
+},
+{
+"ko": "하다",
+"fr": "faire"
+},
+{
+"ko": "나를",
+"fr": "me"
+},
+{
+"ko": "우리·사람들",
+"fr": "on"
+},
+{
+"ko": "~위해",
+"fr": "pour"
+},
+{
+"ko": "~에서",
+"fr": "en"
+},
+{
+"ko": "나의",
+"fr": "mon"
+},
+{
+"ko": "그에게",
+"fr": "lui"
+},
+{
+"ko": "모든",
+"fr": "tout"
+},
+{
+"ko": "자기 자신",
+"fr": "se"
+},
+{
+"ko": "할 수 있다",
+"fr": "pouvoir"
+},
+{
+"ko": "말하다",
+"fr": "dire"
+},
+{
+"ko": "하지만",
+"fr": "mais"
+},
+{
+"ko": "누구",
+"fr": "qui"
+},
+{
+"ko": "원하다",
+"fr": "vouloir"
+},
+{
+"ko": "아니요",
+"fr": "non"
+},
+{
+"ko": "~안에",
+"fr": "dans"
+},
+{
+"ko": "알다",
+"fr": "savoir"
+},
+{
+"ko": "그의",
+"fr": "son"
+},
+{
+"ko": "우리",
+"fr": "nous"
+},
+{
+"ko": "잘",
+"fr": "bien"
+},
+{
+"ko": "만약",
+"fr": "si"
+},
+{
+"ko": "더",
+"fr": "plus"
+},
+{
+"ko": "네",
+"fr": "oui"
+},
+{
+"ko": "보다",
+"fr": "voir"
+},
+{
+"ko": "~와 함께",
+"fr": "avec"
+},
+{
+"ko": "~에 (à+le)",
+"fr": "au"
+},
+{
+"ko": "거기에",
+"fr": "y"
+},
+{
+"ko": "해야 하다",
+"fr": "devoir"
+},
+{
+"ko": "거기",
+"fr": "là"
+},
+{
+"ko": "너의",
+"fr": "ton"
+},
+{
+"ko": "~처럼",
+"fr": "comme"
+},
+{
+"ko": "당신의",
+"fr": "votre"
+},
+{
+"ko": "오다",
+"fr": "venir"
+},
+{
+"ko": "~위에",
+"fr": "sur"
+},
+{
+"ko": "좋은",
+"fr": "bon"
+},
+{
+"ko": "아무것도",
+"fr": "rien"
+},
+{
+"ko": "여기",
+"fr": "ici"
+},
+{
+"ko": "왜",
+"fr": "pourquoi"
+},
+{
+"ko": "어디",
+"fr": "où"
+},
+{
+"ko": "언제",
+"fr": "quand"
+},
+{
+"ko": "어떤",
+"fr": "quelque"
+},
+{
+"ko": "~에 의해",
+"fr": "par"
+},
+{
+"ko": "그러면",
+"fr": "alors"
+},
+{
+"ko": "필요하다",
+"fr": "falloir"
+},
+{
+"ko": "잡다",
+"fr": "prendre"
+},
+{
+"ko": "것",
+"fr": "chose"
+},
+{
+"ko": "지나가다",
+"fr": "passer"
+},
+{
+"ko": "생각하다",
+"fr": "penser"
+},
+{
+"ko": "어떻게",
+"fr": "comment"
+},
+{
+"ko": "믿다",
+"fr": "croire"
+},
+{
+"ko": "매우",
+"fr": "très"
+},
+{
+"ko": "고마워요",
+"fr": "merci"
+},
+{
+"ko": "또는",
+"fr": "ou"
+},
+{
+"ko": "우리의",
+"fr": "notre"
+},
+{
+"ko": "같은",
+"fr": "même"
+},
+{
+"ko": "결코",
+"fr": "jamais"
+},
+{
+"ko": "작은",
+"fr": "petit"
+},
+{
+"ko": "또한",
+"fr": "aussi"
+},
+{
+"ko": "두다",
+"fr": "laisser"
+},
+{
+"ko": "찾다",
+"fr": "trouver"
+},
+{
+"ko": "~씨, 신사",
+"fr": "monsieur"
+},
+{
+"ko": "조금",
+"fr": "peu"
+},
+{
+"ko": "둘",
+"fr": "deux"
+},
+{
+"ko": "머무르다",
+"fr": "rester"
+},
+{
+"ko": "그것(사람)",
+"fr": "celui"
+},
+{
+"ko": "주다",
+"fr": "donner"
+},
+{
+"ko": "오",
+"fr": "oh"
+},
+{
+"ko": "아",
+"fr": "ah"
+},
+{
+"ko": "아직, 다시",
+"fr": "encore"
+},
+{
+"ko": "시간, 날씨",
+"fr": "temps"
+},
+{
+"ko": "바라보다",
+"fr": "regarder"
+},
+{
+"ko": "항상",
+"fr": "toujours"
+},
+{
+"ko": "지금",
+"fr": "maintenant"
+},
+{
+"ko": "기다리다",
+"fr": "attendre"
+},
+{
+"ko": "여자, 아내",
+"fr": "femme"
+},
+{
+"ko": "삶",
+"fr": "vie"
+},
+{
+"ko": "이해하다",
+"fr": "comprendre"
+},
+{
+"ko": "확실한",
+"fr": "sûr"
+},
+{
+"ko": "날",
+"fr": "jour"
+},
+{
+"ko": "바로, 정당한",
+"fr": "juste"
+},
+{
+"ko": "묻다",
+"fr": "demander"
+},
+{
+"ko": "혼자의",
+"fr": "seul"
+},
+{
+"ko": "놓다",
+"fr": "mettre"
+},
+{
+"ko": "다른",
+"fr": "autre"
+},
+{
+"ko": "~없이",
+"fr": "sans"
+},
+{
+"ko": "정말",
+"fr": "vraiment"
+},
+{
+"ko": "너무",
+"fr": "trop"
+},
+{
+"ko": "번",
+"fr": "fois"
+},
+{
+"ko": "세상",
+"fr": "monde"
+},
+{
+"ko": "사람",
+"fr": "personne"
+},
+{
+"ko": "도착하다",
+"fr": "arriver"
+},
+{
+"ko": "아마",
+"fr": "peut-être"
+},
+{
+"ko": "해, 년",
+"fr": "an"
+},
+{
+"ko": "아버지",
+"fr": "père"
+},
+{
+"ko": "떠나다",
+"fr": "partir"
+},
+{
+"ko": "죽음",
+"fr": "mort"
+},
+{
+"ko": "진짜의",
+"fr": "vrai"
+},
+{
+"ko": "멈추다",
+"fr": "arrêter"
+},
+{
+"ko": "필요",
+"fr": "besoin"
+},
+{
+"ko": "~의 집에",
+"fr": "chez"
+},
+{
+"ko": "딸, 소녀",
+"fr": "fille"
+},
+{
+"ko": "남자",
+"fr": "homme"
+}
+]

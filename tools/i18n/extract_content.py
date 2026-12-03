@@ -7,7 +7,6 @@
 · 갈래 차례 = 배우는 차례(L0 문장 → 문법 → … → 회화). 앞 갈래에 나온 문장은 뒤 갈래에서 뺀다.
 · 한글 독음(rd·read·reading 등)·도구 메모(_meta)·낱말 칩(lemmas)·제외 사유(x)는 뽑지 않는다.
 · 항목 = {"ko": 한국어, "fr": 같은 칸의 프랑스어(있으면 — 번역할 때 뜻을 잡는 데 쓴다)}.
-· 뜻풀이 번역은 나중에(사용자 2026-12-03: 메뉴 먼저, 내용은 뒤에) — 지금은 뽑기·묶기·올리기 도구까지만.
 · 번역 원고 data/i18n/content_tr/<코드>/<갈래>.json {한국어: 번역} → tools/i18n/pack_content.py 가 서버 묶음으로.
 """
 import glob
@@ -46,6 +45,8 @@ def main():
     dst.mkdir(parents=True, exist_ok=True)
     for a in AREAS:
         files = [DATA / a] if a.endswith('.json') else sorted(Path(p) for p in glob.glob(str(DATA / a / '**/*.json'), recursive=True))
+        if a == 'dialogues':   # 앱이 읽는 편만(R0~R5) — 옛 초안 L1.json·_meta.json 은 화면에 안 나옴
+            files = [p for p in files if p.parent.parent.name.startswith('R')]
         out = []
         for p in files:
             walk(json.loads(p.read_text(encoding='utf-8')), out)

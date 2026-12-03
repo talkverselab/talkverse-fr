@@ -1,0 +1,1165 @@
+[
+{
+"ko": "손님은 뭐 드릴까요?",
+"fr": "Et pour vous ?"
+},
+{
+"ko": "안녕하세요! 크루아상 하나 주세요.",
+"fr": "Bonjour ! Je voudrais un croissant, s'il vous plaît."
+},
+{
+"ko": "croissant = 크루아상",
+"fr": "Bonjour ! Je voudrais un croissant, s'il vous plaît."
+},
+{
+"ko": "네. 이게 마지막 크루아상이네요.",
+"fr": "Très bien. C'est mon dernier croissant."
+},
+{
+"ko": "마지막? 그럼 그건 내 거.",
+"fr": "Le dernier ? Alors il est pour moi."
+},
+{
+"ko": "왜 네 건데? 내가 먼저 달라고 했잖아!",
+"fr": "Pourquoi toi ? J'ai demandé avant !"
+},
+{
+"ko": "그래, 근데 난 진짜 배고프단 말이야.",
+"fr": "Oui, mais moi, j'ai vraiment faim."
+},
+{
+"ko": "faim = 배고픔",
+"fr": "Oui, mais moi, j'ai vraiment faim."
+},
+{
+"ko": "나도 고파! 알았어. 너 조금, 나 조금?",
+"fr": "Moi aussi ! Bon. Un peu pour toi, un peu pour moi ?"
+},
+{
+"ko": "좋아. 근데 내가 조금 더 먹을게.",
+"fr": "Ça marche. Mais moi, je prends un peu plus."
+},
+{
+"ko": "크루아상 여기 있어요. 그리고 두 분 드시라고 작은 거 하나 더요.",
+"fr": "Voilà votre croissant. Et un petit truc en plus, pour vous deux."
+},
+{
+"ko": "감사합니다! 덤은 내 거야.",
+"fr": "Merci ! Le truc en plus, il est pour moi."
+},
+{
+"ko": "위고와 아버지 선물을 고르는데 내가 보는 것마다 퇴짜를 놓는다"
+},
+{
+"ko": "선물 가게"
+},
+{
+"ko": "전혀 모르겠어 — 뭘 할지 생각이 하나도 안 날 때",
+"fr": "j'ai aucune idée"
+},
+{
+"ko": "같은 것 — 똑같은 물건이나 일을 가리킬 때",
+"fr": "la même chose"
+},
+{
+"ko": "그것도 아니야 — 앞에 이어 또 아니라고 할 때",
+"fr": "Non plus"
+},
+{
+"ko": "난 아무것도 필요 없어 — 뭘 받기를 사양할 때",
+"fr": "J'ai besoin de rien"
+},
+{
+"ko": "아빠 드릴 걸 찾는데, 뭘 살지 전혀 모르겠어.",
+"fr": "Je cherche un truc pour mon père, mais j'ai aucune idée."
+},
+{
+"ko": "idée = 생각, 아이디어",
+"fr": "Je cherche un truc pour mon père, mais j'ai aucune idée."
+},
+{
+"ko": "책은?",
+"fr": "Un livre ?"
+},
+{
+"ko": "이미 너무 많아.",
+"fr": "Il en a déjà trop."
+},
+{
+"ko": "그럼 이거! 봐, 예쁘지 않아?",
+"fr": "Alors ça ! Regarde, c'est beau, non ?"
+},
+{
+"ko": "아니, 집에 똑같은 게 벌써 있어.",
+"fr": "Non, il a déjà la même chose à la maison."
+},
+{
+"ko": "그래. 그럼 저기 저건?",
+"fr": "Bon. Et ça, là ?"
+},
+{
+"ko": "그것도 아니야.",
+"fr": "Non plus."
+},
+{
+"ko": "넌 다 싫대! 너희 아빠는 대체 뭘 좋아하셔?",
+"fr": "Tu dis non à tout ! Il aime quoi, ton père ?"
+},
+{
+"ko": "없어! 맨날 '난 필요한 거 없다' 그러셔.",
+"fr": "Rien ! Il dit toujours : « J'ai besoin de rien. »"
+},
+{
+"ko": "그럼 아무것도 드리지 마. 대신 예쁜 포장지에 싸서!",
+"fr": "Alors donne-lui rien. Mais dans un beau papier !"
+},
+{
+"ko": "papier = 종이, 포장지",
+"fr": "Alors donne-lui rien. Mais dans un beau papier !"
+},
+{
+"ko": "카페에서 계산하려는데 레아도 나도 돈을 안 가져왔다"
+},
+{
+"ko": "내가 낼게 — 계산을 맡겠다고 할 때",
+"fr": "C'est pour moi"
+},
+{
+"ko": "확실해, 꼭이야 — 틀림없다고 다짐할 때",
+"fr": "c'est sûr"
+},
+{
+"ko": "(값이) ~입니다 — 계산할 금액을 말할 때",
+"fr": "Ça fait"
+},
+{
+"ko": "나도 — 상대와 같은 처지일 때",
+"fr": "Moi aussi"
+},
+{
+"ko": "잠깐… 나 돈이 없어! 집에 두고 왔나 봐.",
+"fr": "Attends… J'ai pas mon argent ! Il est à la maison."
+},
+{
+"ko": "argent = 돈",
+"fr": "Attends… J'ai pas mon argent ! Il est à la maison."
+},
+{
+"ko": "또? 지난번에도 그랬잖아!",
+"fr": "Encore ? La dernière fois aussi !"
+},
+{
+"ko": "알아, 알아. 미안!",
+"fr": "Je sais, je sais. Désolée !"
+},
+{
+"ko": "됐어, 놔둬. 오늘 저녁은 내가 낼게.",
+"fr": "Bon, laisse. C'est pour moi, ce soir."
+},
+{
+"ko": "고마워! 내일 다 줄게, 진짜로.",
+"fr": "Merci ! Je te donne tout demain, c'est sûr."
+},
+{
+"ko": "맨날 그 소리.",
+"fr": "Tu dis toujours ça."
+},
+{
+"ko": "12유로입니다.",
+"fr": "Ça fait douze euros, s'il vous plaît."
+},
+{
+"ko": "douze = 열둘 · euro = 유로",
+"fr": "Ça fait douze euros, s'il vous plaît."
+},
+{
+"ko": "잠깐만요… 맙소사. 나도 아무것도 없어!",
+"fr": "Attendez… Mon Dieu. Moi aussi, j'ai rien !"
+},
+{
+"ko": "뭐? 너도?",
+"fr": "Quoi ? Toi aussi ?"
+},
+{
+"ko": "괜찮아요. 내일 다시 오세요, 두 분 잘 아니까요.",
+"fr": "C'est rien. Vous revenez demain, je vous connais bien."
+},
+{
+"ko": "옷 가게에서 테오는 내가 고른 옷마다 별로라 하고, 겨우 고른 건 너무 비싸다"
+},
+{
+"ko": "옷 가게"
+},
+{
+"ko": "별로, 그다지 — 아니라는 말을 조금 부드럽게",
+"fr": "Pas vraiment"
+},
+{
+"ko": "그만 좀 할래? — 상대의 장난이나 잔소리를 멈추게 할 때",
+"fr": "Tu vas arrêter, oui ?"
+},
+{
+"ko": "그게 더 낫네 — 앞의 것보다 낫다고 할 때",
+"fr": "C'est mieux"
+},
+{
+"ko": "무언가, 뭔가 — 정해지지 않은 것 하나",
+"fr": "quelque chose"
+},
+{
+"ko": "이 재킷 괜찮지?",
+"fr": "Elle est bien, cette veste, non ?"
+},
+{
+"ko": "veste = 재킷",
+"fr": "Elle est bien, cette veste, non ?"
+},
+{
+"ko": "별로인데.",
+"fr": "Pas vraiment, non."
+},
+{
+"ko": "너무 작아. 그거 애들 옷이잖아!",
+"fr": "Elle est trop petite. C'est pour un enfant, ça !"
+},
+{
+"ko": "너 그만 좀 할래? 그럼 저기 저건?",
+"fr": "Tu vas arrêter, oui ? Bon, et l'autre, là ?"
+},
+{
+"ko": "그게 낫네. 조금. 근데 가격 봤어?",
+"fr": "C'est mieux. Un peu. Mais t'as vu le prix ?"
+},
+{
+"ko": "prix = 가격",
+"fr": "C'est mieux. Un peu. Mais t'as vu le prix ?"
+},
+{
+"ko": "뭐? 이 가격 뭐야? 미쳤나 봐!",
+"fr": "Quoi ? C'est quoi, ce prix ? Ils sont fous !"
+},
+{
+"ko": "안녕하세요! 뭐 찾으시는 거 있으세요?",
+"fr": "Bonjour ! Vous cherchez quelque chose ?"
+},
+{
+"ko": "네, 네… 문을 찾고 있어요.",
+"fr": "Oui, oui… On cherche la porte."
+},
+{
+"ko": "저쪽이야. 가자, 얼른 나가자!",
+"fr": "Elle est par là. Viens, on sort vite !"
+},
+{
+"ko": "식당에서 배 안 고프다던 카미유가 내 피자를 절반이나 가져간다"
+},
+{
+"ko": "식당"
+},
+{
+"ko": "나 배 안 고파 — 먹을 생각이 없을 때",
+"fr": "J'ai pas faim"
+},
+{
+"ko": "확실해? — 상대(여자)에게 다시 확인할 때, 남자에게는 sûr",
+"fr": "Tu es sûre ?"
+},
+{
+"ko": "내가 널 알지 — 상대가 어떻게 나올지 뻔할 때",
+"fr": "Je te connais"
+},
+{
+"ko": "한 번에, 단숨에 — 나눠서가 아니라 한꺼번에",
+"fr": "d'un coup"
+},
+{
+"ko": "자, 오늘 저녁은 뭘로 하시겠어요?",
+"fr": "Alors, vous prenez quoi, ce soir ?"
+},
+{
+"ko": "저는 피자 하나 주세요.",
+"fr": "Pour moi, une pizza, s'il vous plaît."
+},
+{
+"ko": "pizza = 피자",
+"fr": "Pour moi, une pizza, s'il vous plaît."
+},
+{
+"ko": "전 괜찮아요. 배가 안 고파서요.",
+"fr": "Moi, rien, merci. J'ai pas faim."
+},
+{
+"ko": "진짜야?",
+"fr": "Tu es sûre ?"
+},
+{
+"ko": "진짜. 이따가 네 피자 조금만 먹을게.",
+"fr": "Sûre. Je prends juste un peu de ta pizza, après."
+},
+{
+"ko": "내가 널 알지. 네 '조금'은 조금인 적이 없어.",
+"fr": "Je te connais. « Un peu », avec toi, c'est jamais un peu."
+},
+{
+"ko": "아니야! 맛있는지 보기만 할 거야.",
+"fr": "Mais non ! Juste pour voir si elle est bonne."
+},
+{
+"ko": "그만 안 해? 한 번에 절반을 가져갔잖아!",
+"fr": "Tu vas arrêter ? T'as pris la moitié d'un coup !"
+},
+{
+"ko": "moitié = 절반",
+"fr": "Tu vas arrêter ? T'as pris la moitié d'un coup !"
+},
+{
+"ko": "진짜 맛있다. 하나 더 시킬까?",
+"fr": "Elle est vraiment bonne. On en prend une autre ?"
+},
+{
+"ko": "좋아. 근데 그건 넌 구경만 해!",
+"fr": "OK. Mais l'autre, tu vas juste la regarder !"
+},
+{
+"ko": "시험 전날의 노트"
+},
+{
+"ko": "시험 전날 도서관. 공부한다던 레아의 노트를 A 가 빌려 보려는데, 마지막 쪽에 그려진 건 A 의 얼굴이었다"
+},
+{
+"ko": "대학 도서관"
+},
+{
+"ko": "travailler·dessiner·regarder 현재(tu/je)·복합과거(tu m'as dessiné(e) — 성별판)·형용사 일치(finies)"
+},
+{
+"ko": "레아, 너 진짜 공부해?",
+"fr": "Tu travailles grave, Léa ?"
+},
+{
+"ko": "tu travailles = 너는 공부해 · grave = 진짜로",
+"fr": "Tu travailles grave, Léa ?"
+},
+{
+"ko": "응... 잠깐, 그건 안 돼.",
+"fr": "Ouais... attends, pas ça."
+},
+{
+"ko": "attends = 잠깐 · pas ça = 그건 안",
+"fr": "Ouais... attends, pas ça."
+},
+{
+"ko": "네 노트 볼게, 괜찮아?",
+"fr": "Je regarde tes notes, d'accord ?"
+},
+{
+"ko": "je regarde = 나는 봐 · tes notes = 네 노트",
+"fr": "Je regarde tes notes, d'accord ?"
+},
+{
+"ko": "어, 마지막 쪽들은 끝났어.",
+"fr": "Ben, les dernières pages sont finies."
+},
+{
+"ko": "ben = 어 · finies = 끝난 (여성 복수)",
+"fr": "Ben, les dernières pages sont finies."
+},
+{
+"ko": "나도 조금 그려.",
+"fr": "Je dessine aussi un peu."
+},
+{
+"ko": "je dessine = 나는 그려 · aussi = 도",
+"fr": "Je dessine aussi un peu."
+},
+{
+"ko": "안 돼! 보지 마!",
+"fr": "Non ! Tu regardes pas !"
+},
+{
+"ko": "tu regardes = 너는 봐 · pas = 안",
+"fr": "Non ! Tu regardes pas !"
+},
+{
+"ko": "네가 나를 여기 그렸네!",
+"fr": "Tu m'as dessiné ici !"
+},
+{
+"ko": "tu m'as dessiné = 너는 나를 그렸어",
+"fr": "Tu m'as dessiné ici !"
+},
+{
+"ko": "그건... 그냥 너야.",
+"fr": "C'est... c'est juste toi."
+},
+{
+"ko": "c'est = 그것은 · juste = 그냥",
+"fr": "C'est... c'est juste toi."
+},
+{
+"ko": "기차역 창구에 갔더니 막차가 이미 떠났다"
+},
+{
+"ko": "기차역 매표소"
+},
+{
+"ko": "~을 주세요, ~하고 싶은데요 — 가게·창구에서 공손하게 청할 때",
+"fr": "je voudrais"
+},
+{
+"ko": "벌써 떠났어요",
+"fr": "est déjà parti"
+},
+{
+"ko": "그걸로 할게요 — 고른 것을 정할 때",
+"fr": "je vais prendre ça"
+},
+{
+"ko": "밤새, 밤 내내",
+"fr": "toute la nuit"
+},
+{
+"ko": "안녕하세요. 리옹에 가려고 하는데요.",
+"fr": "Bonjour monsieur. Je voudrais aller à Lyon."
+},
+{
+"ko": "지금 걸로요, 내일 걸로요?",
+"fr": "C'est pour maintenant ou pour demain ?"
+},
+{
+"ko": "지금요. 오늘 저녁까지 리옹에 도착해야 해요.",
+"fr": "Pour maintenant. Je dois arriver à Lyon ce soir."
+},
+{
+"ko": "막차는 벌써 떠났습니다.",
+"fr": "Le dernier train est déjà parti."
+},
+{
+"ko": "네? 벌써요?",
+"fr": "Comment ? Déjà ?"
+},
+{
+"ko": "네. 하지만 내일 첫차를 타실 수 있어요.",
+"fr": "Oui. Mais vous pouvez prendre le premier demain."
+},
+{
+"ko": "그럼… 그걸로 할게요. 여쭤볼 게 하나 있는데요.",
+"fr": "Bon… Je vais prendre ça. J'ai quelque chose à vous demander."
+},
+{
+"ko": "네, 말씀하세요.",
+"fr": "Oui, je vous écoute."
+},
+{
+"ko": "이 근처에 작은 호텔 아세요?",
+"fr": "Est-ce que vous connaissez un petit hôtel ici ?"
+},
+{
+"ko": "hôtel = 호텔",
+"fr": "Est-ce que vous connaissez un petit hôtel ici ?"
+},
+{
+"ko": "글쎄요, 모르겠네요. 그래도 여기서 밤새 계셔도 됩니다.",
+"fr": "Je ne sais pas. Mais vous pouvez rester ici toute la nuit."
+},
+{
+"ko": "밤길에 길을 잃었는데 레아는 태평하기만 하다"
+},
+{
+"ko": "낯선 도시의 골목"
+},
+{
+"ko": "우리 길을 좀 잃었네",
+"fr": "on est un peu perdus"
+},
+{
+"ko": "밤이야, 날이 어두워",
+"fr": "il fait nuit"
+},
+{
+"ko": "그래서 뭐? 그게 어때서? — 걱정하는 말에 대수롭지 않게 받을 때",
+"fr": "et alors"
+},
+{
+"ko": "레아, 우리 여기 아까 지나갔지?",
+"fr": "Léa, on est déjà passés par ici, non ?"
+},
+{
+"ko": "전혀 아니야, 확실해.",
+"fr": "Pas du tout, j'en suis sûre."
+},
+{
+"ko": "맞아! 봐, 아까 그 작은 문이잖아.",
+"fr": "Si ! Regarde, c'est la même petite porte."
+},
+{
+"ko": "그러네… 음, 우리 길 좀 잃었다.",
+"fr": "C'est vrai… Bon, on est un peu perdus."
+},
+{
+"ko": "좀? 밤인 데다 휴대폰도 없이 나왔잖아!",
+"fr": "Un peu ? Il fait nuit, et on est partis sans téléphone !"
+},
+{
+"ko": "téléphone = 전화, 휴대폰",
+"fr": "Un peu ? Il fait nuit, et on est partis sans téléphone !"
+},
+{
+"ko": "그게 어때서? 밤은 예쁘잖아. 그리고 나랑 있잖아.",
+"fr": "Et alors ? La nuit, c'est beau. Et t'es avec moi."
+},
+{
+"ko": "너 진짜 못 말려.",
+"fr": "T'es vraiment folle."
+},
+{
+"ko": "그럴지도. 가자, 저쪽으로 가 보자.",
+"fr": "Peut-être. Allez, on passe par là."
+},
+{
+"ko": "왜 저쪽인데?",
+"fr": "Pourquoi par là ?"
+},
+{
+"ko": "몰라. 근데 음악 소리가 들려.",
+"fr": "Je sais pas. Mais j'entends de la musique."
+},
+{
+"ko": "호텔 방이 너무 작아 바꾸려는데 큰 방은 값이 두 배다"
+},
+{
+"ko": "호텔 프런트"
+},
+{
+"ko": "방을 바꾸다 — changer de 뒤에 바꿀 것을 붙인다",
+"fr": "changer de chambre"
+},
+{
+"ko": "마음에 안 들어요",
+"fr": "elle ne me plaît pas"
+},
+{
+"ko": "그걸로 할게요 — 방·물건을 정할 때",
+"fr": "je la prends"
+},
+{
+"ko": "두 배 더",
+"fr": "deux fois plus"
+},
+{
+"ko": "안녕하세요. 방을 좀 바꿀 수 있을까요?",
+"fr": "Bonsoir. Est-ce que je peux changer de chambre, s'il vous plaît ?"
+},
+{
+"ko": "bonsoir = 저녁 인사 · chambre = 방",
+"fr": "Bonsoir. Est-ce que je peux changer de chambre, s'il vous plaît ?"
+},
+{
+"ko": "무슨 일이세요? 문제가 있나요?",
+"fr": "Qu'est-ce qui se passe ? Il y a un problème ?"
+},
+{
+"ko": "마음에 안 들어요. 정말 너무 작아요.",
+"fr": "Elle ne me plaît pas. C'est vraiment trop petit."
+},
+{
+"ko": "죄송합니다. 더 큰 방이 하나 남아 있긴 해요.",
+"fr": "Désolée. Il me reste une chambre plus grande."
+},
+{
+"ko": "잘됐네요, 그걸로 할게요!",
+"fr": "Très bien, je la prends !"
+},
+{
+"ko": "그런데 하룻밤 값이 두 배예요.",
+"fr": "Mais c'est deux fois plus pour la nuit."
+},
+{
+"ko": "두 배요?",
+"fr": "Deux fois ?"
+},
+{
+"ko": "네. 새 방이고 바다가 보이거든요.",
+"fr": "Oui. C'est une chambre toute nouvelle, et on voit la mer."
+},
+{
+"ko": "mer = 바다",
+"fr": "Oui. C'est une chambre toute nouvelle, et on voit la mer."
+},
+{
+"ko": "음. 작은 방이 벌써 훨씬 마음에 드네요.",
+"fr": "Bon. La petite chambre me plaît déjà beaucoup mieux."
+},
+{
+"ko": "그렇군요. 안녕히 주무세요!",
+"fr": "Je vois. Bonne nuit !"
+},
+{
+"ko": "바로 저기라던 위고 말을 믿고 한 시간째 걷는다"
+},
+{
+"ko": "여행지 길 위"
+},
+{
+"ko": "걸어서",
+"fr": "à pied"
+},
+{
+"ko": "발이 아파",
+"fr": "j'ai mal aux pieds"
+},
+{
+"ko": "나 죽겠어 — 힘들다고 엄살 부릴 때",
+"fr": "je vais mourir"
+},
+{
+"ko": "네 말이 맞아",
+"fr": "t'as raison"
+},
+{
+"ko": "택시 탈까, 걸어갈까?",
+"fr": "On y va en taxi ou à pied ?"
+},
+{
+"ko": "taxi = 택시 · pied = 발",
+"fr": "On y va en taxi ou à pied ?"
+},
+{
+"ko": "걸어가자! 바로 저기야.",
+"fr": "À pied ! C'est juste là."
+},
+{
+"ko": "위고, 한 시간째야. 발 아파.",
+"fr": "Hugo, ça fait une heure. J'ai mal aux pieds."
+},
+{
+"ko": "에이, 아니야. 다 왔어.",
+"fr": "Mais non. On arrive."
+},
+{
+"ko": "아까부터 그 말만 하잖아. 나 여기서 죽겠다.",
+"fr": "Tu dis ça depuis tout à l'heure. Je vais mourir ici."
+},
+{
+"ko": "음, 그래, 맞아. 조금 더 멀긴 해.",
+"fr": "Bon, ouais, c'est vrai. C'est un peu plus loin."
+},
+{
+"ko": "loin = 먼",
+"fr": "Bon, ouais, c'est vrai. C'est un peu plus loin."
+},
+{
+"ko": "조금?",
+"fr": "Un peu ?"
+},
+{
+"ko": "알았어, 네 말이 맞아. 택시 타자.",
+"fr": "Bon, t'as raison. On prend un taxi."
+},
+{
+"ko": "고맙다! 근데 택시는 어디 있는데?",
+"fr": "Merci ! Mais le taxi, il est où ?"
+},
+{
+"ko": "그거 좋은 질문이네.",
+"fr": "C'est une bonne question."
+},
+{
+"ko": "여행 첫날 밤, 카미유는 나가자 하고 나는 쉬고 싶다"
+},
+{
+"ko": "여행지 숙소"
+},
+{
+"ko": "더는 못 해, 나 녹초야 — 지쳤을 때",
+"fr": "j'en peux plus"
+},
+{
+"ko": "사람이 많아",
+"fr": "y a du monde"
+},
+{
+"ko": "내 말 믿어도 돼",
+"fr": "tu peux me croire"
+},
+{
+"ko": "시작부터 이 모양이네 — 처음부터 꼬일 때 비꼬는 말",
+"fr": "ça commence bien"
+},
+{
+"ko": "가자, 나가자! 봐, 거리에서 뭐 하나 봐.",
+"fr": "Viens, on sort ! Regarde, y a quelque chose dans la rue."
+},
+{
+"ko": "rue = 거리",
+"fr": "Viens, on sort ! Regarde, y a quelque chose dans la rue."
+},
+{
+"ko": "지금? 나 녹초야.",
+"fr": "Maintenant ? J'en peux plus."
+},
+{
+"ko": "사람도 많고, 누가 음악 연주하는 소리도 들려!",
+"fr": "Y a du monde, on entend des gens jouer de la musique !"
+},
+{
+"ko": "우리 내일 여섯 시에 출발이야.",
+"fr": "On part demain à six heures."
+},
+{
+"ko": "six = 여섯",
+"fr": "On part demain à six heures."
+},
+{
+"ko": "딱 한 시간만. 너랑 가야 더 좋단 말이야.",
+"fr": "Une petite heure. C'est mieux avec toi."
+},
+{
+"ko": "한 시간, 딱 그것만이지?",
+"fr": "Une heure, c'est tout ?"
+},
+{
+"ko": "한 시간. 믿어도 돼.",
+"fr": "Une heure. Tu peux me croire."
+},
+{
+"ko": "그래, 알았어. 한 시간만 있다 돌아오는 거다.",
+"fr": "Bon, ok. Une heure, et on revient."
+},
+{
+"ko": "아니면 두 시간일지도. 가 보고.",
+"fr": "Ou peut-être deux. On va voir."
+},
+{
+"ko": "시작부터 이러네…",
+"fr": "Ça commence bien…"
+},
+{
+"ko": "13번 승강장"
+},
+{
+"ko": "기차역. 테오와 A 가 리옹행 기차에 겨우 뛰어 올랐는데, 검표원이 표를 보더니 이 기차는 릴행이라고 한다 — 테오가 3번을 13번으로 읽었다"
+},
+{
+"ko": "기차역 승강장·기차 안"
+},
+{
+"ko": "partir 현재(part·pars·명령 Pars pas)·courir(je cours·on court)·복합과거 j'ai acheté — 검표원 말은 대명사 없이"
+},
+{
+"ko": "기차 출발해! 우리 뛰어!",
+"fr": "Le train part ! On court !"
+},
+{
+"ko": "le train part = 기차 출발해 · on court = 우리 달려",
+"fr": "Le train part ! On court !"
+},
+{
+"ko": "나 표 샀어, 괜찮아.",
+"fr": "J'ai acheté les billets, c'est bon."
+},
+{
+"ko": "j'ai acheté = 나는 샀어 · c'est bon = 괜찮아",
+"fr": "J'ai acheté les billets, c'est bon."
+},
+{
+"ko": "자, 13번 승강장! 완벽해!",
+"fr": "Voilà, quai treize ! Nickel !"
+},
+{
+"ko": "voilà = 자 · nickel = 완벽해",
+"fr": "Voilà, quai treize ! Nickel !"
+},
+{
+"ko": "잠깐, 나 너무 빨리 뛰어!",
+"fr": "Attends, je cours trop !"
+},
+{
+"ko": "attends = 잠깐 · je cours = 나는 달려",
+"fr": "Attends, je cours trop !"
+},
+{
+"ko": "표 주세요.",
+"fr": "Billets, s'il vous plaît."
+},
+{
+"ko": "billets = 표",
+"fr": "Billets, s'il vous plaît."
+},
+{
+"ko": "여기요, 리옹행.",
+"fr": "Voilà, pour Lyon."
+},
+{
+"ko": "voilà = 여기 · pour Lyon = 리옹으로",
+"fr": "Voilà, pour Lyon."
+},
+{
+"ko": "릴행 기차. 내리지 마.",
+"fr": "Train pour Lille. Pars pas."
+},
+{
+"ko": "train pour Lille = 릴행 기차 · pars pas = 내리지 마",
+"fr": "Train pour Lille. Pars pas."
+},
+{
+"ko": "테오가 13이라고 읽었어, 3이 아니라!",
+"fr": "Théo a lu treize, pas trois !"
+},
+{
+"ko": "a lu = 읽었어 · pas trois = 3이 아니라",
+"fr": "Théo a lu treize, pas trois !"
+},
+{
+"ko": "출근 첫날, 찾던 사람이 바로 눈앞에 있었다"
+},
+{
+"ko": "사무실 문 앞"
+},
+{
+"ko": "물론이지 — 부탁이나 물음에 기꺼이 그렇다고 할 때",
+"fr": "bien sûr"
+},
+{
+"ko": "어떻게 생겼어? 어떤 사람이야? — 사람의 생김새나 됨됨이를 물을 때",
+"fr": "il est comment"
+},
+{
+"ko": "우리 말 놓자 — vous 말고 tu 로 편하게 부르자고 할 때",
+"fr": "on se dit tu"
+},
+{
+"ko": "남들처럼, 다들 그러듯이",
+"fr": "comme tout le monde"
+},
+{
+"ko": "안녕하세요. 들어가도 돼요?",
+"fr": "Bonjour. Je peux entrer ?"
+},
+{
+"ko": "그럼, 들어와! 오늘 첫날이지, 맞지?",
+"fr": "Bien sûr, entre ! C'est ton premier jour, c'est ça ?"
+},
+{
+"ko": "네. 어떤 분을 찾는데, 이름이 기억이 안 나요.",
+"fr": "Oui. Je cherche un monsieur, mais je ne sais plus son nom."
+},
+{
+"ko": "어떻게 생긴 사람인데?",
+"fr": "Il est comment ?"
+},
+{
+"ko": "몰라요. 키 크고 말이 많다고만 들었어요.",
+"fr": "Je sais pas. On m'a dit : grand, et il parle beaucoup."
+},
+{
+"ko": "키 크고 말 많다… 그거 나잖아!",
+"fr": "Grand, et il parle beaucoup… c'est moi, ça !"
+},
+{
+"ko": "죄송합니다! 뭐라고 불러야 할까요?",
+"fr": "Pardon, monsieur ! Je dois vous appeler comment ?"
+},
+{
+"ko": "위고. 그리고 여기선 다 말 놔, 새로 온 사람도.",
+"fr": "Hugo. Et ici, on se dit tu, même quand on est nouveau."
+},
+{
+"ko": "알았어… 위고. 나 뭐부터 하면 돼?",
+"fr": "Ok… Hugo. Je commence par quoi ?"
+},
+{
+"ko": "커피부터지, 다들 그러듯이. 자, 가자!",
+"fr": "Par un café, comme tout le monde. Allez, viens !"
+},
+{
+"ko": "카미유가 내일까지 낼 일을 또 같이 하자고 조른다"
+},
+{
+"ko": "너 없이는 — 상대가 꼭 필요하다고 조를 때",
+"fr": "sans toi"
+},
+{
+"ko": "지난번에 — 바로 앞서 있었던 때를 말할 때",
+"fr": "la dernière fois"
+},
+{
+"ko": "너 미쳤어? — 말도 안 되는 소리에 받아칠 때(남자한테는 t'es fou)",
+"fr": "t'es folle ou quoi"
+},
+{
+"ko": "도움, 거들어 주기 — donner un coup de main 은 일을 거들다",
+"fr": "un coup de main"
+},
+{
+"ko": "{name}, 잠깐 시간 돼?",
+"fr": "{name}, t'as un moment ?"
+},
+{
+"ko": "너한테? 없어.",
+"fr": "Pour toi ? Non."
+},
+{
+"ko": "이거 내일까지 끝내야 해. 너 없으면 못 해.",
+"fr": "Je dois finir ce truc pour demain. Sans toi, je peux pas."
+},
+{
+"ko": "또? 지난번에도 그 소리 했잖아.",
+"fr": "Encore ? T'as déjà dit ça la dernière fois."
+},
+{
+"ko": "응, 근데 이번엔 진짜 큰일이야.",
+"fr": "Oui, mais là, j'ai un vrai problème."
+},
+{
+"ko": "알았어. 언제 할 건데?",
+"fr": "Bon. On fait ça quand ?"
+},
+{
+"ko": "오늘 저녁. 그리고 어쩌면 밤에도 조금.",
+"fr": "Ce soir. Et peut-être un peu cette nuit."
+},
+{
+"ko": "밤에? 너 미쳤어?",
+"fr": "Cette nuit ? T'es folle ou quoi ?"
+},
+{
+"ko": "에이, 내일은 내가 너 도와줄게.",
+"fr": "Allez. Demain, c'est moi qui te donne un coup de main."
+},
+{
+"ko": "그래, 그래. 넌 맨날 그렇게 말하지.",
+"fr": "Ouais, ouais. Tu dis toujours ça."
+},
+{
+"ko": "회의는 벌써 시작됐는데 테오는 아직 집이다"
+},
+{
+"ko": "회의실 앞, 전화"
+},
+{
+"ko": "다들 너 기다려 — 늦는 사람을 재촉할 때",
+"fr": "on t'attend"
+},
+{
+"ko": "지금 가, 금방 갈게 — 가는 중이라고 할 때",
+"fr": "j'arrive"
+},
+{
+"ko": "머리가 아파",
+"fr": "j'ai mal à la tête"
+},
+{
+"ko": "너무 늦었어, 이미 늦었어",
+"fr": "trop tard"
+},
+{
+"ko": "테오, 어디야? 다들 기다려!",
+"fr": "Théo, t'es où ? On t'attend !"
+},
+{
+"ko": "회의 벌써 시작했어, 너 빼고.",
+"fr": "La réunion a déjà commencé, sans toi."
+},
+{
+"ko": "réunion = 회의",
+"fr": "La réunion a déjà commencé, sans toi."
+},
+{
+"ko": "아니야, 그거 내일이잖아!",
+"fr": "Mais non, c'est demain !"
+},
+{
+"ko": "아니, 지금이야. 벌써 두 번이나 전화했어.",
+"fr": "Non, c'est maintenant. Je t'ai déjà appelé deux fois."
+},
+{
+"ko": "아니… 미안, 진짜 미안. 지금 갈게.",
+"fr": "Non… Désolé, vraiment désolé. J'arrive."
+},
+{
+"ko": "지금 어딘데?",
+"fr": "T'es où, là ?"
+},
+{
+"ko": "집. 나 머리 아프다고 해 줘, 알았지?",
+"fr": "Chez moi. Dis que j'ai mal à la tête, ok ?"
+},
+{
+"ko": "이미 늦었어. 팀장님이 너랑 얘기 좀 하재.",
+"fr": "Trop tard. Le chef veut te parler."
+},
+{
+"ko": "tard = 늦게 · chef = 상사, 팀장",
+"fr": "Trop tard. Le chef veut te parler."
+},
+{
+"ko": "그럼 진짜로 머리 아프다.",
+"fr": "Alors j'ai vraiment mal à la tête."
+},
+{
+"ko": "레아가 새로 온 사람을 신입인 줄 알고 챙기려 든다"
+},
+{
+"ko": "사무실 복도"
+},
+{
+"ko": "~인 것 같아 — 확실하진 않지만 그렇게 생각할 때",
+"fr": "je crois"
+},
+{
+"ko": "나처럼, 나랑 똑같이",
+"fr": "comme moi"
+},
+{
+"ko": "확실해? — 상대 말을 못 믿겠을 때(남자한테는 t'es sûr, 소리는 같다)",
+"fr": "t'es sûre"
+},
+{
+"ko": "말도 안 돼! 설마! — 믿기 힘든 말을 들었을 때",
+"fr": "c'est pas vrai"
+},
+{
+"ko": "위고랑 얘기하는 저 여자 보여?",
+"fr": "Tu vois la fille qui parle avec Hugo ?"
+},
+{
+"ko": "커피 든 사람?",
+"fr": "Celle avec le café ?"
+},
+{
+"ko": "응. 새로 왔대. 몇 살일까, 스무 살?",
+"fr": "Oui. Elle est nouvelle. Elle a quoi, vingt ans ?"
+},
+{
+"ko": "vingt = 스물",
+"fr": "Oui. Elle est nouvelle. Elle a quoi, vingt ans ?"
+},
+{
+"ko": "더 될걸.",
+"fr": "Plus, je crois."
+},
+{
+"ko": "첫날의 나 같아. 아는 사람이 아무도 없잖아.",
+"fr": "Elle est comme moi, le premier jour. Elle connaît personne."
+},
+{
+"ko": "그렇다니까. 내가 가서 인사해야지.",
+"fr": "Mais oui. Je vais lui dire bonjour."
+},
+{
+"ko": "응, 새로 온 건 맞아. 우리 새 팀장님이야.",
+"fr": "Oui, c'est vrai, elle est nouvelle. C'est notre nouvelle chef."
+},
+{
+"ko": "chef = 상사, 팀장",
+"fr": "Oui, c'est vrai, elle est nouvelle. C'est notre nouvelle chef."
+},
+{
+"ko": "뭐? 팀장님? 말도 안 돼!",
+"fr": "Quoi ? Notre chef ? C'est pas vrai !"
+},
+{
+"ko": "맞아. 그리고 지금 우리 보고 있어.",
+"fr": "Si. Et elle nous regarde, là."
+},
+{
+"ko": "컴퓨터가 안 켜져 전산 담당자를 불렀는데 선이 빠져 있었다"
+},
+{
+"ko": "말씀하세요 — 가게·사무실에서 용건을 들을 때",
+"fr": "je vous écoute"
+},
+{
+"ko": "모두, 다들",
+"fr": "tout le monde"
+},
+{
+"ko": "무언가, 뭐 하나",
+"fr": "quelque chose"
+},
+{
+"ko": "그럴 수 있죠, 흔한 일이에요 — 실수한 사람을 달랠 때",
+"fr": "ça arrive"
+},
+{
+"ko": "안녕하세요. 작은 문제가 하나 있어요.",
+"fr": "Bonjour monsieur. J'ai un petit problème."
+},
+{
+"ko": "말씀하세요.",
+"fr": "Je vous écoute."
+},
+{
+"ko": "컴퓨터가 안 돼요. 다 해 봤는데, 미치겠어요!",
+"fr": "Mon ordinateur ne marche plus. J'ai tout essayé, c'est fou !"
+},
+{
+"ko": "ordinateur = 컴퓨터 · marcher = 작동하다",
+"fr": "Mon ordinateur ne marche plus. J'ai tout essayé, c'est fou !"
+},
+{
+"ko": "정말 다요?",
+"fr": "Tout, vraiment ?"
+},
+{
+"ko": "네! 여기 사람들한테 다 물어보기까지 했어요.",
+"fr": "Oui ! J'ai même demandé à tout le monde ici."
+},
+{
+"ko": "뭐 하나만 봐도 될까요?",
+"fr": "Je peux regarder quelque chose, s'il vous plaît ?"
+},
+{
+"ko": "그럼요.",
+"fr": "Bien sûr."
+},
+{
+"ko": "됐습니다. 이 선은 저기 꽂으셔야죠.",
+"fr": "Voilà. Ça, vous devez le mettre là."
+},
+{
+"ko": "아니… 그게 다예요?",
+"fr": "Non… C'est tout ?"
+},
+{
+"ko": "괜찮습니다. 누구나 그래요… 거의 누구나요.",
+"fr": "Ce n'est rien. Ça arrive à tout le monde… ou presque."
+},
+{
+"ko": "presque = 거의",
+"fr": "Ce n'est rien. Ça arrive à tout le monde… ou presque."
+},
+{
+"ko": "첫 출근, 첫 카푸치노"
+},
+{
+"ko": "카미유가 일하는 카페, A 의 첫 출근날. 커피는 매일 만든다던 A 가 우유 스팀 버튼을 세게 눌러 우유가 사방에 튄다 — 그 카푸치노를 손님이 기다리고 있었다"
+},
+{
+"ko": "카페 카운터 안"
+},
+{
+"ko": "faire(faire·je fais·t'as fait)·mettre(tu mets·je mets) 현재·복합과거, 부분관사 du café"
+},
+{
+"ko": "너 커피 자주 만들어?",
+"fr": "Tu fais du café souvent ?"
+},
+{
+"ko": "tu fais = 너는 만들어 · du café = 커피",
+"fr": "Tu fais du café souvent ?"
+},
+{
+"ko": "응, 나 매일 만들어.",
+"fr": "Ouais, je fais ça tous les jours."
+},
+{
+"ko": "je fais = 나는 만들어 · tous les jours = 매일",
+"fr": "Ouais, je fais ça tous les jours."
+},
+{
+"ko": "물론. 우유를 거기에 넣어.",
+"fr": "Bien sûr. Tu mets le lait là."
+}
+]

@@ -1,0 +1,222 @@
+[
+{
+"ko": "laisse tomber = 잊어버려",
+"fr": "Laisse tomber, je conduis."
+},
+{
+"ko": "요거트 견적서"
+},
+{
+"ko": "재택근무 중 고객사와 화상 회의. 납기 협상 중에 룸메이트 테오가 요거트를 따지러 카메라 앞에 나타난다"
+},
+{
+"ko": "셰어하우스 방·화상 회의"
+},
+{
+"ko": "회의·영업 어휘(ordre du jour·devis·délai·livraison·télétravail·partager l'écran·tableau·concurrent·tarif·augmentation·direction), 새 문법 없음"
+},
+{
+"ko": "안녕하세요. 회의 안건부터 시작할까요?",
+"fr": "Bonjour. On commence par l’ordre du jour ?"
+},
+{
+"ko": "ordre du jour = 회의 안건",
+"fr": "Bonjour. On commence par l’ordre du jour ?"
+},
+{
+"ko": "물론이죠. 견적서랑 납기 이야기하죠.",
+"fr": "Bien sûr. On parle du devis et du délai de livraison."
+},
+{
+"ko": "bien sûr = 물론 · devis = 견적서 · délai = 기한 · livraison = 배송",
+"fr": "Bien sûr. On parle du devis et du délai de livraison."
+},
+{
+"ko": "죄송, 화면 공유할게요. 여기 표입니다.",
+"fr": "Pardon, je partage l’écran. Voilà le tableau."
+},
+{
+"ko": "pardon = 죄송 · partager l’écran = 화면 공유 · voilà = 여기 · tableau = 표",
+"fr": "Pardon, je partage l’écran. Voilà le tableau."
+},
+{
+"ko": "감사합니다. 요금이 경쟁사 대비 좀 높네요.",
+"fr": "Merci. Le tarif est un peu haut face au concurrent."
+},
+{
+"ko": "tarif = 요금 · concurrent = 경쟁사",
+"fr": "Merci. Le tarif est un peu haut face au concurrent."
+},
+{
+"ko": "점진적 인상으로 논의할 수 있습니다.",
+"fr": "On peut discuter une augmentation progressive."
+},
+{
+"ko": "augmentation = 인상",
+"fr": "On peut discuter une augmentation progressive."
+},
+{
+"ko": "기한이 본사 입장에선 여전히 너무 깁니다.",
+"fr": "Le délai reste trop long pour la direction."
+},
+{
+"ko": "direction = 본사·경영진",
+"fr": "Le délai reste trop long pour la direction."
+},
+{
+"ko": "재택근무라 빠르게 조정 가능합니다. 줄일 수 있어요.",
+"fr": "En télétravail, on s’adapte vite. On peut raccourcir."
+},
+{
+"ko": "télétravail = 재택근무",
+"fr": "En télétravail, on s’adapte vite. On peut raccourcir."
+},
+{
+"ko": "확실하세요? 확인이 필요합니다.",
+"fr": "Vous êtes sûrs ? On a besoin de confirmation."
+},
+{
+"ko": "{name}! 또 내 요거트 먹었어!",
+"fr": "{name} ! T’as encore mangé mon yaourt !"
+},
+{
+"ko": "테오, 회의 중이야! 나가!",
+"fr": "Théo, je suis en réunion ! Sors !"
+},
+{
+"ko": "미안… 근데 마지막 거였어.",
+"fr": "Pardon… mais c’était le dernier."
+},
+{
+"ko": "아… 그 유명한 요거트군요. 기록할게요.",
+"fr": "Ah… le fameux yaourt. C’est noté."
+},
+{
+"ko": "자, 다시 하죠. 견적서 확정인가요?",
+"fr": "Bon, on reprend. Le devis est validé ?"
+},
+{
+"ko": "네, 새 기한으로. 그리고 요거트는 멀리 두세요.",
+"fr": "Oui, avec le nouveau délai. Et gardez le yaourt loin."
+},
+{
+"ko": "첫 출근 출입증"
+},
+{
+"ko": "첫 출근 날. 인사 담당자에게 출입증과 계약 조건을 듣고 옆자리 동료와 구내식당에 가는데, 출입증이 안 열려 문 사이에 갇히고 경보까지 울린다"
+},
+{
+"ko": "회사 로비·구내식당 앞"
+},
+{
+"ko": "입사·사무실 어휘(badge·cantine·contrat·période d'essai·congés·horaires·flexible·ticket-restaurant·collègue·mot de passe·intranet·ordinateur·alarme·stagiaire), 새 문법 없음"
+},
+{
+"ko": "환영해요! 출입증이랑 계약서요.",
+"fr": "Bienvenue ! Ton badge et ton contrat."
+},
+{
+"ko": "badge = 출입증 · contrat = 계약서",
+"fr": "Bienvenue ! Ton badge et ton contrat."
+},
+{
+"ko": "정말 고마워요. 오늘부터요?",
+"fr": "Merci beaucoup. C'est pour aujourd'hui ?"
+},
+{
+"ko": "merci = 고마워요",
+"fr": "Merci beaucoup. C'est pour aujourd'hui ?"
+},
+{
+"ko": "네. 수습 기간 두 달, 유연 근무.",
+"fr": "Oui. Période d'essai de deux mois, horaires flexibles."
+},
+{
+"ko": "période d'essai = 수습 기간 · horaires flexibles = 유연 근무시간",
+"fr": "Oui. Période d'essai de deux mois, horaires flexibles."
+},
+{
+"ko": "완전 좋다! 휴가는요?",
+"fr": "Trop bien ! Et les congés ?"
+},
+{
+"ko": "trop bien = 완전 좋다 · congés = 휴가",
+"fr": "Trop bien ! Et les congés ?"
+},
+{
+"ko": "스물다섯 날. 식권도요. 인트라넷 비밀번호.",
+"fr": "Vingt-cinq jours. Ticket-restaurant aussi. Mot de passe pour l'intranet."
+},
+{
+"ko": "ticket-restaurant = 식권 · mot de passe = 비밀번호 · intranet = 인트라넷",
+"fr": "Vingt-cinq jours. Ticket-restaurant aussi. Mot de passe pour l'intranet."
+},
+{
+"ko": "안녕, 나 네 동료야. 구내식당 갈까?",
+"fr": "Salut, je suis ton collègue. On va à la cantine ?"
+},
+{
+"ko": "collègue = 동료 · cantine = 구내식당",
+"fr": "Salut, je suis ton collègue. On va à la cantine ?"
+},
+{
+"ko": "응, 근데 내 출입증 아직 안 돼?",
+"fr": "Ouais, mais mon badge marche pas encore ?"
+},
+{
+"ko": "badge = 출입증",
+"fr": "Ouais, mais mon badge marche pas encore ?"
+},
+{
+"ko": "솔직히, 걱정 마. 항상 돼.",
+"fr": "Franchement, t'inquiète. Ça marche toujours."
+},
+{
+"ko": "franchement = 솔직히",
+"fr": "Franchement, t'inquiète. Ça marche toujours."
+},
+{
+"ko": "확실해? 경보 울릴까 봐 무서워.",
+"fr": "T'es sûr ? J'ai peur de l'alarme."
+},
+{
+"ko": "alarme = 경보",
+"fr": "T'es sûr ? J'ai peur de l'alarme."
+},
+{
+"ko": "가, 지나가. 오 안 돼, 끼었어!",
+"fr": "Vas-y, passe. Oh non, t'es coincé !"
+},
+{
+"ko": "coincé = 끼다",
+"fr": "Vas-y, passe. Oh non, t'es coincé !"
+},
+{
+"ko": "경보 울려요! 잠깐, 제가 끌게요.",
+"fr": "L'alarme sonne ! Attendez, je coupe."
+},
+{
+"ko": "진짜? 첫날인데 벌써 문 사이에 갇혔어.",
+"fr": "Sérieux ? Premier jour et déjà coincé entre les portes."
+},
+{
+"ko": "coincé = 갇히다",
+"fr": "Sérieux ? Premier jour et déjà coincé entre les portes."
+},
+{
+"ko": "미안해요, 인턴 출입증… 제가 깜빡했어요.",
+"fr": "Désolée, le badge des stagiaires… j'ai oublié."
+},
+{
+"ko": "stagiaire = 인턴 · badge = 출입증",
+"fr": "Désolée, le badge des stagiaires… j'ai oublié."
+},
+{
+"ko": "완전 웃기다. 자, 이제 구내식당 가자.",
+"fr": "Trop drôle. Allez, on va à la cantine maintenant."
+},
+{
+"ko": "trop = 완전 · cantine = 구내식당",
+"fr": "Trop drôle. Allez, on va à la cantine maintenant."
+}
+]

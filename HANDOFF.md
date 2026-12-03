@@ -5,7 +5,7 @@
 - **12-02 저녁 학습자 이름 Alex·Stella(전 언어, uk 공지)**: L0 f209·f210(출신 문장 2개) → 「Je m'appelle Alex.」·「Moi, c'est Stella.」(id 그대로). 이름을 안 정한 학습자의 `{name}` = Alex(남)/Stella(여)(`LearnerPrefs.defaultName`), 이름 입력 예시·회화 작성 규칙(dialogue_fr.md·GROK_WRITE_fr.md)도 같게. 옛 회화 대사는 그대로.
 - 자료 `assets/data/sentences/fr_l0_sentences.json`(219문장, id `f001`~ — 기록·음성 키라 바꾸지 말고 더할 때는 뒤에 붙임) · 원고 `data/review/l0/fr_l0_draft.txt`(프랑스어|독음|뜻). L0 낱말 59개(대사 전체 기준 1~59위) 모두 나옴.
 - 세션이 한 번 훑어 고친 것 4곳(독음 3·뜻 1). 원어민·Gemini·Grok 검수는 없음. 실기기 화면은 안 봄(테스트 4개).
-- 음성: 서버 음성 목록에서 편 id 가 `l0_` 로 시작하는 줄을 문장 글자로 찾아 있으면 녹음, 없으면 기기 TTS(`DialogueAudio.sentenceLine`·`speakSentence`). 녹음 219문장은 uk 가 12-02 밤 음성 묶음에 넣음 — 올라온 뒤 실제 재생은 아직 확인 못 함.
+- 음성: 서버 음성 목록에서 편 id 가 `l0_` 로 시작하는 줄을 문장 글자로 찾아 있으면 녹음, 없으면 기기 TTS(`DialogueAudio.sentenceLine`·`speakSentence`). **녹음 12-03 끝**(uk 「지금 시작」 09:53~10:45): 편 `l0_day01`~`l0_day11`(하루 20), 키 `audio/fr/l0_dayNN/<턴>_<m|f>.mp4`, 438조각 중 430줄 올림. 재생성 2회(`TTS_TRIES=2`) 뒤에도 군말이 붙은 8줄은 빼서 기기 음성으로 읽힘(목록 `~/tts_work/fr/l0/wav/qa.json` 의 ok=false·extra=true), 군말 없는 미달 2줄은 가장 나은 판. 다시 돌리기 `python3 tools/tts/l0_ep.py` → `TTS_TRIES=2 ~/venvs/th/bin/python tools/tts/run_all.py ~/tts_work/fr/l0 6 l0_`(`done.txt` 를 지워야 다시 함). 앱에서 실제 재생은 아직 확인 못 함.
 - 그림: 그리지 않음(사용자가 fr 창에서 직접 말할 때까지).
 - 열람 기록 `l0/day<일차>` free 11개 → `tool/usage_catalog.json` 91개(free 42·pro 49).
 

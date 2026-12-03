@@ -9,8 +9,8 @@ D = json.load(open(sys.argv[1], encoding='utf-8'))
 PICK = 'p2500'
 M = {m['key']: m for m in D['modes']}[PICK]; E_ = M['ends']; N = M['n']; TOT = M['total']; F = D['f']; W = D['words']
 END = E_['L4']
-LV = ['L0', 'L1', 'L2', 'L3', 'L4']; col = {'L0A': 'c0', 'L0B': 'c1', 'L0': 'c0', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', '밖': 'c4'}
-RNG = {'L0': (1, E_['L0B']), 'L1': (E_['L0B'] + 1, E_['L1']), 'L2': (E_['L1'] + 1, E_['L2']), 'L3': (E_['L2'] + 1, E_['L3']), 'L4': (E_['L3'] + 1, END)}
+LV = ['L0', 'L1', 'L2', 'L3', 'L4']; col = {'L0': 'c0', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', '밖': 'c4'}
+RNG = {'L0': (1, E_['L0']), 'L1': (E_['L0'] + 1, E_['L1']), 'L2': (E_['L1'] + 1, E_['L2']), 'L3': (E_['L2'] + 1, E_['L3']), 'L4': (E_['L3'] + 1, END)}
 HID = {'putain', 'merde', 'foutre', 'con', 'conne', 'connard', 'connasse', 'cul', 'bordel', 'pute', 'chier', 'salope', 'enculé', 'niquer', 'bite', 'couille', 'branler', 'pédé', 'enfoiré', 'bâtard', 'emmerder', 'chiant', 'gueule'}
 EXC = {i + 1: '비속어로 제외' for i, w in enumerate(W) if w[0] in HID}
 EXC.update({i + 1: '음향 자막으로 제외' for i, w in enumerate(W) if w[0] == 'musique'})
@@ -62,12 +62,11 @@ ctab = ''.join(f'<tr><th><span class="dot {col[r["level"]]}"></span>{r["level"]}
 out_ = next((r for r in M['rows'] if r['level'] == '밖'), None)
 if out_: ctab += f'<tr><th><span class="dot c4"></span>학습범위 제외</th><td>{nf(out_["from"])}~{nf(out_["to"])}위</td><td>{nf(out_["words"])}</td><td>{out_["share"]}%p</td><td>{out_["cum"]}%</td><td>{out_["per100"]}</td><td class="grp">{out_["known"]}%</td></tr>'
 cmp_ = ''.join('<tr' + (' class="sel"' if m['key'] == PICK else '') + f'><th>{e(m["label"])}{"<span class=sub>확정한 안</span>" if m["key"] == PICK else ""}</th>'
-               + ''.join(f'<td>{nf(m["ends"][k]) if m["ends"][k] else "—"}</td>' for k in ('L0A', 'L0B', 'L1', 'L2', 'L3', 'L4')) + '</tr>' for m in D['modes'])
+               + ''.join(f'<td>{nf(m["ends"][k]) if m["ends"][k] else "—"}</td>' for k in ('L0', 'L1', 'L2', 'L3', 'L4')) + '</tr>' for m in D['modes'])
 fq = lambda a, b: f'{nf(F[a - 1])}~{nf(F[b - 1])}번'
 FEAT = [
-    ('L0A', 'c0', '말의 뼈대', f'관사·대명사·부정·전치사와 être · avoir · aller · faire · pouvoir · dire. 문장마다 나오는 말입니다. 낱말 하나가 {fq(1, E_["L0A"])} 나옵니다.', 'le · de · je · ce · être · pas · avoir · tu · aller · faire'),
-    ('L0B', 'c1', '뼈대 마무리', '묻는 말 qui, 바라고 아는 말 vouloir · savoir, 대답 non · bien · si. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다.', 'qui · vouloir · non · dans · savoir · son · nous · bien · si'),
-    ('L1', 'c2', '기본 동사·형용사', f'날마다 쓰는 동사와 가족·시간·수, 묻는 말(où · quand · comment), 맞장구(voilà · ok · désolé). {fq(E_["L0B"] + 1, E_["L1"])}.', 'parler · prendre · penser · regarder · petit · vie · mère · famille · musique · essayer'),
+    ('L0', 'c0', '말의 뼈대', f'관사·대명사·부정·전치사와 être · avoir · aller · faire · pouvoir · dire, 묻는 말 qui, 바라고 아는 말 vouloir · savoir, 대답 non · bien · si. 문장마다 나오는 말이고 「자주 쓰는 문장」으로 배웁니다. 낱말 하나가 {fq(1, E_["L0"])} 나옵니다.', 'le · de · je · ce · être · pas · avoir · tu · aller · faire · qui · vouloir · savoir'),
+    ('L1', 'c2', '기본 동사·형용사', f'날마다 쓰는 동사와 가족·시간·수, 묻는 말(où · quand · comment), 맞장구(voilà · ok · désolé). {fq(E_["L0"] + 1, E_["L1"])}.', 'parler · prendre · penser · regarder · petit · vie · mère · famille · musique · essayer'),
     ('L2', 'c3', '생활 낱말', f'집·일·돈·몸·마음을 말하는 낱말과 구어 표현, 날·주·모임. {fq(E_["L1"] + 1, E_["L2"])}.', 'dormir · semaine · chef · préparer · fête · prix · soirée · journal · surprise · détester'),
     ('L3', 'c5', '장면 낱말', f'직업·사건·성격·감정을 말하는 낱말과 장면마다 다른 물건 이름. {fq(E_["L2"] + 1, E_["L3"])}이라 한 편에 한두 번만 나옵니다.', 'cuisine · radio · chanson · professeur · voisin · colère · métier · fumer · chanter · traverser'),
     ('L4', 'c6', '분야 낱말', f'여행·집·몸·일 같은 분야에 들어가야 쓰는 낱말. {fq(E_["L3"] + 1, END)}뿐이라 순위가 우연에 가깝습니다.', 'habiter · étranger · montagne · bouteille · gare · week-end · repas · invité · réparer · rassurer'),
@@ -96,8 +95,8 @@ def chart(x0, cuts, cols, lab):
     for xt in (x0 + 1, 1000, 2000, XM):
         if xt > x0: o += f'<text x="{X(xt):.1f}" y="{H - 12}" class="ax" text-anchor="middle">{nf(xt)}위</text>'
     return o + '</svg>'
-legend = '<div class="leg">' + ''.join(f'<span><span class="dot {col[k]}"></span>{k if k != "밖" else "학습범위 제외"}</span>' for k in ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4', '밖']) + '</div>'
-g1 = chart(0, [E_['L0A'], E_['L0B']], ['c0', 'c1', 'c4'], 'L0 포함'); g2 = chart(E_['L0B'], [E_['L1']], ['c2', 'c4'], 'L0 제외'); g3 = chart(E_['L1'], [E_['L2'], E_['L3'], END], ['c3', 'c5', 'c6', 'c4'], 'L0·L1 제외')
+legend = '<div class="leg">' + ''.join(f'<span><span class="dot {col[k]}"></span>{k if k != "밖" else "학습범위 제외"}</span>' for k in ['L0', 'L1', 'L2', 'L3', 'L4', '밖']) + '</div>'
+g1 = chart(0, [E_['L0']], ['c0', 'c4'], 'L0 포함'); g2 = chart(E_['L0'], [E_['L1']], ['c2', 'c4'], 'L0 제외'); g3 = chart(E_['L1'], [E_['L2'], E_['L3'], END], ['c3', 'c5', 'c6', 'c4'], 'L0·L1 제외')
 
 def tiles(a, b):
     o = ''
@@ -105,7 +104,7 @@ def tiles(a, b):
         w = W[k - 1]; x = EXC.get(k)
         o += f'<li{" class=x" if x else ""}><span class="rk">{k}</span><span class="vi" lang="fr">{e(w[0])}</span><span class="ko">{e(x or w[1])}</span></li>'
     return o
-GR = [('L0A', 1, E_['L0A']), ('L0B', E_['L0A'] + 1, E_['L0B'])] + [(l, *RNG[l]) for l in LV[1:]]
+GR = [(l, *RNG[l]) for l in LV]
 lists = ''.join(f'<details class="lv"><summary><span class="dot {col[n]}"></span><b>{n}</b><span class="sm">{nf(a)}~{nf(b)}위 · 학습 {nf(sum(1 for k in range(a, b + 1) if k not in EXC))}개</span></summary><ul class="tiles">{tiles(a, b)}</ul></details>' for n, a, b in GR)
 lists += f'<details class="lv"><summary><span class="dot c4"></span><b>학습범위 제외</b><span class="sm">{nf(END + 1)}~{nf(len(W))}위 · {nf(len(W) - END)}개</span></summary><ul class="tiles">{tiles(END + 1, len(W))}</ul></details>'
 nex = sum(1 for k in EXC if k <= END)
@@ -128,7 +127,7 @@ page = f'''<!DOCTYPE html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
 {style}</head><body><main>
 <header><h1>프랑스어 절벽구간과 진행률</h1>
-<p class="mut">{now} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~{E_["L0B"]}위 · L1 ~{E_["L1"]} · L2 ~{E_["L2"]} · L3 ~{E_["L3"]} · L4 ~{nf(END)}위, 원형 낱말 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 65편입니다.</p></header>
+<p class="mut">{now} 기준입니다. 확정한 절벽구간 다섯 단계(L0 1~{E_["L0"]}위 · L1 ~{E_["L1"]} · L2 ~{E_["L2"]} · L3 ~{E_["L3"]} · L4 ~{nf(END)}위, 원형 낱말 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 65편입니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{''.join(drow(l) for l in LV)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">옛 회화 65편은 장면을 먼저 정하고 쓴 것입니다. 대부분 L4에 두고, 쓸 만한 편만 L1~L3에 남겼습니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3는 절벽구간 낱말에 맞춰 새로 씁니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐입니다. 새 회화는 아직 쓰지 않았습니다.</p></section>
@@ -145,13 +144,13 @@ page = f'''<!DOCTYPE html>
 {bars}
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>전체 누적</th><th>낱말 100개당 %p</th><th class="grp">지금 회화 65편에서 아는 낱말(누적)</th></tr></thead><tbody>{ctab}</tbody></table></div>
 <h2 style="margin-top:22px">견주어 본 안</h2>
-<div class="tw"><table id="cmp"><thead><tr><th>안</th><th>L0A 끝</th><th>L0B 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L4 끝</th></tr></thead><tbody>{cmp_}</tbody></table></div>
+<div class="tw"><table id="cmp"><thead><tr><th>안</th><th>L0 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L4 끝</th></tr></thead><tbody>{cmp_}</tbody></table></div>
 <p class="mut" style="margin-top:8px">「대사 전체 = 100%」는 뺀 이름·조각까지 분모에 넣은 것이고, 빈도표가 {nf(len(W))}위(누적 {D["tableCum"]}%)에서 끝나 뒤 구간이 정해지지 않습니다. 「60·70·80%」는 L0·L1을 뺀 나머지의 60·70·80%에서 L2·L3·L4를 끊는 12월 1일 방식입니다.</p>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frow}</tbody></table></div>
-<p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 학습 범위는 1~{nf(END)}위이고, 그 뒤는 학습범위 제외입니다.</p>
-<p class="mut" style="margin-top:6px">끊는 법(it·es·pt·ru 와 같은 조건): L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%. 감탄사 10개(oh · ah · hein · ben · eh · hé · euh · chut · aïe · hélas)는 모집단에서 뺐습니다. 빈도표가 2,502개까지라 감탄사를 빼면 모집단은 2,500이 아니라 {nf(N)}개입니다. 전체 = 이름과 사전 밖 말을 뺀 상위 {nf(N)}개의 등장 횟수 합.</p></section>
+<p class="mut" style="margin-top:10px">학습 범위는 1~{nf(END)}위이고, 그 뒤는 학습범위 제외입니다.</p>
+<p class="mut" style="margin-top:6px">끊는 법(it·es·pt·ru 와 같은 조건): L0는 전체의 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3 · L4는 L0 · L1을 뺀 나머지의 60 · 70 · 80%. 감탄사 10개(oh · ah · hein · ben · eh · hé · euh · chut · aïe · hélas)는 모집단에서 뺐습니다. 빈도표가 2,502개까지라 감탄사를 빼면 모집단은 2,500이 아니라 {nf(N)}개입니다. 전체 = 이름과 사전 밖 말을 뺀 상위 {nf(N)}개의 등장 횟수 합.</p></section>
 <section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{g1}{legend}</div></section>
-<section><h2>그래프 2 — L0 제외, {E_["L0B"] + 1}위부터 남은 낱말로</h2><div class="fig">{g2}{legend}</div></section>
+<section><h2>그래프 2 — L0 제외, {E_["L0"] + 1}위부터 남은 낱말로</h2><div class="fig">{g2}{legend}</div></section>
 <section><h2>그래프 3 — L0 · L1 제외, {E_["L1"] + 1}위부터 남은 낱말로</h2><div class="fig">{g3}{legend}</div>
 <p class="mut" style="margin-top:8px">가로축은 빈도표가 있는 {nf(N)}위까지입니다(베트남어 페이지는 3,000위까지). 그 뒤의 등장 횟수는 원본이 남아 있지 않습니다.</p></section>
 <section><h2>낱말 목록 — {nf(END)}위가 기준</h2>

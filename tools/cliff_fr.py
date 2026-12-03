@@ -33,7 +33,7 @@ def levels(total, vi=False, n=None):
         l2, l3 = ends(rest, l1, [30, 60])
         tail = [l2, l3, min(l3 + 1200, n) if l3 else None]
     else: tail = ends(rest, l1, [60, 70, 80])
-    return {k: (v if v and v <= n else None) for k, v in zip(['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4'], [a, b, l1] + tail)}
+    return {k: (v if v and v <= n else None) for k, v in zip(['L0', 'L1', 'L2', 'L3', 'L4'], [b, l1] + tail)}   # L0A·L0B 는 L0 하나로(사용자 2026-12-03) — L0 끝 = 전체의 60%
 
 MODES = [('all', '대사 전체 = 100% · 60·70·80%', None, False), ('allv', '대사 전체 = 100% · vi 끊는 법(베트남어 전용)', None, True),
          ('p2000', '상위 2,000개 = 100% · 60·70·80%', 2000, False), ('p2000v', '상위 2,000개 = 100% · vi 끊는 법(베트남어 전용)', 2000, True),

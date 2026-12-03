@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""회화 편 JSON 검사기(프랑스어앱). 규칙 tools/prompts/dialogue_fr.md. 오류가 있으면 종료 코드 1.
+"""회화 편 JSON 검사기(프랑스어앱). 옛 편(R0~R5) 꼴 검사 — 섀도잉 회화(tools/prompts/dialogue_fr.md)의 새 꼴은 아직 검사하지 않는다. 오류가 있으면 종료 코드 1.
   python3 tools/check_dialogues.py [편.json ...]   (없으면 R*/ 전부)"""
 import glob, json, re, sys
 from collections import Counter, defaultdict

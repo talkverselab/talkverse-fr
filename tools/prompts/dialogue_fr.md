@@ -1,54 +1,74 @@
-# 회화 초안 규칙 — 프랑스어앱 (2026-11-07, 사용자 지시로 Claude 초안 작성)
+# 섀도잉 회화 작성 프롬프트 — 프랑스어 (2026-12-03 처음부터 새로 씀)
 
-**작성 모델 = Opus**(사용자 지시 2026-11-08 — 앱 빌드 전략은 Fable, 회화는 Opus). 공통 원칙 https://talkverse.uk/talkverse/dialogue-rules/ · 프랑스어 특이점 `docs/DIALOGUE_RULES.md`. 초안은 뒤에 Grok 재작성을 거친다.
+한국인 학습자가 **듣고 → 읽고 → 보면서 따라 말하고 → 안 보고 따라 말하고 → 녹음해 견주는** 섀도잉용 프랑스어 회화를 쓴다.
+한 편 = 한 장면 = 하루치 훈련. 이 파일 하나가 규칙 전부다(쓰는 모델과 무관). 편별 지시는 맨 아래 「편 지시문」 틀에 채워 함께 준다.
+공통 원칙 https://talkverse.uk/talkverse/dialogue-rules/ 과 프랑스어 특이점 `docs/DIALOGUE_RULES.md` 는 그대로 따른다. 모든 문장은 자체 작문 — 책·작품·자막의 문장을 옮기지 않는다.
 
-## 톤
-- 학습자가 외우고 싶은 한 줄이 편마다 있어야 한다. 킥(웃음·놀람)은 편마다 1회, 현실에서 일어날 법한 사고로.
-- 프랑스 사람이 지금 실제로 하는 말. 교과서체·번역투·설명 대사·다짐이나 감사로 끝내기 금지. 구어 그대로: `ne` 빠짐(`j'sais pas`는 `je sais pas`로 적는다), `ouais`, `t'as`, `y a`.
-- 연애 = 썸·플러팅까지. 설렘과 여백(말끝 흐리기, 침묵 `…`, 여운). 여성이 먼저 다가가는 편을 더 많이. 편마다 심쿵 한 줄(웃음 킥과 다른 턴). 수위 iOS 12+(술·질투·가벼운 욕은 `flags`).
-- SNS·DM·언어교류앱·단톡 장면을 많이. 출처·작품명·실존 인물 금지, 실존 브랜드 최소. 전부 자체 작문.
+## 1. 한 편의 모양
+- **두 사람의 미니 장면**(셋째 인물은 꼭 필요할 때만). 제목이 곧 상황 한 줄이다 — 제목만 보고도 누가 어디서 무슨 일인지 알 수 있게.
+- **작은 갈등이나 어긋남 → 타협·반전 → 한 줄 마무리.** 감정이 분명해야 한다(설렘·짜증·말다툼·비꼼·실망·안도). 다짐·감사·교훈으로 끝내지 않는다.
+- **턴 길이를 섞는다**: 한두 낱말 맞장구·되묻기(`Ah bon ?` `Sérieux ?`)와 두세 문장짜리 긴 턴이 번갈아 나오게. 같은 길이의 턴이 줄지어 서면 따라 말하기가 단조롭다. 한 턴은 1~3문장.
+- **따라 말하기 좋게**: 한 문장은 한 숨에 말할 수 있는 길이로 쉼표·접속사에서 끊기게 쓴다. 숫자는 글자로(`dix`), 약어·기호·괄호 지문은 본문에 쓰지 않는다. 말줄임표는 편당 두 번까지.
+- **두 사람 말 모두 훈련 대상**이다. 학습자 A 의 줄만 쉽고 상대 줄만 어렵게 쓰지 않는다.
 
-## 구조
-| 구간 | 편 | 턴 | 턴당 단어 |
-|---|---|---|---|
-| R1 | survival s1~s3 · 주제별 a1~a6 short · b1~b6 long · c1~c4 chat | 6~8 | short/survival 2~9 · long 2~10 · chat 1~7 |
-| R2 | 주제별 b1~b8 (register 다양, 채팅 1~2편 포함 가능) | 8~12 | 1~14 |
-| R3 | 주제별 b1~b6 | 12~16 | 1~18 |
+## 2. 레벨별 크기
+낱말 순위는 `data/cliff/fr_lemma_freq.csv`(원형 기준, 확정 구간 L0 39위 · L1 198위 · L2 718위 · L3 932위).
 
-- R1 에서 1단어 단답 금지(chat·반전 턴·마지막 펀치라인 제외). 턴은 1~2문장.
-- 어휘: R1 은 순위 491위 안 단어 위주 + 장면 단어 편당 3~4개까지(`note` 에 뜻), R2 는 1,000위 안 위주, R3 은 2,500위 안 위주. 순위표 `assets/data/vocab/lemmas_fr.csv`.
-- 반전: 편마다 `twist`(턴 번호, 후반부) + `twist_type` = chaos·slip·reveal·emotion·ignore. **주제별 chaos 30% 이상.** ignore(읽씹)는 채팅 편에서.
-- 말투: 낯선 사이·가게·일 = vous(한국어 존댓말), 친구·연인 = tu(반말). 가까워지는 전환 장면도 넣는다. `register` = polite·casual·chat·mixed.
+| 레벨 | 턴 | 총 낱말 | 한 턴 낱말 | 핵심 표현 | 쓸 수 있는 낱말·문법 |
+|---|---|---|---|---|---|
+| L1 | 8~10 | 60~90 | 1~12 | 3~4 | 198위 안 + 장면 낱말 4개까지. tu·단수·on, 현재·복합과거·aller+원형·je voudrais |
+| L2 | 10~13 | 100~140 | 1~18 | 4~5 | 718위 안 + 장면 낱말 4개까지. qui·que 관계절, vous 장면 가능 |
+| L3 | 12~16 | 150~200 | 1~25 | 5~7 | 932위 안 + 장면 낱말 4개까지. 복수·nous, 반과거, il faut que 덩어리 |
 
-## 인물
-A = 학습자, `{name}`·`{country}`·`{city}` 변수만, 국적 고정 금지. 학습자 이름이 대사에 글자로 나와야 하면 Alex(남)·Stella(여)만 쓴다 — 한국 이름 금지, 「Je viens de Corée」 같은 출신 문장 금지(사용자 2026-12-02, 전 언어). 성별은 남녀 모두 가능하다.
-- Camille(카미유, 여): 재치·직설, 카페 일, 영화 좋아함 — 주 무대 friends·culture
-- Léa(레아, 여): 미대생, 몽상가, 먼저 설레고 먼저 들킴 — 주 무대 love·study
-- Hugo(위고, 남): 느긋한 요리사 지망생, 농담 많음 — 주 무대 life·love(일부)·work
-- Théo(테오, 남): 솔직·직진, 셰어하우스 룸메이트, 자전거 — 주 무대 life·travel
-- 점원·역무원·상사 같은 조연은 C·D 로, 이름 없이 역할명(`speakers` 값은 한국어 역할명 가능, 예 "Serveuse").
-- 콜백: 앞 편 대사를 뒤 편에서 되살리면 `tags` 에 `callback:<편id>`.
+- 편에 나오는 서로 다른 낱말의 **90% 이상이 그 레벨까지의 낱말**이어야 하고, 그 레벨에서 새로 배우는 낱말을 L1·L2 는 3개 이상, L3 는 4개 이상 넣는다.
+- 편 지시문의 「넣을 낱말」은 반드시 실제 문장에 넣는다(레벨 낱말을 회화 전체로 95% 만나게 하려는 목록이다).
 
-## 성별 일치
-A 의 말이나 A 를 가리키는 말이 학습자 성별로 바뀌면(`content/contente`, `tu es prêt/prête`) 그 턴의 `fr`·`rd`·`ko` 는 남성형으로 쓰고 `fr_f`·`rd_f` 에 여성형을 적는다. 되도록 그런 문장을 피한다.
+## 3. 핵심 표현
+- 편마다 표의 개수만큼. **대화 안에 흩어 놓는다**(한 턴에 둘까지, 첫 턴과 마지막 턴에 몰지 않는다).
+- 고르는 기준: 그 장면에서 프랑스 사람이 실제로 쓰는 덩어리 — 관용 응답(`Ça marche.`), 동사 덩어리(`avoir envie de`), 구어 낱말(`du coup`) 을 섞는다. 낱말 하나짜리는 편당 둘까지.
+- 풀이는 두 줄: `ko` = 한국어 뜻과 언제 쓰는지 한 줄, `fr` = **쉬운 프랑스어 뜻풀이** 한 줄(L1 은 198위 안 낱말로 여섯 낱말 이내, 못 쓰겠으면 비운다). 문법 용어로 설명하지 않는다.
 
-## 감정 (2026-11-07 사용자 지시 — 이후 쓰는 회화부터)
-턴마다 음성을 고려한 `emotion` 을 넣는다. 한 턴에서 감정이 바뀌면 `segs`(`[["surprised","Quoi ?"],["gentle","Bon, on y va."]]`)로 나누고, 이어 붙이면 `fr` 과 같아야 한다. 값은 neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle. neutral 만 쓰지 말 것.
+## 4. 말투·인물
+- 지금 프랑스 20~30대가 실제로 하는 구어. `ne` 빠짐(`je sais pas`), `ouais`, `t'as`, `y a`, 감탄사, 되묻기, 부가 물음(`…, non ?`). 교과서체·번역투·설명 대사 금지.
+- 친구·연인 = tu(한국어 반말), 가게·직장·낯선 사이 = vous(한국어 존댓말, 존댓말 장면에서는 `ne…pas` 를 살린다).
+- A = 학습자. 이름 자리는 `{name}`, 글자로 써야 하면 Alex(남)·Stella(여)만. 국적·출신 문장은 쓰지 않는다.
+- 상대: Camille(여, 재치·직설) · Léa(여, 몽상가, 먼저 설렘) · Hugo(남, 느긋, 농담) · Théo(남, 솔직·직진). 그 밖은 이름 없이 역할(`Serveuse`)로 C·D.
+- A 의 성별로 바뀌는 문장은 되도록 피하고, 꼭 필요하면 남성형으로 쓰고 `fr_f`·`rd_f` 에 여성형.
+- 연애는 썸·플러팅까지, 12세 등급. 실존 인물·작품·상표는 쓰지 않는다.
 
-## 독음 rd (모든 턴, 사람이 직접)
-실제 소리대로, 연음·연결·묵음 반영. j/je = 쥬, u = 위(t 뒤 뛰), -in/-ain = 앵, -an/-en = 앙, -on = 옹, 된소리 ㄲ·ㄸ·ㅃ·ㅆ, **r = ㄹ 로 통일**. t'inquiète = 땡끼에뜨. 지문(괄호)은 본문에 쓰지 말고 note 로. 예 `Je m'appelle` 쥬 마뻴 · `Tu viens d'où ?` 뛰 비앵 두? · `C'est ouvert` 쎄 우베르. 변수는 `{name}` 그대로. 쓸 수 있는 글자: 한글·숫자·공백·`,.!?…"·~-{}_()`.
+## 5. 턴마다 붙이는 것
+- `ko`: 턴별 자연스러운 한국어 의역(직역 아님, 반말·존댓말을 관계에 맞춤).
+- `rd`: 한글 독음, 실제 소리대로(연음·묵음 반영). j/je = 쥬, u = 위, -in/-ain = 앵, -an/-en = 앙, -on = 옹, r = ㄹ, 무기음은 된소리 ㄲ·ㄸ·ㅃ·ㅆ. 예 `Tu viens d'où ?` 뛰 비앵 두?
+- `emotion`: 음성용 감정 하나 — neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle. 한 턴에서 바뀌면 `segs`(`[["surprised","Quoi ?"],["gentle","Bon, viens."]]`, 이어 붙이면 `fr` 과 같게). neutral 만 쓰지 않는다.
+- `note`: 레벨 밖 장면 낱말의 뜻(`gratuit = 무료`). 없으면 비운다.
 
-## 구어 표현 풀 (편마다 `expressions` 에 2개 이상, 실제 문장에 들어 있어야 함)
-ouais · bah · ben · quoi · du coup · genre · en fait · carrément · trop · grave · t'inquiète · c'est bon · ça marche · vas-y · bref · n'importe quoi · sérieux · j'avoue · ça va · tranquille · franchement · tu vois · attends · tiens · allez · à plus · oh là là · mince · zut · c'est pas vrai · ça craint · nickel · bof · tant pis · c'est clair · pas de souci · pas de problème · d'accord · bien sûr · volontiers · ça te dit · on verra · je sais pas · comment ça · c'est quoi · pourquoi pas · pas mal · c'est mort · j'hallucine · la honte · stylé · chelou · ouf · relou · mdr · ptdr · stp · bisous · bonne journée · excusez-moi · pardon · s'il vous plaît · je vous en prie · de rien · à tout à l'heure · à demain · c'est gentil · tu rigoles · laisse tomber · ça m'est égal · je te jure · t'es sûr · c'est tout · voilà · en vrai
+## 6. 받아쓰기 문장
+편마다 `dictee` 에 **그 편에서 꼭 가져갈 문장 한두 개**의 턴 번호를 적는다. 3~10낱말, 핵심 표현이 들어 있고 혼자 떼어 놓아도 뜻이 통하는 문장. 주제 묶음(8~12편)마다 열 문장을 뽑아 받아쓰기로 쓴다.
 
-## JSON (배열로 모아 쓰면 `tools/split_batch.py` 가 나눈다)
+## 7. 답 형식 — JSON 하나만(설명 없이)
 ```json
-{"id":"r1_friends_a1","region":"R1","island":"friends","kind":"short",
- "title":"한국어 제목","emoji":"☕","scene":"장면 한 줄(한국어)","where":"장소",
+{"id":"l1_friends_01","level":"L1","part":"friends","title":"한국어 제목 = 상황 한 줄","where":"장소",
  "speakers":{"A":"{name}","B":"Camille"},"register":"casual",
- "twist":5,"twist_type":"chaos","flags":[],"purpose":["making_friends"],"domain":["friends"],
- "goal":"학습 목표 한 줄","expressions":["du coup","ouais"],"draft":true,
- "turns":[{"num":1,"speaker":"B","fr":"프랑스어","rd":"독음","ko":"한국어","note":"X = 뜻","tags":["expr:du coup"],"new":["새 단어 기본형"]}]}
+ "keys":[{"fr":"du coup","turn":3,"ko":"그래서, 그러니까 — 앞말을 받아 결론을 말할 때","def":"alors, donc"}],
+ "dictee":[3,7],
+ "turns":[{"num":1,"speaker":"B","fr":"프랑스어","rd":"독음","ko":"한국어","emotion":"cheerful","note":""}]}
 ```
-음성: 조연 목소리는 편에 `"cast":{"C":"man_m"}` 로 적고, `python3 tools/tts/plan_from_dialogue.py` 가 `emotion`·`segs` 로 감정 계획을 만든다. 성별판 턴에서 감정이 나뉘면 `segs_f`.
-채팅 편(kind chat) 턴: `"ui":"bubble"`, `"at":"21:03"`, 이모지·`"stamp":"😂"` 1~2개, 읽씹 턴은 `"read":false`. purpose: travel·exam_other·study_abroad·work_france·media·reading·love·making_friends. domain: life·friends·love·work·study·culture·travel.
+`part` = meet(인사·만남) · love(연애) · friends(친구) · hobby(취미·관심사) · work(학교·직장) · shop(가게·식당) · life(집·생활) · travel(길·여행).
+
+## 8. 쓰고 나서 스스로 확인
+턴·낱말 수가 표 안인가 · 긴 턴과 짧은 턴이 섞였나 · 핵심 표현이 `keys` 의 글자 그대로 그 턴에 있는가 · 넣을 낱말이 다 들어갔나 · 소리 내어 읽었을 때 숨이 차는 문장이 없는가 · 마지막 줄이 설명이 아니라 말인가.
+
+## 훈련 다섯 단계(앱 화면 — 회화가 이 순서로 쓰인다)
+1. **듣기**: 글 없이 2회 이상. 2. **읽기**: 대화문·핵심 표현·뜻. 3. **보면서 따라 말하기**: 소리와 동시에, 2회 이상.
+4. **안 보고 따라 말하기**: 소리만 듣고 동시에, 속도를 맞출 수 있을 때까지. 5. **녹음**: 글을 보고 읽어 녹음한 뒤 원음과 견준다.
+단계마다 다섯 칸까지 횟수를 센다.
+
+## 편 지시문 틀(편마다 채워서 이 파일 뒤에 붙인다)
+```
+편 id: l2_shop_04   레벨: L2   묶음: shop
+상황(제목): 산 지 하루 만에 고장 난 이어폰을 바꾸러 간다
+인물: A(학습자) · C 점원(여, vous)
+어긋남과 끝: 영수증이 없다 → 점원이 어제 본 손님이라 기억한다
+넣을 낱말: marcher, hier, changer, encore, sûr
+넣을 핵심 표현(있으면): ça arrive
+```

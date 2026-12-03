@@ -1,5 +1,12 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-11-28 세션 종료
 
+## 2026-12-03 대화 프롬프트를 섀도잉 기준으로 새로 씀(전자책 세션 전달 사용자 지시)
+
+- 옛 프롬프트 셋(`tools/prompts/dialogue_fr.md` 옛 내용 · `tools/prompts/grok_rewrite_fr.md` · `docs/GROK_WRITE_fr.md`)을 지우고 `tools/prompts/dialogue_fr.md` 하나로 처음부터 새로 씀. 한 편 = 두 사람 미니 장면, 긴 턴·짧은 턴 섞기, 핵심 표현(한국어 뜻 + 쉬운 프랑스어 뜻풀이), 턴별 의역, 받아쓰기 문장, 훈련 다섯 단계(듣기 → 읽기 → 보면서 → 안 보고 → 녹음). 편별 지시문 틀이 끝에 있음.
+- **세션이 정한 것(사용자 확인 전)**: 레벨별 크기(L1 8~10턴·60~90낱말, L2 10~13턴·100~140, L3 12~16턴·150~200), 묶음 여덟 가지, 편 수·낱말 목표·공통 원칙은 그대로 둠. uk 는 공통 틀을 정하지 않음(사용자 지시가 uk 에 없었음).
+- **아직 안 한 것**: 편 지시문 110개(L1 40 · L2 30 · L3 40) 채우기, 새 JSON 꼴(`keys`·`dictee`·`level`·`part`) 검사기와 앱 로더·다섯 단계 화면, Grok 도구(`tools/grok_write_run.sh`·`grok_apply.py`·`grok_brief.py`)는 지운 옛 규칙 파일과 줄 형식에 맞춰져 있어 Grok 재개 때 새 프롬프트에 맞게 고쳐야 함. Grok 은 여전히 멈춤(Claude 초안까지만).
+- 기준으로 삼은 자료는 저장소 밖에서 구성·방식만 참고했고 본문은 어디에도 옮기지 않음.
+
 ## 2026-12-02 L0 「자주 쓰는 문장」 — 앱에 넣음(사용자 「L0는 리뷰없이 바로 게시, 음성도 바로 반영」, uk 공지)
 - 화면 `lib/screens/l0_course_screen.dart`(홈 메뉴 「정규과정」 맨 위, 무료): 하루 20문장 × 11일, 2일차부터 맨 위 누적 복습(뜻 보고 말하기 → 뒤집기 → 아는 문장만 체크), 달성률·칭찬만. 기록 키 `l0_known_v1`·`l0_days_v1`·`l0_last_v1`·`l0_streak_v1`·`l0_best_v1`.
 - **12-02 저녁 학습자 이름 Alex·Stella(전 언어, uk 공지)**: L0 f209·f210(출신 문장 2개) → 「Je m'appelle Alex.」·「Moi, c'est Stella.」(id 그대로). 이름을 안 정한 학습자의 `{name}` = Alex(남)/Stella(여)(`LearnerPrefs.defaultName`), 이름 입력 예시·회화 작성 규칙(dialogue_fr.md·GROK_WRITE_fr.md)도 같게. 옛 회화 대사는 그대로.

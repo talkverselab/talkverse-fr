@@ -107,6 +107,7 @@ flutter:
     - assets/images/ipa/
     - assets/data/freq/
     - assets/data/sentences/
+    - assets/data/i18n/
     - assets/data/grammar/
     - assets/data/vocab/
     - assets/data/version.json

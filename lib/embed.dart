@@ -12,6 +12,7 @@ import 'data/db/seed_loader.dart';
 import 'data/purchase.dart';
 import 'screens/l0_course_screen.dart' show L0Data;
 import 'screens/main_screen.dart';
+import 'screens/ui_lang_select_screen.dart';
 import 'screens/sense_course_screen.dart' show SenseCourse;
 import 'screens/sync_screen.dart';
 import 'services/achievement_service.dart';
@@ -45,7 +46,6 @@ Future<void> embedInit({bool standalone = false}) async {
   appDb = AppDatabase();
   await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
-  await AppLangPrefs.load();
   await LearnerPrefs.load(); // 학습자 이름·성별 — 회화의 {name}·학습자 목소리
   await AchievementService.instance.load(); // 편 완주·그림 카드 기록(성과 데스크)
   Account.load(); // Talkverse ID — 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음). 로그인은 선택
@@ -75,6 +75,7 @@ Future<void> embedInit({bool standalone = false}) async {
   try {
     await script.timeout(ScriptSync.startupWait);
   } catch (_) {}
+  await UiLang.init(); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받는다
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
@@ -96,10 +97,10 @@ class FrenchUniverseApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // 표시 언어가 바뀌면 key 가 바뀌어 앱 전체가 새로 그려진다 (홈으로 돌아감).
-    return ValueListenableBuilder<AppLang>(
-      valueListenable: AppLangPrefs.lang,
+    return ValueListenableBuilder<int>(
+      valueListenable: UiLang.notifier,
       builder: (context, lang, _) => MaterialApp(
-        key: ValueKey(lang),
+        key: ValueKey('app-$lang'),
         title: tr('프랑스어유니버스'),
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
@@ -114,8 +115,22 @@ class FrenchUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        home: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
+        // 처음 켜면 화면 언어부터 고른다(43개국 출시, 2026-12-03)
+        home: syncFirst ? const SyncScreen(next: _Start()) : const _Start(),
       ),
+    );
+  }
+}
+
+/// 화면 언어를 아직 안 골랐으면 고르는 화면, 골랐으면 홈.
+class _Start extends StatelessWidget {
+  const _Start();
+
+  @override
+  Widget build(BuildContext context) {
+    if (UiLang.chosen) return const MainScreen();
+    return UiLangSelectScreen(
+      onDone: () => Navigator.of(context).pushReplacement(MaterialPageRoute<void>(builder: (_) => const MainScreen())),
     );
   }
 }

@@ -108,6 +108,8 @@ const Map<String, String> _ja = {
       '支払いは App Store / Google Play で処理されます。表示価格はストア価格に従い、税が含まれる場合があります。',
 };
 
+// 간체 — 화면 언어는 번체(zh-Hant) 묶음을 쓴다. 번역 참고용으로 남김.
+// ignore: unused_element
 const Map<String, String> _zh = {
   '계정': '账户',
   '로그인': '登录',
@@ -164,13 +166,7 @@ const Map<String, String> _zh = {
 String ta(String ko) {
   final viaKit = tr(ko);
   if (viaKit != ko) return viaKit;
-  return switch (AppLangPrefs.lang.value) {
-        AppLang.ko => null,
-        AppLang.en => _en[ko],
-        AppLang.ja => _ja[ko],
-        AppLang.zh => _zh[ko],
-      } ??
-      ko;
+  return switch (UiLang.code) { 'en' => _en[ko], 'ja' => _ja[ko], _ => null } ?? ko;
 }
 
 /// 보간 문구 — `{0}` 자리에 값을 채운다.

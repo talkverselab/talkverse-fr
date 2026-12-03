@@ -37,7 +37,7 @@ void main() {
     appDb = AppDatabase();
     await SeedLoader(appDb).seedIfNeeded();
     await KoReadingPrefs.load();
-    await AppLangPrefs.load();
+    await UiLang.init();
     await LearnerPrefs.load();
     await AchievementService.instance.load();
     // 시뮬레이터에서는 그림 내려받기 화면을 건너뛴다(syncFirst=false)

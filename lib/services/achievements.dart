@@ -124,7 +124,7 @@ class Achieve {
 
   /// 같은 기록 상태에서는 한 번만 계산한다(메뉴 칸마다 동그라미가 같은 것을 읽는다).
   static Future<AchSnapshot> cached() {
-    final k = Object.hash(tick.value, DialogueService.instance.revision.value, AppLangPrefs.lang.value);
+    final k = Object.hash(tick.value, DialogueService.instance.revision.value, UiLang.code);
     if (_cache?.$1 == k) return _cache!.$2;
     final f = snapshot();
     _cache = (k, f);

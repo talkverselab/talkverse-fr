@@ -36,6 +36,7 @@ def current():
     paths += sorted(glob.glob(str(DATA / 'grammar/lesson[0-9]*.json')))
     if (DATA / 'sentences/fr_l0_sentences.json').exists():  # L0 자주 쓰는 문장(2026-12-03)
         paths.append(str(DATA / 'sentences/fr_l0_sentences.json'))
+    paths += sorted(glob.glob(str(DATA / 'i18n/*.json')))  # 화면 언어 번역 묶음(2026-12-03)
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

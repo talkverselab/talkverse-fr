@@ -129,6 +129,7 @@ const Map<String, String> kDictEn = {
   // 공통
   '홈': 'Home', '학습': 'Learn', '진행': 'Progress', '프로필': 'Profile', '설정': 'Settings', '정보': 'About',
   '어휘': 'Vocabulary', '문화': 'Culture', 'Language / 언어': 'Language / 언어',
+  '건너뛰기': 'Skip',
   '전체': 'All', '다음': 'Next', '계속': 'Continue', '테스트': 'Test', '오류': 'Error', '힌트': 'Hint',
   '단계': 'Stage', '정답': 'Answer', '한국어': 'Korean', '대상어': 'Target language', '한': '한', '확인 중': 'Checking',
   '준비 중': 'Coming soon', 'Próximamente · 준비 중': 'Próximamente · coming soon', 'Jaldī hī · 준비 중': 'Jaldī hī · coming soon',
@@ -494,6 +495,7 @@ const Map<String, String> kDictJa = {
 
   '홈': 'ホーム', '학습': '学習', '진행': '進捗', '프로필': 'プロフィール', '설정': '設定', '정보': '情報',
   '어휘': '語彙', '문화': '文化', 'Language / 언어': '言語 / Language',
+  '건너뛰기': 'スキップ',
   '전체': 'すべて', '다음': '次へ', '계속': '続ける', '테스트': 'テスト', '오류': 'エラー', '힌트': 'ヒント',
   '단계': 'ステージ', '정답': '正解', '한국어': '韓国語', '대상어': '学習言語', '한': '한', '확인 중': '確認中',
   '준비 중': '準備中', 'Próximamente · 준비 중': 'Próximamente · 準備中', 'Jaldī hī · 준비 중': 'Jaldī hī · 準備中',
@@ -824,6 +826,7 @@ const Map<String, String> kDictZh = {
 
   '홈': '首页', '학습': '学习', '진행': '进度', '프로필': '个人', '설정': '设置', '정보': '关于',
   '어휘': '词汇', '문화': '文化', 'Language / 언어': '语言 / Language',
+  '건너뛰기': '跳过',
   '전체': '全部', '다음': '下一个', '계속': '继续', '테스트': '测试', '오류': '错误', '힌트': '提示',
   '단계': '阶段', '정답': '答案', '한국어': '韩语', '대상어': '目标语言', '한': '한', '확인 중': '检查中',
   '준비 중': '即将推出', 'Próximamente · 준비 중': 'Próximamente · 即将推出', 'Jaldī hī · 준비 중': 'Jaldī hī · 即将推出',

@@ -1,5 +1,13 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-11-28 세션 종료
 
+## 2026-12-03 베트남어 일주일 체크리스트 대조(`~/talkverse/vi/docs/WEEK_CHECKLIST_20261203.md`)
+
+- **넣은 것(이 커밋)**: L0 문장을 서버 원고로 받음(`L0Data.load` → `ScriptSync`, `L0Data.clear`) · 새 원고가 오면 언어감각·L0 캐시 비움(`lib/embed.dart`) · 언어감각 세션 번호를 원고 차례로(`sensePos`) · 언어감각 영상을 서버 정해진 자리 `video/fr/sense_L<n>.mp4` 에서 찾고 주소에 파일 지문(`ServerLessonVideo`, 프랑스어 영상은 서버에 아직 없음) · 문장 말하기 「건너뛰기」 · 문법 1 예문 이름 Alex · 올리기 도구 대상에 L0 문장.
+- **⚠ 서버 원고는 아직 안 올림**: `python3 tools/script_publish.py --publish` 가 세션 권한에서 막힘 — 사용자가 돌리거나 허용해야 함(L0 문장 새로, `grammar/lesson1.json` 바뀜 → rev 8). 올린 뒤 `assets/data/script_rev.json` 커밋. 그 전까지 앱은 묶음 안 파일로 돌아가 문제는 없음.
+- **사용자 결정(fr 창 12-03)**: ① 구간 끝값·단계 이름(L0~L4)·무료 범위는 **새 섀도잉 회화를 앱에 넣을 때 한 번에** ② **L2 는 60편으로**(30편 더 씀) ③ L0 는 **12문장 상황 묶음 + 동네 지도 핀까지**(새 단어 → 문법 한 장 → 문장 → 플래시카드 → 말하기, vi `docs/L0_COURSE.md`) ④ 시험 메뉴는 **지금 안 넣음** ⑤ 달성률·배지는 **베트남어 방식으로**(연속 일수 포함) ⑥ 회화 앞 「새 단어」·「문법 한 장」 **둘 다, 문법 자료는 fr 가 씀** ⑦ 「글자와 발음」은 **글자 띠 방식으로 다시 만듦**(입 단면 그림은 문법 세션 자료 중 조건 없는 세트) ⑧ 프로젝트 CLAUDE.md **삭제**.
+- **아직 안 물은 것**: 회화 주제 묶음 8 → 5, 원어민(Gemini) 검수, 비속어 숨김 대 「이유로 제외」 표시, 부록(키보드 연습).
+- **남은 구현(큰 것부터)**: L0 다시 묶기·지도 · 달성률 탭·배지 · 회화 앞 새 단어·문법 한 장 · 누적 단어 포함 버튼 · 글자와 발음 · 홈 정규과정 차례 · 주제 묶음 표를 서버 원고로 · 절벽 단어 자료를 서버 원고로.
+
 ## 2026-12-03 대화 프롬프트를 섀도잉 기준으로 새로 씀(전자책 세션 전달 사용자 지시)
 
 - 옛 프롬프트 셋(`tools/prompts/dialogue_fr.md` 옛 내용 · `tools/prompts/grok_rewrite_fr.md` · `docs/GROK_WRITE_fr.md`)을 지우고 `tools/prompts/dialogue_fr.md` 하나로 처음부터 새로 씀. 한 편 = 두 사람 미니 장면, 긴 턴·짧은 턴 섞기, 핵심 표현(한국어 뜻 + 쉬운 프랑스어 뜻풀이), 턴별 의역, 받아쓰기 문장, 훈련 다섯 단계(듣기 → 읽기 → 보면서 → 안 보고 → 녹음). 편별 지시문 틀이 끝에 있음.
@@ -174,7 +182,7 @@
 
 ## 주의
 - **앱을 고치면 Android(Zealot)·iOS(TestFlight)를 항상 함께 빌드·업로드**(사용자 지시, 2026-11-07 uk 세션 전달, 공통 프롬프터 §8).
-- 서명 키 새로 만들지 말 것(`CLAUDE.md` §1·§8). CI APK 를 받아 Zealot 에 올린다(`gh release download latest -R talkverselab/talkverse-fr -p app-latest.apk`).
+- 서명 키 새로 만들지 말 것(아래 「운영 사실」). CI APK 를 받아 Zealot 에 올린다(`gh release download latest -R talkverselab/talkverse-fr -p app-latest.apk`).
 - 빌드 뒤 `ios/` 잡음(pbxproj CocoaPods 줄·xcscheme·xcworkspace·xcconfig·Podfile)은 커밋하지 말고 `git checkout --`.
 - 작업 트리의 다른 수정 80여 개는 줄 끝(CRLF) 잡음 — 커밋 금지, 파일은 경로 지정해 add.
 - M6 자원: 시뮬레이터는 자기 것 1대만, 끝나면 shutdown. `./gradlew --stop` 금지(남의 빌드도 끊음).
@@ -200,7 +208,7 @@
 - 앱에 없는 편 id 는 건너뜀, 편 0개 단계 숨김, 옛 저장 `level:"R2"` 는 단계 `"2"` 로(R0·R1 → 1). JSON 이 깨지면 회화 레벨(R0~R5)로 돈다.
 - 코스·연습·복습·시험·매일 분량은 그대로. 오답 보기는 같은 회화 레벨 편에서(`poolFor`). prep(JLPT/HSK)은 fr 에 없음.
 
-## 운영 사실(프로젝트 CLAUDE.md 에서 옮김, 2026-12-02)
+## 운영 사실(옛 프로젝트 CLAUDE.md 에서 옮김 — 그 파일은 2026-12-03 사용자 확인으로 지움)
 
 - **이름**: Zealot 앱 이름 「프랑스어유니버스」(바꾸면 Zealot 에 다른 앱이 새로 생김) · Android applicationId `com.talkverse.french_universe` · iOS 번들 ID `com.talkverse.frenchUniverse` · 저장소 `talkverselab/talkverse-fr`(공개).
 - **서명 키 — 새로 만들지 않는다**: 폰에 깔린 앱과 같은 키 SHA-1 `9C:C4:BC:93:26:38:BE:43:A3:98:2D:F2:0B:71:C4:75:02:88:47:6B`. 로컬은 `android/key.properties` + `android/app/signing-key.jks`(이미 있음, 커밋 금지), CI 는 리포 시크릿 `ANDROID_DEBUG_KEYSTORE_BASE64`. 백업은 Doppler `keys/prd` 의 `SIGNKEY_*`(어느 이름인지는 `SIGNKEY_INDEX`) + PC `D:\backup\signing_keys\talkverse-fr\`. M6·M4 의 `~/.android/debug.keystore` 는 **다른 키**라서 그것을 `signing-key.jks` 로 복사하면 안 된다. 서명이 바뀌면 폰에서 앱을 지워야 하고 학습 기록이 사라진다.

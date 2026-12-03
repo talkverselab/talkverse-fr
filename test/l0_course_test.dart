@@ -1,4 +1,7 @@
+import 'dart:convert';
 import 'dart:io';
+
+import 'package:crypto/crypto.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -7,6 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:french_universe/screens/l0_course_screen.dart';
 import 'package:french_universe/services/content_sync.dart';
 import 'package:french_universe/services/dialogue_audio.dart';
+import 'package:french_universe/services/script_sync.dart';
 
 /// L0 자주 쓰는 문장 — 자료 모양·하루 묶음·누적 복습 기록(2026-12-02).
 void main() {
@@ -57,5 +61,41 @@ void main() {
     await t.pumpAndSettle();
     expect(find.text('50%'), findsOneWidget);
     expect(await L0Progress.known(), {all[0].id});
+  });
+
+  test('서버 원고 — 새 판이 오면 그 문장을, 읽어 둔 것은 clear 뒤에 다시 읽는다', () async {
+    const rel = 'sentences/fr_l0_sentences.json';
+    final dir = Directory.systemTemp.createTempSync('l0_script');
+    final saved = ScriptSync.instance;
+    addTearDown(() {
+      ScriptSync.instance = saved;
+      L0Data.clear();
+      if (dir.existsSync()) dir.deleteSync(recursive: true);
+    });
+    final body = json.encode({
+      'sentences': [
+        {'id': 'l0_x1', 'fr': 'Bonjour.', 'rd': '봉주르.', 'ko': '안녕하세요.'},
+      ],
+    });
+    final tag = sha1.convert(utf8.encode(body)).toString().substring(0, 12);
+    ScriptSync.instance = ScriptSync.forTest(
+      dir: dir,
+      baseline: {
+        'rev': 1,
+        'files': {rel: 'old'},
+      },
+      fetch: (url) async => url.endsWith('/index.json')
+          ? json.encode({
+              'rev': 2,
+              'files': {rel: tag},
+            })
+          : body,
+    );
+    L0Data.clear();
+    expect((await L0Data.load()).length, all.length, reason: '서버 판을 받기 전에는 앱 안 문장');
+    expect(await ScriptSync.instance.refresh(), isTrue);
+    expect((await L0Data.load()).length, all.length, reason: '읽어 둔 것');
+    L0Data.clear();
+    expect((await L0Data.load()).single.id, 'l0_x1');
   });
 }

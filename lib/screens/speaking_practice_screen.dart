@@ -278,6 +278,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
 
   Future<void> _listen() async {
     if (_disposed) return;
+    final at = _i;
     final target = _turns[_i].es;
     final started = await SpeechService.instance.listen(
       maxFor: Duration(seconds: _seconds + 2),
@@ -287,6 +288,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
         if (SpeakMatch.pass(target, words)) _judge(true);
       },
     );
+    if (_disposed || at != _i || _phase != _Phase.ready) return; // 녹음이 켜지는 사이에 건너뛰었다
     if (!started) {
       setState(() {
         _phase = _Phase.error;
@@ -328,6 +330,19 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       _phase = _Phase.judged;
     });
     _delay = Timer(const Duration(milliseconds: 900), _next);
+  }
+
+  /// 건너뛰기 — 이 문장은 틀린 것으로 적고 바로 다음 문장으로.
+  Future<void> _skip() async {
+    if (_phase != _Phase.listening && _phase != _Phase.ready) return;
+    _timer?.cancel();
+    _delay?.cancel();
+    final heard = _heard;
+    setState(() => _phase = _Phase.judged); // 늦게 오는 인식 결과를 막는다
+    await SpeechService.instance.cancel();
+    _results.add(_Result(_turns[_i], false, heard));
+    if (_disposed) return;
+    _next();
   }
 
   void _next() {
@@ -448,6 +463,16 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
           Text(_heard.isEmpty ? ' ' : '「$_heard」',
               textAlign: TextAlign.center,
               style: const TextStyle(fontSize: 14, color: AppColors.tintaLight)),
+          const SizedBox(height: 6),
+          Center(
+            child: Visibility(
+              visible: !judged,
+              maintainSize: true,
+              maintainAnimation: true,
+              maintainState: true,
+              child: OutlinedButton.icon(key: const ValueKey('speak-skip'), onPressed: _skip, icon: const Icon(Icons.skip_next, size: 18), label: Text(tr('건너뛰기'))),
+            ),
+          ),
           const Spacer(),
         ],
       ),

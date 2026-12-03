@@ -1,9 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
-import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
@@ -11,6 +9,7 @@ import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/dialogue_audio.dart';
+import '../services/script_sync.dart';
 import '../services/usage.dart';
 
 /// L0 「자주 쓰는 문장」 — 하루 20문장, 2일차부터 맨 위에 누적 복습(베트남어앱 l0_course_screen 과 같은 과정, 2026-12-02 사용자 「L0는 리뷰없이 바로 게시」).
@@ -25,7 +24,12 @@ class L0Data {
   static const perDay = 20;
   static const asset = 'assets/data/sentences/fr_l0_sentences.json';
   static Future<List<L0Item>>? _f;
-  static Future<List<L0Item>> load() => _f ??= rootBundle.load(assetPath(asset)).then((b) => parse(utf8.decode(b.buffer.asUint8List())));
+
+  /// 서버 원고가 새것이면 그것을(새 빌드 없이 문장 고침), 없으면 앱 안 것 — [ScriptSync].
+  static Future<List<L0Item>> load() => _f ??= ScriptSync.instance.load(asset.substring('assets/data/'.length)).then(parse);
+
+  /// 서버 원고가 새로 들어오면 읽어 둔 것을 버린다.
+  static void clear() => _f = null;
 
   static List<L0Item> parse(String raw) => [
         for (final x in (jsonDecode(raw) as Map<String, dynamic>)['sentences'] as List)

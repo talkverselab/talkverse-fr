@@ -2,6 +2,7 @@
 """원고를 서버에 올려 깔린 앱이 심사·새 빌드 없이 받게 한다(사용자 지시 2026-11-17). 규격 = docs/CONTENT_SYNC.md §6.
 
 대상: 회화 편 `assets/data/dialogues/R0~R5/**.json` + 언어감각 과정 `assets/data/grammar/sense_course.json`
++ 자주 쓰는 문장(L0) `assets/data/sentences/fr_l0_sentences.json`
 + 문법 스텝 `assets/data/grammar/lesson<N>.json`(2026-11-23 — 앱은 목록에 있는 스텝만 그림: 파일을 더하면 생기고 지우면 사라짐, 개수 상한 없음).
 앱 안 기준표 `assets/data/script_rev.json`(rev·파일별 sha1 앞 12자리)과 지금 파일을 견주어 바뀐 것만 올린다.
 
@@ -33,6 +34,8 @@ def current():
     if (DATA / 'grammar/sense_course.json').exists():
         paths.append(str(DATA / 'grammar/sense_course.json'))
     paths += sorted(glob.glob(str(DATA / 'grammar/lesson[0-9]*.json')))
+    if (DATA / 'sentences/fr_l0_sentences.json').exists():  # L0 자주 쓰는 문장(2026-12-03)
+        paths.append(str(DATA / 'sentences/fr_l0_sentences.json'))
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

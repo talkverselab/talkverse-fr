@@ -1,0 +1,169 @@
+{
+ "id": "l0_day02",
+ "title": "L0 자주 쓰는 문장 2일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Je sais.",
+   "rd": "쥬 쎄.",
+   "ko": "알아.",
+   "sid": "f021"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Je sais pas.",
+   "rd": "쥬 쎄 빠.",
+   "ko": "몰라.",
+   "sid": "f022"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Je comprends pas.",
+   "rd": "쥬 꽁프랑 빠.",
+   "ko": "이해가 안 돼.",
+   "sid": "f023"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Je veux bien.",
+   "rd": "쥬 뵈 비앵.",
+   "ko": "좋아요, 그럴게요.",
+   "sid": "f024"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Je peux ?",
+   "rd": "쥬 뾔?",
+   "ko": "해도 돼요?",
+   "sid": "f025"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Tu peux m'aider ?",
+   "rd": "뛰 뾔 메데?",
+   "ko": "나 좀 도와줄 수 있어?",
+   "sid": "f026"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Tu veux quoi ?",
+   "rd": "뛰 뵈 꾸아?",
+   "ko": "뭐 원해?",
+   "sid": "f027"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Tu fais quoi ?",
+   "rd": "뛰 페 꾸아?",
+   "ko": "뭐 해?",
+   "sid": "f028"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Tu vas où ?",
+   "rd": "뛰 바 우?",
+   "ko": "어디 가?",
+   "sid": "f029"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Tu viens ?",
+   "rd": "뛰 비앵?",
+   "ko": "올 거야? · 같이 갈래?",
+   "sid": "f030"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "J'arrive.",
+   "rd": "쟈리브.",
+   "ko": "금방 갈게.",
+   "sid": "f031"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "J'y vais.",
+   "rd": "쥐 베.",
+   "ko": "나 갈게.",
+   "sid": "f032"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "On y va ?",
+   "rd": "오 니 바?",
+   "ko": "갈까?",
+   "sid": "f033"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "On y va !",
+   "rd": "오 니 바!",
+   "ko": "가자!",
+   "sid": "f034"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Vas-y.",
+   "rd": "바 지.",
+   "ko": "해 봐. · 먼저 가.",
+   "sid": "f035"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Viens ici.",
+   "rd": "비앵 이씨.",
+   "ko": "이리 와.",
+   "sid": "f036"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "Je suis là.",
+   "rd": "쥬 쒸 라.",
+   "ko": "나 여기 있어.",
+   "sid": "f037"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "fr": "T'es où ?",
+   "rd": "떼 우?",
+   "ko": "어디야?",
+   "sid": "f038"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "fr": "Je suis ici.",
+   "rd": "쥬 쒸 이씨.",
+   "ko": "나 여기야.",
+   "sid": "f039"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "fr": "Il est là ?",
+   "rd": "일 레 라?",
+   "ko": "그 사람 있어요?",
+   "sid": "f040"
+  }
+ ]
+}

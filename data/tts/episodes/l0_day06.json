@@ -1,0 +1,169 @@
+{
+ "id": "l0_day06",
+ "title": "L0 자주 쓰는 문장 6일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Viens avec moi.",
+   "rd": "비앵 아베끄 무아.",
+   "ko": "나랑 같이 가자.",
+   "sid": "f101"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Je suis avec lui.",
+   "rd": "쥬 쒸 아베끄 뤼.",
+   "ko": "나 그 사람이랑 있어.",
+   "sid": "f102"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Il est avec qui ?",
+   "rd": "일 레 아베끄 끼?",
+   "ko": "그 사람 누구랑 있어?",
+   "sid": "f103"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Tu es avec qui ?",
+   "rd": "뛰 에 아베끄 끼?",
+   "ko": "누구랑 있어?",
+   "sid": "f104"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Je vais bien.",
+   "rd": "쥬 베 비앵.",
+   "ko": "난 잘 지내.",
+   "sid": "f105"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Tout va bien.",
+   "rd": "뚜 바 비앵.",
+   "ko": "다 괜찮아.",
+   "sid": "f106"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Ça va aller.",
+   "rd": "싸 바 알레.",
+   "ko": "괜찮아질 거야.",
+   "sid": "f107"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Tout va bien se passer.",
+   "rd": "뚜 바 비앵 쓰 빠쎄.",
+   "ko": "다 잘될 거야.",
+   "sid": "f108"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Ça me va.",
+   "rd": "싸 므 바.",
+   "ko": "난 좋아.",
+   "sid": "f109"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Ça te va ?",
+   "rd": "싸 뜨 바?",
+   "ko": "너는 괜찮아?",
+   "sid": "f110"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Comme tu veux.",
+   "rd": "꼼 뛰 뵈.",
+   "ko": "너 좋을 대로.",
+   "sid": "f111"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Comme vous voulez.",
+   "rd": "꼼 부 불레.",
+   "ko": "원하시는 대로요.",
+   "sid": "f112"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Si tu veux.",
+   "rd": "씨 뛰 뵈.",
+   "ko": "네가 원하면.",
+   "sid": "f113"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Si vous voulez.",
+   "rd": "씨 부 불레.",
+   "ko": "원하시면요.",
+   "sid": "f114"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Si on peut.",
+   "rd": "씨 옹 뾔.",
+   "ko": "할 수 있으면.",
+   "sid": "f115"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Mais non !",
+   "rd": "메 농!",
+   "ko": "아니라니까!",
+   "sid": "f116"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "Mais oui !",
+   "rd": "메 위!",
+   "ko": "그럼, 당연하지!",
+   "sid": "f117"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "fr": "Mais si !",
+   "rd": "메 씨!",
+   "ko": "아니, 맞다니까!",
+   "sid": "f118"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "fr": "Oui, mais pas ici.",
+   "rd": "위, 메 빠 이씨.",
+   "ko": "응, 근데 여기서는 말고.",
+   "sid": "f119"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "fr": "Pas du tout.",
+   "rd": "빠 뒤 뚜.",
+   "ko": "전혀 아니에요.",
+   "sid": "f120"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "l0_day08",
+ "title": "L0 자주 쓰는 문장 8일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "C'est ici.",
+   "rd": "쎄 띠씨.",
+   "ko": "여기예요.",
+   "sid": "f141"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "C'est là.",
+   "rd": "쎄 라.",
+   "ko": "저기예요.",
+   "sid": "f142"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "C'est sur la table.",
+   "rd": "쎄 쒸르 라 따블.",
+   "ko": "탁자 위에 있어.",
+   "sid": "f143"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "C'est dans mon sac.",
+   "rd": "쎄 당 몽 싸끄.",
+   "ko": "내 가방 안에 있어.",
+   "sid": "f144"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Il est dans son lit.",
+   "rd": "일 레 당 쏭 리.",
+   "ko": "그 사람 침대에 있어.",
+   "sid": "f145"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "On est au café.",
+   "rd": "오 네 오 까페.",
+   "ko": "우리 카페에 있어.",
+   "sid": "f146"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Je vais au travail.",
+   "rd": "쥬 베 오 트라바이.",
+   "ko": "나 일하러 가.",
+   "sid": "f147"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "On va au cinéma ?",
+   "rd": "옹 바 오 씨네마?",
+   "ko": "우리 영화 보러 갈까?",
+   "sid": "f148"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "C'est votre sac ?",
+   "rd": "쎄 보트르 싸끄?",
+   "ko": "당신 가방이에요?",
+   "sid": "f149"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "C'est ton ami ?",
+   "rd": "쎄 또 나미?",
+   "ko": "네 친구야?",
+   "sid": "f150"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "C'est mon père.",
+   "rd": "쎄 몽 뻬르.",
+   "ko": "우리 아빠야.",
+   "sid": "f151"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "C'est son frère.",
+   "rd": "쎄 쏭 프레르.",
+   "ko": "그 사람 형제야.",
+   "sid": "f152"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "C'est un ami à moi.",
+   "rd": "쎄 떵 나미 아 무아.",
+   "ko": "내 친구야.",
+   "sid": "f153"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "C'est qui, lui ?",
+   "rd": "쎄 끼, 뤼?",
+   "ko": "저 사람은 누구야?",
+   "sid": "f154"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Il dit quoi ?",
+   "rd": "일 디 꾸아?",
+   "ko": "그 사람이 뭐래?",
+   "sid": "f155"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Il veut quoi ?",
+   "rd": "일 뵈 꾸아?",
+   "ko": "그 사람이 뭘 원하는데?",
+   "sid": "f156"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "Il a dit que non.",
+   "rd": "일 라 디 끄 농.",
+   "ko": "그 사람이 아니라고 했어.",
+   "sid": "f157"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "fr": "Il m'a rien dit.",
+   "rd": "일 마 리앵 디.",
+   "ko": "그 사람은 나한테 아무 말도 안 했어.",
+   "sid": "f158"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "fr": "Il sait tout.",
+   "rd": "일 쎄 뚜.",
+   "ko": "그 사람은 다 알아.",
+   "sid": "f159"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "fr": "Il sait pas que je suis là.",
+   "rd": "일 쎄 빠 끄 쥬 쒸 라.",
+   "ko": "그 사람은 내가 여기 있는 줄 몰라.",
+   "sid": "f160"
+  }
+ ]
+}

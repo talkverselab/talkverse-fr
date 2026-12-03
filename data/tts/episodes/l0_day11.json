@@ -1,0 +1,161 @@
+{
+ "id": "l0_day11",
+ "title": "L0 자주 쓰는 문장 11일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Ne dis rien.",
+   "rd": "느 디 리앵.",
+   "ko": "아무 말도 하지 마.",
+   "sid": "f201"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Ne vous en faites pas.",
+   "rd": "느 부 장 페뜨 빠.",
+   "ko": "걱정하지 마세요.",
+   "sid": "f202"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Je ne sais pas, monsieur.",
+   "rd": "쥬 느 쎄 빠, 므씨외.",
+   "ko": "잘 모르겠습니다, 선생님.",
+   "sid": "f203"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Qui est là ?",
+   "rd": "끼 에 라?",
+   "ko": "거기 누구세요?",
+   "sid": "f204"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Qui a dit ça ?",
+   "rd": "끼 아 디 싸?",
+   "ko": "누가 그런 말을 했어?",
+   "sid": "f205"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Qui veut venir avec nous ?",
+   "rd": "끼 뵈 브니르 아베끄 누?",
+   "ko": "우리랑 같이 갈 사람?",
+   "sid": "f206"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "C'est nous !",
+   "rd": "쎄 누!",
+   "ko": "우리 왔어!",
+   "sid": "f207"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Nous sommes là.",
+   "rd": "누 쏨 라.",
+   "ko": "저희 왔습니다.",
+   "sid": "f208"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Je m'appelle Alex.",
+   "rd": "쥬 마뻴 알렉스.",
+   "ko": "제 이름은 알렉스예요.",
+   "sid": "f209"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Moi, c'est Stella.",
+   "rd": "무아, 쎄 스뗄라.",
+   "ko": "저는 스텔라예요.",
+   "sid": "f210"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Tu viens d'où ?",
+   "rd": "뛰 비앵 두?",
+   "ko": "어디에서 왔어?",
+   "sid": "f211"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Votre nom, s'il vous plaît ?",
+   "rd": "보트르 농, 씰 부 쁠레?",
+   "ko": "성함이 어떻게 되세요?",
+   "sid": "f212"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Tout le monde est là ?",
+   "rd": "뚜 르 몽드 에 라?",
+   "ko": "다들 왔어?",
+   "sid": "f213"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Je t'aime.",
+   "rd": "쥬 뗌.",
+   "ko": "사랑해.",
+   "sid": "f214"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Moi aussi, je t'aime.",
+   "rd": "무아 오씨, 쥬 뗌.",
+   "ko": "나도 사랑해.",
+   "sid": "f215"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Tu me manques.",
+   "rd": "뛰 므 망끄.",
+   "ko": "보고 싶어.",
+   "sid": "f216"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "À plus tard.",
+   "rd": "아 쁠뤼 따르.",
+   "ko": "이따 봐.",
+   "sid": "f217"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "fr": "À tout à l'heure.",
+   "rd": "아 뚜 따 뢰르.",
+   "ko": "조금 이따 봐요.",
+   "sid": "f218"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "fr": "Bonne nuit.",
+   "rd": "본 뉘.",
+   "ko": "잘 자요.",
+   "sid": "f219"
+  }
+ ]
+}

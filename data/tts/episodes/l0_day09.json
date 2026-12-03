@@ -1,0 +1,169 @@
+{
+ "id": "l0_day09",
+ "title": "L0 자주 쓰는 문장 9일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Il va venir.",
+   "rd": "일 바 브니르.",
+   "ko": "그 사람 올 거야.",
+   "sid": "f161"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Il peut pas venir.",
+   "rd": "일 뾔 빠 브니르.",
+   "ko": "그 사람은 못 와.",
+   "sid": "f162"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Elle est pas là.",
+   "rd": "엘 레 빠 라.",
+   "ko": "그 여자는 없어.",
+   "sid": "f163"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "On se voit plus tard.",
+   "rd": "옹 쓰 부아 쁠뤼 따르.",
+   "ko": "이따 보자.",
+   "sid": "f164"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "On se voit là-bas.",
+   "rd": "옹 쓰 부아 라바.",
+   "ko": "거기서 보자.",
+   "sid": "f165"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "On se dit tout.",
+   "rd": "옹 쓰 디 뚜.",
+   "ko": "우린 서로 다 말해.",
+   "sid": "f166"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "On se parle plus.",
+   "rd": "옹 쓰 빠를르 쁠뤼.",
+   "ko": "우린 이제 서로 말 안 해.",
+   "sid": "f167"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Je te vois plus.",
+   "rd": "쥬 뜨 부아 쁠뤼.",
+   "ko": "네가 이제 안 보여.",
+   "sid": "f168"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "J'en veux plus.",
+   "rd": "쟝 뵈 쁠뤼.",
+   "ko": "이제 그만 먹을래. · 더는 필요 없어.",
+   "sid": "f169"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "J'en veux un.",
+   "rd": "쟝 뵈 앙.",
+   "ko": "나 하나 줘.",
+   "sid": "f170"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "J'en ai pas.",
+   "rd": "쟝 네 빠.",
+   "ko": "난 없어.",
+   "sid": "f171"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Tu en veux ?",
+   "rd": "뛰 앙 뵈?",
+   "ko": "너도 줄까?",
+   "sid": "f172"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Il y en a plus.",
+   "rd": "일 리 앙 나 쁠뤼.",
+   "ko": "이제 다 떨어졌어.",
+   "sid": "f173"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "J'en peux plus.",
+   "rd": "쟝 뾔 쁠뤼.",
+   "ko": "더는 못 하겠어.",
+   "sid": "f174"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "J'en sais rien.",
+   "rd": "쟝 쎄 리앵.",
+   "ko": "난 전혀 몰라.",
+   "sid": "f175"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Qu'est-ce que tu en dis ?",
+   "rd": "께스 끄 뛰 앙 디?",
+   "ko": "넌 어떻게 생각해?",
+   "sid": "f176"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "Je te dis que c'est pas moi.",
+   "rd": "쥬 뜨 디 끄 쎄 빠 무아.",
+   "ko": "내가 한 거 아니라니까.",
+   "sid": "f177"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "fr": "Je veux tout savoir.",
+   "rd": "쥬 뵈 뚜 싸부아르.",
+   "ko": "전부 알고 싶어.",
+   "sid": "f178"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "fr": "Je veux pas le savoir.",
+   "rd": "쥬 뵈 빠 르 싸부아르.",
+   "ko": "알고 싶지 않아.",
+   "sid": "f179"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "fr": "Tu dois le savoir.",
+   "rd": "뛰 두아 르 싸부아르.",
+   "ko": "너는 알고 있어야 해.",
+   "sid": "f180"
+  }
+ ]
+}

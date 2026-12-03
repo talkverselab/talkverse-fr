@@ -1,0 +1,169 @@
+{
+ "id": "l0_day05",
+ "title": "L0 자주 쓰는 문장 5일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Tu vois ?",
+   "rd": "뛰 부아?",
+   "ko": "알겠지? · 봤지?",
+   "sid": "f081"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Je vois.",
+   "rd": "쥬 부아.",
+   "ko": "그렇구나.",
+   "sid": "f082"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "On va voir.",
+   "rd": "옹 바 부아르.",
+   "ko": "두고 보자.",
+   "sid": "f083"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Fais voir.",
+   "rd": "페 부아르.",
+   "ko": "어디 봐.",
+   "sid": "f084"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Dis-moi.",
+   "rd": "디 무아.",
+   "ko": "말해 봐.",
+   "sid": "f085"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Dis-moi tout.",
+   "rd": "디 무아 뚜.",
+   "ko": "다 말해 봐.",
+   "sid": "f086"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Dis-lui de venir.",
+   "rd": "디 뤼 드 브니르.",
+   "ko": "그 사람한테 오라고 해.",
+   "sid": "f087"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Parle-moi.",
+   "rd": "빠를 무아.",
+   "ko": "나한테 말해 줘.",
+   "sid": "f088"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Je peux te parler ?",
+   "rd": "쥬 뾔 뜨 빠를레?",
+   "ko": "얘기 좀 할 수 있을까?",
+   "sid": "f089"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "On peut parler ?",
+   "rd": "옹 뾔 빠를레?",
+   "ko": "우리 얘기 좀 할까?",
+   "sid": "f090"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Je veux te voir.",
+   "rd": "쥬 뵈 뜨 부아르.",
+   "ko": "너 보고 싶어.",
+   "sid": "f091"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Je veux y aller.",
+   "rd": "쥬 뵈 이 알레.",
+   "ko": "거기 가고 싶어.",
+   "sid": "f092"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Je veux pas y aller.",
+   "rd": "쥬 뵈 빠 이 알레.",
+   "ko": "거기 가기 싫어.",
+   "sid": "f093"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Je dois y aller.",
+   "rd": "쥬 두아 이 알레.",
+   "ko": "나 가 봐야 해.",
+   "sid": "f094"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Tu dois venir.",
+   "rd": "뛰 두아 브니르.",
+   "ko": "너 꼭 와야 해.",
+   "sid": "f095"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "On doit faire quoi ?",
+   "rd": "옹 두아 페르 꾸아?",
+   "ko": "우리 뭘 해야 해?",
+   "sid": "f096"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "Je dois te dire un truc.",
+   "rd": "쥬 두아 뜨 디르 앙 트뤼끄.",
+   "ko": "너한테 할 말이 있어.",
+   "sid": "f097"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "fr": "Tu peux venir avec moi ?",
+   "rd": "뛰 뾔 브니르 아베끄 무아?",
+   "ko": "나랑 같이 가 줄 수 있어?",
+   "sid": "f098"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "fr": "Je viens avec toi.",
+   "rd": "쥬 비앵 아베끄 뚜아.",
+   "ko": "나도 너랑 같이 갈게.",
+   "sid": "f099"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "fr": "Tu viens avec nous ?",
+   "rd": "뛰 비앵 아베끄 누?",
+   "ko": "우리랑 같이 갈래?",
+   "sid": "f100"
+  }
+ ]
+}

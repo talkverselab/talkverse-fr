@@ -1,0 +1,169 @@
+{
+ "id": "l0_day01",
+ "title": "L0 자주 쓰는 문장 1일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Oui.",
+   "rd": "위.",
+   "ko": "네. · 응.",
+   "sid": "f001"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Non.",
+   "rd": "농.",
+   "ko": "아니요. · 아니.",
+   "sid": "f002"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Merci.",
+   "rd": "메르씨.",
+   "ko": "고마워요.",
+   "sid": "f003"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Merci beaucoup.",
+   "rd": "메르씨 보꾸.",
+   "ko": "정말 고마워요.",
+   "sid": "f004"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "De rien.",
+   "rd": "드 리앵.",
+   "ko": "천만에요.",
+   "sid": "f005"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Bonjour.",
+   "rd": "봉쥬르.",
+   "ko": "안녕하세요.",
+   "sid": "f006"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Salut !",
+   "rd": "쌀뤼!",
+   "ko": "안녕!",
+   "sid": "f007"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Ça va ?",
+   "rd": "싸 바?",
+   "ko": "잘 지내?",
+   "sid": "f008"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Ça va bien, et toi ?",
+   "rd": "싸 바 비앵, 에 뚜아?",
+   "ko": "잘 지내, 너는?",
+   "sid": "f009"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Très bien, merci.",
+   "rd": "트레 비앵, 메르씨.",
+   "ko": "아주 좋아요, 고마워요.",
+   "sid": "f010"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Pardon.",
+   "rd": "빠르동.",
+   "ko": "죄송해요. · 실례합니다.",
+   "sid": "f011"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Excusez-moi.",
+   "rd": "엑스뀌제 무아.",
+   "ko": "실례합니다.",
+   "sid": "f012"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "S'il vous plaît.",
+   "rd": "씰 부 쁠레.",
+   "ko": "부탁합니다.",
+   "sid": "f013"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "D'accord.",
+   "rd": "다꼬르.",
+   "ko": "알겠어요. · 좋아요.",
+   "sid": "f014"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "C'est bon.",
+   "rd": "쎄 봉.",
+   "ko": "됐어요. · 괜찮아요.",
+   "sid": "f015"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "C'est bien.",
+   "rd": "쎄 비앵.",
+   "ko": "좋네요. · 잘됐네요.",
+   "sid": "f016"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "C'est tout.",
+   "rd": "쎄 뚜.",
+   "ko": "그게 다예요.",
+   "sid": "f017"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "fr": "C'est ça.",
+   "rd": "쎄 싸.",
+   "ko": "맞아요, 그거예요.",
+   "sid": "f018"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "fr": "C'est pas grave.",
+   "rd": "쎄 빠 그라브.",
+   "ko": "괜찮아요, 별일 아니에요.",
+   "sid": "f019"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "fr": "Au revoir.",
+   "rd": "오 르부아르.",
+   "ko": "안녕히 가세요.",
+   "sid": "f020"
+  }
+ ]
+}

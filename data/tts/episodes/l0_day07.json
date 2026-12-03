@@ -1,0 +1,169 @@
+{
+ "id": "l0_day07",
+ "title": "L0 자주 쓰는 문장 7일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Pas de problème.",
+   "rd": "빠 드 프로블렘.",
+   "ko": "문제없어요.",
+   "sid": "f121"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Pas mal.",
+   "rd": "빠 말.",
+   "ko": "괜찮네.",
+   "sid": "f122"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Pas encore.",
+   "rd": "빠 장꼬르.",
+   "ko": "아직이야.",
+   "sid": "f123"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Pas maintenant.",
+   "rd": "빠 맹뜨낭.",
+   "ko": "지금은 안 돼.",
+   "sid": "f124"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Moi non plus.",
+   "rd": "무아 농 쁠뤼.",
+   "ko": "나도 아니야.",
+   "sid": "f125"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Moi aussi.",
+   "rd": "무아 오씨.",
+   "ko": "나도.",
+   "sid": "f126"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Et toi ?",
+   "rd": "에 뚜아?",
+   "ko": "너는?",
+   "sid": "f127"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Et vous ?",
+   "rd": "에 부?",
+   "ko": "당신은요?",
+   "sid": "f128"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Et lui ?",
+   "rd": "에 뤼?",
+   "ko": "그 사람은?",
+   "sid": "f129"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Pour moi aussi.",
+   "rd": "뿌르 무아 오씨.",
+   "ko": "저도 같은 걸로요.",
+   "sid": "f130"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Un café, s'il vous plaît.",
+   "rd": "앙 까페, 씰 부 쁠레.",
+   "ko": "커피 한 잔 주세요.",
+   "sid": "f131"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Je voudrais ça.",
+   "rd": "쥬 부드레 싸.",
+   "ko": "이걸로 주세요.",
+   "sid": "f132"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Vous avez ça ?",
+   "rd": "부 자베 싸?",
+   "ko": "이거 있어요?",
+   "sid": "f133"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Vous pouvez m'aider ?",
+   "rd": "부 뿌베 메데?",
+   "ko": "좀 도와주실 수 있어요?",
+   "sid": "f134"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Vous parlez anglais ?",
+   "rd": "부 빠를레 앙글레?",
+   "ko": "영어 하세요?",
+   "sid": "f135"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Je parle un peu français.",
+   "rd": "쥬 빠를르 앙 뾔 프랑쎄.",
+   "ko": "프랑스어 조금 해요.",
+   "sid": "f136"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "Je parle pas bien français.",
+   "rd": "쥬 빠를르 빠 비앵 프랑쎄.",
+   "ko": "프랑스어를 잘 못해요.",
+   "sid": "f137"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "fr": "Vous pouvez parler plus lentement ?",
+   "rd": "부 뿌베 빠를레 쁠뤼 랑뜨망?",
+   "ko": "좀 더 천천히 말해 주실 수 있어요?",
+   "sid": "f138"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "fr": "Vous pouvez me dire où c'est ?",
+   "rd": "부 뿌베 므 디르 우 쎄?",
+   "ko": "어디인지 알려 주실 수 있어요?",
+   "sid": "f139"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "fr": "C'est où ?",
+   "rd": "쎄 우?",
+   "ko": "어디예요?",
+   "sid": "f140"
+  }
+ ]
+}

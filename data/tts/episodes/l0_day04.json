@@ -1,0 +1,169 @@
+{
+ "id": "l0_day04",
+ "title": "L0 자주 쓰는 문장 4일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Je veux pas.",
+   "rd": "쥬 뵈 빠.",
+   "ko": "하기 싫어.",
+   "sid": "f061"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Je peux pas.",
+   "rd": "쥬 뾔 빠.",
+   "ko": "못 해.",
+   "sid": "f062"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "J'ai pas le temps.",
+   "rd": "제 빠 르 땅.",
+   "ko": "시간이 없어.",
+   "sid": "f063"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "J'ai rien dit.",
+   "rd": "제 리앵 디.",
+   "ko": "난 아무 말도 안 했어.",
+   "sid": "f064"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "J'ai rien fait.",
+   "rd": "제 리앵 페.",
+   "ko": "난 아무것도 안 했어.",
+   "sid": "f065"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "J'ai tout vu.",
+   "rd": "제 뚜 뷔.",
+   "ko": "다 봤어.",
+   "sid": "f066"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Je l'ai vu.",
+   "rd": "쥬 레 뷔.",
+   "ko": "그거 봤어.",
+   "sid": "f067"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Je te l'ai dit.",
+   "rd": "쥬 뜨 레 디.",
+   "ko": "내가 말했잖아.",
+   "sid": "f068"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Tu me l'as pas dit.",
+   "rd": "뛰 므 라 빠 디.",
+   "ko": "나한테 말 안 했잖아.",
+   "sid": "f069"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Je lui ai dit non.",
+   "rd": "쥬 뤼 에 디 농.",
+   "ko": "그 사람한테 안 된다고 했어.",
+   "sid": "f070"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Tu as raison.",
+   "rd": "뛰 아 레종.",
+   "ko": "네 말이 맞아.",
+   "sid": "f071"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Tu es sûr ?",
+   "rd": "뛰 에 쒸르?",
+   "ko": "확실해?",
+   "sid": "f072"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Je suis pas sûr.",
+   "rd": "쥬 쒸 빠 쒸르.",
+   "ko": "잘 모르겠어, 확실하지 않아.",
+   "sid": "f073"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Je pense que oui.",
+   "rd": "쥬 빵스 끄 위.",
+   "ko": "그런 것 같아.",
+   "sid": "f074"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Je pense que non.",
+   "rd": "쥬 빵스 끄 농.",
+   "ko": "아닌 것 같아.",
+   "sid": "f075"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Je crois que c'est bon.",
+   "rd": "쥬 크루아 끄 쎄 봉.",
+   "ko": "된 것 같아.",
+   "sid": "f076"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "Je sais que tu es là.",
+   "rd": "쥬 쎄 끄 뛰 에 라.",
+   "ko": "너 거기 있는 거 알아.",
+   "sid": "f077"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "fr": "Je sais pas quoi dire.",
+   "rd": "쥬 쎄 빠 꾸아 디르.",
+   "ko": "뭐라고 말해야 할지 모르겠어.",
+   "sid": "f078"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "fr": "Je sais pas quoi faire.",
+   "rd": "쥬 쎄 빠 꾸아 페르.",
+   "ko": "뭘 해야 할지 모르겠어.",
+   "sid": "f079"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "fr": "Tu sais quoi ?",
+   "rd": "뛰 쎄 꾸아?",
+   "ko": "있잖아.",
+   "sid": "f080"
+  }
+ ]
+}

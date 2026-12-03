@@ -1,0 +1,169 @@
+{
+ "id": "l0_day03",
+ "title": "L0 자주 쓰는 문장 3일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "C'est quoi ?",
+   "rd": "쎄 꾸아?",
+   "ko": "그게 뭐야?",
+   "sid": "f041"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "C'est qui ?",
+   "rd": "쎄 끼?",
+   "ko": "누구야?",
+   "sid": "f042"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "C'est moi.",
+   "rd": "쎄 무아.",
+   "ko": "나야.",
+   "sid": "f043"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "C'est à toi ?",
+   "rd": "쎄 따 뚜아?",
+   "ko": "이거 네 거야?",
+   "sid": "f044"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "C'est à moi.",
+   "rd": "쎄 따 무아.",
+   "ko": "내 거야.",
+   "sid": "f045"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "C'est pour toi.",
+   "rd": "쎄 뿌르 뚜아.",
+   "ko": "너한테 주는 거야.",
+   "sid": "f046"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "C'est pour moi ?",
+   "rd": "쎄 뿌르 무아?",
+   "ko": "나 주는 거야?",
+   "sid": "f047"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "C'est comme ça.",
+   "rd": "쎄 꼼 싸.",
+   "ko": "원래 그런 거야.",
+   "sid": "f048"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "C'est pas ça.",
+   "rd": "쎄 빠 싸.",
+   "ko": "그게 아니야.",
+   "sid": "f049"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "C'est pas moi.",
+   "rd": "쎄 빠 무아.",
+   "ko": "내가 한 거 아니야.",
+   "sid": "f050"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Qu'est-ce que tu fais ?",
+   "rd": "께스 끄 뛰 페?",
+   "ko": "뭐 하고 있어?",
+   "sid": "f051"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Qu'est-ce que c'est ?",
+   "rd": "께스 끄 쎄?",
+   "ko": "이게 뭐예요?",
+   "sid": "f052"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Qu'est-ce que tu veux ?",
+   "rd": "께스 끄 뛰 뵈?",
+   "ko": "뭘 원하는데?",
+   "sid": "f053"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Qu'est-ce que tu dis ?",
+   "rd": "께스 끄 뛰 디?",
+   "ko": "무슨 말이야?",
+   "sid": "f054"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Qu'est-ce qu'il y a ?",
+   "rd": "께스 낄 리 아?",
+   "ko": "무슨 일이야?",
+   "sid": "f055"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Qu'est-ce qu'on fait ?",
+   "rd": "께스 꽁 페?",
+   "ko": "우리 뭐 할까?",
+   "sid": "f056"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "fr": "Il y a quoi ?",
+   "rd": "일 리 아 꾸아?",
+   "ko": "뭐가 있는데?",
+   "sid": "f057"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "fr": "Il y a rien.",
+   "rd": "일 리 아 리앵.",
+   "ko": "아무것도 없어.",
+   "sid": "f058"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "fr": "Y a pas de problème.",
+   "rd": "야 빠 드 프로블렘.",
+   "ko": "문제없어.",
+   "sid": "f059"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "fr": "Il y a tout ici.",
+   "rd": "일 리 아 뚜 이씨.",
+   "ko": "여기 다 있어.",
+   "sid": "f060"
+  }
+ ]
+}

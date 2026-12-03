@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """전편 회화 음성 생성 진행기(M6 에서 길게 돈다). 묶음마다: 작업 파일 → PC 생성 → 받아 오기 → 받아쓰기 검사·재생성(두 번까지) → mp4·R2·D1.
-  <venv>/bin/python tools/tts/run_all.py <작업폴더> [묶음 크기=12]     끝난 편은 <작업폴더>/done.txt 에 적히고 다시 돌리면 건너뛴다.
+  <venv>/bin/python tools/tts/run_all.py <작업폴더> [묶음 크기=12] [편 id 앞머리]     앞머리(예: l0_)를 주면 data/tts/episodes 의 그 편들만. 재생성 횟수 TTS_TRIES(기본 3). 끝난 편은 <작업폴더>/done.txt 에 적히고 다시 돌리면 건너뛴다.
 PC 쪽은 작업 스케줄러 'TTS job 2060'(run_job.sh)이 돈다 — 참고 음성 2060, 문장 3090. 중간에 멈춰도 있는 파일은 건너뛰고 이어서 한다."""
 import glob, json, os, subprocess, sys, time
 import ttslib as L
 PC = 'Administrator@100.127.143.37'; HERE = os.path.dirname(os.path.abspath(__file__))
-work = sys.argv[1]; N = int(sys.argv[2]) if len(sys.argv) > 2 else 12
+work = sys.argv[1]; N = int(sys.argv[2]) if len(sys.argv) > 2 else 12; PRE = sys.argv[3] if len(sys.argv) > 3 else ''
+TRIES = int(os.environ.get('TTS_TRIES', 3))
 os.makedirs(f'{work}/job', exist_ok=True); os.makedirs(f'{work}/wav', exist_ok=True)
 log = lambda *a: print(time.strftime('%H:%M:%S'), *a, flush=True)
 
@@ -43,7 +44,7 @@ def fetch(path):
 
 done = set(open(f'{work}/done.txt').read().split()) if os.path.exists(f'{work}/done.txt') else set()
 rel = {os.path.basename(p)[:-5] for p in glob.glob(f'{L.R}/assets/data/dialogues/R*/*/*.json')}   # 앱에 든 편 전부(fr 65편)
-ids = [e for e in L.planned() if e in rel and e not in done]
+ids = [e for e in L.planned() if (e.startswith(PRE) if PRE else e in rel) and e not in done]
 log('남은 편', len(ids))
 if ids:   # 참고 음성(2060) 먼저 — 없으면 문장 생성이 첫 조각에서 멈춘다(11-24 65편 전부 실패). 이미 있는 파일은 PC 가 건너뜀
     for n in ('vox_jobs.json', 'moss_jobs.json'):
@@ -69,7 +70,7 @@ for i in range(0, len(ids), N):
     sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', *eps); pc_run()
     for ep in eps:
         fetch(ep)
-    for rnd in range(3):
+    for rnd in range(TRIES):
         # whisper 가 한 파일에서 멈추는 일이 있어(일본어 7시간) 편별 하위 프로세스 + 600초 제한. 넘기면 그 편 재생성본은 버리고 넘어간다.
         tot = 0
         for ep in eps:

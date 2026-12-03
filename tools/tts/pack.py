@@ -1,5 +1,6 @@
 #!/usr/bin/python3
 """문장 조각 wav → 턴별 mp4(AAC) → R2 `audio/fr/<편>/<턴>_<m|f>.mp4` + D1 `audio_lines`(그 편의 줄을 지우고 다시 넣는다).
+받아쓰기 검사(<wav폴더>/qa.json)에서 끝내 불합격이고 군말이 붙은 조각이 든 줄은 올리지 않는다(앱이 기기 TTS 로 읽음).
 모든 턴에 남성판·여성판 두 파일·두 줄(본문 text(프랑스어)·reading(빈 값)·rd(한글 독음)·ko(한국어 뜻) 포함). 두 판의 소리가 같아도 따로 올린다 — 구조를 단순하게.
 조각마다 앞뒤 무음을 자르고 0.45초 넘는 쉼을 줄인 뒤 0.18초 간격으로 잇고 소리 크기를 맞춘다(-18 LUFS).
   python3 tools/tts/pack.py <wav폴더> <편id>... [--upload] [--no-db]   --no-db = R2 에만 올린다(시험 비교판은 사용자가 고른 판만 D1 에 넣는다)
@@ -68,11 +69,15 @@ def main():
     UP = '--upload' in sys.argv; DB = '--no-db' not in sys.argv; a = [x for x in sys.argv[1:] if x not in ('--upload', '--no-db')]; wav, eps = a[0], a[1:]
     tmp = tempfile.mkdtemp(); q = lambda s: "'" + s.replace("'", "''") + "'"
     mf = f'{R}/data/tts/audio_fr.json'
+    qf = f'{wav}/qa.json'; Q = json.load(open(qf, encoding='utf-8')) if os.path.exists(qf) else {}
     for ep in eps:
-        rows = []
+        rows = []; drop = 0
         for t in L.turns(ep):
             for g in 'mf':
                 x = t[g]; tag = 'c' if t['same'] else g; f = f"{tmp}/{ep}_{t['num']:02d}_{g}.mp4"
+                qs = [Q.get(f"{ep}/{t['num']:02d}_{i}_{tag}.wav", {}) for i in range(len(x['segs']))]
+                if any(q.get('extra') and q.get('ok') is False for q in qs):   # 군말이 붙은 판 — 줄을 뺀다
+                    drop += 1; continue
                 d = build(wav, ep, t['num'], tag, x['segs'], f, tmp)
                 rows.append(dict(turn=t['num'], voice=g, speaker=x['voice'], emotion='+'.join(dict.fromkeys(s[0] for s in x['segs'])), key=f"audio/fr/{ep}/{t['num']:02d}_{g}.mp4",
                                  sha1=hashlib.sha1(open(f, 'rb').read()).hexdigest(), ms=int(d * 1000), text=x['text'], reading=x['reading'], rd=x['rd'], ko=x['ko'], f=f))
@@ -93,7 +98,7 @@ def main():
         M = json.load(open(mf, encoding='utf-8')) if os.path.exists(mf) else {}
         M[ep] = [{k: v for k, v in r.items() if k not in ('f', 'text', 'reading', 'rd', 'ko')} for r in rows]
         json.dump(M, open(mf, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-        print(ep, len(rows), '줄', sum(r['ms'] for r in rows) // 1000, '초', '올림' if UP else '안 올림', flush=True)
+        print(ep, len(rows), '줄', sum(r['ms'] for r in rows) // 1000, '초', '올림' if UP else '안 올림', f'뺌 {drop}' if drop else '', flush=True)
 
 
 if __name__ == '__main__':

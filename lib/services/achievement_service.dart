@@ -2,13 +2,14 @@ import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 
-import 'dialogue_service.dart';
 import '../core/prefs.dart';
+import 'achievements.dart';
+import 'dialogue_service.dart';
 
 /// 성과 기록·집계 — 일본어앱 `achievement_service.dart`(Grok UXUI 시안 02 §5)를 옮김, 2026-11-02.
 ///
-/// **센다**: 편 완주(「모든 문장 듣기」 끝까지) · 그림 카드 맞음. (라이트너 단계·빈도 커버율은 복습 엔진을 옮긴 뒤.)
-/// **안 센다**: 앱 오픈·스트릭·포인트·순위. 저장은 Prefs `achievements_v1`(JSON 하나).
+/// 편 완주(「모든 문장 듣기」 끝까지) · 그림 카드 맞음을 적는 저장소. 저장은 Prefs `achievements_v1`(JSON 하나).
+/// 화면은 2026-12-03 부터 베트남어 기준 달성률([Achieve] — 전체 %·갈래 막대·배지·연속 일수)이 이 기록을 읽어 그린다.
 class AchievementService {
   AchievementService._();
   static final AchievementService instance = AchievementService._();
@@ -59,6 +60,7 @@ class AchievementService {
       _bump('episodes');
       await _save();
     }
+    await Achieve.touch(); // 다시 들은 날도 공부한 날
     return first;
   }
 
@@ -68,6 +70,7 @@ class AchievementService {
     _cards[episodeId] = [right, total];
     _bump('cards', right);
     await _save();
+    await Achieve.touch();
   }
 
   bool isDone(String id) => _episodes.containsKey(id);
@@ -80,42 +83,6 @@ class AchievementService {
     return (done, all.length);
   }
 
-  /// 최근 7일(오늘 포함, 오래된 날부터) 완주 편 수.
-  List<(String, int)> week() {
-    final now = DateTime.now();
-    return [for (var i = 6; i >= 0; i--) (_ymd(now.subtract(Duration(days: i))), _daily[_ymd(now.subtract(Duration(days: i)))]?['episodes'] ?? 0)];
-  }
-
-  Map<String, int> get thisWeek {
-    final out = {'episodes': 0, 'cards': 0};
-    for (final (d, _) in week()) {
-      final m = _daily[d];
-      if (m == null) continue;
-      for (final k in out.keys) {
-        out[k] = out[k]! + (m[k] ?? 0);
-      }
-    }
-    return out;
-  }
-
-  /// 이번 주 가장 많이 완주한 주제(없으면 빈 문자열).
-  String weekSentence() {
-    final counts = <String, int>{};
-    for (final (d, _) in week()) {
-      for (final e in _episodes.entries) {
-        if (e.value != d) continue;
-        final dlg = DialogueService.instance.byId(e.key);
-        if (dlg != null) counts[dlg.island] = (counts[dlg.island] ?? 0) + 1;
-      }
-    }
-    String best = '';
-    var n = 0;
-    counts.forEach((k, v) {
-      if (v > n) {
-        n = v;
-        best = k;
-      }
-    });
-    return best;
-  }
+  /// 기록이 있는 날(yyyy-mm-dd) — 달성률의 「공부한 날」·연속 일수에 더한다.
+  Set<String> get activeDays => _daily.keys.toSet();
 }

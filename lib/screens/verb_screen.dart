@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'package:drift/drift.dart' hide Column;
 import 'package:flutter/material.dart';
 
+import '../services/achievements.dart';
+
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
 import '../main.dart';
@@ -53,6 +55,7 @@ class _VerbScreenState extends State<VerbScreen> {
             lastReviewed: Value(DateTime.now()),
           ),
         );
+    Achieve.touch(); // 달성률 다시 그리기·공부한 날
     setState(() {
       if (now) {
         _known.add(v.infinitive);

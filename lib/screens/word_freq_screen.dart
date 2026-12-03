@@ -7,6 +7,7 @@ import '../core/cliff.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/achievements.dart';
 import '../services/tts_service.dart';
 import '../services/word_service.dart' as ws;
 import '../widgets/word_art_thumb.dart';
@@ -28,7 +29,8 @@ const int kUnit = 20;
 class _Tile {
   final int rank;
   final String word, ko, region; // region: R1~R5 · C(회화 단어)
-  const _Tile(this.rank, this.word, this.ko, this.region);
+  final bool excluded; // 비속어 — 목록에만 흐리게, 퀴즈·발음 없음
+  const _Tile(this.rank, this.word, this.ko, this.region, {this.excluded = false});
 }
 
 class _Region {
@@ -68,12 +70,16 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     final entries = [
       for (final w in ws.WordService.instance.all)
         if (w.rank >= 1 && w.rank <= kWordCap) _Tile(w.rank, w.word, w.ko, regionOf(w.rank)),
+      // 제외 낱말은 지우지 않고 까닭을 적어 보여 준다(베트남어 기준 2026-12-03). 뜻은 싣지 않는다.
+      for (final w in ws.WordService.instance.excluded)
+        if (w.rank >= 1 && w.rank <= kWordCap) _Tile(w.rank, w.word, '', regionOf(w.rank), excluded: true),
     ]..sort((a, b) => a.rank.compareTo(b.rank));
     final conv = <_Tile>[];
     try {
       final j = json.decode(await rootBundle.loadString(assetPath('assets/data/freq/conv_words_fr.json'))) as Map<String, dynamic>;
       var n = 0;
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
+        if (ws.isExcludedWord(w['word'] as String)) continue;
         conv.add(_Tile(++n, w['word'] as String, (w['ko'] as String?) ?? '', 'C'));
       }
     } catch (_) {}
@@ -89,10 +95,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   Widget build(BuildContext context) {
     final pool = _withConv ? [..._words, ..._conv] : _words;
     final filtered = _filter == 'ALL' ? pool : pool.where((w) => w.region == _filter).toList();
-    final units = <List<_Tile>>[];
-    for (var i = 0; i < filtered.length; i += kUnit) {
-      units.add(filtered.sublist(i, (i + kUnit).clamp(0, filtered.length)));
-    }
+    final units = ws.chunkTeachable<_Tile>(filtered, (w) => w.excluded, kUnit); // 제외 낱말은 20어에 세지 않는다
     final regions = _regions;
     final chips = regions.entries.where((e) => e.key != 'C' || _withConv).toList();
 
@@ -107,7 +110,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
               icon: const Icon(Icons.quiz_outlined),
               onPressed: () {
                 final pool = _filter == 'ALL' ? _words : _words.where((w) => w.region == _filter).toList();
-                Navigator.of(context).push(MaterialPageRoute(builder: (_) => WordQuizScreen(words: [for (final w in pool) if (w.ko.isNotEmpty) GQWord(w.word, '', w.ko)])));
+                Navigator.of(context).push(MaterialPageRoute(builder: (_) => WordQuizScreen(onRight: (w) => Achieve.mark('cliff_word', w), words: [for (final w in pool) if (!w.excluded && w.ko.isNotEmpty) GQWord(w.word, '', w.ko)])));
               },
             ),
         ],
@@ -267,7 +270,27 @@ class _WordTile extends StatelessWidget {
   const _WordTile({required this.w, required this.color});
 
   @override
-  Widget build(BuildContext context) => InkWell(
+  Widget build(BuildContext context) => w.excluded ? _excludedTile() : _tile();
+
+  /// 제외 낱말 — 흐리게, 누를 수 없고(발음·카드 없음) 뜻 대신 까닭만.
+  Widget _excludedTile() => Container(
+        key: ValueKey('word-excluded-${w.word}'),
+        decoration: BoxDecoration(color: AppColors.washiDeep, border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(8)),
+        padding: const EdgeInsets.all(6),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Align(alignment: Alignment.centerLeft, child: Text('#${w.rank}', style: const TextStyle(fontSize: 9, color: AppColors.muted, fontWeight: FontWeight.w600))),
+            const Spacer(),
+            FittedBox(fit: BoxFit.scaleDown, child: Text(w.word, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.muted))),
+            const SizedBox(height: 2),
+            FittedBox(fit: BoxFit.scaleDown, child: Text(tr('제외 — 비속어'), maxLines: 1, style: const TextStyle(fontSize: 10, color: AppColors.muted))),
+            const Spacer(),
+          ],
+        ),
+      );
+
+  Widget _tile() => InkWell(
         onTap: () => TtsService.instance.speak(w.word),
         child: Container(
           decoration: BoxDecoration(color: AppColors.washi, border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(8), boxShadow: kCardShadow),

@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:drift/drift.dart' hide Column;
 import 'package:flutter/material.dart';
+
+import '../services/achievements.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/theme.dart';
@@ -140,6 +142,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
             lastReviewed: Value(DateTime.now()),
           ),
         );
+    Achieve.touch(); // 달성률 다시 그리기·공부한 날
     setState(() {
       if (now) {
         _learned.add(t.id);

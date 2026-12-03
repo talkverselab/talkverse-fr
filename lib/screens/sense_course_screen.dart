@@ -1,6 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+
+import '../services/achievements.dart';
 import 'package:http/http.dart' as http;
 import '../services/script_sync.dart';
 import 'package:video_player/video_player.dart';
@@ -37,6 +39,7 @@ class SenseCourse {
     final p = await Prefs.getInstance();
     final s = (p.getStringList(_kDoneKey) ?? <String>[]).toSet()..add(id);
     await p.setStringList(_kDoneKey, s.toList());
+    await Achieve.touch();
   }
 
   /// 보이는 급 — 급 목록·제목·순서는 원고(서버 덮어쓰기 가능)에서 읽고 회차가 없는 급은 숨긴다. 개수 상한 없음

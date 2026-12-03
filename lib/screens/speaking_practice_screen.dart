@@ -3,6 +3,8 @@ import 'dart:async';
 import 'package:drift/drift.dart' hide Column;
 import 'package:flutter/material.dart';
 
+import '../services/achievements.dart';
+
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
 import '../main.dart';
@@ -322,6 +324,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       if ((prefs.getInt(key) ?? 0) < widget.stage) {
         await prefs.setInt(key, widget.stage);
       }
+      await Achieve.touch(); // 달성률: 통과한 문장·공부한 날
     }
     _results.add(_Result(turn, pass, _heard));
     if (_disposed) return;

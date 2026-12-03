@@ -368,6 +368,7 @@ const Map<String, String> kDictEn = {
   '지하철을 잘못 탐': 'Took the wrong metro',
   '팀 점심에서 자기소개': 'Introducing yourself at a team lunch',
   '호텔 체크인': 'Hotel check-in',
+  '제외 — 비속어': 'Excluded — profanity',
 };
 
 const Map<String, String> kDictJa = {
@@ -699,6 +700,7 @@ const Map<String, String> kDictJa = {
   '지하철을 잘못 탐': '地下鉄に乗り間違えた',
   '팀 점심에서 자기소개': 'チームランチで自己紹介',
   '호텔 체크인': 'ホテルのチェックイン',
+  '제외 — 비속어': '除外 — 卑語',
 };
 
 const Map<String, String> kDictZh = {
@@ -1030,4 +1032,5 @@ const Map<String, String> kDictZh = {
   '지하철을 잘못 탐': '坐错地铁',
   '팀 점심에서 자기소개': '团队午餐上自我介绍',
   '호텔 체크인': '酒店入住',
+  '제외 — 비속어': '不收录 — 粗话',
 };

@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 
+import '../services/achievements.dart';
+
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
@@ -94,10 +96,14 @@ class L0Progress {
   static Future<Set<String>> _get(String k) async => ((await Prefs.getInstance()).getStringList(k) ?? const []).toSet();
   static Future<Set<String>> known() => _get('l0_known_v1');
   static Future<Set<String>> days() => _get('l0_days_v1');
-  static Future<void> setKnown(Set<String> s) async => (await Prefs.getInstance()).setStringList('l0_known_v1', s.toList());
+  static Future<void> setKnown(Set<String> s) async {
+    await (await Prefs.getInstance()).setStringList('l0_known_v1', s.toList());
+    await Achieve.touch();
+  }
   static Future<void> markDay(int day) async {
     final s = await days()..add('$day');
     await (await Prefs.getInstance()).setStringList('l0_days_v1', s.toList());
+    await Achieve.touch();
   }
 }
 

@@ -1,6 +1,8 @@
 import 'package:drift/drift.dart' hide Column;
 import 'package:flutter/material.dart';
 
+import '../services/achievements.dart';
+
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
 import '../main.dart';
@@ -95,6 +97,7 @@ class _SentenceFlashcardScreenState extends State<SentenceFlashcardScreen> {
             lastReviewed: Value(DateTime.now()),
           ),
         );
+    Achieve.touch(); // 달성률 다시 그리기·공부한 날
     setState(() => _state[t.id] = s);
     _go(1);
   }

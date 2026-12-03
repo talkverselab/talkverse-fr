@@ -2,6 +2,8 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../services/achievements.dart';
+
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
@@ -80,10 +82,13 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
     TtsService.instance.speak(q.answer);
   }
 
-  void _next() => setState(() {
-        _i++;
-        _picked = null;
-      });
+  void _next() {
+    if (_i + 1 >= _qs.length) Achieve.mark('grammar', '${widget.lesson.number}'); // 테스트를 끝낸 스텝 — 달성률
+    setState(() {
+      _i++;
+      _picked = null;
+    });
+  }
 
   @override
   Widget build(BuildContext context) {

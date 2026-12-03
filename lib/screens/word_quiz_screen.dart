@@ -48,7 +48,10 @@ class _Q {
 class WordQuizScreen extends StatefulWidget {
   final List<GQWord> words;
   final int? seed;
-  const WordQuizScreen({super.key, required this.words, this.seed});
+
+  /// 맞힌 낱말을 알린다(절벽 단어 달성률).
+  final void Function(String word)? onRight;
+  const WordQuizScreen({super.key, required this.words, this.seed, this.onRight});
   @override
   State<WordQuizScreen> createState() => _WordQuizScreenState();
 }
@@ -93,6 +96,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
     final s = (p.getStringList(_kWrong) ?? const []).toSet();
     ok ? s.remove(ja) : s.add(ja);
     await p.setStringList(_kWrong, s.toList());
+    if (ok) widget.onRight?.call(ja);
   }
 
   void _again() => setState(() {

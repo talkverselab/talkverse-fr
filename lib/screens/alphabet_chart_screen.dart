@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/achievements.dart';
 import '../services/fr_phonetics.dart';
 import '../services/tts_service.dart';
 import '../widgets/fr_sound_sheet.dart';
@@ -86,7 +87,10 @@ class _AlphabetChartScreenState extends State<AlphabetChartScreen> {
     final aux = switch (_aux) { 0 => s.rd, 1 => '[${s.ipa}]', _ => '' };
     return InkWell(
       key: ValueKey('fr_sound_${s.key}'),
-      onTap: () => showFrSoundSheet(context, s, color),
+      onTap: () {
+        Achieve.mark('alpha', Achieve.alphaId(_set, s.key)); // 열어 본 칸 — 달성률
+        showFrSoundSheet(context, s, color);
+      },
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6),
         decoration: BoxDecoration(

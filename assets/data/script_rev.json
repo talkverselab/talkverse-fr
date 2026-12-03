@@ -67,7 +67,27 @@
 "dialogues/R5/work/r5_work_d1.json": "100a965714b1",
 "grammar/lesson1.json": "b0b53e12051a",
 "grammar/sense_course.json": "29cd35319c36",
+"i18n/de.json": "e33d62f7dd99",
+"i18n/en.json": "0b9a5c76efcd",
+"i18n/es.json": "61d8af362dc3",
+"i18n/fil.json": "963af9ccd742",
+"i18n/hi.json": "468e7eb0d5eb",
+"i18n/id.json": "89c49eb01660",
+"i18n/it.json": "9ada5d62a3ef",
+"i18n/ja.json": "91be94c5b432",
+"i18n/kk.json": "7084584b1ad1",
+"i18n/km.json": "326fa19b48de",
+"i18n/lo.json": "d5060d9f47dd",
+"i18n/mn.json": "b221cfcf00b4",
+"i18n/ms.json": "a00a9396cded",
+"i18n/my.json": "3523b8f19a95",
+"i18n/nl.json": "7a17f6dc9f53",
+"i18n/pt.json": "b3ca6d6bba09",
+"i18n/th.json": "da85b5573ea0",
+"i18n/uz.json": "1c267e522a17",
+"i18n/vi.json": "1df7096b60e6",
+"i18n/zh-Hant.json": "bfe6503a12de",
 "sentences/fr_l0_sentences.json": "d0cf370c142d"
 },
-"rev": 8
+"rev": 9
 }

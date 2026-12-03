@@ -40,6 +40,8 @@ files = sorted(glob.glob(f'{R}/data/review/shadow/L[123]/*.json'))
 files = [f for f in files if (os.path.basename(f)[:-5] in ids if ids else True) and not os.path.exists(f'{OUT}/{os.path.basename(f)}')]
 log('보낼 편', len(files))
 for f in files:
+    if os.path.exists(f'{R}/data/review/shadow/STOP'):   # 차례를 넘길 때: touch data/review/shadow/STOP — 보내 둔 편만 받고 멈춘다
+        log('STOP 파일 — 멈춤'); break
     d = json.load(open(f, encoding='utf-8'))
     for n in range(3):
         t0 = time.time()

@@ -1,0 +1,46 @@
+{
+ "id": "l1_travel_05",
+ "model": "gemma4:31b-it-qat",
+ "para": {
+  "1": [
+   "Allez, on y va ! Il y a un truc dans la rue.",
+   "Viens, on sort ! Regarde dans la rue."
+  ],
+  "2": [
+   "Tout de suite ? J'en peux plus.",
+   "Maintenant ? J'en peux plus."
+  ],
+  "3": [
+   "Y a du monde, des musiciens dans la rue !",
+   "Y a du monde, on entend de la musique !"
+  ],
+  "4": [
+   "On s'en va demain à six heures.",
+   "On part demain matin à six heures."
+  ],
+  "5": [
+   "Une petite heure. C'est mieux avec toi.",
+   "Juste une heure. Je préfère avec toi."
+  ],
+  "6": [
+   "Une heure, c'est tout ?",
+   "Une heure, c'est fini après ?"
+  ],
+  "7": [
+   "Une heure. Tu peux me croire.",
+   "Promis. Tu peux me croire."
+  ],
+  "8": [
+   "D'accord. Une heure, et on revient.",
+   "Ok, ça marche. Une heure, et on rentre."
+  ],
+  "9": [
+   "Ou peut-être deux. On verra.",
+   "Ou deux heures. On va voir."
+  ],
+  "10": [
+   "Ça commence bien...",
+   "Ça commence bien..."
+  ]
+ }
+}

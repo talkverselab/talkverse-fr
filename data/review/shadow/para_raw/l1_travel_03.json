@@ -1,0 +1,46 @@
+{
+ "id": "l1_travel_03",
+ "model": "gemma4:31b-it-qat",
+ "para": {
+  "1": [
+   "Bonsoir. Je souhaite changer de chambre, s'il vous plaît.",
+   "Bonsoir. Est-ce que je peux changer de chambre, s'il vous plaît ?"
+  ],
+  "2": [
+   "Qu'est-ce qui se passe ?",
+   "C'est un problème ?"
+  ],
+  "3": [
+   "Elle ne me plaît pas. Elle est trop petite.",
+   "Elle ne me plaît pas. C'est vraiment trop petit."
+  ],
+  "4": [
+   "Pardon. J'ai une seule autre chambre, plus grande.",
+   "Désolée. Il me reste une chambre plus grande."
+  ],
+  "5": [
+   "D'accord, je la prends !",
+   "Parfait, je la prends !"
+  ],
+  "6": [
+   "Mais pour la nuit, c'est deux fois plus.",
+   "Mais c'est deux fois plus pour la nuit."
+  ],
+  "7": [
+   "Deux fois ?",
+   "Vraiment deux fois ?"
+  ],
+  "8": [
+   "Oui. Elle est récente et on voit la mer.",
+   "Oui. C'est une chambre neuve avec vue sur la mer."
+  ],
+  "9": [
+   "Bon. Je préfère rester dans la petite.",
+   "Bon. La petite chambre me convient mieux."
+  ],
+  "10": [
+   "Je comprends. Bonne soirée !",
+   "Je vois. Bonne nuit !"
+  ]
+ }
+}

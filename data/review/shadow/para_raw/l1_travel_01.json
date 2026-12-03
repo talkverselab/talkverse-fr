@@ -1,0 +1,46 @@
+{
+ "id": "l1_travel_01",
+ "model": "gemma4:31b-it-qat",
+ "para": {
+  "1": [
+   "Bonjour monsieur. Je voudrais un ticket pour Lyon.",
+   "Bonjour monsieur. Je voudrais aller à Lyon."
+  ],
+  "2": [
+   "C'est pour tout de suite ou pour demain ?",
+   "Pour aujourd'hui ou pour demain ?"
+  ],
+  "3": [
+   "Pour maintenant. Je dois arriver à Lyon ce soir.",
+   "Pour tout de suite. Je suis attendu à Lyon ce soir."
+  ],
+  "4": [
+   "Le dernier train est déjà parti.",
+   "Le train final est déjà parti."
+  ],
+  "5": [
+   "Comment ? Déjà ?",
+   "Pardon ? Déjà ?"
+  ],
+  "6": [
+   "Oui. Mais vous pouvez prendre le premier demain.",
+   "Oui. Mais vous pouvez prendre celui de demain matin."
+  ],
+  "7": [
+   "Bon... Je vais prendre ça. J'ai une question ?",
+   "D'accord... Je vais prendre ça. Je peux vous poser une question ?"
+  ],
+  "8": [
+   "Oui, allez-y.",
+   "Oui, je vous écoute."
+  ],
+  "9": [
+   "Est-ce que vous connaissez un petit hôtel ici ?",
+   "Vous savez s'il y a un petit hôtel dans le coin ?"
+  ],
+  "10": [
+   "Un hôtel, non. Mais vous pouvez dormir ici toute la nuit.",
+   "Un hôtel, je ne sais pas. Mais vous pouvez rester ici toute la nuit."
+  ]
+ }
+}

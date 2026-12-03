@@ -1,0 +1,46 @@
+{
+ "id": "l1_travel_02",
+ "model": "gemma4:31b-it-qat",
+ "para": {
+  "1": [
+   "Léa, on est déjà venus ici, non ?",
+   "Léa, on est déjà passés par là, non ?"
+  ],
+  "2": [
+   "Pas du tout, j'en suis sûre.",
+   "Non, je suis certaine."
+  ],
+  "3": [
+   "Si ! Regarde, c'est la même porte.",
+   "Si ! Regarde, c'est la même petite porte."
+  ],
+  "4": [
+   "Ah oui... Bon, on est un peu perdus.",
+   "C'est vrai... Bon, on est un peu perdus."
+  ],
+  "5": [
+   "Un peu ? Il fait nuit, et on n'a pas de téléphone !",
+   "Vraiment ? Il fait nuit, et on a oublié les téléphones !"
+  ],
+  "6": [
+   "Et alors ? C'est joli, la nuit. Et tu es avec moi.",
+   "Et alors ? La nuit, c'est beau. Et t'es là avec moi."
+  ],
+  "7": [
+   "Tu es folle.",
+   "T'es complètement folle."
+  ],
+  "8": [
+   "Peut-être. Allez, on va par là.",
+   "C'est possible. Allez, on passe par là."
+  ],
+  "9": [
+   "Pourquoi on va par là ?",
+   "Pourquoi ce chemin ?"
+  ],
+  "10": [
+   "Je ne sais pas. Mais j'entends de la musique.",
+   "Je sais pas. Mais j'écoute de la musique."
+  ]
+ }
+}

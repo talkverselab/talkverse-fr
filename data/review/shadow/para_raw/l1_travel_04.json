@@ -1,0 +1,46 @@
+{
+ "id": "l1_travel_04",
+ "model": "gemma4:31b-it-qat",
+ "para": {
+  "1": [
+   "On prend un taxi ou on marche ?",
+   "On y va en taxi ou à pied ?"
+  ],
+  "2": [
+   "À pied ! C'est tout près.",
+   "À pied ! C'est juste ici."
+  ],
+  "3": [
+   "Hugo, ça fait une heure. J'ai mal aux pieds.",
+   "Hugo, on marche depuis une heure. J'ai mal aux pieds."
+  ],
+  "4": [
+   "Mais non. On est presque là.",
+   "Non, on arrive bientôt."
+  ],
+  "5": [
+   "Tu dis ça depuis une heure. Je vais mourir ici.",
+   "Tu dis ça depuis tout à l'heure. Je vais mourir."
+  ],
+  "6": [
+   "Bon, ok, c'est vrai. C'est un peu loin.",
+   "Bon, ouais, c'est vrai. C'est un peu plus loin."
+  ],
+  "7": [
+   "Un peu ?",
+   "C'est tout ?"
+  ],
+  "8": [
+   "Bon, t'as raison. On appelle un taxi.",
+   "Bon, t'as raison. On prend un taxi."
+  ],
+  "9": [
+   "Merci ! Mais le taxi, il est où ?",
+   "Merci ! Il est où le taxi ?"
+  ],
+  "10": [
+   "Je ne sais pas.",
+   "C'est une bonne question."
+  ]
+ }
+}

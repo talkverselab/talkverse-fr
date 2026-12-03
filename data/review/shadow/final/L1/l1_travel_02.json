@@ -1,0 +1,186 @@
+{
+ "id": "l1_travel_02",
+ "level": "L1",
+ "part": "travel",
+ "title": "밤길에 길을 잃었는데 레아는 태평하기만 하다",
+ "where": "낯선 도시의 골목",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "on est un peu perdus",
+   "turn": 4,
+   "ko": "우리 길을 좀 잃었네",
+   "def": "on sait plus où on est"
+  },
+  {
+   "fr": "il fait nuit",
+   "turn": 5,
+   "ko": "밤이야, 날이 어두워",
+   "def": ""
+  },
+  {
+   "fr": "et alors",
+   "turn": 6,
+   "ko": "그래서 뭐? 그게 어때서? — 걱정하는 말에 대수롭지 않게 받을 때",
+   "def": "c'est pas un problème"
+  },
+  {
+   "fr": "par là",
+   "turn": 8,
+   "ko": "저쪽으로 — 손으로 방향을 가리키며",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  1,
+  5
+ ],
+ "must": [
+  "ici",
+  "sûr",
+  "déjà",
+  "sans",
+  "fou",
+  "nuit",
+  "avec",
+  "petit"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Léa, on est déjà passés par ici, non ?",
+   "rd": "레아, 옹 네 데쟈 빠쎄 빠르 이씨, 농?",
+   "ko": "레아, 우리 여기 아까 지나갔지?",
+   "emotion": "worried",
+   "note": "",
+   "src": "gemma_edit",
+   "alt": "Léa, on est déjà venus ici, non ?",
+   "alt_src": "gemma",
+   "drop": 0
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Pas du tout, j'en suis sûre.",
+   "rd": "빠 뒤 뚜, 쟝 쒸이 쒸르.",
+   "ko": "전혀 아니야, 확실해.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "gemma",
+   "alt": "Non, je suis sûre.",
+   "alt_src": "gemma_edit",
+   "drop": 0
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Si ! Regarde, c'est la même petite porte.",
+   "rd": "씨! 르가르드, 쎄 라 멤 쁘띠뜨 뽀르뜨.",
+   "ko": "맞아! 봐, 아까 그 작은 문이잖아.",
+   "emotion": "annoyed",
+   "note": "",
+   "src": "gemma",
+   "drop": 0
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "C'est vrai… Bon, on est un peu perdus.",
+   "rd": "쎄 브레… 봉, 옹 네 앵 뾔 뻬르뒤.",
+   "ko": "그러네… 음, 우리 길 좀 잃었다.",
+   "emotion": "amused",
+   "note": "",
+   "src": "gemma",
+   "alt": "Ah oui… Bon, on est un peu perdus.",
+   "alt_src": "gemma",
+   "drop": 0
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Un peu ? Il fait nuit, et on est partis sans téléphone !",
+   "rd": "앵 뾔? 일 페 뉘, 에 옹 네 빠르띠 쌍 뗄레폰!",
+   "ko": "좀? 밤인 데다 휴대폰도 없이 나왔잖아!",
+   "emotion": "shout",
+   "note": "téléphone = 전화, 휴대폰",
+   "src": "gemma_edit",
+   "alt": "Un peu ? Il fait nuit, et on est sans téléphone !",
+   "alt_src": "gemma_edit",
+   "drop": 0
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Et alors ? La nuit, c'est beau. Et t'es avec moi.",
+   "rd": "에 알로르? 라 뉘, 쎄 보. 에 떼 아벡 무아.",
+   "ko": "그게 어때서? 밤은 예쁘잖아. 그리고 나랑 있잖아.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "gemma_edit",
+   "alt": "Et alors ? C'est beau, la nuit. Et tu es avec moi.",
+   "alt_src": "gemma_edit",
+   "drop": 0
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "T'es vraiment folle.",
+   "rd": "떼 브레망 폴.",
+   "ko": "너 진짜 못 말려.",
+   "emotion": "amused",
+   "note": "",
+   "src": "gemma_edit",
+   "alt": "Tu es folle.",
+   "alt_src": "gemma",
+   "drop": 0
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Peut-être. Allez, on passe par là.",
+   "rd": "뾔떼트르. 알레, 옹 빠쓰 빠르 라.",
+   "ko": "그럴지도. 가자, 저쪽으로 가 보자.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "gemma_edit",
+   "alt": "Peut-être. Allez, on va par là.",
+   "alt_src": "gemma",
+   "drop": 0
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Pourquoi par là ?",
+   "rd": "뿌르꾸아 빠르 라?",
+   "ko": "왜 저쪽인데?",
+   "emotion": "worried",
+   "note": "",
+   "src": "gemma_edit",
+   "alt": "Pourquoi on va par là ?",
+   "alt_src": "gemma",
+   "drop": 0
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Je sais pas. Mais j'entends de la musique.",
+   "rd": "쥬 쎄 빠. 메 쟝땅 드 라 뮈지끄.",
+   "ko": "몰라. 근데 음악 소리가 들려.",
+   "emotion": "excited",
+   "note": "",
+   "src": "gemma_edit",
+   "drop": 0
+  }
+ ],
+ "review": {
+  "pass": 8,
+  "edit": 12,
+  "drop": 0,
+  "draft_turns": []
+ }
+}

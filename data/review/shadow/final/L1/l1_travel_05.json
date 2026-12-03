@@ -1,0 +1,184 @@
+{
+ "id": "l1_travel_05",
+ "level": "L1",
+ "part": "travel",
+ "title": "여행 첫날 밤, 카미유는 나가자 하고 나는 쉬고 싶다",
+ "where": "여행지 숙소",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "keys": [
+  {
+   "fr": "j'en peux plus",
+   "turn": 2,
+   "ko": "더는 못 해, 나 녹초야 — 지쳤을 때",
+   "def": "je peux plus rien faire"
+  },
+  {
+   "fr": "y a du monde",
+   "turn": 3,
+   "ko": "사람이 많아",
+   "def": "y a beaucoup de gens"
+  },
+  {
+   "fr": "tu peux me croire",
+   "turn": 7,
+   "ko": "내 말 믿어도 돼",
+   "def": "je dis vrai"
+  },
+  {
+   "fr": "ça commence bien",
+   "turn": 10,
+   "ko": "시작부터 이 모양이네 — 처음부터 꼬일 때 비꼬는 말",
+   "def": ""
+  }
+ ],
+ "dictee": [
+  2,
+  5
+ ],
+ "must": [
+  "jouer",
+  "monde",
+  "quelque",
+  "toi",
+  "avec",
+  "demain",
+  "commencer",
+  "ou"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Viens, on sort ! Regarde, y a quelque chose dans la rue.",
+   "rd": "비앵, 옹 쏘르! 르가르드, 야 껠끄 쇼즈 당 라 뤼.",
+   "ko": "가자, 나가자! 봐, 거리에서 뭐 하나 봐.",
+   "emotion": "excited",
+   "note": "rue = 거리",
+   "src": "gemma_edit",
+   "alt": "Allez, on y va ! Y a quelque chose dans la rue.",
+   "alt_src": "gemma_edit",
+   "drop": 0
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Maintenant ? J'en peux plus.",
+   "rd": "맹뜨낭? 쟝 뾔 쁠뤼.",
+   "ko": "지금? 나 녹초야.",
+   "emotion": "sad",
+   "note": "",
+   "src": "gemma",
+   "drop": 0
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Y a du monde, on entend des gens jouer de la musique !",
+   "rd": "야 뒤 몽드, 옹 낭땅 데 쟝 쥬에 드 라 뮈지끄!",
+   "ko": "사람도 많고, 누가 음악 연주하는 소리도 들려!",
+   "emotion": "excited",
+   "note": "",
+   "src": "gemma_edit",
+   "alt": "Y a du monde, des gens qui jouent de la musique !",
+   "alt_src": "gemma_edit",
+   "drop": 0
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "On part demain à six heures.",
+   "rd": "옹 빠르 드맹 아 씨 죄르.",
+   "ko": "우리 내일 여섯 시에 출발이야.",
+   "emotion": "annoyed",
+   "note": "six = 여섯",
+   "src": "gemma_edit",
+   "alt": "On s'en va demain à six heures.",
+   "alt_src": "gemma",
+   "drop": 0
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Une petite heure. C'est mieux avec toi.",
+   "rd": "윈 쁘띠뜨 뢰르. 쎄 미외 아벡 뚜아.",
+   "ko": "딱 한 시간만. 너랑 가야 더 좋단 말이야.",
+   "emotion": "gentle",
+   "note": "",
+   "src": "gemma",
+   "alt": "Juste une heure. C'est mieux avec toi.",
+   "alt_src": "gemma_edit",
+   "drop": 0
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Une heure, c'est tout ?",
+   "rd": "윈 뇌르, 쎄 뚜?",
+   "ko": "한 시간, 딱 그것만이지?",
+   "emotion": "worried",
+   "note": "",
+   "src": "gemma",
+   "alt": "Une heure, et après c'est fini ?",
+   "alt_src": "gemma_edit",
+   "drop": 0
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Une heure. Tu peux me croire.",
+   "rd": "윈 뇌르. 뛰 뾔 므 크루아르.",
+   "ko": "한 시간. 믿어도 돼.",
+   "emotion": "cheerful",
+   "note": "",
+   "src": "gemma",
+   "drop": 0
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "Bon, ok. Une heure, et on revient.",
+   "rd": "봉, 오께. 윈 뇌르, 에 옹 르비앵.",
+   "ko": "그래, 알았어. 한 시간만 있다 돌아오는 거다.",
+   "emotion": "neutral",
+   "note": "",
+   "src": "gemma_edit",
+   "alt": "Ok. Une heure, et on rentre.",
+   "alt_src": "gemma_edit",
+   "drop": 0
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Ou peut-être deux. On va voir.",
+   "rd": "우 뾔떼트르 되. 옹 바 부아르.",
+   "ko": "아니면 두 시간일지도. 가 보고.",
+   "emotion": "teasing",
+   "note": "",
+   "src": "gemma_edit",
+   "alt": "Ou deux heures. On va voir.",
+   "alt_src": "gemma",
+   "drop": 0
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Ça commence bien…",
+   "rd": "싸 꼬망쓰 비앵…",
+   "ko": "시작부터 이러네…",
+   "emotion": "tsukkomi",
+   "note": "",
+   "src": "gemma",
+   "drop": 0
+  }
+ ],
+ "review": {
+  "pass": 8,
+  "edit": 12,
+  "drop": 0,
+  "draft_turns": []
+ }
+}

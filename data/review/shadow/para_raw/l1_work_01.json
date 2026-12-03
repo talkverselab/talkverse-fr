@@ -1,0 +1,46 @@
+{
+ "id": "l1_work_01",
+ "model": "gemma4:31b-it-qat",
+ "para": {
+  "1": [
+   "Salut. Je peux entrer ?",
+   "Bonjour. Je rentre ?"
+  ],
+  "2": [
+   "Bien sûr, entre ! C'est ton premier jour, c'est ça ?",
+   "Bien sûr, entre ! Tu commences aujourd'hui, non ?"
+  ],
+  "3": [
+   "Oui. Je cherche un monsieur, mais je ne sais plus son nom.",
+   "Oui. Je dois voir quelqu'un, mais j'ai oublié son nom."
+  ],
+  "4": [
+   "Il est comment ?",
+   "Il est comment ?"
+  ],
+  "5": [
+   "Je ne sais pas. On m'a dit qu'il est grand et qu'il parle beaucoup.",
+   "Je sais pas. On m'a dit : il est grand et il parle beaucoup."
+  ],
+  "6": [
+   "Grand et il parle beaucoup… c'est moi !",
+   "Grand, et il parle beaucoup… c'est moi, ça !"
+  ],
+  "7": [
+   "Désolé, monsieur ! Je vous appelle comment ?",
+   "Pardon, monsieur ! Quel est votre nom ?"
+  ],
+  "8": [
+   "Hugo. Et ici, on se dit tu, même pour les nouveaux.",
+   "Hugo. Et ici, on se dit tu, même quand on arrive."
+  ],
+  "9": [
+   "D'accord… Hugo. Je fais quoi maintenant ?",
+   "Ok… Hugo. Je commence par quoi ?"
+  ],
+  "10": [
+   "Par un café, comme tout le monde. Allez, viens !",
+   "Par un café, comme tout le monde. On y va !"
+  ]
+ }
+}

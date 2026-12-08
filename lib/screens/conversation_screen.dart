@@ -8,6 +8,10 @@ import 'episode_screen.dart';
 import '../core/l10n.dart';
 
 /// 회화 허브 — 레벨별 에피소드 목록 + 진행도.
+/// 옛 L1 스토리 편 제목 — 화면 문구 번역 원본에 들어가도록 여기 적어 둔다(자료는 assets/data/dialogues/L1.json).
+// ignore: unused_element
+const _episodeTitles = ['첫 인사', '카페에서', '길 묻기', '약속 잡기', '감정 말하기'];
+
 class ConversationScreen extends StatefulWidget {
   const ConversationScreen({super.key});
 
@@ -114,7 +118,7 @@ class _EpisodeTile extends StatelessWidget {
         onTap: onTap,
         leading: Text(meta.emoji, style: const TextStyle(fontSize: 26)),
         title: Text(
-          '${meta.id.toUpperCase()} · ${meta.title}',
+          '${meta.id.toUpperCase()} · ${tr(meta.title)}',
           style: const TextStyle(fontWeight: FontWeight.w700),
         ),
         subtitle: Column(

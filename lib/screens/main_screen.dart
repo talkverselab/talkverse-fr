@@ -389,7 +389,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 6),
             Text(
-              '${meta.level} · ${meta.title}',
+              '${meta.level} · ${tr(meta.title)}',
               style: const TextStyle(
                 color: AppColors.cal,
                 fontSize: 19,
@@ -579,22 +579,27 @@ class _MenuTile extends StatelessWidget {
             children: [
               TileBadge(text: item.badge, size: 44, color: item.color),
               const SizedBox(height: 8),
+              // 이름이 긴 언어(영어 등)에서 두 줄이 되어도 칸(높이 150)을 넘지 않게 줄 수를 묶는다
               Text(
                 item.label,
+                textAlign: TextAlign.center,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
                 style: const TextStyle(
                   fontSize: 13,
+                  height: 1.15,
                   fontWeight: FontWeight.w600,
                   color: AppColors.tinta,
                 ),
               ),
               const SizedBox(height: 2),
-              Text(
+              Flexible(child: Text(
                 item.soon ? tr('준비 중') : item.sub,
                 style: TextStyle(fontSize: 10, color: item.soon ? AppColors.beni : AppColors.tintaLight),
                 textAlign: TextAlign.center,
-                maxLines: 3,
+                maxLines: 2,
                 overflow: TextOverflow.ellipsis,
-              ),
+              )),
             ],
           ),
         )),

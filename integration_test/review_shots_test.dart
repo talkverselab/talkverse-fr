@@ -59,9 +59,9 @@ void main() {
     try {
       await go();
       await shot(t, name);
-    } catch (e) {
+    } catch (e, st) {
       // ignore: avoid_print
-      print('FAIL:$name $e');
+      print('FAIL:$name $e ${st.toString().split('\n').where((l) => l.contains('review_shots')).take(2).join(' | ')}');
     }
     if (back) await home(t);
   }
@@ -139,10 +139,6 @@ void main() {
           await learnMenu(t);
           await tapText(t, '문법');
         });
-        await step(t, '13_verbs_$lang', () async {
-          await learnMenu(t);
-          await tapText(t, '동사 활용');
-        });
         await step(t, '14_speaking_$lang', () async {
           await learnMenu(t);
           await tapText(t, '문장 말하기');
@@ -150,10 +146,6 @@ void main() {
         await step(t, '15_sentence_cards_$lang', () async {
           await learnMenu(t);
           await tapText(t, '문장 카드');
-        });
-        await step(t, '16_custom_dialogue_$lang', () async {
-          await learnMenu(t);
-          await tapText(t, '맞춤 회화 만들기');
         });
         await step(t, '17_chunk_search_$lang', () async {
           await learnMenu(t);

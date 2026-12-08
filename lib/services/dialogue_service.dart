@@ -1,3 +1,4 @@
+import '../core/ui_lang.dart';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
@@ -139,7 +140,12 @@ class Dialogue {
   }
 
   /// 화면에 보일 장면 설명 — 원고의 「A」(학습자)를 이름(없으면 「나」)으로(일본어앱 빌드 111).
-  String get sceneShown => scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
+  /// 화면 언어가 한국어가 아니면 번역된 장면 설명(서버 뜻풀이)을 쓴다 — 번역이 없으면 한국어 그대로.
+  String get sceneShown {
+    final t = UiLang.tr(scene);
+    if (t != scene) return t;
+    return scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
+  }
 
   /// 편 순서 키: a → b → c, 번호 순.
   String get orderKey {

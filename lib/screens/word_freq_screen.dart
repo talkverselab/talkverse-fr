@@ -254,7 +254,7 @@ class _UnitBlock extends StatelessWidget {
           GridView.builder(
             shrinkWrap: true,
             physics: const NeverScrollableScrollPhysics(),
-            gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: cols, mainAxisSpacing: 6, crossAxisSpacing: 6),
+            gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: cols, mainAxisSpacing: 6, crossAxisSpacing: 6, childAspectRatio: 0.9),
             itemCount: words.length,
             itemBuilder: (context, i) => _WordTile(w: words[i], color: regions[words[i].region]?.color ?? AppColors.sumi),
           ),
@@ -298,7 +298,8 @@ class _WordTile extends StatelessWidget {
           padding: const EdgeInsets.all(6),
           child: LayoutBuilder(
             builder: (context, c) {
-              final art = (c.maxHeight * 0.42).clamp(28.0, 72.0);
+              // 글자 세 줄(순위·낱말·뜻)과 틈이 들어갈 자리(약 52)를 남기고 그림 크기를 잡는다 — 좁은 화면에서 칸이 넘치지 않게
+              final art = (c.maxHeight * 0.42).clamp(20.0, (c.maxHeight - 52).clamp(20.0, 72.0));
               return Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [

@@ -4,7 +4,6 @@ import '../core/tr_text.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../data/account.dart';
-import '../data/access.dart';
 import '../services/usage.dart';
 import '../data/purchase.dart';
 import 'custom_script_screen.dart' show kCustomScriptLive;
@@ -74,10 +73,10 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.tinta)),
                     const SizedBox(height: 10),
                     // 혜택 = PAYWALL_SPEC §2 유료 목록 그대로
-                    _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
-                    _row(Icons.check_circle, tr('회화 2단계 이상 편 전부')),
-                    _row(Icons.check_circle, trf('문법 {0}스텝부터', [Access.freeSteps + 1])),
-                    _row(Icons.check_circle, trf('언어감각 S{0}부터', [Access.freeSenseLevels + 1])),
+                    // 화면에 보이는 이름으로(2026-12-08 uk 리뷰 — 「3스텝·S6·2단계」 같은 안쪽 이름을 쓰지 않는다)
+                    _row(Icons.check_circle, tr('토크버스 커리큘럼 L2부터')),
+                    _row(Icons.check_circle, tr('L2 이상 회화 전부')),
+                    _row(Icons.check_circle, tr('문법·언어감각 뒷부분')),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                     _row(Icons.check_circle, tr('로그인하면 내 다른 기기에서도')),
                     const SizedBox(height: 10),

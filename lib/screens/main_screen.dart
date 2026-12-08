@@ -398,7 +398,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 2),
             Text(
-              trf('Minjun & Camille 스토리 {0}', [meta.emoji]),
+              'Alex & Camille ${meta.emoji}',
               style: TextStyle(color: AppColors.cal.withValues(alpha: 0.85), fontSize: 12),
             ),
             const SizedBox(height: 12),
@@ -413,7 +413,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 6),
             Text(
-              '$_learned / $_total turn',
+              '$_learned / $_total${tr('턴')}',
               style: const TextStyle(color: AppColors.cal, fontSize: 11, fontWeight: FontWeight.w600),
             ),
           ],
@@ -446,7 +446,7 @@ class _MenuGrid extends StatelessWidget {
         _MenuItem(label: tr('문법'), sub: 'Grammaire', badge: 'G', color: AppColors.rojoDeep,
           ach: 'grammar',
           builder: (_) => const GrammarHubScreen()),
-        _MenuItem(label: tr('동사 활용'), sub: 'Conjugaison', badge: 'V', color: AppColors.irregular,
+        _MenuItem(label: tr('동사 활용'), sub: 'Conjugaison', badge: 'V', color: AppColors.irregular, soon: true, // 프랑스어 동사 자료가 아직 없다(verbs_core.json 빈 목록) — 자료가 생기면 soon 을 뺀다
           ach: 'verbs',
           builder: (_) => const VerbScreen()),
       ]),

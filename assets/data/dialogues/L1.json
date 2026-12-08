@@ -14,7 +14,7 @@
  },
  "characters": {
   "A": {
-   "name": "Minjun",
+   "name": "Alex",
    "role": "",
    "gender": "male"
   },
@@ -35,9 +35,9 @@
     {
      "num": 1,
      "speaker": "A",
-     "es": "Salut ! Je m'appelle Minjun. Et toi ?",
-     "rd": "쌀뤼! 쥬 마뻴 민준. 에 뚜아?",
-     "ko": "안녕! 나는 민준이야. 너는?",
+     "es": "Salut ! Je m'appelle Alex. Et toi ?",
+     "rd": "쌀뤼! 쥬 마뻴 알렉스. 에 뚜아?",
+     "ko": "안녕! 나는 Alex이야. 너는?",
      "note": "je m'appelle = 내 이름은",
      "tags": [
       "draft"
@@ -1019,9 +1019,9 @@
     {
      "num": 8,
      "speaker": "B",
-     "es": "Bonne nuit, Minjun. À bientôt !",
-     "rd": "본 뉘, 민준. 아 비앙또!",
-     "ko": "잘 자, 민준. 곧 봐!",
+     "es": "Bonne nuit, Alex. À bientôt !",
+     "rd": "본 뉘, 알렉스. 아 비앙또!",
+     "ko": "잘 자, Alex. 곧 봐!",
      "note": "à bientôt = 곧 보자",
      "tags": [
       "draft"

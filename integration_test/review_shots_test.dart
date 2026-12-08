@@ -73,15 +73,26 @@ void main() {
 
   testWidgets('review shots', timeout: const Timeout(Duration(minutes: 25)), (t) async {
     await embedInit(standalone: true);
-    await UiLang.set('ko', restart: false);
     await t.pumpWidget(embedApp());
     await wait(t, 2500);
-    await shot(t, '00_first_ko');
+    // 첫 실행 흐름: 그림 내려받기 → 화면 언어 고르기 → 홈(앱을 지우고 새로 깐 기기에서)
+    await shot(t, '00a_first_download');
     final later = find.textContaining(tr('나중에'));
     if (later.evaluate().isNotEmpty) {
       await t.tap(later.first);
       await wait(t, 2000);
     }
+    if (find.text('Choose your language').evaluate().isNotEmpty) {
+      await shot(t, '00b_first_language');
+      await t.tap(find.text('한국어').first);
+      await wait(t, 600);
+      await t.tap(find.textContaining('OK').first);
+      await wait(t, 2500);
+    } else {
+      await UiLang.set('ko');
+      await wait(t, 2500);
+    }
+    await shot(t, '00c_first_home');
 
     Future<void> tour(String lang, {bool full = true}) async {
       await step(t, '01_home_$lang', () async => t.tap(nav('홈')));
@@ -181,7 +192,7 @@ void main() {
     await UiLang.set('en');
     await wait(t, 3000);
     await home(t);
-    await shot(t, '00_first_en');
+    await shot(t, '00_download_en');
     final later2 = find.textContaining(tr('나중에'));
     if (later2.evaluate().isNotEmpty) {
       await t.tap(later2.first);

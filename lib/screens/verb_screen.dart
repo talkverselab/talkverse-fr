@@ -73,14 +73,14 @@ class _VerbScreenState extends State<VerbScreen> {
         : _verbs.where((v) => v.group == _filter).toList();
     return Scaffold(
       backgroundColor: AppColors.cal,
-      appBar: AppBar(title: Text(tr('동사 활용 · Conjugación'))),
+      appBar: AppBar(title: Text('${tr('동사 활용')} · Conjugaison')),
       body: Column(
         children: [
           Padding(
             padding: const EdgeInsets.fromLTRB(12, 10, 12, 4),
             child: Row(
               children: [
-                for (final g in ['all', 'ar', 'er', 'ir', 'irregular']) ...[
+                for (final g in ['all', 'er', 'ir', 're', 'irregular']) ...[
                   ChoiceChip(
                     label: Text(g == 'all' ? tr('전체') : (g == 'irregular' ? tr('불규칙') : '-$g')),
                     selected: _filter == g,

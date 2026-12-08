@@ -148,15 +148,15 @@ void main() {
           await tapText(t, '청크 검색');
         });
         await step(t, '18_profile_$lang', () async => t.tap(nav('프로필')));
-        await step(t, '19_ui_language_$lang', () async {
-          await t.tap(nav('프로필'));
-          await wait(t, 1000);
-          await tapText(t, '화면 언어');
-        });
         await step(t, '20_login_$lang', () async {
           await t.tap(nav('프로필'));
           await wait(t, 1000);
           await tapText(t, ta('로그인'), raw: true);
+        });
+        await step(t, '19_ui_language_$lang', () async {
+          await t.tap(nav('프로필'));
+          await wait(t, 1000);
+          await tapText(t, '화면 언어');
         });
       }
       await step(t, '21_paywall_$lang', () async {

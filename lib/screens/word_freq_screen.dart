@@ -111,7 +111,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
               icon: const Icon(Icons.quiz_outlined),
               onPressed: () {
                 final pool = _filter == 'ALL' ? _words : _words.where((w) => w.region == _filter).toList();
-                Navigator.of(context).push(MaterialPageRoute(builder: (_) => WordQuizScreen(onRight: (w) => Achieve.mark('cliff_word', w), words: [for (final w in pool) if (!w.excluded && w.ko.isNotEmpty) GQWord(w.word, '', w.ko)])));
+                Navigator.of(context).push(MaterialPageRoute(builder: (_) => WordQuizScreen(onRight: (w) => Achieve.mark('cliff_word', w), words: [for (final w in pool) if (!w.excluded && w.ko.isNotEmpty) GQWord(w.word, '', UiLang.trWord(w.ko))])));
               },
             ),
         ],
@@ -312,7 +312,7 @@ class _WordTile extends StatelessWidget {
                   const SizedBox(height: 4),
                   FittedBox(fit: BoxFit.scaleDown, child: Text(w.word, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: AppColors.sumi))),
                   if (w.ko.isNotEmpty)
-                    Text(w.ko, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
+                    Text(UiLang.trWord(w.ko), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
                 ],
               );
             },

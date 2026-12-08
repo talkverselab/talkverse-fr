@@ -142,9 +142,15 @@ class Dialogue {
   /// 화면에 보일 장면 설명 — 원고의 「A」(학습자)를 이름(없으면 「나」)으로(일본어앱 빌드 111).
   /// 화면 언어가 한국어가 아니면 번역된 장면 설명(서버 뜻풀이)을 쓴다 — 번역이 없으면 한국어 그대로.
   String get sceneShown {
+    final ph = RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])');
     final t = UiLang.tr(scene);
-    if (t != scene) return t;
-    return scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
+    if (t != scene) {
+      // 번역문에 남은 학습자 자리표 「A」(키릴 문자 А 포함)를 학습자 이름으로 — 따옴표 바로 뒤의 A(제목 속 낱말)는 그대로 둔다
+      if (!ph.hasMatch(scene)) return t;
+      final n = LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : LearnerPrefs.defaultName;
+      return t.replaceAll(RegExp('(?<![A-Za-zÀ-ỹА-яЁё“«"\'‘])[AА](?![A-Za-zÀ-ỹА-яЁё])'), n);
+    }
+    return scene.replaceAllMapped(ph, (_) => speakerName('A'));
   }
 
   /// 편 순서 키: a → b → c, 번호 순.

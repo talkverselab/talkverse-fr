@@ -223,7 +223,7 @@ class HomeScreen extends StatelessWidget {
                           ),
                           const SizedBox(height: 2),
                           Text(
-                            tr('한국 학습자, 오늘도 시작해요'),
+                            tr('오늘도 한 걸음'),
                             style: TextStyle(
                               fontSize: 13,
                               color: AppColors.tintaLight,
@@ -398,7 +398,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 2),
             Text(
-              'Alex & Camille ${meta.emoji}',
+              '${meta.emoji} ${tr('L1 회화')}',
               style: TextStyle(color: AppColors.cal.withValues(alpha: 0.85), fontSize: 12),
             ),
             const SizedBox(height: 12),

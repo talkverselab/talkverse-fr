@@ -1,1048 +1,931 @@
 {
  "level": "L1",
  "variety": "fr_FR",
- "version": "v2-2026-09-11",
+ "version": "v3-practice",
  "schema": "v2-L1-8turn",
- "title": "L1 — 프랑스어 첫 만남 (초안)",
- "description": "프랑스어 회화 초안 — 5편 × 8턴. 한글 독음 포함.",
- "kpi": {
-  "episodes_target": 5,
-  "turns_per_episode": 8,
-  "turns_total_target": 40,
-  "turns_total_current": 40,
-  "progress_pct": 100.0
- },
+ "title": "L1",
+ "description": "",
  "characters": {
   "A": {
    "name": "Alex",
    "role": "",
    "gender": "male"
   },
-  "B": {
+  "Camille": {
    "name": "Camille",
    "role": "",
    "gender": "female"
+  },
+  "Voisin": {
+   "name": "Voisin",
+   "role": "",
+   "gender": "male"
+  },
+  "Hugo": {
+   "name": "Hugo",
+   "role": "",
+   "gender": "male"
+  },
+  "Théo": {
+   "name": "Théo",
+   "role": "",
+   "gender": "male"
+  },
+  "Léa": {
+   "name": "Léa",
+   "role": "",
+   "gender": "female"
+  },
+  "Contrôleuse": {
+   "name": "Contrôleuse",
+   "role": "",
+   "gender": "female"
+  },
+  "Client": {
+   "name": "Client",
+   "role": "",
+   "gender": "male"
   }
  },
  "function_words": [],
  "episodes": [
   {
-   "id": "ep1",
-   "title": "첫 인사",
-   "emoji": "💕",
-   "scenario": "언어교환 앱에서 처음 말을 건다",
+   "id": "r1_culture_a1",
+   "title": "음악은 좋았어",
+   "emoji": "🎬",
+   "scenario": "카페 쉬는 시간. 카미유가 새 로봇 영화 얘기를 꺼내자 A 가 신이 나서 결말까지 말해 버린다 — 카미유는 오늘 밤 보러 간다",
    "turns": [
     {
      "num": 1,
-     "speaker": "A",
-     "es": "Salut ! Je m'appelle Alex. Et toi ?",
-     "rd": "쌀뤼! 쥬 마뻴 알렉스. 에 뚜아?",
-     "ko": "안녕! 나는 Alex이야. 너는?",
-     "note": "je m'appelle = 내 이름은",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "appelle",
-       "appeler",
-       ""
-      ]
-     ]
+     "speaker": "Camille",
+     "es": "T'as vu le film de robots ?",
+     "rd": "따 뷔 르 필름 드 로보?",
+     "ko": "로봇 영화 봤어?",
+     "note": "t'as vu = 봤어",
+     "tags": []
     },
     {
      "num": 2,
-     "speaker": "B",
-     "es": "Bonjour, moi c'est Camille. Tu viens d'où ?",
-     "rd": "봉주르, 무아 쎄 꺄미유. 뛰 비앵 두?",
-     "ko": "안녕, 나는 카미유야. 어디에서 왔어?",
-     "note": "d'où = 어디에서",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "viens",
-       "venir",
-       ""
-      ]
-     ]
+     "speaker": "A",
+     "es": "Ouais ! La musique est trop belle.",
+     "rd": "우애! 라 뮈지크 에 트로 벨.",
+     "ko": "응! 음악이 너무 좋아.",
+     "note": "ouais = 응 · trop belle = 너무 좋아",
+     "tags": []
     },
     {
      "num": 3,
-     "speaker": "A",
-     "es": "Je viens de Corée. J'apprends le français.",
-     "rd": "쥬 비앵 드 꼬레. 쟈프항 르 프항쎄.",
-     "ko": "한국에서 왔어. 프랑스어 배우고 있어.",
-     "note": "apprendre = 배우다",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "viens",
-       "venir",
-       ""
-      ],
-      [
-       "apprends",
-       "apprendre",
-       ""
-      ],
-      [
-       "français",
-       "français",
-       ""
-      ]
-     ]
+     "speaker": "Camille",
+     "es": "Franchement ? C'est bien ?",
+     "rd": "프랑슈망? 쎄 비앵?",
+     "ko": "진짜? 좋아?",
+     "note": "franchement = 진짜 · c'est bien = 좋아",
+     "tags": []
     },
     {
      "num": 4,
-     "speaker": "B",
-     "es": "Super ! Ton français est déjà bon.",
-     "rd": "쒸뻬르! 똥 프항쎄 에 데자 봉.",
-     "ko": "멋지다! 네 프랑스어 벌써 좋은데.",
-     "note": "déjà = 벌써",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "français",
-       "français",
-       ""
-      ],
-      [
-       "déjà",
-       "déjà",
-       ""
-      ],
-      [
-       "bon",
-       "bon",
-       ""
-      ]
-     ]
+     "speaker": "A",
+     "es": "Vas-y, tu vas adorer.",
+     "rd": "바지, 뛰 바 자도레.",
+     "ko": "봐 봐, 완전 좋아할 거야.",
+     "note": "vas-y = 봐 봐 · tu vas = 너 …할 거야",
+     "tags": []
     },
     {
      "num": 5,
-     "speaker": "A",
-     "es": "Merci ! Je pratique tous les jours.",
-     "rd": "메르씨! 쥬 프라띠끄 뚜 레 주르.",
-     "ko": "고마워! 매일 연습해.",
-     "note": "tous les jours = 매일",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "pratique",
-       "pratique",
-       ""
-      ],
-      [
-       "tous",
-       "tout",
-       ""
-      ],
-      [
-       "jours",
-       "jour",
-       ""
-      ]
-     ]
+     "speaker": "Camille",
+     "es": "Je vais le voir ce soir.",
+     "rd": "쥬 베 르 브와르 스 스와르.",
+     "ko": "나 오늘 밤 보러 가.",
+     "note": "je vais… = 나 …하러 가",
+     "tags": []
     },
     {
      "num": 6,
-     "speaker": "B",
-     "es": "Tu habites à Paris ?",
-     "rd": "뛰 아비뜨 아 빠리?",
-     "ko": "파리에 살아?",
-     "note": "habiter = 살다",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "habites",
-       "habiter",
-       ""
-      ]
-     ]
+     "speaker": "A",
+     "es": "Bah, le robot meurt à la fin.",
+     "rd": "바, 르 로보 뫼르 아 라 팽.",
+     "ko": "아, 로봇이 끝에 죽어.",
+     "note": "bah = 아",
+     "tags": []
     },
     {
      "num": 7,
-     "speaker": "A",
-     "es": "Oui, depuis deux mois.",
-     "rd": "위, 드쀠 되 무아.",
-     "ko": "응, 두 달 전부터.",
-     "note": "depuis = ~이래로",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "mois",
-       "mois",
-       ""
-      ]
-     ]
+     "speaker": "Camille",
+     "es": "Quoi ?! Non !",
+     "rd": "콰?! 농!",
+     "ko": "뭐?! 안 돼!",
+     "note": "",
+     "tags": []
     },
     {
      "num": 8,
-     "speaker": "B",
-     "es": "Alors je te montre la ville !",
-     "rd": "알로르 쥬 뜨 몽트르 라 빌!",
-     "ko": "그럼 내가 도시를 보여 줄게!",
-     "note": "te = 너에게",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "Alors",
-       "alors",
-       ""
-      ],
-      [
-       "montre",
-       "montre",
-       ""
-      ],
-      [
-       "ville",
-       "ville",
-       ""
-      ]
-     ]
+     "speaker": "A",
+     "es": "Pardon... tu vois.",
+     "rd": "파르동... 뛰 브와.",
+     "ko": "미안... 있잖아.",
+     "note": "tu vois = 있잖아",
+     "tags": []
     }
    ]
   },
   {
-   "id": "ep2",
-   "title": "카페에서",
+   "id": "r1_friends_a1",
+   "title": "안 돌아가는 열쇠",
+   "emoji": "🔑",
+   "scenario": "밤, 아파트 계단. 열쇠를 잃어버린 카미유에게 A 가 여분 열쇠를 갖다주는데 문이 안 열린다 — 한 층 아래 남의 집 문이었다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Camille",
+     "es": "T'as ma clé ?",
+     "rd": "따 마 클레?",
+     "ko": "내 열쇠 있어?",
+     "note": "t'as = 있어",
+     "tags": []
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Tiens. T'as perdu la tienne ?",
+     "rd": "티앵. 따 페르뒤 라 티엔?",
+     "ko": "자. 네 거 잃어버렸?",
+     "note": "tiens = 자 · t'as perdu = 잃어버렸",
+     "tags": []
+    },
+    {
+     "num": 3,
+     "speaker": "Camille",
+     "es": "Ouais... la honte.",
+     "rd": "우애... 라 옹트.",
+     "ko": "응... 창피해.",
+     "note": "ouais = 응 · la honte = 창피해",
+     "tags": []
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Je vais essayer.",
+     "rd": "쥬 베 에세예.",
+     "ko": "나 해볼게.",
+     "note": "je vais… = 나 …할게",
+     "tags": []
+    },
+    {
+     "num": 5,
+     "speaker": "Camille",
+     "es": "Attends, ça tourne pas.",
+     "rd": "아땅, 싸 투른 빠.",
+     "ko": "잠깐, 안 돌아가.",
+     "note": "attends = 잠깐 · tourne pas = 안 돌아가",
+     "tags": []
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "T'es sûr ? C'est ta porte ?",
+     "rd": "떼 쉬르? 쎄 타 포르트?",
+     "ko": "확실해? 네 문이야?",
+     "note": "t'es sûr = 확실해",
+     "tags": []
+    },
+    {
+     "num": 7,
+     "speaker": "Camille",
+     "es": "Oh là là... non.",
+     "rd": "오 라 라... 농.",
+     "ko": "세상에... 아니.",
+     "note": "oh là là = 세상에",
+     "tags": []
+    },
+    {
+     "num": 8,
+     "speaker": "Voisin",
+     "es": "Bref, c'est ma porte.",
+     "rd": "브레프, 쎄 마 포르트.",
+     "ko": "아무튼, 내 문이야.",
+     "note": "bref = 아무튼",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "r1_friends_a2",
+   "title": "조금만 잘라 줘",
+   "emoji": "✂️",
+   "scenario": "위고네 거실. 미용실 대신 위고에게 머리를 맡겼는데, 가위를 든 위고가 재채기를 한다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Tu vas couper un peu ?",
+     "rd": "뛰 바 쿠페 앙 프?",
+     "ko": "조금만 잘라 줄 거야?",
+     "note": "tu vas… = 너 …할 거야",
+     "tags": []
+    },
+    {
+     "num": 2,
+     "speaker": "Hugo",
+     "es": "Ouais, carrément. Assieds-toi.",
+     "rd": "우애, 카레망. 아시에 뜨와.",
+     "ko": "응, 완전. 앉아.",
+     "note": "ouais = 응 · carrément = 완전 · assieds-toi = 앉아",
+     "tags": []
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "T'inquiète pas.",
+     "rd": "탱키에트 빠.",
+     "ko": "걱정 마.",
+     "note": "t'inquiète = 걱정 마",
+     "tags": []
+    },
+    {
+     "num": 4,
+     "speaker": "Hugo",
+     "es": "J'ai déjà coupé plein.",
+     "rd": "제 데자 쿠페 플랭.",
+     "ko": "나 이미 많이 잘랐어.",
+     "note": "j'ai déjà coupé = 이미 잘랐어",
+     "tags": []
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Attends... tu éternues ?",
+     "rd": "아땅... 뛰 에테르뉘?",
+     "ko": "잠깐... 재채기 해?",
+     "note": "attends = 잠깐",
+     "tags": []
+    },
+    {
+     "num": 6,
+     "speaker": "Hugo",
+     "es": "Atchoum !",
+     "rd": "아춤!",
+     "ko": "에취!",
+     "note": "",
+     "tags": []
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Oh non...",
+     "rd": "오 농...",
+     "ko": "오 안 돼...",
+     "note": "",
+     "tags": []
+    },
+    {
+     "num": 8,
+     "speaker": "Hugo",
+     "es": "Pardon... t'inquiète.",
+     "rd": "파르동... 탱키에트.",
+     "ko": "미안... 걱정 마.",
+     "note": "t'inquiète = 걱정 마",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "r1_life_a1",
+   "title": "새벽 두 시의 범인",
+   "emoji": "🍰",
+   "scenario": "셰어하우스 아침. 테오가 냉장고의 케이크가 사라졌다며 A 를 의심한다 — 새벽에 부엌에서 먹은 건 테오 자신이었다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Théo",
+     "es": "T'as mangé le gâteau ?",
+     "rd": "따 망제 르 가토?",
+     "ko": "케이크 먹었어?",
+     "note": "t'as mangé = 먹었어",
+     "tags": []
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Non, je te jure.",
+     "rd": "농, 쥬 트 쥐르.",
+     "ko": "아니, 맹세해.",
+     "note": "je te jure = 맹세해",
+     "tags": []
+    },
+    {
+     "num": 3,
+     "speaker": "Théo",
+     "es": "Sérieux ? Y a rien.",
+     "rd": "세리외? 이 아 리앵.",
+     "ko": "진짜? 아무것도 없어.",
+     "note": "sérieux = 진짜 · rien = 아무것도",
+     "tags": []
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Ben, c'est pas moi.",
+     "rd": "뱅, 쎄 빠 무아.",
+     "ko": "아, 나 아닌데.",
+     "note": "ben = 아 · pas = 안",
+     "tags": []
+    },
+    {
+     "num": 5,
+     "speaker": "Théo",
+     "es": "Je t'ai vu dans la cuisine.",
+     "rd": "쥬 테 뷔 당 라 퀴진.",
+     "ko": "나 부엌에서 봤어.",
+     "note": "je t'ai vu = 봤어",
+     "tags": []
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Comment ça ? C'était toi.",
+     "rd": "코망 싸? 세테 뜨와.",
+     "ko": "무슨 말? 너였잖아.",
+     "note": "comment ça = 무슨 말",
+     "tags": []
+    },
+    {
+     "num": 7,
+     "speaker": "Théo",
+     "es": "Ouais... j'ai mangé.",
+     "rd": "우애... 제 망제.",
+     "ko": "응... 나 먹었어.",
+     "note": "j'ai mangé = 먹었어",
+     "tags": []
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Ah, trop drôle.",
+     "rd": "아, 트로 드롤.",
+     "ko": "아, 너무 웃겨.",
+     "note": "",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "r1_life_d1",
+   "title": "양말 한 짝",
+   "emoji": "🧦",
+   "scenario": "셰어하우스 세탁기. 테오가 자기 빨래를 A 의 흰 셔츠와 같이 돌렸는데, 빨간 양말 한 짝 때문에 셔츠가 분홍색이 됐다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Théo",
+     "es": "Je lave tes affaires avec les miennes.",
+     "rd": "쥬 라브 테 자페르 아벡 레 미엔.",
+     "ko": "네 빨래를 내 거랑 같이 빨게.",
+     "note": "je lave = 나는 빨아 · tes affaires = 네 것들 · les miennes = 내 것들",
+     "tags": []
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "D'accord, t'inquiète pas.",
+     "rd": "다코르, 탱키에트 빠.",
+     "ko": "알겠어, 걱정 마.",
+     "note": "d'accord = 알겠어 · t'inquiète pas = 걱정 마",
+     "tags": []
+    },
+    {
+     "num": 3,
+     "speaker": "Théo",
+     "es": "Voilà, je mets tout dedans.",
+     "rd": "부알라, 쥬 메 뚜 드당.",
+     "ko": "자, 전부 넣었어.",
+     "note": "voilà = 자 · je mets = 나는 넣어 · tout = 전부",
+     "tags": []
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Ma chemise blanche est là !",
+     "rd": "마 슈미즈 블랑슈 에 라 !",
+     "ko": "내 흰 셔츠 거기 있어!",
+     "note": "ma chemise = 내 셔츠 · blanche = 흰",
+     "tags": []
+    },
+    {
+     "num": 5,
+     "speaker": "Théo",
+     "es": "Oh, une chaussette rouge aussi...",
+     "rd": "오, 윈 쇼세트 루쥬 오시...",
+     "ko": "어, 빨간 양말 한 짝도...",
+     "note": "une chaussette = 양말 한 짝 · rouge = 빨간",
+     "tags": []
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Elle est rose maintenant !",
+     "rd": "엘 에 로즈 메트낭 !",
+     "ko": "지금 분홍색이 됐어!",
+     "note": "elle est = 그것은 ~이다 · rose = 분홍 · maintenant = 지금",
+     "tags": []
+    },
+    {
+     "num": 7,
+     "speaker": "Théo",
+     "es": "T'as mis la rouge avec !",
+     "rd": "타 미 라 루쥬 아벡 !",
+     "ko": "네가 빨간 거 같이 넣었어!",
+     "note": "t'as mis = 너는 넣었어 · la rouge = 빨간 거",
+     "tags": []
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Tant pis, c'est joli rose.",
+     "rd": "탕 피, 세 졸리 로즈.",
+     "ko": "어쩔 수 없지, 분홍이 예뻐.",
+     "note": "tant pis = 어쩔 수 없지 · joli = 예쁜",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "r1_love_a1",
+   "title": "같은 책",
+   "emoji": "📖",
+   "scenario": "공원 벤치. 레아가 먼저 다가와 A 가 읽는 책을 묻는다 — 레아 손에도 같은 책이 있다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Léa",
+     "es": "Pardon, tu lis ce livre ?",
+     "rd": "빠르동, 뛰 리 스 리브르?",
+     "ko": "실례지만, 이 책 읽고 있어?",
+     "note": "pardon = 실례 · tu lis = 너 읽니 · ce livre = 이 책",
+     "tags": []
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Ouais, j'ai lu un peu hier.",
+     "rd": "우애, 제이 뤼 앙 뽀 이에르.",
+     "ko": "응, 어제 조금 읽었어.",
+     "note": "ouais = 응 · j'ai lu = 읽었다 · un peu = 조금 · hier = 어제",
+     "tags": []
+    },
+    {
+     "num": 3,
+     "speaker": "Léa",
+     "es": "Oh ! C'est le même, regarde !",
+     "rd": "오! 세 르 멤, 르가르드!",
+     "ko": "오! 같은 거야, 봐!",
+     "note": "c'est le même = 같은 것이다 · regarde = 봐",
+     "tags": []
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "C'est pas vrai !",
+     "rd": "세 빠 브레!",
+     "ko": "진짜야?!",
+     "note": "c'est pas vrai = 진짜야? (놀람)",
+     "tags": []
+    },
+    {
+     "num": 5,
+     "speaker": "Léa",
+     "es": "Bof, j'adore ce livre.",
+     "rd": "보프, 자돌 스 리브르.",
+     "ko": "뭐, 이 책 정말 좋아해.",
+     "note": "bof = 뭐 · j'adore = 정말 좋아해 · ce livre = 이 책",
+     "tags": []
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Tu l'as acheté où, toi ?",
+     "rd": "뛰 라 아슈테 우, 뜨와?",
+     "ko": "너는 어디서 샀어?",
+     "note": "tu l'as acheté = 너 그것을 샀니 · où = 어디서 · toi = 너",
+     "tags": []
+    },
+    {
+     "num": 7,
+     "speaker": "Léa",
+     "es": "On peut en parler ensemble ?",
+     "rd": "옹 뽀 앙 빠를레 앙상블?",
+     "ko": "같이 얘기할 수 있을까?",
+     "note": "on peut = 우리 할 수 있다 · en parler = 그것에 대해 말하다 · ensemble = 같이",
+     "tags": []
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Ouais, on y va.",
+     "rd": "우애, 옹 이 바.",
+     "ko": "응, 하자.",
+     "note": "ouais = 응 · on y va = 가자",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "r1_love_a2",
+   "title": "작은 우산",
+   "emoji": "☂️",
+   "scenario": "비 오는 버스 정류장. 레아가 먼저 우산을 씌워 주는데, 레아 집은 바로 옆이라 버스를 탈 일이 없다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Léa",
+     "es": "Voilà, prends mon parapluie.",
+     "rd": "부알라, 쁘랑 몽 빠라플뤼.",
+     "ko": "자, 내 우산 받아.",
+     "note": "voilà = 자 · prends = 받아 · mon parapluie = 내 우산",
+     "tags": []
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Merci ! C'est grave gentil.",
+     "rd": "메르시! 세 그라브 장틸.",
+     "ko": "고마워! 진짜 친절하다.",
+     "note": "merci = 고마워 · c'est grave = 진짜 · gentil = 친절한",
+     "tags": []
+    },
+    {
+     "num": 3,
+     "speaker": "Léa",
+     "es": "Je t'ai vu de loin.",
+     "rd": "쥬 테 뷔 드 루앙.",
+     "ko": "멀리서 봤어.",
+     "note": "je t'ai vu = 너를 봤어 · de loin = 멀리서",
+     "tags": []
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Tu attends le bus aussi ?",
+     "rd": "뛰 아땅 르 뷔스 오시?",
+     "ko": "너도 버스 기다려?",
+     "note": "tu attends = 너 기다리니 · le bus = 버스 · aussi = 도",
+     "tags": []
+    },
+    {
+     "num": 5,
+     "speaker": "Léa",
+     "es": "Non, je suis sortie pour toi.",
+     "rd": "농, 쥬 쉬 소르티 푸르 뜨와.",
+     "ko": "아니, 너를 보러 나왔어.",
+     "note": "non = 아니 · je suis sortie = 나왔어 · pour toi = 너를 위해",
+     "tags": []
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Ah ouais ? Tu habites où ?",
+     "rd": "아 우애? 뛰 아비트 우?",
+     "ko": "아 그래? 어디 살아?",
+     "note": "ah ouais = 아 그래 · tu habites = 너 살아 · où = 어디",
+     "tags": []
+    },
+    {
+     "num": 7,
+     "speaker": "Léa",
+     "es": "Juste là, en face.",
+     "rd": "쥐스트 라, 앙 파스.",
+     "ko": "바로 거기, 맞은편.",
+     "note": "juste là = 바로 거기 · en face = 맞은편",
+     "tags": []
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "On peut marcher ensemble ?",
+     "rd": "옹 뽀 마르셰 앙상블?",
+     "ko": "같이 걸어갈까?",
+     "note": "on peut = 우리 할 수 있다 · marcher = 걷다 · ensemble = 같이",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "r1_love_a3",
+   "title": "첫 크레프",
+   "emoji": "🥞",
+   "scenario": "위고의 부엌. 위고가 크레프 뒤집기를 가르쳐 주는데 첫 장은 바닥으로 — 그리고 A 얼굴에 밀가루",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Hugo",
+     "es": "Allez, tu la retournes !",
+     "rd": "알레, 뛰 라 르투른!",
+     "ko": "자, 뒤집자!",
+     "note": "allez = 자 · tu la retournes = 너 그것을 뒤집니",
+     "tags": []
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Attends, j'ai peur.",
+     "rd": "아땅, 제이 뻬르.",
+     "ko": "잠깐, 무서워.",
+     "note": "attends = 잠깐 · j'ai peur = 무서워",
+     "tags": []
+    },
+    {
+     "num": 3,
+     "speaker": "Hugo",
+     "es": "Tu vas rire, c'est facile.",
+     "rd": "뛰 바 리르, 세 파실.",
+     "ko": "웃을 거야, 쉬워.",
+     "note": "tu vas rire = 너 웃을 거야 · c'est facile = 쉽다",
+     "tags": []
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "D'accord, je tente.",
+     "rd": "다코르, 쥬 땅트.",
+     "ko": "좋아, 해볼게.",
+     "note": "d'accord = 좋아 · je tente = 시도한다",
+     "tags": []
+    },
+    {
+     "num": 5,
+     "speaker": "Hugo",
+     "es": "Oh, elle est par terre !",
+     "rd": "오, 엘 에 파르 떼르!",
+     "ko": "오, 바닥에 떨어졌어!",
+     "note": "oh = 오 · elle est = 그것은 · par terre = 바닥에",
+     "tags": []
+    },
+    {
+     "num": 6,
+     "speaker": "Hugo",
+     "es": "Voilà, de la farine sur toi.",
+     "rd": "부알라, 드 라 파린 쉬르 뜨와.",
+     "ko": "자, 밀가루가 네 얼굴에.",
+     "note": "voilà = 자 · de la farine = 밀가루 · sur toi = 너에게",
+     "tags": []
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "C'est grave mignon.",
+     "rd": "세 그라브 미뇽.",
+     "ko": "진짜 귀엽다.",
+     "note": "c'est grave = 진짜 · mignon = 귀여운",
+     "tags": []
+    },
+    {
+     "num": 8,
+     "speaker": "Hugo",
+     "es": "On en fait une autre ?",
+     "rd": "옹 앙 페 윈 오트르?",
+     "ko": "하나 더 만들까?",
+     "note": "on en fait = 우리 그것을 만든다 · une autre = 다른 하나",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "r1_study_d1",
+   "title": "시험 전날의 노트",
+   "emoji": "✏️",
+   "scenario": "시험 전날 도서관. 공부한다던 레아의 노트를 A 가 빌려 보려는데, 마지막 쪽에 그려진 건 A 의 얼굴이었다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Tu travailles grave, Léa ?",
+     "rd": "뛰 트라바이유 그라브, 레아 ?",
+     "ko": "레아, 너 진짜 공부해?",
+     "note": "tu travailles = 너는 공부해 · grave = 진짜로",
+     "tags": []
+    },
+    {
+     "num": 2,
+     "speaker": "Léa",
+     "es": "Ouais... attends, pas ça.",
+     "rd": "웨... 아땅, 빠 사.",
+     "ko": "응... 잠깐, 그건 안 돼.",
+     "note": "attends = 잠깐 · pas ça = 그건 안",
+     "tags": []
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Je regarde tes notes, d'accord ?",
+     "rd": "쥬 르가르드 테 노트, 다코르 ?",
+     "ko": "네 노트 볼게, 괜찮아?",
+     "note": "je regarde = 나는 봐 · tes notes = 네 노트",
+     "tags": []
+    },
+    {
+     "num": 4,
+     "speaker": "Léa",
+     "es": "Ben, les dernières pages sont finies.",
+     "rd": "뱅, 레 데르니에르 파주 송 피니.",
+     "ko": "어, 마지막 쪽들은 끝났어.",
+     "note": "ben = 어 · finies = 끝난 (여성 복수)",
+     "tags": []
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Je dessine aussi un peu.",
+     "rd": "쥬 데신 오시 앵 프.",
+     "ko": "나도 조금 그려.",
+     "note": "je dessine = 나는 그려 · aussi = 도",
+     "tags": []
+    },
+    {
+     "num": 6,
+     "speaker": "Léa",
+     "es": "Non ! Tu regardes pas !",
+     "rd": "농 ! 뛰 르가르드 빠 !",
+     "ko": "안 돼! 보지 마!",
+     "note": "tu regardes = 너는 봐 · pas = 안",
+     "tags": []
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Tu m'as dessiné ici !",
+     "rd": "뛰 마 데시네 이시 !",
+     "ko": "네가 나를 여기 그렸네!",
+     "note": "tu m'as dessiné = 너는 나를 그렸어",
+     "tags": []
+    },
+    {
+     "num": 8,
+     "speaker": "Léa",
+     "es": "C'est... c'est juste toi.",
+     "rd": "세... 세 쥐스트 투아.",
+     "ko": "그건... 그냥 너야.",
+     "note": "c'est = 그것은 · juste = 그냥",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "r1_travel_d1",
+   "title": "13번 승강장",
+   "emoji": "🚆",
+   "scenario": "기차역. 테오와 A 가 리옹행 기차에 겨우 뛰어 올랐는데, 검표원이 표를 보더니 이 기차는 릴행이라고 한다 — 테오가 3번을 13번으로 읽었다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Théo",
+     "es": "Le train part ! On court !",
+     "rd": "르 트랭 파르 ! 옹 쿠르 !",
+     "ko": "기차 출발해! 우리 뛰어!",
+     "note": "le train part = 기차 출발해 · on court = 우리 달려",
+     "tags": []
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "J'ai acheté les billets, c'est bon.",
+     "rd": "제이 아슈테 레 비예, 세 봉.",
+     "ko": "나 표 샀어, 괜찮아.",
+     "note": "j'ai acheté = 나는 샀어 · c'est bon = 괜찮아",
+     "tags": []
+    },
+    {
+     "num": 3,
+     "speaker": "Théo",
+     "es": "Voilà, quai treize ! Nickel !",
+     "rd": "부알라, 케 트레즈 ! 니켈 !",
+     "ko": "자, 13번 승강장! 완벽해!",
+     "note": "voilà = 자 · nickel = 완벽해",
+     "tags": []
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Attends, je cours trop !",
+     "rd": "아땅, 쥬 쿠르 트로 !",
+     "ko": "잠깐, 나 너무 빨리 뛰어!",
+     "note": "attends = 잠깐 · je cours = 나는 달려",
+     "tags": []
+    },
+    {
+     "num": 5,
+     "speaker": "Contrôleuse",
+     "es": "Billets, s'il vous plaît.",
+     "rd": "비예, 실 부 쁠레.",
+     "ko": "표 주세요.",
+     "note": "billets = 표",
+     "tags": []
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Voilà, pour Lyon.",
+     "rd": "부알라, 푸르 리옹.",
+     "ko": "여기요, 리옹행.",
+     "note": "voilà = 여기 · pour Lyon = 리옹으로",
+     "tags": []
+    },
+    {
+     "num": 7,
+     "speaker": "Contrôleuse",
+     "es": "Train pour Lille. Pars pas.",
+     "rd": "트랭 푸르 릴. 파르 빠.",
+     "ko": "릴행 기차. 내리지 마.",
+     "note": "train pour Lille = 릴행 기차 · pars pas = 내리지 마",
+     "tags": []
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Théo a lu treize, pas trois !",
+     "rd": "테오 아 뤼 트레즈, 빠 트와 !",
+     "ko": "테오가 13이라고 읽었어, 3이 아니라!",
+     "note": "a lu = 읽었어 · pas trois = 3이 아니라",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "r1_work_d1",
+   "title": "첫 출근, 첫 카푸치노",
    "emoji": "☕",
-   "scenario": "처음 만나 카페에서 주문한다",
+   "scenario": "카미유가 일하는 카페, A 의 첫 출근날. 커피는 매일 만든다던 A 가 우유 스팀 버튼을 세게 눌러 우유가 사방에 튄다 — 그 카푸치노를 손님이 기다리고 있었다",
    "turns": [
     {
      "num": 1,
-     "speaker": "B",
-     "es": "Qu'est-ce que tu veux boire ?",
-     "rd": "께스끄 뛰 뵈 부아르?",
-     "ko": "뭐 마실래?",
-     "note": "qu'est-ce que = 무엇을",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "veux",
-       "vouloir",
-       ""
-      ],
-      [
-       "boire",
-       "boire",
-       ""
-      ]
-     ]
+     "speaker": "Camille",
+     "es": "Tu fais du café souvent ?",
+     "rd": "뛰 페 뒤 카페 수방 ?",
+     "ko": "너 커피 자주 만들어?",
+     "note": "tu fais = 너는 만들어 · du café = 커피",
+     "tags": []
     },
     {
      "num": 2,
      "speaker": "A",
-     "es": "Un café, s'il te plaît. Et toi ?",
-     "rd": "엉 꺄페, 씰 뜨 쁠래. 에 뚜아?",
-     "ko": "커피 하나, 부탁해. 너는?",
-     "note": "s'il te plaît = 부탁해(반말)",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "café",
-       "café",
-       ""
-      ],
-      [
-       "plaît",
-       "plaire",
-       ""
-      ]
-     ]
+     "es": "Ouais, je fais ça tous les jours.",
+     "rd": "웨, 쥬 페 사 뚜 레 주르.",
+     "ko": "응, 나 매일 만들어.",
+     "note": "je fais = 나는 만들어 · tous les jours = 매일",
+     "tags": []
     },
     {
      "num": 3,
-     "speaker": "B",
-     "es": "Je prends un thé au lait.",
-     "rd": "쥬 프항 엉 떼 오 레.",
-     "ko": "나는 밀크티로 할게.",
-     "note": "prendre = 고르다·먹다",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "prends",
-       "prendre",
-       ""
-      ],
-      [
-       "thé",
-       "thé",
-       ""
-      ],
-      [
-       "lait",
-       "lait",
-       ""
-      ]
-     ]
+     "speaker": "Camille",
+     "es": "Bien sûr. Tu mets le lait là.",
+     "rd": "비앙 쉬르. 뛰 메 르 레 라.",
+     "ko": "물론. 우유를 거기에 넣어.",
+     "note": "bien sûr = 물론 · tu mets = 너는 넣어 · le lait = 우유",
+     "tags": []
     },
     {
      "num": 4,
      "speaker": "A",
-     "es": "Le gâteau est bon ici ?",
-     "rd": "르 갸또 에 봉 이씨?",
-     "ko": "여기 케이크 맛있어?",
-     "note": "ici = 여기",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "gâteau",
-       "gâteau",
-       ""
-      ],
-      [
-       "bon",
-       "bon",
-       ""
-      ],
-      [
-       "ici",
-       "ici",
-       ""
-      ]
-     ]
+     "es": "Attends, je mets trop ?",
+     "rd": "아땅, 쥬 메 트로 ?",
+     "ko": "잠깐, 나 너무 많이 넣어?",
+     "note": "attends = 잠깐 · je mets = 나는 넣어",
+     "tags": []
     },
     {
      "num": 5,
-     "speaker": "B",
-     "es": "Très bon ! La tarte aux pommes est ma préférée.",
-     "rd": "트레 봉! 라 따르뜨 오 뽐 에 마 프레페레.",
-     "ko": "엄청! 사과 타르트가 내 최애야.",
-     "note": "ma préférée = 내가 제일 좋아하는",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "Très",
-       "très",
-       ""
-      ],
-      [
-       "bon",
-       "bon",
-       ""
-      ],
-      [
-       "tarte",
-       "tarte",
-       ""
-      ],
-      [
-       "pommes",
-       "pomme",
-       ""
-      ],
-      [
-       "préférée",
-       "préféré",
-       ""
-      ]
-     ]
+     "speaker": "Camille",
+     "es": "Non, appuie doucement.",
+     "rd": "농, 아퓌 두스망.",
+     "ko": "아니, 살살 눌러.",
+     "note": "appuie = 눌러 · doucement = 살살",
+     "tags": []
     },
     {
      "num": 6,
      "speaker": "A",
-     "es": "Alors on prend deux parts.",
-     "rd": "알로르 옹 프항 되 빠르.",
-     "ko": "그럼 두 조각 시키자.",
-     "note": "on = 우리(구어)",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "Alors",
-       "alors",
-       ""
-      ],
-      [
-       "prend",
-       "prendre",
-       ""
-      ],
-      [
-       "parts",
-       "part",
-       ""
-      ]
-     ]
+     "es": "Oh là là, le lait part partout !",
+     "rd": "오 라 라, 르 레 파르 파르투 !",
+     "ko": "이런, 우유가 사방에 튀어!",
+     "note": "oh là là = 이런 · partout = 사방에",
+     "tags": []
     },
     {
      "num": 7,
-     "speaker": "B",
-     "es": "Parfait. C'est moi qui invite.",
-     "rd": "빠르페. 쎄 무아 끼 앵비뜨.",
-     "ko": "완벽해. 내가 살게.",
-     "note": "inviter = 한턱내다",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "Parfait",
-       "parfait",
-       ""
-      ],
-      [
-       "invite",
-       "inviter",
-       ""
-      ]
-     ]
+     "speaker": "Camille",
+     "es": "Mince, t'as fait n'importe quoi !",
+     "rd": "맹스, 타 페 님포르트 콰 !",
+     "ko": "이런, 네가 아무렇게나 했어!",
+     "note": "mince = 이런 · t'as fait = 너는 했어",
+     "tags": []
     },
     {
      "num": 8,
-     "speaker": "A",
-     "es": "Non non, aujourd'hui je paie !",
-     "rd": "농 농, 오주르뒤 쥬 뻬!",
-     "ko": "아니 아니, 오늘은 내가 낼게!",
-     "note": "payer = 지불하다",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "aujourd'hui",
-       "aujourd'hui",
-       ""
-      ],
-      [
-       "paie",
-       "payer",
-       ""
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ep3",
-   "title": "길 묻기",
-   "emoji": "🗺️",
-   "scenario": "박물관 가는 길을 묻는다",
-   "turns": [
-    {
-     "num": 1,
-     "speaker": "A",
-     "es": "Excusez-moi, où est le musée ?",
-     "rd": "엑스뀌제 무아, 우 에 르 뮈제?",
-     "ko": "실례합니다, 박물관이 어디예요?",
-     "note": "où = 어디",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "musée",
-       "musée",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 2,
-     "speaker": "B",
-     "es": "Va tout droit, puis à gauche.",
-     "rd": "바 뚜 드루아, 쀠 아 고슈.",
-     "ko": "직진하다가 왼쪽으로 가.",
-     "note": "tout droit = 직진",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "Va",
-       "aller",
-       ""
-      ],
-      [
-       "droit",
-       "droit",
-       ""
-      ],
-      [
-       "gauche",
-       "gauche",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 3,
-     "speaker": "A",
-     "es": "C'est loin ?",
-     "rd": "쎄 루앙?",
-     "ko": "멀어?",
-     "note": "loin = 먼",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "loin",
-       "loin",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 4,
-     "speaker": "B",
-     "es": "Non, cinq minutes à pied.",
-     "rd": "농, 쌩끄 미뉘뜨 아 삐에.",
-     "ko": "아니, 걸어서 5분이야.",
-     "note": "à pied = 걸어서",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "minutes",
-       "minute",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 5,
-     "speaker": "A",
-     "es": "Génial. C'est ouvert aujourd'hui ?",
-     "rd": "제니알. 쎄 우베르 오주르뒤?",
-     "ko": "좋다. 오늘 열었어?",
-     "note": "ouvert = 열린",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "Génial",
-       "génial",
-       ""
-      ],
-      [
-       "ouvert",
-       "ouvert",
-       ""
-      ],
-      [
-       "aujourd'hui",
-       "aujourd'hui",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 6,
-     "speaker": "B",
-     "es": "Oui, jusqu'à dix-huit heures.",
-     "rd": "위, 쥐스꺄 디즈위 뙤르.",
-     "ko": "응, 18시까지.",
-     "note": "jusqu'à = ~까지",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "dix-huit",
-       "dix-huit",
-       ""
-      ],
-      [
-       "heures",
-       "heure",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 7,
-     "speaker": "A",
-     "es": "Tu viens avec moi ?",
-     "rd": "뛰 비앵 아베끄 무아?",
-     "ko": "같이 갈래?",
-     "note": "avec moi = 나와 함께",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "viens",
-       "venir",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 8,
-     "speaker": "B",
-     "es": "Avec plaisir ! J'adore l'art.",
-     "rd": "아베끄 쁠레지르! 쟈도르 라르.",
-     "ko": "좋아! 나 예술 진짜 좋아해.",
-     "note": "adorer = 아주 좋아하다",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "plaisir",
-       "plaisir",
-       ""
-      ],
-      [
-       "adore",
-       "adorer",
-       ""
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ep4",
-   "title": "약속 잡기",
-   "emoji": "📅",
-   "scenario": "주말에 만날 약속을 잡는다",
-   "turns": [
-    {
-     "num": 1,
-     "speaker": "B",
-     "es": "Tu es libre samedi ?",
-     "rd": "뛰 에 리브르 쌈디?",
-     "ko": "토요일에 시간 있어?",
-     "note": "libre = 한가한",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "libre",
-       "libre",
-       ""
-      ],
-      [
-       "samedi",
-       "samedi",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 2,
-     "speaker": "A",
-     "es": "Oui, je suis libre. On fait quoi ?",
-     "rd": "위, 쥬 쒸 리브르. 옹 페 꾸아?",
-     "ko": "응, 한가해. 뭐 할까?",
-     "note": "on fait quoi = 뭐 할까",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "libre",
-       "libre",
-       ""
-      ],
-      [
-       "fait",
-       "faire",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 3,
-     "speaker": "B",
-     "es": "On pourrait aller au cinéma.",
-     "rd": "옹 뿌레 알레 오 씨네마.",
-     "ko": "영화관에 갈 수도 있지.",
-     "note": "pourrait = ~할 수 있을 텐데",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "pourrait",
-       "pouvoir",
-       ""
-      ],
-      [
-       "aller",
-       "aller",
-       ""
-      ],
-      [
-       "cinéma",
-       "cinéma",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 4,
-     "speaker": "A",
-     "es": "Bonne idée ! À quelle heure ?",
-     "rd": "본 이데! 아 껠 뢰르?",
-     "ko": "좋은 생각! 몇 시에?",
-     "note": "à quelle heure = 몇 시에",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "Bonne",
-       "bon",
-       ""
-      ],
-      [
-       "idée",
-       "idée",
-       ""
-      ],
-      [
-       "heure",
-       "heure",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 5,
-     "speaker": "B",
-     "es": "À sept heures ? Après on mange un truc.",
-     "rd": "아 쎄 뙤르? 아프레 옹 망쥬 엉 트뤽.",
-     "ko": "7시? 그 다음에 뭐 좀 먹자.",
-     "note": "après = 그 후에",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "heures",
-       "heure",
-       ""
-      ],
-      [
-       "mange",
-       "manger",
-       ""
-      ],
-      [
-       "truc",
-       "truc",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 6,
-     "speaker": "A",
-     "es": "Ça marche. On se retrouve où ?",
-     "rd": "싸 마르슈. 옹 쓰 르트루브 우?",
-     "ko": "좋아. 어디서 만나?",
-     "note": "se retrouver = 만나다",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "marche",
-       "marche",
-       ""
-      ],
-      [
-       "retrouve",
-       "retrouver",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 7,
-     "speaker": "B",
-     "es": "Devant la gare, à Châtelet.",
-     "rd": "드방 라 갸르, 아 샤뜰레.",
-     "ko": "샤틀레 역 앞에서.",
-     "note": "devant = ~앞에",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "gare",
-       "gare",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 8,
-     "speaker": "A",
-     "es": "D'accord, à samedi !",
-     "rd": "다꼬르, 아 쌈디!",
-     "ko": "알았어, 토요일에 봐!",
-     "note": "à + 시간 = ~에 보자",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "accord",
-       "accord",
-       ""
-      ],
-      [
-       "samedi",
-       "samedi",
-       ""
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ep5",
-   "title": "감정 말하기",
-   "emoji": "💬",
-   "scenario": "영화를 보고 나서 마음을 전한다",
-   "turns": [
-    {
-     "num": 1,
-     "speaker": "A",
-     "es": "Le film était vraiment beau.",
-     "rd": "르 필므 에떼 브레망 보.",
-     "ko": "영화 정말 좋았어.",
-     "note": "était = ~였다(반과거)",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "film",
-       "film",
-       ""
-      ],
-      [
-       "vraiment",
-       "vraiment",
-       ""
-      ],
-      [
-       "beau",
-       "beau",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 2,
-     "speaker": "B",
-     "es": "Oui, mais la fin était triste.",
-     "rd": "위, 메 라 팽 에떼 트리스뜨.",
-     "ko": "응, 근데 결말이 슬펐어.",
-     "note": "mais = 하지만",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "fin",
-       "fin",
-       ""
-      ],
-      [
-       "triste",
-       "triste",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 3,
-     "speaker": "A",
-     "es": "J'aime les films avec toi.",
-     "rd": "젬 레 필므 아베끄 뚜아.",
-     "ko": "너랑 보는 영화가 좋아.",
-     "note": "avec toi = 너와",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "aime",
-       "aimer",
-       ""
-      ],
-      [
-       "films",
-       "film",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 4,
-     "speaker": "B",
-     "es": "Moi aussi. Tu es très gentil.",
-     "rd": "무아 오씨. 뛰 에 트레 정띠.",
-     "ko": "나도. 너 참 다정해.",
-     "note": "aussi = ~도",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "aussi",
-       "aussi",
-       ""
-      ],
-      [
-       "très",
-       "très",
-       ""
-      ],
-      [
-       "gentil",
-       "gentil",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 5,
-     "speaker": "A",
-     "es": "On se revoit la semaine prochaine ?",
-     "rd": "옹 쓰 르부아 라 쓰멘 프로쉔?",
-     "ko": "다음 주에 또 볼까?",
-     "note": "prochaine = 다음의",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "revoit",
-       "revoir",
-       ""
-      ],
-      [
-       "semaine",
-       "semaine",
-       ""
-      ],
-      [
-       "prochaine",
-       "prochain",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 6,
-     "speaker": "B",
-     "es": "Bien sûr. Écris-moi !",
-     "rd": "비앙 쒸르. 에크리 무아!",
-     "ko": "당연하지. 문자해!",
-     "note": "écris = 써(명령)",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "Bien",
-       "bien",
-       ""
-      ],
-      [
-       "sûr",
-       "sûr",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 7,
-     "speaker": "A",
-     "es": "Je le ferai. Bonne nuit, Camille.",
-     "rd": "쥬 르 프레. 본 뉘, 꺄미유.",
-     "ko": "그럴게. 잘 자, 카미유.",
-     "note": "bonne nuit = 잘 자",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "le",
-       "le",
-       ""
-      ],
-      [
-       "ferai",
-       "faire",
-       ""
-      ],
-      [
-       "Bonne",
-       "bon",
-       ""
-      ],
-      [
-       "nuit",
-       "nuit",
-       ""
-      ]
-     ]
-    },
-    {
-     "num": 8,
-     "speaker": "B",
-     "es": "Bonne nuit, Alex. À bientôt !",
-     "rd": "본 뉘, 알렉스. 아 비앙또!",
-     "ko": "잘 자, Alex. 곧 봐!",
-     "note": "à bientôt = 곧 보자",
-     "tags": [
-      "draft"
-     ],
-     "lemmas": [
-      [
-       "Bonne",
-       "bon",
-       ""
-      ],
-      [
-       "nuit",
-       "nuit",
-       ""
-      ],
-      [
-       "bientôt",
-       "bientôt",
-       ""
-      ]
-     ]
+     "speaker": "Client",
+     "es": "Mon cappuccino est prêt ?",
+     "rd": "몽 카푸치노 에 프레 ?",
+     "ko": "내 카푸치노 다 됐어?",
+     "note": "mon cappuccino = 내 카푸치노 · prêt = 준비된",
+     "tags": []
     }
    ]
   }

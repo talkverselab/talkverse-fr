@@ -122,10 +122,6 @@ void main() {
         await learnMenu(t);
         await tapText(t, '절벽 단어');
       }, back: false);
-      await step(t, '09_word_card_$lang', () async {
-        await t.tap(find.text('le').first, warnIfMissed: false);
-        await wait(t, 1500);
-      });
       if (full) {
         await step(t, '10_alphabet_$lang', () async {
           await learnMenu(t);

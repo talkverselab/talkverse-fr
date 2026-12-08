@@ -46,7 +46,7 @@ class EpisodeCatalog {
   static const List<String> levels = ['L1', 'L2', 'L3'];
 
   static Map<String, String> get levelLabels => {
-    'L1': tr('L1 스토리 — 첫 만남'),
+    'L1': tr('L1 회화'),
     'L2': tr('L2 일상 챗'),
     'L3': tr('L3 내러티브'),
   };

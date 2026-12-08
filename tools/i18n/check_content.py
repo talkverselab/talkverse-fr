@@ -26,8 +26,12 @@ for c in chunks:
     # 「낱말 = 뜻」 줄은 앞의 프랑스어 낱말이 번역에도 남아야 한다 — 빠지면 옆 줄 번역이 밀려 들어간 것(한 줄 밀림)
     gl = [k for k in ks if d.get(k) and (m := GLOSS.match(k)) and m.group(1).lower() not in d[k].lower()]
     empty = sum(1 for k in ks if k in d and not d[k])
+    # 「낱말 = 뜻」 짝 수가 원문보다 적으면 짝이 빠졌거나 줄이 밀린 것(2026-12-08 공통 검사)
+    pair = [k for k in ks if d.get(k) and k.count(' = ') and d[k].count('=') < k.count(' = ')]
     if len(gl) > 2:
         print(c.stem, f'밀림 의심: 「낱말 = 뜻」 줄 {len(gl)}개에서 프랑스어 낱말이 사라짐', gl[:3]); bad_n += 1; continue
+    if pair:
+        print(c.stem, f'낱말 짝 모자람 {len(pair)}', pair[:3]); bad_n += 1; continue
     if miss or han or ph or empty > len(ks) * 0.15:
         print(c.stem, f'어긋남: 빠진 키 {len(miss)} · 한글 남음 {len(han)} · 자리표 {len(ph)} · 빈 값 {empty}', (han + ph)[:3]); bad_n += 1
     else:

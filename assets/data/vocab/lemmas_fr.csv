@@ -35,7 +35,7 @@ rank,word,reading,ko,en,pos,level,picturable
 34,dans,,~안에,in,prep,R1,N
 35,savoir,,알다,to know,v,R1,N
 36,son,,그의,his,det,R1,N
-37,nous,,우리,we,pron,R1,N
+37,nous,,우리 (사람),we,pron,R1,N
 38,bien,,잘,well,adv,R1,N
 39,si,,만약,if,conj,R1,N
 40,plus,,더,more,adv,R1,N
@@ -61,7 +61,7 @@ rank,word,reading,ko,en,pos,level,picturable
 60,pourquoi,,왜,why,adv,R2,N
 61,où,,어디,where,adv,R2,N
 62,quand,,언제,when,adv,R3,N
-63,quelque,,어떤,some,det,R3,N
+63,quelque,,약간의,some,det,R3,N
 64,par,,~에 의해,by,prep,R3,N
 65,alors,,그러면,then,adv,R3,N
 66,falloir,,필요하다,must,v,R3,N
@@ -80,7 +80,7 @@ rank,word,reading,ko,en,pos,level,picturable
 79,petit,,작은,small,adj,R3,Y
 80,aussi,,또한,also,adv,R3,N
 81,laisser,,두다,to leave,v,R3,N
-82,trouver,,찾다,to find,v,R3,N
+82,trouver,,찾다 (발견하다),to find,v,R3,N
 83,monsieur,,"~씨, 신사",sir,n,R3,Y
 84,peu,,조금,little,adv,R3,N
 85,deux,,둘,two,num,R3,Y
@@ -92,7 +92,7 @@ rank,word,reading,ko,en,pos,level,picturable
 91,encore,,"아직, 다시",again,adv,R3,N
 92,temps,,"시간, 날씨",time,n,R3,N
 93,regarder,,바라보다,to look,v,R3,Y
-94,quel,,어떤,which,det,R3,N
+94,quel,,어떤 (무슨),which,det,R3,N
 95,toujours,,항상,always,adv,R3,N
 96,maintenant,,지금,now,adv,R3,N
 97,attendre,,기다리다,to wait,v,R3,Y
@@ -103,7 +103,7 @@ rank,word,reading,ko,en,pos,level,picturable
 102,connaître,,알다,to know,v,R3,N
 103,jour,,날,day,n,R3,N
 104,juste,,"바로, 정당한",just,adv,R3,N
-105,demander,,묻다,to ask,v,R3,N
+105,demander,,묻다 (질문하다),to ask,v,R3,N
 106,seul,,혼자의,alone,adj,R3,Y
 107,mettre,,놓다,to put,v,R3,Y
 108,autre,,다른,other,adj,R3,N
@@ -144,7 +144,7 @@ rank,word,reading,ko,en,pos,level,picturable
 143,bonjour,,안녕하세요,hello,intj,R3,Y
 144,mère,,어머니,mother,n,R3,Y
 145,déjà,,이미,already,adv,R3,N
-146,chercher,,찾다,to look for,v,R3,Y
+146,chercher,,찾다 (찾아보다),to look for,v,R3,Y
 147,ok,,오케이,OK,intj,R3,N
 148,depuis,,~이래로,since,prep,R4,N
 149,entrer,,들어가다,to enter,v,R4,Y
@@ -188,7 +188,7 @@ rank,word,reading,ko,en,pos,level,picturable
 187,problème,,문제,problem,n,R4,N
 188,aucun,,아무 ~도,no,det,R4,N
 189,moment,,순간,moment,n,R4,N
-190,salut,,안녕,hi,intj,R4,Y
+190,salut,,안녕 (만날 때),hi,intj,R4,Y
 191,changer,,바꾸다,to change,v,R4,N
 192,main,,손,hand,n,R4,Y
 193,tête,,머리,head,n,R4,Y
@@ -250,7 +250,7 @@ rank,word,reading,ko,en,pos,level,picturable
 249,affaire,,"일, 사건",matter,n,R4,N
 250,compte,,"계좌, 계산",account,n,R4,N
 251,longtemps,,오랫동안,long time,adv,R4,N
-252,oeil,,눈,eye,n,R4,Y
+252,oeil,,눈 (몸),eye,n,R4,Y
 253,fort,,강한,strong,adj,R4,Y
 254,côté,,옆,side,n,R4,N
 255,oublier,,잊다,to forget,v,R4,N
@@ -302,7 +302,7 @@ rank,word,reading,ko,en,pos,level,picturable
 301,seulement,,단지,only,adv,R4,N
 302,poser,,놓다,to put,v,R4,N
 303,sentir,,"느끼다, 냄새 맡다",to feel,v,R4,N
-304,fin,,끝,end,n,R4,N
+304,fin,,끝 (마지막),end,n,R4,N
 305,gagner,,"이기다, 벌다",to win,v,R4,N
 306,suivre,,따라가다,to follow,v,R4,Y
 307,mauvais,,나쁜,bad,adj,R4,N
@@ -371,7 +371,7 @@ rank,word,reading,ko,en,pos,level,picturable
 370,long,,긴,long,adj,R4,Y
 371,vue,,"시야, 경치",view,n,R4,N
 372,peine,,"고통, 수고",sorrow,n,R4,N
-373,pied,,발,foot,n,R4,Y
+373,pied,,발 (사람),foot,n,R4,Y
 374,arme,,무기,weapon,n,R4,Y
 375,chien,,개,dog,n,R4,Y
 376,ferme,,농장,farm,n,R4,Y
@@ -444,7 +444,7 @@ rank,word,reading,ko,en,pos,level,picturable
 443,café,,"커피, 카페",coffee,n,R4,Y
 444,simple,,간단한,simple,adj,R4,N
 445,verre,,유리잔,glass,n,R4,Y
-446,rue,,거리,street,n,R4,Y
+446,rue,,거리 (길),street,n,R4,Y
 447,jeter,,던지다,to throw,v,R4,Y
 448,jurer,,맹세하다,to swear,v,R4,N
 449,difficile,,어려운,difficult,adj,R4,N
@@ -457,7 +457,7 @@ rank,word,reading,ko,en,pos,level,picturable
 456,rapport,,"관계, 보고서",report,n,R4,N
 457,choix,,선택,choice,n,R4,N
 458,doute,,의심,doubt,n,R4,N
-459,rendez-vous,,약속,appointment,n,R4,N
+459,rendez-vous,,약속 (만남),appointment,n,R4,N
 460,moyen,,수단,means,n,R4,N
 461,lever,,들어올리다,to raise,v,R4,Y
 462,pire,,더 나쁜,worse,adj,R4,N
@@ -565,7 +565,7 @@ rank,word,reading,ko,en,pos,level,picturable
 564,six,,여섯(6),six,num,R4,Y
 565,maître,,주인/스승,master,n,R4,N
 566,nul,,형편없는,worthless,adj,R4,N
-567,marché,,시장,market,n,R4,Y
+567,marché,,시장 (물건 파는 곳),market,n,R4,Y
 568,remercier,,감사하다,to thank,v,R4,N
 569,amoureux,,사랑에 빠진,in love,adj,R4,N
 570,prix,,가격,price,n,R4,N
@@ -577,7 +577,7 @@ rank,word,reading,ko,en,pos,level,picturable
 576,preuve,,증거,proof,n,R4,N
 577,table,,탁자,table,n,R4,Y
 578,paraître,,~처럼 보이다,to seem,v,R4,N
-579,bateau,,배,boat,n,R4,Y
+579,bateau,,배 (타는),boat,n,R4,Y
 580,vaisseau,,함선,ship,n,R4,Y
 581,pardonner,,용서하다,to forgive,v,R4,N
 582,accepter,,받아들이다,to accept,v,R4,N
@@ -592,7 +592,7 @@ rank,word,reading,ko,en,pos,level,picturable
 591,tombe,,무덤,grave,n,R4,Y
 592,couper,,자르다,to cut,v,R4,Y
 593,doucement,,살살,gently,adv,R4,N
-594,cheval,,말,horse,n,R4,Y
+594,cheval,,말 (동물),horse,n,R4,Y
 595,bordel,,엉망,mess,n,R4,N
 596,soirée,,저녁 파티,party,n,R4,Y
 597,complètement,,완전히,completely,adv,R4,N
@@ -622,7 +622,7 @@ rank,word,reading,ko,en,pos,level,picturable
 621,américain,,미국의,American,adj,R4,N
 622,journal,,신문,newspaper,n,R4,Y
 623,idiot,,바보,idiot,n,R4,N
-624,parole,,말,word,n,R4,N
+624,parole,,말 (언어),word,n,R4,N
 625,été,,여름,summer,n,R4,Y
 626,magnifique,,훌륭한,magnificent,adj,R4,N
 627,recherche,,연구/수색,search,n,R4,N
@@ -653,7 +653,7 @@ rank,word,reading,ko,en,pos,level,picturable
 652,cheveu,,머리카락,hair,n,R4,Y
 653,contrôle,,통제,control,n,R4,N
 654,silence,,침묵,silence,n,R4,N
-655,jambe,,다리,leg,n,R4,Y
+655,jambe,,다리 (몸),leg,n,R4,Y
 656,fermer,,닫다,to close,v,R4,Y
 657,absolument,,절대적으로,absolutely,adv,R4,N
 658,pute,,창녀,prostitute,n,R4,N
@@ -855,7 +855,7 @@ rank,word,reading,ko,en,pos,level,picturable
 854,mémoire,,기억,memory,n,R4,N
 855,souci,,걱정,worry,n,R4,N
 856,voisin,,이웃,neighbour,n,R4,Y
-857,gouvernement,,정부,government,n,R4,N
+857,gouvernement,,정부 (나라),government,n,R4,N
 858,profiter,,즐기다,to enjoy,v,R4,N
 859,couleur,,색,colour,n,R4,Y
 860,note,,메모/점수,note,n,R4,N
@@ -889,7 +889,7 @@ rank,word,reading,ko,en,pos,level,picturable
 888,construire,,짓다,to build,v,R4,Y
 889,cerveau,,뇌,brain,n,R4,Y
 890,loup,,늑대,wolf,n,R4,Y
-891,thé,,차,tea,n,R4,Y
+891,thé,,차 (마시는),tea,n,R4,Y
 892,colère,,화,anger,n,R4,N
 893,prince,,왕자,prince,n,R4,Y
 894,défendre,,지키다,to defend,v,R4,N
@@ -928,7 +928,7 @@ rank,word,reading,ko,en,pos,level,picturable
 927,chanter,,노래하다,to sing,v,R4,Y
 928,tueur,,살인자,killer,n,R4,N
 929,vert,,초록색의,green,adj,R4,Y
-930,maladie,,병,illness,n,R4,N
+930,maladie,,병 (아픈),illness,n,R4,N
 931,commissaire,,경찰서장,superintendent,n,R4,N
 932,traverser,,건너다,to cross,v,R4,Y
 933,exact,,정확한,exact,adj,R4,N
@@ -966,7 +966,7 @@ rank,word,reading,ko,en,pos,level,picturable
 965,réaliser,,실현하다,to realize,v,R4,N
 966,parmi,,~가운데,among,prep,R4,N
 967,avancer,,나아가다,to move forward,v,R4,N
-968,traîner,,끌다,to drag,v,R4,N
+968,traîner,,끌다 (당기다),to drag,v,R4,N
 969,nécessaire,,필요한,necessary,adj,R4,N
 970,champ,,들판,field,n,R4,Y
 971,reculer,,물러나다,to back up,v,R4,N
@@ -993,7 +993,7 @@ rank,word,reading,ko,en,pos,level,picturable
 992,madame,,부인,madam,n,R4,Y
 993,vache,,소,cow,n,R4,Y
 994,tenter,,시도하다,to try,v,R4,N
-995,pont,,다리,bridge,n,R4,Y
+995,pont,,다리 (건너는),bridge,n,R4,Y
 996,coincer,,끼이게 하다,to jam,v,R4,N
 997,invité,,손님,guest,n,R4,Y
 998,programme,,프로그램,program,n,R4,N
@@ -1008,7 +1008,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1007,portable,,휴대폰,mobile phone,n,R4,Y
 1008,agir,,행동하다,to act,v,R4,N
 1009,franchement,,솔직히,frankly,adv,R4,N
-1010,adieu,,안녕,farewell,intj,R4,N
+1010,adieu,,안녕 (헤어질 때),farewell,intj,R4,N
 1011,foi,,믿음,faith,n,R4,N
 1012,retenir,,붙잡다,to hold back,v,R4,N
 1013,membre,,회원,member,n,R4,N
@@ -1051,7 +1051,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1050,arrière,,뒤,back,n,R4,N
 1051,dimanche,,일요일,Sunday,n,R4,N
 1052,tas,,더미,pile,n,R4,Y
-1053,bouteille,,병,bottle,n,R4,Y
+1053,bouteille,,병 (담는),bottle,n,R4,Y
 1054,taxi,,택시,taxi,n,R4,Y
 1055,défense,,방어,defense,n,R4,N
 1056,héros,,영웅,hero,n,R4,Y
@@ -1098,11 +1098,11 @@ rank,word,reading,ko,en,pos,level,picturable
 1097,tableau,,그림,painting,n,R4,Y
 1098,réel,,실제의,real,adj,R4,N
 1099,siècle,,세기,century,n,R4,N
-1100,château,,성,castle,n,R4,Y
+1100,château,,성 (건물),castle,n,R4,Y
 1101,connaissance,,지식,knowledge,n,R4,N
 1102,terrain,,땅,ground,n,R4,Y
 1103,nourrir,,먹이다,to feed,v,R4,Y
-1104,conscience,,의식,conscience,n,R4,N
+1104,conscience,,의식 (정신),conscience,n,R4,N
 1105,couler,,흐르다,to flow,v,R4,Y
 1106,mesure,,치수,measure,n,R4,N
 1107,inquiet,,걱정하는,worried,adj,R4,N
@@ -1117,7 +1117,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1116,cellule,,감방,cell,n,R4,N
 1117,couteau,,칼,knife,n,R4,Y
 1118,enquête,,수사,investigation,n,R4,N
-1119,maire,,시장,mayor,n,R4,N
+1119,maire,,시장 (도시의 장),mayor,n,R4,N
 1120,criminel,,범죄자,criminal,n,R4,N
 1121,placer,,놓다,to place,v,R4,N
 1122,destin,,운명,destiny,n,R4,N
@@ -1207,7 +1207,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1206,forcément,,반드시,necessarily,adv,R4,N
 1207,naturel,,자연스러운,natural,adj,R4,N
 1208,enchanté,,반가운,delighted,adj,R4,N
-1209,sexe,,성,sex,n,R4,N
+1209,sexe,,성 (성별),sex,n,R4,N
 1210,poulet,,닭고기,chicken,n,R4,Y
 1211,cadavre,,시체,corpse,n,R4,N
 1212,gérer,,관리하다,to manage,v,R4,N
@@ -1224,7 +1224,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1223,contrôler,,통제하다,to control,v,R4,N
 1224,aïe,,아야,ouch,intj,R4,N
 1225,surpris,,놀란,surprised,adj,R4,Y
-1226,ventre,,배,belly,n,R4,Y
+1226,ventre,,배 (몸),belly,n,R4,Y
 1227,espérer,,바라다,to hope,v,R4,N
 1228,champagne,,샴페인,champagne,n,R4,Y
 1229,repas,,식사,meal,n,R4,Y
@@ -1247,7 +1247,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1246,plage,,해변,beach,n,R4,Y
 1247,malheureusement,,불행히도,unfortunately,adv,R4,N
 1248,rare,,드문,rare,adj,R4,N
-1249,environ,,약,about,adv,R4,N
+1249,environ,,약 (대략),about,adv,R4,N
 1250,couvrir,,덮다,to cover,v,R4,Y
 1251,vision,,시야,vision,n,R4,N
 1252,futur,,미래,future,n,R4,N
@@ -1295,7 +1295,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1294,national,,국가의,national,adj,R4,N
 1295,soi,,자기,oneself,pron,R4,N
 1296,sec,,마른,dry,adj,R4,N
-1297,médicament,,약,medicine,n,R4,Y
+1297,médicament,,약 (먹는),medicine,n,R4,Y
 1298,commettre,,저지르다,to commit,v,R4,N
 1299,ennui,,지루함,boredom,n,R4,N
 1300,sauvage,,야생의,wild,adj,R4,N
@@ -1320,11 +1320,11 @@ rank,word,reading,ko,en,pos,level,picturable
 1319,rythme,,리듬,rhythm,n,R4,N
 1320,repartir,,다시 떠나다,to leave again,v,R4,N
 1321,moral,,사기,morale,n,R4,N
-1322,maîtresse,,정부,mistress,n,R4,N
+1322,maîtresse,,정부 (애인),mistress,n,R4,N
 1323,lycée,,고등학교,high school,n,R4,Y
 1324,rang,,줄,row,n,R4,N
 1325,mêler,,섞다,to mix,v,R4,N
-1326,neige,,눈,snow,n,R4,Y
+1326,neige,,눈 (날씨),snow,n,R4,Y
 1327,midi,,정오,noon,n,R4,N
 1328,louer,,빌리다,to rent,v,R4,N
 1329,artiste,,예술가,artist,n,R4,Y
@@ -1408,7 +1408,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1407,station,,역,station,n,R4,Y
 1408,vendredi,,금요일,Friday,n,R4,N
 1409,créature,,생물,creature,n,R4,Y
-1410,article,,기사,article,n,R4,Y
+1410,article,,기사 (글),article,n,R4,Y
 1411,claquer,,쾅 닫다,to slam,v,R4,Y
 1412,puissance,,힘,power,n,R4,N
 1413,étude,,연구,study,n,R4,N
@@ -1439,7 +1439,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1438,théorie,,이론,theory,n,R4,N
 1439,cible,,과녁,target,n,R4,Y
 1440,sien,,그의 것,his,pron,R4,N
-1441,promesse,,약속,promise,n,R4,N
+1441,promesse,,약속 (다짐),promise,n,R4,N
 1442,allumer,,켜다,to turn on,v,R4,Y
 1443,démarrer,,시동 걸다,to start,v,R4,N
 1444,moquer,,놀리다,to mock,v,R4,N
@@ -1467,7 +1467,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1466,figurer,,나타나다,to appear,v,R4,N
 1467,secrétaire,,비서,secretary,n,R4,Y
 1468,envers,,~에 대해,toward,prep,R4,N
-1469,distance,,거리,distance,n,R4,N
+1469,distance,,거리 (떨어진 정도),distance,n,R4,N
 1470,fesse,,엉덩이,buttock,n,R4,Y
 1471,révolution,,혁명,revolution,n,R4,N
 1472,flingue,,총,gun,n,R4,Y
@@ -1503,7 +1503,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1502,permission,,허가,permission,n,R4,N
 1503,pilote,,조종사,pilot,n,R4,Y
 1504,total,,전체의,total,adj,R4,N
-1505,enterrer,,묻다,to bury,v,R4,Y
+1505,enterrer,,묻다 (땅에),to bury,v,R4,Y
 1506,disque,,음반,record,n,R4,Y
 1507,principe,,원칙,principle,n,R4,N
 1508,fâcher,,화나게 하다,to anger,v,R4,N
@@ -1544,7 +1544,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1543,style,,스타일,style,n,R4,N
 1544,prénom,,이름,first name,n,R4,N
 1545,contenir,,담다,to contain,v,R4,N
-1546,attirer,,끌다,to attract,v,R4,N
+1546,attirer,,끌다 (마음을),to attract,v,R4,N
 1547,puce,,벼룩,flea,n,R4,Y
 1548,souffrance,,고통,suffering,n,R4,N
 1549,soupe,,수프,soup,n,R4,Y
@@ -1554,7 +1554,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1553,horreur,,공포,horror,n,R4,N
 1554,exprès,,일부러,on purpose,adv,R4,N
 1555,délicieux,,맛있는,delicious,adj,R4,Y
-1556,patte,,발,paw,n,R4,Y
+1556,patte,,발 (동물),paw,n,R4,Y
 1557,amusant,,재미있는,fun,adj,R4,N
 1558,navré,,미안한,sorry,adj,R4,N
 1559,chouette,,올빼미,owl,n,R4,Y
@@ -1622,7 +1622,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1621,logique,,논리,logic,n,R4,N
 1622,magie,,마법,magic,n,R4,Y
 1623,matériel,,장비,equipment,n,R4,N
-1624,bagnole,,차,car,n,R4,Y
+1624,bagnole,,차 (자동차),car,n,R4,Y
 1625,roman,,소설,novel,n,R4,Y
 1626,taper,,타자 치다,to type,v,R4,Y
 1627,proposition,,제안,proposal,n,R4,N
@@ -1674,7 +1674,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1673,bouffe,,음식,food,n,R4,Y
 1674,informer,,알리다,to inform,v,R4,N
 1675,copie,,복사본,copy,n,R4,N
-1676,ciao,,안녕,bye,intj,R4,N
+1676,ciao,,안녕 (헤어질 때),bye,intj,R4,N
 1677,sexy,,섹시한,sexy,adj,R4,N
 1678,critique,,비평,criticism,n,R4,N
 1679,couverture,,담요,blanket,n,R4,Y
@@ -1702,7 +1702,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1701,échouer,,실패하다,to fail,v,R4,N
 1702,meurtrier,,살인자,murderer,n,R4,N
 1703,bagage,,짐,luggage,n,R4,Y
-1704,pointe,,끝,tip,n,R4,N
+1704,pointe,,끝 (뾰족한),tip,n,R4,N
 1705,crétin,,바보,idiot,n,R4,N
 1706,facilement,,쉽게,easily,adv,R4,N
 1707,explication,,설명,explanation,n,R4,N
@@ -1714,7 +1714,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1713,sacrifier,,희생하다,to sacrifice,v,R4,N
 1714,ordure,,쓰레기,garbage,n,R4,Y
 1715,mardi,,화요일,Tuesday,n,R4,N
-1716,œil,,눈,eye,n,R4,Y
+1716,œil,,눈 (몸),eye,n,R4,Y
 1717,suicider,,자살하다,to kill oneself,v,R4,N
 1718,singe,,원숭이,monkey,n,R4,Y
 1719,occasion,,기회,opportunity,n,R4,N
@@ -1735,7 +1735,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1734,joueur,,선수,player,n,R4,Y
 1735,salaire,,월급,salary,n,R4,N
 1736,mince,,날씬한,thin,adj,R4,Y
-1737,rechercher,,찾다,to search,v,R4,N
+1737,rechercher,,찾다 (찾아보다),to search,v,R4,N
 1738,partenaire,,파트너,partner,n,R4,N
 1739,siège,,좌석,seat,n,R4,Y
 1740,fantastique,,환상적인,fantastic,adj,R4,N
@@ -1754,7 +1754,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1753,bonhomme,,녀석,fellow,n,R4,N
 1754,élément,,요소,element,n,R4,N
 1755,royal,,왕의,royal,adj,R4,N
-1756,coucou,,안녕,hi,intj,R4,N
+1756,coucou,,안녕 (만날 때),hi,intj,R4,N
 1757,fêter,,축하하다,to celebrate,v,R4,Y
 1758,panique,,공황,panic,n,R4,N
 1759,moche,,못생긴,ugly,adj,R4,N
@@ -1903,7 +1903,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1902,cinglé,,미친,crazy,adj,R4,N
 1903,cercle,,원,circle,n,R4,Y
 1904,effrayer,,겁주다,to frighten,v,R4,N
-1905,chevalier,,기사,knight,n,R4,Y
+1905,chevalier,,기사 (중세),knight,n,R4,Y
 1906,énerver,,짜증나게 하다,to annoy,v,R4,N
 1907,marquis,,후작,marquis,n,R4,N
 1908,écraser,,짓누르다,to crush,v,R4,Y
@@ -1918,7 +1918,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1917,panne,,고장,breakdown,n,R4,N
 1918,accueillir,,맞이하다,to welcome,v,R4,N
 1919,candidat,,후보자,candidate,n,R4,N
-1920,cage,,우리,cage,n,R4,Y
+1920,cage,,우리 (가두는 곳),cage,n,R4,Y
 1921,résistance,,저항,resistance,n,R4,N
 1922,guerrier,,전사,warrior,n,R4,Y
 1923,transport,,교통,transport,n,R4,N
@@ -1939,7 +1939,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1938,activité,,활동,activity,n,R4,N
 1939,repasser,,다림질하다,to iron,v,R4,Y
 1940,quiconque,,누구든지,anyone,pron,R4,N
-1941,cérémonie,,의식,ceremony,n,R4,N
+1941,cérémonie,,의식 (행사),ceremony,n,R4,N
 1942,mercredi,,수요일,Wednesday,n,R4,N
 1943,progrès,,진보,progress,n,R4,N
 1944,explosion,,폭발,explosion,n,R4,Y

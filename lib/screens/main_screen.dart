@@ -76,7 +76,11 @@ class _MainScreenState extends State<MainScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final stack = IndexedStack(index: _index, children: _screens);
+    // 뜻풀이 묶음이 새로 오면 탭 화면을 새로 만든다(새 설치에서 화면 언어를 고른 직후 홈 제목이 한국어로 남던 것)
+    final stack = ValueListenableBuilder<int>(
+      valueListenable: UiLang.contentRev,
+      builder: (_, rev, _) => KeyedSubtree(key: ValueKey(rev), child: IndexedStack(index: _index, children: _screens)),
+    );
     // 폰(한 화면): 하단 탭 + 내용 전체 화면
     if (!isWide(context)) {
       return Scaffold(
@@ -378,16 +382,6 @@ class _TodayMissionState extends State<_TodayMission> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(
-              meta.level == 'L1' ? 'DÉBUTANT 1' : meta.level,
-              style: const TextStyle(
-                color: AppColors.gualdaBright,
-                fontSize: 11,
-                fontWeight: FontWeight.w800,
-                letterSpacing: 2,
-              ),
-            ),
-            const SizedBox(height: 6),
             Text(
               '${meta.level} · ${tr(meta.title)}',
               style: const TextStyle(

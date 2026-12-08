@@ -48,6 +48,9 @@ class UiLang {
   /// 값이 오르면 앱 전체를 다시 그린다(embed.dart 가 듣는다).
   static final ValueNotifier<int> notifier = ValueNotifier<int>(0);
 
+  /// 뜻풀이 묶음을 새로 받아 읽으면 오른다 — 떠 있는 탭 화면(홈·학습)이 듣고 다시 그린다.
+  static final ValueNotifier<int> contentRev = ValueNotifier<int>(0);
+
   static const _key = 'ui_lang';
   static const _oldKey = 'app_lang'; // 옛 네 언어 돌려 고르기(ko·en·ja·zh)
   static Map<String, String> _old = const {}; // 옛 앱 안 사전(en·ja) — 묶음에 없는 문장의 받침
@@ -162,7 +165,10 @@ class UiLang {
       await f.writeAsBytes(r.bodyBytes, flush: true);
       final tag = r.headers['etag'];
       if (tag != null) await p.setString(tagKey, tag);
-      if (c == code) await _load0(fetch: false);
+      if (c == code) {
+        await _load0(fetch: false);
+        contentRev.value++;
+      }
     } catch (_) {/* 없거나 끊기면 다음에 */}
   }
 

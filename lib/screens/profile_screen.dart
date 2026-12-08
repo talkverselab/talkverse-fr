@@ -57,7 +57,7 @@ class ProfileScreen extends StatelessWidget {
                       ),
                       SizedBox(height: 4),
                       Text(
-                        tr('Jour 1 · 입문 (A1)'),
+                        tr('Jour 1 · 입문 (A1)').replaceFirst('Jour 1 · ', ''), // 날수는 세지 않으므로 단계만 보인다
                         style: TextStyle(
                           color: AppColors.gualdaBright,
                           fontSize: 13,
@@ -125,7 +125,7 @@ class ProfileScreen extends StatelessWidget {
           const SizedBox(height: 8),
           _SettingsGroup(items: [
             _SettingItem(icon: Icons.landscape_outlined, title: tr('앱 소개'), subtitle: tr('절벽구간 — 이 앱이 단어를 나누는 기준'), onTap: () => openPane(context, (_) => const AboutScreen())),
-            _SettingItem(icon: Icons.info_outline, title: tr('앱 버전'), subtitle: '0.1.0 · alpha'),
+            _SettingItem(icon: Icons.info_outline, title: tr('앱 버전'), subtitle: '0.1.0'),
             _SettingItem(icon: Icons.copyright, title: tr('저작권'), subtitle: tr('프랑스어유니버스 · 2026')),
           ]),
           const SizedBox(height: 20),

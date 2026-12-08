@@ -1,0 +1,1418 @@
+[
+{
+"ko": "우리 (사람)",
+"fr": "nous"
+},
+{
+"ko": "약간의",
+"fr": "quelque"
+},
+{
+"ko": "찾다 (발견하다)",
+"fr": "trouver"
+},
+{
+"ko": "어떤 (무슨)",
+"fr": "quel"
+},
+{
+"ko": "묻다 (질문하다)",
+"fr": "demander"
+},
+{
+"ko": "찾다 (찾아보다)",
+"fr": "chercher"
+},
+{
+"ko": "안녕 (만날 때)",
+"fr": "salut"
+},
+{
+"ko": "눈 (몸)",
+"fr": "oeil"
+},
+{
+"ko": "끝 (마지막)",
+"fr": "fin"
+},
+{
+"ko": "발 (사람)",
+"fr": "pied"
+},
+{
+"ko": "거리 (길)",
+"fr": "rue"
+},
+{
+"ko": "약속 (만남)",
+"fr": "rendez-vous"
+},
+{
+"ko": "시장 (물건 파는 곳)",
+"fr": "marché"
+},
+{
+"ko": "배 (타는)",
+"fr": "bateau"
+},
+{
+"ko": "말 (동물)",
+"fr": "cheval"
+},
+{
+"ko": "말 (언어)",
+"fr": "parole"
+},
+{
+"ko": "다리 (몸)",
+"fr": "jambe"
+},
+{
+"ko": "정부 (나라)",
+"fr": "gouvernement"
+},
+{
+"ko": "차 (마시는)",
+"fr": "thé"
+},
+{
+"ko": "병 (아픈)",
+"fr": "maladie"
+},
+{
+"ko": "끌다 (당기다)",
+"fr": "traîner"
+},
+{
+"ko": "다리 (건너는)",
+"fr": "pont"
+},
+{
+"ko": "안녕 (헤어질 때)",
+"fr": "adieu"
+},
+{
+"ko": "병 (담는)",
+"fr": "bouteille"
+},
+{
+"ko": "성 (건물)",
+"fr": "château"
+},
+{
+"ko": "의식 (정신)",
+"fr": "conscience"
+},
+{
+"ko": "시장 (도시의 장)",
+"fr": "maire"
+},
+{
+"ko": "성 (성별)",
+"fr": "sexe"
+},
+{
+"ko": "배 (몸)",
+"fr": "ventre"
+},
+{
+"ko": "케이크",
+"fr": "gâteau"
+},
+{
+"ko": "욕망",
+"fr": "désir"
+},
+{
+"ko": "집중하다",
+"fr": "concentrer"
+},
+{
+"ko": "~때",
+"fr": "lors"
+},
+{
+"ko": "모르다",
+"fr": "ignorer"
+},
+{
+"ko": "농담하다",
+"fr": "plaisanter"
+},
+{
+"ko": "가벼운",
+"fr": "léger"
+},
+{
+"ko": "해변",
+"fr": "plage"
+},
+{
+"ko": "불행히도",
+"fr": "malheureusement"
+},
+{
+"ko": "드문",
+"fr": "rare"
+},
+{
+"ko": "약 (대략)",
+"fr": "environ"
+},
+{
+"ko": "덮다",
+"fr": "couvrir"
+},
+{
+"ko": "시야",
+"fr": "vision"
+},
+{
+"ko": "미래",
+"fr": "futur"
+},
+{
+"ko": "다르게",
+"fr": "autrement"
+},
+{
+"ko": "계산대",
+"fr": "caisse"
+},
+{
+"ko": "판단하다",
+"fr": "juger"
+},
+{
+"ko": "조직하다",
+"fr": "organiser"
+},
+{
+"ko": "폭력",
+"fr": "violence"
+},
+{
+"ko": "노력",
+"fr": "effort"
+},
+{
+"ko": "귀",
+"fr": "oreille"
+},
+{
+"ko": "어두운",
+"fr": "sombre"
+},
+{
+"ko": "누르다",
+"fr": "presser"
+},
+{
+"ko": "무장한",
+"fr": "armé"
+},
+{
+"ko": "오줌 누다",
+"fr": "pisser"
+},
+{
+"ko": "수술",
+"fr": "opération"
+},
+{
+"ko": "책임",
+"fr": "responsabilité"
+},
+{
+"ko": "동행하다",
+"fr": "accompagner"
+},
+{
+"ko": "고려하다",
+"fr": "considérer"
+},
+{
+"ko": "모르는",
+"fr": "inconnu"
+},
+{
+"ko": "소유하다",
+"fr": "posséder"
+},
+{
+"ko": "선언하다",
+"fr": "déclarer"
+},
+{
+"ko": "빠져나가다",
+"fr": "échapper"
+},
+{
+"ko": "병장",
+"fr": "sergent"
+},
+{
+"ko": "소포",
+"fr": "paquet"
+},
+{
+"ko": "영리한",
+"fr": "malin"
+},
+{
+"ko": "함정",
+"fr": "piège"
+},
+{
+"ko": "세 번째의",
+"fr": "troisième"
+},
+{
+"ko": "토요일",
+"fr": "samedi"
+},
+{
+"ko": "깊은",
+"fr": "profond"
+},
+{
+"ko": "연설",
+"fr": "discours"
+},
+{
+"ko": "용어",
+"fr": "terme"
+},
+{
+"ko": "사회의",
+"fr": "social"
+},
+{
+"ko": "약한",
+"fr": "faible"
+},
+{
+"ko": "광기",
+"fr": "folie"
+},
+{
+"ko": "~하기 위해",
+"fr": "afin"
+},
+{
+"ko": "사과",
+"fr": "pomme"
+},
+{
+"ko": "호기심 많은",
+"fr": "curieux"
+},
+{
+"ko": "경비원",
+"fr": "gardien"
+},
+{
+"ko": "탄생",
+"fr": "naissance"
+},
+{
+"ko": "전화하다",
+"fr": "téléphoner"
+},
+{
+"ko": "국가의",
+"fr": "national"
+},
+{
+"ko": "자기",
+"fr": "soi"
+},
+{
+"ko": "마른",
+"fr": "sec"
+},
+{
+"ko": "약 (먹는)",
+"fr": "médicament"
+},
+{
+"ko": "저지르다",
+"fr": "commettre"
+},
+{
+"ko": "지루함",
+"fr": "ennui"
+},
+{
+"ko": "야생의",
+"fr": "sauvage"
+},
+{
+"ko": "암살하다",
+"fr": "assassiner"
+},
+{
+"ko": "은퇴",
+"fr": "retraite"
+},
+{
+"ko": "금",
+"fr": "or"
+},
+{
+"ko": "해안",
+"fr": "côte"
+},
+{
+"ko": "그램",
+"fr": "gramme"
+},
+{
+"ko": "상처",
+"fr": "blessure"
+},
+{
+"ko": "한계",
+"fr": "limite"
+},
+{
+"ko": "고소",
+"fr": "plainte"
+},
+{
+"ko": "벨소리",
+"fr": "sonnerie"
+},
+{
+"ko": "악몽",
+"fr": "cauchemar"
+},
+{
+"ko": "유일한",
+"fr": "unique"
+},
+{
+"ko": "시리즈",
+"fr": "série"
+},
+{
+"ko": "묶다",
+"fr": "lier"
+},
+{
+"ko": "요컨대",
+"fr": "bref"
+},
+{
+"ko": "리듬",
+"fr": "rythme"
+},
+{
+"ko": "다시 떠나다",
+"fr": "repartir"
+},
+{
+"ko": "사기",
+"fr": "moral"
+},
+{
+"ko": "정부 (애인)",
+"fr": "maîtresse"
+},
+{
+"ko": "고등학교",
+"fr": "lycée"
+},
+{
+"ko": "줄",
+"fr": "rang"
+},
+{
+"ko": "섞다",
+"fr": "mêler"
+},
+{
+"ko": "눈 (날씨)",
+"fr": "neige"
+},
+{
+"ko": "정오",
+"fr": "midi"
+},
+{
+"ko": "빌리다",
+"fr": "louer"
+},
+{
+"ko": "예술가",
+"fr": "artiste"
+},
+{
+"ko": "썩다",
+"fr": "pourrir"
+},
+{
+"ko": "등장인물",
+"fr": "personnage"
+},
+{
+"ko": "요리",
+"fr": "plat"
+},
+{
+"ko": "신음",
+"fr": "gémissement"
+},
+{
+"ko": "꽉 쥐다",
+"fr": "serrer"
+},
+{
+"ko": "싸우다",
+"fr": "combattre"
+},
+{
+"ko": "손실",
+"fr": "perte"
+},
+{
+"ko": "달아나다",
+"fr": "filer"
+},
+{
+"ko": "사격",
+"fr": "tir"
+},
+{
+"ko": "완전한",
+"fr": "complet"
+},
+{
+"ko": "돛",
+"fr": "voile"
+},
+{
+"ko": "보물",
+"fr": "trésor"
+},
+{
+"ko": "층",
+"fr": "étage"
+},
+{
+"ko": "발명하다",
+"fr": "inventer"
+},
+{
+"ko": "성공",
+"fr": "succès"
+},
+{
+"ko": "불행",
+"fr": "malheur"
+},
+{
+"ko": "민간의",
+"fr": "civil"
+},
+{
+"ko": "토끼",
+"fr": "lapin"
+},
+{
+"ko": "가스",
+"fr": "gaz"
+},
+{
+"ko": "상사",
+"fr": "supérieur"
+},
+{
+"ko": "자살",
+"fr": "suicide"
+},
+{
+"ko": "직접적인",
+"fr": "direct"
+},
+{
+"ko": "속도",
+"fr": "vitesse"
+},
+{
+"ko": "뒤지다",
+"fr": "fouiller"
+},
+{
+"ko": "고기",
+"fr": "viande"
+},
+{
+"ko": "충격",
+"fr": "choc"
+},
+{
+"ko": "오후",
+"fr": "après-midi"
+},
+{
+"ko": "잠",
+"fr": "sommeil"
+},
+{
+"ko": "대단한 것",
+"fr": "grand-chose"
+},
+{
+"ko": "복도",
+"fr": "couloir"
+},
+{
+"ko": "초콜릿",
+"fr": "chocolat"
+},
+{
+"ko": "털",
+"fr": "poil"
+},
+{
+"ko": "폭발하다",
+"fr": "exploser"
+},
+{
+"ko": "자전거",
+"fr": "vélo"
+},
+{
+"ko": "교황",
+"fr": "pape"
+},
+{
+"ko": "백작",
+"fr": "comte"
+},
+{
+"ko": "재산",
+"fr": "fortune"
+},
+{
+"ko": "식기",
+"fr": "couvert"
+},
+{
+"ko": "매혹하다",
+"fr": "ravir"
+},
+{
+"ko": "비",
+"fr": "pluie"
+},
+{
+"ko": "어리석은 짓",
+"fr": "bêtise"
+},
+{
+"ko": "전투",
+"fr": "bataille"
+},
+{
+"ko": "성적인",
+"fr": "sexuel"
+},
+{
+"ko": "임명하다",
+"fr": "nommer"
+},
+{
+"ko": "월요일",
+"fr": "lundi"
+},
+{
+"ko": "사냥꾼",
+"fr": "chasseur"
+},
+{
+"ko": "천재",
+"fr": "génie"
+},
+{
+"ko": "지옥",
+"fr": "enfer"
+},
+{
+"ko": "내기하다",
+"fr": "parier"
+},
+{
+"ko": "불편",
+"fr": "gêne"
+},
+{
+"ko": "실험실",
+"fr": "labo"
+},
+{
+"ko": "셔츠",
+"fr": "chemise"
+},
+{
+"ko": "전문적인",
+"fr": "professionnel"
+},
+{
+"ko": "호흡",
+"fr": "respiration"
+},
+{
+"ko": "삐 소리",
+"fr": "bip"
+},
+{
+"ko": "저주하다",
+"fr": "maudire"
+},
+{
+"ko": "네트워크",
+"fr": "réseau"
+},
+{
+"ko": "물",
+"fr": "eau"
+},
+{
+"ko": "일자리",
+"fr": "job"
+},
+{
+"ko": "텐트",
+"fr": "tente"
+},
+{
+"ko": "공부하다",
+"fr": "étudier"
+},
+{
+"ko": "희망",
+"fr": "espoir"
+},
+{
+"ko": "천 개쯤",
+"fr": "millier"
+},
+{
+"ko": "처녀",
+"fr": "vierge"
+},
+{
+"ko": "배달하다",
+"fr": "livrer"
+},
+{
+"ko": "호수",
+"fr": "lac"
+},
+{
+"ko": "돼지",
+"fr": "cochon"
+},
+{
+"ko": "음모를 꾸미는",
+"fr": "intrigant"
+},
+{
+"ko": "이제부터",
+"fr": "désormais"
+},
+{
+"ko": "조심스러운",
+"fr": "prudent"
+},
+{
+"ko": "역",
+"fr": "station"
+},
+{
+"ko": "금요일",
+"fr": "vendredi"
+},
+{
+"ko": "생물",
+"fr": "créature"
+},
+{
+"ko": "기사 (글)",
+"fr": "article"
+},
+{
+"ko": "쾅 닫다",
+"fr": "claquer"
+},
+{
+"ko": "연구",
+"fr": "étude"
+},
+{
+"ko": "주인",
+"fr": "propriétaire"
+},
+{
+"ko": "빠르게",
+"fr": "rapidement"
+},
+{
+"ko": "지역",
+"fr": "région"
+},
+{
+"ko": "다음 날",
+"fr": "lendemain"
+},
+{
+"ko": "아랍의",
+"fr": "arabe"
+},
+{
+"ko": "교환",
+"fr": "échange"
+},
+{
+"ko": "샤워",
+"fr": "douche"
+},
+{
+"ko": "궁전",
+"fr": "palais"
+},
+{
+"ko": "연인",
+"fr": "amant"
+},
+{
+"ko": "과일",
+"fr": "fruit"
+},
+{
+"ko": "목",
+"fr": "cou"
+},
+{
+"ko": "유행",
+"fr": "mode"
+},
+{
+"ko": "둥근",
+"fr": "rond"
+},
+{
+"ko": "연루시키다",
+"fr": "impliquer"
+},
+{
+"ko": "재능 있는",
+"fr": "doué"
+},
+{
+"ko": "경기",
+"fr": "match"
+},
+{
+"ko": "왕국",
+"fr": "royaume"
+},
+{
+"ko": "국경",
+"fr": "frontière"
+},
+{
+"ko": "과학자",
+"fr": "scientifique"
+},
+{
+"ko": "영",
+"fr": "zéro"
+},
+{
+"ko": "유명한",
+"fr": "célèbre"
+},
+{
+"ko": "정류장",
+"fr": "arrêt"
+},
+{
+"ko": "이론",
+"fr": "théorie"
+},
+{
+"ko": "과녁",
+"fr": "cible"
+},
+{
+"ko": "그의 것",
+"fr": "sien"
+},
+{
+"ko": "약속 (다짐)",
+"fr": "promesse"
+},
+{
+"ko": "켜다",
+"fr": "allumer"
+},
+{
+"ko": "시동 걸다",
+"fr": "démarrer"
+},
+{
+"ko": "놀리다",
+"fr": "moquer"
+},
+{
+"ko": "대포",
+"fr": "canon"
+},
+{
+"ko": "치료",
+"fr": "traitement"
+},
+{
+"ko": "곧바로",
+"fr": "directement"
+},
+{
+"ko": "갈증",
+"fr": "soif"
+},
+{
+"ko": "소총",
+"fr": "fusil"
+},
+{
+"ko": "건물",
+"fr": "bâtiment"
+},
+{
+"ko": "참석하다",
+"fr": "assister"
+},
+{
+"ko": "사이렌",
+"fr": "sirène"
+},
+{
+"ko": "운전기사",
+"fr": "chauffeur"
+},
+{
+"ko": "올바른",
+"fr": "correct"
+},
+{
+"ko": "발표하다",
+"fr": "annoncer"
+},
+{
+"ko": "무장시키다",
+"fr": "armer"
+},
+{
+"ko": "과학",
+"fr": "science"
+},
+{
+"ko": "고전적인",
+"fr": "classique"
+},
+{
+"ko": "고발하다",
+"fr": "accuser"
+},
+{
+"ko": "계절",
+"fr": "saison"
+},
+{
+"ko": "비속어(욕)",
+"fr": "enculer"
+},
+{
+"ko": "시대",
+"fr": "époque"
+},
+{
+"ko": "품질",
+"fr": "qualité"
+},
+{
+"ko": "나타나다",
+"fr": "figurer"
+},
+{
+"ko": "비서",
+"fr": "secrétaire"
+},
+{
+"ko": "~에 대해",
+"fr": "envers"
+},
+{
+"ko": "거리 (떨어진 정도)",
+"fr": "distance"
+},
+{
+"ko": "엉덩이",
+"fr": "fesse"
+},
+{
+"ko": "혁명",
+"fr": "révolution"
+},
+{
+"ko": "총",
+"fr": "flingue"
+},
+{
+"ko": "변명",
+"fr": "excuse"
+},
+{
+"ko": "신체의",
+"fr": "physique"
+},
+{
+"ko": "이마",
+"fr": "front"
+},
+{
+"ko": "휴식",
+"fr": "repos"
+},
+{
+"ko": "마녀",
+"fr": "sorcière"
+},
+{
+"ko": "대학생",
+"fr": "étudiant"
+},
+{
+"ko": "로마의",
+"fr": "romain"
+},
+{
+"ko": "적합하다",
+"fr": "convenir"
+},
+{
+"ko": "목구멍",
+"fr": "gorge"
+},
+{
+"ko": "기도",
+"fr": "prière"
+},
+{
+"ko": "사막",
+"fr": "désert"
+},
+{
+"ko": "기술",
+"fr": "technologie"
+},
+{
+"ko": "집안일",
+"fr": "ménage"
+},
+{
+"ko": "충실한",
+"fr": "fidèle"
+},
+{
+"ko": "백 개쯤",
+"fr": "centaine"
+},
+{
+"ko": "어기다",
+"fr": "violer"
+},
+{
+"ko": "군중",
+"fr": "foule"
+},
+{
+"ko": "배신자",
+"fr": "traître"
+},
+{
+"ko": "십자가",
+"fr": "croix"
+},
+{
+"ko": "주문하다",
+"fr": "commander"
+},
+{
+"ko": "곁에",
+"fr": "auprès"
+},
+{
+"ko": "지붕",
+"fr": "toit"
+},
+{
+"ko": "지지",
+"fr": "soutien"
+},
+{
+"ko": "허가",
+"fr": "permission"
+},
+{
+"ko": "조종사",
+"fr": "pilote"
+},
+{
+"ko": "묻다 (땅에)",
+"fr": "enterrer"
+},
+{
+"ko": "음반",
+"fr": "disque"
+},
+{
+"ko": "원칙",
+"fr": "principe"
+},
+{
+"ko": "화나게 하다",
+"fr": "fâcher"
+},
+{
+"ko": "응급",
+"fr": "urgence"
+},
+{
+"ko": "막대",
+"fr": "barre"
+},
+{
+"ko": "안경",
+"fr": "lunette"
+},
+{
+"ko": "공산주의자",
+"fr": "communiste"
+},
+{
+"ko": "스물",
+"fr": "vingt"
+},
+{
+"ko": "보석",
+"fr": "bijou"
+},
+{
+"ko": "무게",
+"fr": "poids"
+},
+{
+"ko": "파도",
+"fr": "vague"
+},
+{
+"ko": "용감한",
+"fr": "brave"
+},
+{
+"ko": "맛보다",
+"fr": "goûter"
+},
+{
+"ko": "외투",
+"fr": "manteau"
+},
+{
+"ko": "소령",
+"fr": "major"
+},
+{
+"ko": "숫자",
+"fr": "chiffre"
+},
+{
+"ko": "입구",
+"fr": "entrée"
+},
+{
+"ko": "밧줄",
+"fr": "corde"
+},
+{
+"ko": "젊음",
+"fr": "jeunesse"
+},
+{
+"ko": "소리 지르다",
+"fr": "hurler"
+},
+{
+"ko": "살",
+"fr": "chair"
+},
+{
+"ko": "인사하다",
+"fr": "saluer"
+},
+{
+"ko": "씻다",
+"fr": "laver"
+},
+{
+"ko": "더위",
+"fr": "chaleur"
+},
+{
+"ko": "단위",
+"fr": "unité"
+},
+{
+"ko": "지하실",
+"fr": "cave"
+},
+{
+"ko": "철",
+"fr": "fer"
+},
+{
+"ko": "도주",
+"fr": "fuite"
+},
+{
+"ko": "열정",
+"fr": "passion"
+},
+{
+"ko": "월계수",
+"fr": "laurier"
+},
+{
+"ko": "스타일",
+"fr": "style"
+},
+{
+"ko": "담다",
+"fr": "contenir"
+},
+{
+"ko": "끌다 (마음을)",
+"fr": "attirer"
+},
+{
+"ko": "벼룩",
+"fr": "puce"
+},
+{
+"ko": "고통",
+"fr": "souffrance"
+},
+{
+"ko": "수프",
+"fr": "soupe"
+},
+{
+"ko": "눈먼",
+"fr": "aveugle"
+},
+{
+"ko": "서류",
+"fr": "document"
+},
+{
+"ko": "빌려주다",
+"fr": "prêter"
+},
+{
+"ko": "공포",
+"fr": "horreur"
+},
+{
+"ko": "일부러",
+"fr": "exprès"
+},
+{
+"ko": "맛있는",
+"fr": "délicieux"
+},
+{
+"ko": "발 (동물)",
+"fr": "patte"
+},
+{
+"ko": "재미있는",
+"fr": "amusant"
+},
+{
+"ko": "올빼미",
+"fr": "chouette"
+},
+{
+"ko": "망치다",
+"fr": "gâcher"
+},
+{
+"ko": "빚",
+"fr": "dette"
+},
+{
+"ko": "칠하다",
+"fr": "peindre"
+},
+{
+"ko": "보호",
+"fr": "protection"
+},
+{
+"ko": "호의",
+"fr": "faveur"
+},
+{
+"ko": "찾아내다",
+"fr": "repérer"
+},
+{
+"ko": "전날",
+"fr": "veille"
+},
+{
+"ko": "방귀 뀌다",
+"fr": "péter"
+},
+{
+"ko": "선고하다",
+"fr": "condamner"
+},
+{
+"ko": "영광",
+"fr": "gloire"
+},
+{
+"ko": "신부",
+"fr": "prêtre"
+},
+{
+"ko": "식물",
+"fr": "plante"
+},
+{
+"ko": "옮기다",
+"fr": "déplacer"
+},
+{
+"ko": "옷을 입히다",
+"fr": "habiller"
+},
+{
+"ko": "단추",
+"fr": "bouton"
+},
+{
+"ko": "신비",
+"fr": "mystère"
+},
+{
+"ko": "박수",
+"fr": "applaudissement"
+},
+{
+"ko": "자정",
+"fr": "minuit"
+},
+{
+"ko": "의료의",
+"fr": "médical"
+},
+{
+"ko": "항아리",
+"fr": "pot"
+},
+{
+"ko": "겪다",
+"fr": "subir"
+},
+{
+"ko": "여행하다",
+"fr": "voyager"
+},
+{
+"ko": "반응",
+"fr": "réaction"
+},
+{
+"ko": "명백한",
+"fr": "évident"
+},
+{
+"ko": "몸짓",
+"fr": "geste"
+},
+{
+"ko": "취소하다",
+"fr": "annuler"
+},
+{
+"ko": "뽀뽀",
+"fr": "bisou"
+},
+{
+"ko": "섬",
+"fr": "île"
+},
+{
+"ko": "접근",
+"fr": "accès"
+},
+{
+"ko": "시민",
+"fr": "citoyen"
+},
+{
+"ko": "법원",
+"fr": "tribunal"
+},
+{
+"ko": "소문",
+"fr": "rumeur"
+},
+{
+"ko": "~에 관해",
+"fr": "quant"
+},
+{
+"ko": "콘서트",
+"fr": "concert"
+},
+{
+"ko": "판",
+"fr": "version"
+},
+{
+"ko": "항구",
+"fr": "port"
+},
+{
+"ko": "이혼",
+"fr": "divorce"
+},
+{
+"ko": "부대",
+"fr": "troupe"
+},
+{
+"ko": "스위스의",
+"fr": "suisse"
+},
+{
+"ko": "재킷",
+"fr": "veste"
+}
+]

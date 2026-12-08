@@ -50,10 +50,10 @@ def main():
         out = []
         for p in files:
             walk(json.loads(p.read_text(encoding='utf-8')), out)
-        if a == 'vocab':   # 절벽 단어 뜻 — CSV(rank,word,reading,ko,…). 학습 범위(1,238위)까지만
+        if a == 'vocab':   # 절벽 단어 뜻 — CSV(rank,word,reading,ko,…). 앱이 보이는 범위(kWordCap 2,000위)까지
             import csv
             for r in csv.DictReader(open(DATA / 'vocab/lemmas_fr.csv', encoding='utf-8')):
-                if int(r['rank']) <= 1238 and HAN.search(r['ko']): out.append((r['ko'], r['word']))
+                if int(r["rank"]) <= 2000 and HAN.search(r['ko']): out.append((r['ko'], r['word']))
         rows = []
         for ko, vi in out:
             if ko in seen: continue

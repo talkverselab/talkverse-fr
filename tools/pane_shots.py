@@ -8,7 +8,7 @@ udid, out = sys.argv[1], sys.argv[2]
 os.makedirs(out, exist_ok=True)
 env = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 cmd = ['flutter', 'drive', '--driver=test_driver/integration_test.dart',
-       '--target=' + (sys.argv[3] if len(sys.argv) > 3 else 'integration_test/dialogue_pane_test.dart'), '-d', udid]
+       '--target=' + (sys.argv[3] if len(sys.argv) > 3 else 'integration_test/dialogue_pane_test.dart'), '-d', udid] + os.environ.get('PANE_ARGS', '').split()
 p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env, text=True, bufsize=1,
                      cwd=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 for line in p.stdout:
@@ -16,6 +16,8 @@ for line in p.stdout:
     if 'SHOT:' in line:
         name = line.split('SHOT:', 1)[1].strip()
         path = os.path.join(out, name + '.png')
-        subprocess.run(['xcrun', 'simctl', 'io', udid, 'screenshot', '--type=png', path], check=False)
+        r = subprocess.run(['xcrun', 'simctl', 'io', udid, 'screenshot', '--type=png', path], capture_output=True)
+        if r.returncode != 0:  # 화면이 둘인 기기(iPhone Duo 등)는 주 화면을 골라야 한다
+            subprocess.run(['xcrun', 'simctl', 'io', udid, 'screenshot', '--type=png', '--display=1', path], check=False)
         print(f'>>> saved {path}', flush=True)
 sys.exit(p.wait())

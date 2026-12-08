@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2] / 'data/i18n'
 HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
+GLOSS = re.compile(r"^([A-Za-zÀ-ÿœ'’]{4,}(?: [A-Za-zÀ-ÿœ'’]+)*) ?= ")
 PH = re.compile(r'\{[^{}]*\}')
 key = lambda x: '|' + x.rsplit('|', 1)[1] if '|' in x else x
 code, bad_n, done = sys.argv[1], 0, 0
@@ -22,7 +23,11 @@ for c in chunks:
     miss = [k for k in ks if k not in d]
     han = [k for k in ks if d.get(k) and HAN.search(PH.sub('', d[k]))]
     ph = [k for k in ks if d.get(k) and sorted(map(key, PH.findall(k))) != sorted(map(key, PH.findall(d[k])))]
+    # 「낱말 = 뜻」 줄은 앞의 프랑스어 낱말이 번역에도 남아야 한다 — 빠지면 옆 줄 번역이 밀려 들어간 것(한 줄 밀림)
+    gl = [k for k in ks if d.get(k) and (m := GLOSS.match(k)) and m.group(1).lower() not in d[k].lower()]
     empty = sum(1 for k in ks if k in d and not d[k])
+    if len(gl) > 2:
+        print(c.stem, f'밀림 의심: 「낱말 = 뜻」 줄 {len(gl)}개에서 프랑스어 낱말이 사라짐', gl[:3]); bad_n += 1; continue
     if miss or han or ph or empty > len(ks) * 0.15:
         print(c.stem, f'어긋남: 빠진 키 {len(miss)} · 한글 남음 {len(han)} · 자리표 {len(ph)} · 빈 값 {empty}', (han + ph)[:3]); bad_n += 1
     else:

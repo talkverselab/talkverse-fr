@@ -1,4 +1,13 @@
-# HANDOFF — talkverse-fr (프랑스어 앱) · 2026-11-28 세션 종료
+# HANDOFF — talkverse-fr (프랑스어 앱) · 2026-12-08
+
+## 2026-12-08 uk 화면 리뷰 1·2차 반영 · 뜻풀이 20/20 · 빌드 54
+
+- **끝난 것**: 뜻풀이 번역 20개 언어 6,057문장 전부 서버에(`pack_content.py --upload`, 검사 `check_content.py` 가 「낱말 = 뜻」 짝 수도 봄) · 서버 원고 rev 16 · uk 화면 리뷰 1차 8건·2차 7건 반영 · **Android 빌드 54**(a8b681d, https://apps.talkverse.uk/DnBeJ/1063, PC 백업, `~/talkverse/BUILD_DONE.tsv`). iOS 단독 빌드는 하지 않는다(uk 규칙).
+- **학습 탭·문장 카드**: 옛 초안 5편을 빼고 검수·녹음된 옛 L1 회화 11편(88턴)으로 바꿈 — `tools/build_l1_practice.py` → `assets/data/dialogues/L1.json`, 옛 초안은 `data/dialogues_old/L1_draft.json`, `assets/data/version.json` db 4(턴을 다시 넣고 문장 진도를 비움).
+- **낱말 뜻 번역**: 한국어가 화면 문구와 같은 낱말 뜻은 서버 묶음의 `c` 에 따로 넣고 `UiLang.trWord` 가 먼저 쓴다(je = 「Me」 가 아니라 「I」).
+- **동사 활용 메뉴 숨김**: 프랑스어 동사 자료가 비어 있다(`main_screen.dart` `soon: true`). `assets/data/grammar/verbs_core.json` 은 이 세션 것이 아니라 커밋하지 않는다.
+- **화면 찍기**: `~/talkverse/READY/shots/fr/`(29컷·sheet_1~3·README, 저장소 밖). 차례는 `~/talkverse/READY/shots/wait_turn.sh fr` → 끝나면 `… fr done`. 찍기 `python3 tools/pane_shots.py <UDID> <폴더> integration_test/review_shots_test.dart`. **테스트가 알파벳(10)·이용권(21)·잠긴 편(22) 단계에서 탭을 못 찾는 때가 있다**(원인 확인 전, 앱 문제는 아닌 것으로 보임) — 10·21 컷은 2차 것 그대로.
+- **남은 것**: uk 3차 컷 판정 대기 · 사용자 결정 대기(새 회화 140편을 심사에 보일지, 구간 끝값·L0~L4 이름·홈 코스) · M6 디스크 여유 18GB(기준 30GB, fr 쪽은 더 지울 것 없음).
 
 ## 2026-12-03 베트남어 일주일 체크리스트 대조(`~/talkverse/vi/docs/WEEK_CHECKLIST_20261203.md`)
 

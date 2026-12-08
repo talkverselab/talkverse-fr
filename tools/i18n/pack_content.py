@@ -2,7 +2,7 @@
 """학습 자료 뜻풀이 번역 원고 → 서버 묶음.
 
   python3 tools/i18n/pack_content.py            # 묶음만 만들어 수를 본다(build/i18n_content/<코드>.json)
-  python3 tools/i18n/pack_content.py --upload   # 서버 script/fr/i18n_content/<코드>.json 에 올린다
+  python3 tools/i18n/pack_content.py --upload [--only=en,ja]   # 서버 script/fr/i18n_content/<코드>.json 에 올린다
 
 원고 = data/i18n/content_tr/<코드>/*.json {한국어: 번역}. 앱(lib/core/ui_lang.dart)은 고른 언어의 묶음만 받아
 화면 문구 묶음 뒤에 얹는다. 그래서 화면 문구와 같은 키는 뺀다(화면 문구가 이긴다).
@@ -24,12 +24,16 @@ def ph_key(x):
     return '|' + x.rsplit('|', 1)[1] if '|' in x else x
 
 
+ONLY = next((a.split('=', 1)[1].split(',') for a in sys.argv if a.startswith('--only=')), None)  # 예: --only=en,ja (끝난 언어만)
+
+
 def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):
         if not d.is_dir(): continue
+        if ONLY and d.name not in ONLY: continue
         s, t, empty, han, ph = {}, [], 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():

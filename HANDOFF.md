@@ -7,7 +7,8 @@
 - **낱말 뜻 번역**: 한국어가 화면 문구와 같은 낱말 뜻은 서버 묶음의 `c` 에 따로 넣고 `UiLang.trWord` 가 먼저 쓴다(je = 「Me」 가 아니라 「I」).
 - **동사 활용 메뉴 숨김**: 프랑스어 동사 자료가 비어 있다(`main_screen.dart` `soon: true`). `assets/data/grammar/verbs_core.json` 은 이 세션 것이 아니라 커밋하지 않는다.
 - **화면 찍기**: `~/talkverse/READY/shots/fr/`(29컷·sheet_1~3·README, 저장소 밖). 차례는 `~/talkverse/READY/shots/wait_turn.sh fr` → 끝나면 `… fr done`. 찍기 `python3 tools/pane_shots.py <UDID> <폴더> integration_test/review_shots_test.dart`. **테스트가 알파벳(10)·이용권(21)·잠긴 편(22) 단계에서 탭을 못 찾는 때가 있다**(원인 확인 전, 앱 문제는 아닌 것으로 보임) — 10·21 컷은 2차 것 그대로.
-- **남은 것**: uk 3차 컷 판정 대기 · 사용자 결정 대기(새 회화 140편을 심사에 보일지, 구간 끝값·L0~L4 이름·홈 코스) · M6 디스크 여유 18GB(기준 30GB, fr 쪽은 더 지울 것 없음).
+- **12-08 밤 빌드 55**(2c35bc8, https://apps.talkverse.uk/DnBeJ/1149): uk 화면 통과 뒤 공지 세 건 반영 — 절벽 단어 뜻 1,239~2,000위가 번역 원본에서 빠져 있던 것(뽑는 도구가 1,238위까지만 뽑음 → 2,000위로)과 한국어 뜻이 같은 낱말 48개를 갈라 적은 것(`assets/data/vocab/lemmas_fr.csv`)을 묶음 22·23(708줄)으로 20개 언어에 옮겨 서버에 올림. 이용권 「every 1 months」, 새 설치 홈 제목(뜻풀이 받으면 `UiLang.contentRev` → 탭 다시 그림), 홈 「DÉBUTANT 1」·프로필 「Jour 1」·「alpha」 뺌. **기기에서 눌러 보지 않음.** 낱말표의 한국어 뜻을 바꾸면 새 뜻을 묶음에 더해 옮겨야 한다(`chunk_content.py` 는 다시 돌리지 말고 새 번호 묶음을 손으로 만든다).
+- **남은 것**: 사용자 결정 대기(새 회화 140편을 심사에 보일지, 구간 끝값·L0~L4 이름·홈 코스) · M6 디스크 여유 18GB(기준 30GB, fr 쪽은 더 지울 것 없음).
 
 ## 2026-12-03 베트남어 일주일 체크리스트 대조(`~/talkverse/vi/docs/WEEK_CHECKLIST_20261203.md`)
 

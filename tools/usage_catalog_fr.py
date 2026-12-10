@@ -15,9 +15,16 @@ free_ids = {i for s in cur['stages'] if s.get('free') for i in s.get('dialogueId
 pages = []
 add = lambda page, tier, title: pages.append({'page': page, 'tier': tier, 'title': title})
 
+NEW = re.compile(r'^l([1-4])_([a-z]+)_(\d+)$')   # 새 회화 — data/access.dart Access.newDialogueFree 와 같은 판정
+def new_free(lv, topic, n):
+    if lv == '1': return n <= 2 or (n == 3 and topic in {'meet', 'friends', 'love', 'life'})
+    return n == 1 and topic in {'meet', 'friends', 'love', 'life', 'travel'}
+def is_free(i):
+    m = NEW.match(i)
+    return new_free(m.group(1), m.group(2), int(m.group(3))) if m else i in free_ids
 for f in sorted(glob.glob(f'{A}/dialogues/R[0-5]/*/*.json')):
     e = J(f)
-    add(e['id'], 'free' if e['id'] in free_ids else 'pro', e.get('title') or e['id'])
+    add(e['id'], 'free' if is_free(e['id']) else 'pro', e.get('title') or e['id'])
 
 n = len(J(f'{A}/sentences/fr_l0_sentences.json')['sentences'])
 for d in range(1, -(-n // 20) + 1):

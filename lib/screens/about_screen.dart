@@ -27,18 +27,18 @@ class AboutScreen extends StatelessWidget {
         body: ListView(
           padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)),
           children: [
-            _Lead(text: tr('프랑스어권 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 처음 44개 단어가 대사의 55%를 차지하고, 491개면 80%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0~L3)을 나눕니다.')),
+            _Lead(text: tr('프랑스어권 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 많이 쓰는 원형 2,500개를 100%로 놓으면 처음 39개 단어가 60%, 198개면 82%를 덮습니다. 그 뒤로는 단어를 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽을 따라 구간(L0~L4)을 나눕니다.')),
             const SizedBox(height: 18),
             _H(tr('1. 단어 기준')),
-            _CliffTable(note: tr('활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). L3 은 2,000위에서 끊습니다(누적 약 88.8%).')),
+            _CliffTable(note: tr('활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.')),
             const SizedBox(height: 18),
             _H(tr('2. 산출 방식')),
             _Para(tr('말뭉치 — 프랑스어권에서 제작한 영화·드라마의 대사 자막 25,390개(1억 2,588만 토큰). 사람·지명, 자막 기호·조각은 뺐습니다.')),
             _Para(tr('빈도 — 각 단어의 등장 횟수 ÷ 전체 등장 횟수. 가중치 없음.')),
-            _Para(tr('구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 세 비율은 Talkverse 19개 언어 공통 기준입니다(2026-11-03).')),
+            _Para(tr('구간 — 많이 쓰는 원형 2,500개의 빈도 합을 100%로 놓고, 누적 60% 직전까지가 L0, L0 를 뺀 나머지의 55% 직전까지가 L1, L0·L1 을 뺀 나머지의 60%·70%·80% 직전까지가 L2·L3·L4 입니다.')),
             const SizedBox(height: 18),
             _H(tr('3. 앱에서 쓰는 곳')),
-            _Para(tr('절벽 단어 — L0→L3 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.')),
+            _Para(tr('절벽 단어 — L0→L4 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.')),
             _Para(tr('회화 — 문장의 단어를 누르면 단어창에 그 단어의 구간과 순위가 나옵니다.')),
             const SizedBox(height: 24),
             Center(child: Text(tr('절벽 v2 · 단어 2026-11-03'), style: const TextStyle(color: AppColors.sumiLight, fontSize: 11))),
@@ -78,25 +78,24 @@ class _Para extends StatelessWidget {
       );
 }
 
-/// 구간표 — 4줄(L0~L3): 순위 범위 · 개수 · 누적 %. 막대는 구간 등폭 5칸.
+/// 구간표 — L0~L4 + 학습범위 밖: 순위 범위 · 개수 · 누적 %(원형 상위 2,500개 = 100%). 막대는 구간 등폭.
 class _CliffTable extends StatelessWidget {
   final String note;
   const _CliffTable({required this.note});
 
-  static const _pct = [55, 60, 70, 80];
-  static const _colors = [AppColors.beni, AppColors.beniLight, AppColors.kinDeep, AppColors.matcha, AppColors.muted];
+  static const _colors = [AppColors.beni, AppColors.kinDeep, AppColors.matcha, AppColors.ai, AppColors.rojoLight, AppColors.muted];
 
   @override
   Widget build(BuildContext context) {
     final unit = tr('어');
     final rows = <(String, String, String, String)>[];
     var prev = 0;
-    for (var i = 1; i < 4; i++) { // L0 = 옛 L0A + L0B 를 한 줄로(2026-12-03)
+    for (var i = 0; i < kWordCliffs.length; i++) {
       final end = kWordCliffs[i];
-      rows.add((kCliffNames[i], '${prev + 1}-$end', '${end - prev}$unit', '${_pct[i]}%'));
+      rows.add((kCliffNames[i], '${prev + 1}-$end', '${end - prev}$unit', '${kWordCliffPct[i]}%'));
       prev = end;
     }
-    rows.add((kCliffNames[4], '${prev + 1}-$kWordCap', '${kWordCap - prev}$unit', '$kWordCapPct%'));
+    rows.add((cliffLabel('R6'), '${prev + 1}-$kWordCap', '${kWordCap - prev}$unit', '$kWordCapPct%'));
     return Container(
       decoration: BoxDecoration(border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(8)),
       child: Column(

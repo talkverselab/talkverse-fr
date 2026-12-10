@@ -55,7 +55,8 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
       'R2': _Region('${kCliffNames[1]} · ${c[0] + 1}-${c[1]}', AppColors.beniLight),
       'R3': _Region('${kCliffNames[2]} · ${c[1] + 1}-${c[2]}', AppColors.kinDeep),
       'R4': _Region('${kCliffNames[3]} · ${c[2] + 1}-${c[3]}', AppColors.matcha),
-      'R5': _Region('${kCliffNames[4]} · ${c[3] + 1}-$kWordCap', AppColors.muted),
+      'R5': _Region('${kCliffNames[4]} · ${c[3] + 1}-${c[4]}', AppColors.ai),
+      'R6': _Region('${cliffLabel('R6')} · ${c[4] + 1}-$kWordCap', AppColors.muted),
       'C': _Region(tr('회화'), AppColors.ai),
     };
   }

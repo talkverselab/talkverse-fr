@@ -329,10 +329,10 @@ class CurriculumService {
   // ── 단계(§12) — 서버 단계 목록이 있으면 1~5단계, 없으면 회화 레벨 R0~R5 ──
   CurriculumPlan? get plan => CurriculumPlanStore.instance.plan;
 
-  /// 옛 R 값 → 단계 번호(R0·R1 → 1, R2 → 2 … R5 → 5). 단계 목록이 없으면 반대로.
+  /// 옛 R 값 → 단계 번호(R0·R1 → 1, R2 → 2, R3 → 3, R4·R5 → 4 — 홈 코스 L1~L4, 2026-12-10). 단계 목록이 없으면 반대로.
   static String stageOfRegion(String r) {
     final n = int.tryParse(r.substring(1)) ?? 1;
-    return '${n < 1 ? 1 : n}';
+    return '${n < 1 ? 1 : n > 4 ? 4 : n}';
   }
 
   void _fixLevel() {

@@ -962,7 +962,14 @@
   "수리 기사": "Tecnico",
   "목격자": "Testimone",
   "점원": "Commesso",
-  "이웃": "Vicino"
+  "이웃": "Vicino",
+  "L1 짧은 회화": "Dialoghi brevi L1",
+  "L4 심화 회화": "Dialoghi avanzati L4",
+  "구간 — 많이 쓰는 원형 2,500개의 빈도 합을 100%로 놓고, 누적 60% 직전까지가 L0, L0 를 뺀 나머지의 55% 직전까지가 L1, L0·L1 을 뺀 나머지의 60%·70%·80% 직전까지가 L2·L3·L4 입니다.": "Livelli — ponendo al 100% la somma delle frequenze delle 2.500 forme base più usate, L0 arriva fino a poco prima del 60% cumulato; L1 fino a poco prima del 55% di ciò che resta senza L0; L2·L3·L4 fino a poco prima del 60%·70%·80% di ciò che resta senza L0·L1.",
+  "절벽 단어 — L0→L4 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.": "Parole della scogliera — unità da 20 parole in ordine L0→L4. Toccando «Incluse le parole dei dialoghi», le parole che compaiono nei dialoghi di questa app vengono aggiunte in fondo come livello «Dialoghi».",
+  "프랑스어권 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 많이 쓰는 원형 2,500개를 100%로 놓으면 처음 39개 단어가 60%, 198개면 82%를 덮습니다. 그 뒤로는 단어를 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽을 따라 구간(L0~L4)을 나눕니다.": "Pochissime parole compaiono spesso nei dialoghi di film e serie del mondo francofono. Ponendo al 100% le 2.500 forme base più usate, le prime 39 parole coprono il 60% e 198 parole l'82%. Dopo, per quante altre parole tu memorizzi, la quota che capisci cresce solo poco a poco: questa salita ripida la chiamiamo «scogliera» e dividiamo i livelli (L0~L4) lungo di essa.",
+  "학습범위 밖": "Fuori dall'ambito di studio",
+  "활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.": "1 forma base che raccoglie le forme coniugate = 1 parola (anche articoli·preposizioni contano). L'ambito di studio arriva fino alla posizione 1.238, la fine di L4, e le parole fino alla posizione 2.000 compaiono solo nell'elenco come «Fuori dall'ambito di studio»."
  },
  "t": {
   "Achievement: load 실패 {0}": "",

@@ -148,21 +148,24 @@ void main() {
           await tapText(t, '청크 검색');
         });
         await step(t, '18_profile_$lang', () async => t.tap(nav('프로필')));
-        await step(t, '20_login_$lang', () async {
-          await t.tap(nav('프로필'));
-          await wait(t, 1000);
-          await tapText(t, ta('로그인'), raw: true);
-        });
         await step(t, '19_ui_language_$lang', () async {
           await t.tap(nav('프로필'));
           await wait(t, 1000);
           await tapText(t, '화면 언어');
         });
       }
+      // 로그인(동의 문구·약관 링크)은 ko·en 둘 다(uk 12-10)
+      await step(t, '20_login_$lang', () async {
+        await t.tap(nav('프로필'));
+        await wait(t, 1000);
+        await tapText(t, ta('로그인'), raw: true);
+        await wait(t, 3000);
+      });
       await step(t, '21_paywall_$lang', () async {
         await t.tap(nav('프로필'));
         await wait(t, 1000);
         await tapText(t, ta('이용권'), raw: true);
+        await wait(t, 11000); // 상품 받기 10초 제한 — 「다시 시도 · 닫기」가 뜬 뒤에 찍는다
       });
       await step(t, '22_locked_dialogue_$lang', () async {
         await learnMenu(t);

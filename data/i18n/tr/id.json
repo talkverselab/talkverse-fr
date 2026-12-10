@@ -962,7 +962,14 @@
   "수리 기사": "Teknisi",
   "목격자": "Saksi",
   "점원": "Pramuniaga",
-  "이웃": "Tetangga"
+  "이웃": "Tetangga",
+  "L1 짧은 회화": "Percakapan Singkat L1",
+  "L4 심화 회화": "Percakapan Lanjutan L4",
+  "구간 — 많이 쓰는 원형 2,500개의 빈도 합을 100%로 놓고, 누적 60% 직전까지가 L0, L0 를 뺀 나머지의 55% 직전까지가 L1, L0·L1 을 뺀 나머지의 60%·70%·80% 직전까지가 L2·L3·L4 입니다.": "Level — jumlah frekuensi 2.500 bentuk dasar yang paling sering dipakai dianggap 100%; L0 sampai tepat sebelum kumulatif 60%, L1 sampai tepat sebelum 55% dari sisa setelah L0, dan L2·L3·L4 sampai tepat sebelum 60%·70%·80% dari sisa setelah L0·L1.",
+  "절벽 단어 — L0→L4 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.": "Kata Tebing — urut L0→L4, 20 kata per unit. Jika “Termasuk kata percakapan” ditekan, kata yang muncul dalam percakapan aplikasi ini ditambahkan di belakang sebagai level “Percakapan”.",
+  "프랑스어권 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 많이 쓰는 원형 2,500개를 100%로 놓으면 처음 39개 단어가 60%, 198개면 82%를 덮습니다. 그 뒤로는 단어를 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽을 따라 구간(L0~L4)을 나눕니다.": "Sangat sedikit kata yang sering muncul dalam dialog film dan drama berbahasa Prancis. Jika 2.500 bentuk dasar yang paling sering dipakai dianggap 100%, 39 kata pertama mencakup 60% dan 198 kata mencakup 82%. Setelah itu, sebanyak apa pun kata yang dihafal, bagian yang bisa dipahami hanya naik sedikit demi sedikit — tanjakan curam ini disebut “tebing”, dan level (L0~L4) dibagi mengikuti tebing.",
+  "학습범위 밖": "Di luar cakupan belajar",
+  "활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.": "1 bentuk dasar yang menghimpun bentuk konjugasi = 1 kata (artikel·preposisi juga dihitung satu per satu). Cakupan belajar sampai peringkat 1.238, akhir L4, dan kata sampai peringkat 2.000 hanya tampil di daftar sebagai “Di luar cakupan belajar”."
  },
  "t": {
   "Achievement: load 실패 {0}": "",

@@ -962,7 +962,14 @@
   "수리 기사": "Techniker",
   "목격자": "Zeuge",
   "점원": "Verkäufer",
-  "이웃": "Nachbar"
+  "이웃": "Nachbar",
+  "L1 짧은 회화": "L1-Kurzdialoge",
+  "L4 심화 회화": "L4-Aufbaudialoge",
+  "구간 — 많이 쓰는 원형 2,500개의 빈도 합을 100%로 놓고, 누적 60% 직전까지가 L0, L0 를 뺀 나머지의 55% 직전까지가 L1, L0·L1 을 뺀 나머지의 60%·70%·80% 직전까지가 L2·L3·L4 입니다.": "Stufen — setzt man die Häufigkeitssumme der 2.500 gebräuchlichsten Grundformen gleich 100 %, reicht L0 bis kurz vor die kumulierten 60 %; L1 bis kurz vor 55 % des Rests ohne L0; L2·L3·L4 bis kurz vor 60 %·70 %·80 % des Rests ohne L0·L1.",
+  "절벽 단어 — L0→L4 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.": "Klippenwörter — Einheiten mit je 20 Wörtern in der Reihenfolge L0→L4. Tippst du auf „Dialogwörter einbeziehen“, werden die Wörter aus den Dialogen dieser App am Ende als Stufe „Dialoge“ angehängt.",
+  "프랑스어권 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 많이 쓰는 원형 2,500개를 100%로 놓으면 처음 39개 단어가 60%, 198개면 82%를 덮습니다. 그 뒤로는 단어를 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽을 따라 구간(L0~L4)을 나눕니다.": "Nur sehr wenige Wörter kommen in den Dialogen französischsprachiger Filme und Serien häufig vor. Setzt man die 2.500 gebräuchlichsten Grundformen gleich 100 %, decken die ersten 39 Wörter 60 % ab, 198 Wörter 82 %. Danach steigt der Anteil, den du verstehst, egal wie viele Wörter du noch lernst, nur noch langsam — diesen steilen Anstieg nennen wir „Klippe“ und teilen die Stufen (L0~L4) entlang der Klippe ein.",
+  "학습범위 밖": "Außerhalb des Lernbereichs",
+  "활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.": "1 Grundform, unter der alle Konjugationsformen zusammengefasst sind = 1 Wort (Artikel·Präpositionen zählen ebenfalls). Der Lernbereich reicht bis Rang 1.238, dem Ende von L4; Wörter bis Rang 2.000 erscheinen nur in der Liste als „Außerhalb des Lernbereichs“."
  },
  "t": {
   "Achievement: load 실패 {0}": "",

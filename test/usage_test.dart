@@ -10,9 +10,11 @@ void main() {
     expect(Usage.lang, 'fr');
   });
 
-  test('화면 이름 — 절벽 구간 L0·L1·L2·L3(L0A·L0B 는 L0 하나), 언어감각 S1~S10, 내부 키는 그대로', () {
-    expect(['R1', 'R2', 'R3', 'R4', 'R5'].map(cliffLabel), ['L0', 'L0', 'L1', 'L2', 'L3']);
-    expect([1, 45, 62, 147, 492].map((r) => cliffLabel(regionOf(r))), ['L0', 'L0', 'L1', 'L2', 'L3']);
+  test('화면 이름 — 절벽 구간 L0~L4 + 학습범위 밖(끝 39·198·718·932·1,238), 언어감각 S1~S10, 내부 키는 그대로', () {
+    expect(['R1', 'R2', 'R3', 'R4', 'R5'].map(cliffLabel), ['L0', 'L1', 'L2', 'L3', 'L4']);
+    expect([1, 39, 40, 198, 199, 718, 719, 932, 933, 1238].map((r) => cliffLabel(regionOf(r))), ['L0', 'L0', 'L1', 'L1', 'L2', 'L2', 'L3', 'L3', 'L4', 'L4']);
+    expect(regionOf(1239), 'R6');
+    expect(regionOf(2000), 'R6');
     expect(senseLabel('L10'), 'S10');
   });
 }

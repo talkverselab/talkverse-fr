@@ -1,14 +1,22 @@
-/// 프랑스어 절벽 값 — 코드 한 곳(docs/CLIFF_FR.md, 2026-11-03 실측). 누적 55/60/70/80% 에 처음 닿는 순위가 R1~R4 의 끝, 그 밖은 R5.
-/// R5 는 2,000위에서 끊는다(사용자 지시 2026-11-07). 2,000위 누적 = 2,500위 89.7% 에서 2,001~2,500위 몫(약 0.9%)을 뺀 값.
-const List<int> kWordCliffs = [44, 61, 146, 491];
-const int kWordCap = 2000;
-const double kWordCapPct = 88.8;
+import 'l10n.dart' show tr;
 
-/// 화면 이름(2026-12-01 사용자, VI_STANDARD §1): 절벽 구간 R1~R5 → L0·L1·L2·L3(R1·R2 는 둘 다 L0). 내부 키는 R1~R5 그대로.
-const kCliffNames = ['L0', 'L0', 'L1', 'L2', 'L3']; // L0A·L0B 는 L0 하나로(사용자 2026-12-03). 내부 구간 R1·R2 와 기록 키는 그대로 — 옛 기록이 L0 로 합쳐 보인다
+/// 프랑스어 절벽 구간(사용자 확정 2026-12-10, fr 창 「단계 구간·이름·홈 코스 진행」): 원형 상위 2,500개 = 100%,
+/// L0 = 누적 60% 직전 · L1 = L0 를 뺀 나머지의 55% · L2·L3·L4 = L0·L1 을 뺀 나머지의 60·70·80%(it·es·pt·ru 조건, tools/cliff_fr.py p2500).
+/// 끝 순위: L0 39 · L1 198 · L2 718 · L3 932 · L4 1,238 — 학습 범위 1,238 낱말. 그 뒤 2,000위까지는 「학습범위 밖」으로 목록에만 보인다.
+/// 내부 구간 키 R1~R6 = L0·L1·L2·L3·L4·범위 밖(옛 R1~R5 끝값 44·61·146·491 은 폐기 — 구간 키를 기록에 쓰는 곳은 없다).
+const List<int> kWordCliffs = [39, 198, 718, 932, 1238];
+const List<double> kWordCliffPct = [59.9, 81.9, 92.8, 94.6, 96.4]; // 원형 상위 2,500개 대비 누적 %
+const int kWordCap = 2000;
+const double kWordCapPct = 99.0;
+int get kLearnEnd => kWordCliffs.last;
+
+/// 화면 이름 — 구간 R1~R5 → L0~L4, R6 → 학습범위 밖(번역은 부르는 쪽에서).
+const kCliffNames = ['L0', 'L1', 'L2', 'L3', 'L4', '학습범위 밖'];
 String cliffLabel(String region) {
-  final m = RegExp(r'^R([1-5])$').firstMatch(region);
-  return m == null ? region : kCliffNames[int.parse(m.group(1)!) - 1];
+  final m = RegExp(r'^R([1-6])$').firstMatch(region);
+  if (m == null) return region;
+  final n = kCliffNames[int.parse(m.group(1)!) - 1];
+  return n.startsWith('L') ? n : tr(n);
 }
 
 /// 언어감각 급 id L1~L10 → 화면 S1~S10(S = 세션, VI_STANDARD §2). 내부 id·열람 기록 id 는 `L<n>` 그대로.
@@ -21,5 +29,5 @@ String regionOf(int rank) {
   for (var i = 0; i < kWordCliffs.length; i++) {
     if (rank <= kWordCliffs[i]) return 'R${i + 1}';
   }
-  return 'R5';
+  return 'R6';
 }

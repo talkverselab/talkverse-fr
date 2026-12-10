@@ -47,6 +47,7 @@ class _SheetState extends State<_Sheet> {
 
   @override
   Widget build(BuildContext context) {
+    final ko = UiLang.code == 'ko';
     final s = widget.s, c = widget.color;
     final firstExample = s.example.split(' · ').first;
     return DraggableScrollableSheet(
@@ -74,8 +75,11 @@ class _SheetState extends State<_Sheet> {
               const SizedBox(width: 16),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(s.rd, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c)),
-                  const SizedBox(height: 4),
+                  // 한글 독음·한국어 모음 점·한국어 비교는 한국어 화면에서만(uk 12-10 영어 화면 확인)
+                  if (ko) ...[
+                    Text(s.rd, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c)),
+                    const SizedBox(height: 4),
+                  ],
                   Text('IPA [${s.ipa}]', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                 ]),
               ),
@@ -87,7 +91,7 @@ class _SheetState extends State<_Sheet> {
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(s.example, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: AppColors.sumi)),
-                  Text(s.exampleRd, style: TextStyle(fontSize: 13, color: c)),
+                  if (ko) Text(s.exampleRd, style: TextStyle(fontSize: 13, color: c)),
                   Text(s.exampleKo, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
                 ]),
               ),
@@ -97,7 +101,7 @@ class _SheetState extends State<_Sheet> {
             _box(c, tr('👄 소리 내는 법 · 입모양'), text: s.how),
             if (s.vowel != null) ...[
               const SizedBox(height: 14),
-              _box(c, tr('📍 모음 위치 — 프랑스어 vs 한국어'), child: _VowelChart(s: s, color: c)),
+              _box(c, ko ? tr('📍 모음 위치 — 프랑스어 vs 한국어') : tr('📍 모음 위치'), child: _VowelChart(s: s, color: c)),
             ],
             if (s.places.isNotEmpty) ...[
               const SizedBox(height: 6),
@@ -122,8 +126,8 @@ class _SheetState extends State<_Sheet> {
                 ), // 임시 그림 — 출시 전 Grok 그림으로 교체(사용자 지시 2026-11-08, 출처 표기 없음)
               ],
             ],
-            const SizedBox(height: 14),
-            _box(c, tr('🇰🇷 한국어와 비교'), text: trf('비슷한 소리: {0}\n\n{1}', [s.korSim, s.korDiff])),
+            if (ko) const SizedBox(height: 14),
+            if (ko) _box(c, tr('🇰🇷 한국어와 비교'), text: trf('비슷한 소리: {0}\n\n{1}', [s.korSim, s.korDiff])),
           ],
         ),
       ),
@@ -191,7 +195,7 @@ class _Trap extends CustomPainter {
       tp.paint(canvas, p + Offset(r + 3, -tp.height / 2));
     }
 
-    kKoVowels.forEach((k, v) => dot(v, AppColors.gualdaDeep, k, 4));
+    if (UiLang.code == 'ko') kKoVowels.forEach((k, v) => dot(v, AppColors.gualdaDeep, k, 4));
     dot(s.vowel!, color, '[${s.ipa}]', 7, bold: true);
   }
 

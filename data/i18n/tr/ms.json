@@ -969,7 +969,9 @@
   "절벽 단어 — L0→L4 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.": "Kata Tebing — mengikut urutan L0→L4, 20 perkataan seunit. Apabila “Termasuk perkataan perbualan” ditekan, perkataan yang muncul dalam perbualan aplikasi ini ditambah di belakang sebagai tahap “Perbualan”.",
   "프랑스어권 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 많이 쓰는 원형 2,500개를 100%로 놓으면 처음 39개 단어가 60%, 198개면 82%를 덮습니다. 그 뒤로는 단어를 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽을 따라 구간(L0~L4)을 나눕니다.": "Sangat sedikit perkataan yang kerap muncul dalam dialog filem dan drama berbahasa Perancis. Jika 2,500 bentuk dasar yang paling kerap digunakan dianggap 100%, 39 perkataan pertama meliputi 60% dan 198 perkataan meliputi 82%. Selepas itu, sebanyak mana pun perkataan dihafal, bahagian yang difahami hanya naik sedikit demi sedikit — cerun curam ini dipanggil “tebing”, dan tahap (L0~L4) dibahagikan mengikut tebing.",
   "학습범위 밖": "Di luar skop pembelajaran",
-  "활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.": "1 bentuk dasar yang menghimpunkan bentuk konjugasi = 1 perkataan (kata sandang·kata sendi nama juga dikira satu-satu). Skop pembelajaran sehingga kedudukan 1,238, hujung L4, dan perkataan sehingga kedudukan 2,000 hanya dipaparkan dalam senarai sebagai “Di luar skop pembelajaran”."
+  "활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.": "1 bentuk dasar yang menghimpunkan bentuk konjugasi = 1 perkataan (kata sandang·kata sendi nama juga dikira satu-satu). Skop pembelajaran sehingga kedudukan 1,238, hujung L4, dan perkataan sehingga kedudukan 2,000 hanya dipaparkan dalam senarai sebagai “Di luar skop pembelajaran”.",
+  "영상은 한국어로 나옵니다": "Video dalam bahasa Korea",
+  "📍 모음 위치": "📍 Kedudukan vokal"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

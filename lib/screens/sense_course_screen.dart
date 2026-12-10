@@ -133,7 +133,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
       li++;
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('S$li  ${lv['title']}',
+        child: Text('S$li  ${tr(lv['title'] as String)}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -266,7 +266,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${tr(ls['title'] as String)}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(
@@ -309,7 +309,7 @@ class _Point extends StatelessWidget {
         Container(
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(8)),
-          child: Text('💡 ${point['tip']}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
+          child: Text('💡 ${tr(point['tip'] as String)}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
         ),
         const SizedBox(height: 6),
         for (final s in sentences)
@@ -391,7 +391,7 @@ class _Memorize extends StatelessWidget {
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
-        child: Text('💡 ${lesson['note'] ?? ''}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
+        child: Text('💡 ${tr('${lesson['note'] ?? ''}')}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
       ),
       const SizedBox(height: 6),
       for (var i = 0; i < sentences.length; i++)
@@ -426,7 +426,7 @@ class _Memorize extends StatelessWidget {
         for (final f in (lesson['footnotes'] as List).cast<String>())
           Padding(
             padding: const EdgeInsets.only(top: 3),
-            child: Text('· $f', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
+            child: Text('· ${tr(f)}', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
           ),
       ],
     ]);
@@ -480,7 +480,18 @@ class _ServerLessonVideoState extends State<ServerLessonVideo> {
   Widget build(BuildContext context) {
     final url = _url;
     if (url == null) return const SizedBox.shrink();
-    return Padding(padding: const EdgeInsets.only(bottom: 12), child: LessonVideo(url: url));
+    // 영상 자막은 한국어로 박혀 있다 — 다른 화면 언어에서는 한 줄 안내(uk 12-10, 사용자 결정 전까지)
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        LessonVideo(url: url),
+        if (UiLang.code != 'ko')
+          Padding(
+            padding: const EdgeInsets.only(top: 4),
+            child: Text(tr('영상은 한국어로 나옵니다'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
+          ),
+      ]),
+    );
   }
 }
 

@@ -19,7 +19,8 @@ class AlphabetChartScreen extends StatefulWidget {
 
 class _AlphabetChartScreenState extends State<AlphabetChartScreen> {
   int _set = 0;
-  int _aux = 0; // 0 한글 독음 · 1 IPA · 2 끔
+  // 0 한글 독음 · 1 IPA · 2 끔 — 한글 독음은 한국어 화면에서만(영어 등은 IPA ↔ 끔, uk 12-10)
+  int _aux = UiLang.code == 'ko' ? 0 : 1;
   static const _colors = [AppColors.beni, AppColors.rojoDeep, AppColors.oliva, AppColors.mar, AppColors.irregular];
 
   @override
@@ -42,7 +43,7 @@ class _AlphabetChartScreenState extends State<AlphabetChartScreen> {
         ]),
         actions: [
           TextButton(
-            onPressed: () => setState(() => _aux = (_aux + 1) % 3),
+            onPressed: () => setState(() => _aux = UiLang.code == 'ko' ? (_aux + 1) % 3 : (_aux == 1 ? 2 : 1)),
             child: Text([tr('독음'), 'IPA', tr('끔')][_aux], style: TextStyle(fontWeight: FontWeight.w800, color: _aux == 2 ? AppColors.sumiLight : AppColors.beni)),
           ),
         ],

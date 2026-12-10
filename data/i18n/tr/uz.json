@@ -969,7 +969,9 @@
   "절벽 단어 — L0→L4 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.": "Qoya so‘zlari — L0→L4 tartibida 20 tadan so‘z bitta bo‘lim. «Suhbat so‘zlari bilan» tugmasini bossangiz, shu ilova suhbatlarida uchraydigan so‘zlar «Suhbatlar» bo‘lagi sifatida oxiriga qo‘shiladi.",
   "프랑스어권 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 많이 쓰는 원형 2,500개를 100%로 놓으면 처음 39개 단어가 60%, 198개면 82%를 덮습니다. 그 뒤로는 단어를 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽을 따라 구간(L0~L4)을 나눕니다.": "Fransuz tilidagi film va seriallar dialoglarida tez-tez uchraydigan so‘zlar juda kam. Eng ko‘p ishlatiladigan 2 500 ta asosiy shakl 100% bo‘lsa, birinchi 39 ta so‘z 60% ni, 198 tasi 82% ni qamrab oladi. Undan keyin qancha ko‘p so‘z yodlamang, tushunadigan ulushingiz asta-sekin oshadi xolos — bu tik qiyalikni «qoya» deymiz va bo‘laklarni (L0~L4) qoya bo‘ylab ajratamiz.",
   "학습범위 밖": "O‘rganish doirasidan tashqari",
-  "활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.": "Tuslangan shakllar bitta asosiy shaklga yig‘iladi: 1 asosiy shakl = 1 so‘z (artikl·old qo‘shimchalar ham alohida sanaladi). O‘rganish doirasi L4 oxiri, ya’ni 1 238-o‘ringacha; 2 000-o‘ringacha so‘zlar faqat ro‘yxatda «O‘rganish doirasidan tashqari» deb ko‘rinadi."
+  "활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.": "Tuslangan shakllar bitta asosiy shaklga yig‘iladi: 1 asosiy shakl = 1 so‘z (artikl·old qo‘shimchalar ham alohida sanaladi). O‘rganish doirasi L4 oxiri, ya’ni 1 238-o‘ringacha; 2 000-o‘ringacha so‘zlar faqat ro‘yxatda «O‘rganish doirasidan tashqari» deb ko‘rinadi.",
+  "영상은 한국어로 나옵니다": "Video koreys tilida",
+  "📍 모음 위치": "📍 Unli joylashuvi"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

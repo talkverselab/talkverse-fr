@@ -969,7 +969,9 @@
   "절벽 단어 — L0→L4 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.": "Palabras del acantilado — unidades de 20 palabras en orden L0→L4. Al tocar «Incluir palabras de los diálogos», las palabras que aparecen en los diálogos de esta app se añaden al final como nivel «Diálogos».",
   "프랑스어권 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 많이 쓰는 원형 2,500개를 100%로 놓으면 처음 39개 단어가 60%, 198개면 82%를 덮습니다. 그 뒤로는 단어를 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽을 따라 구간(L0~L4)을 나눕니다.": "Muy pocas palabras aparecen con frecuencia en los diálogos de películas y series del mundo francófono. Si las 2.500 formas base más usadas son el 100 %, las primeras 39 palabras cubren el 60 % y 198 cubren el 82 %. Después, por más palabras que memorices, el porcentaje que entiendes sube solo poco a poco: a esta pendiente empinada la llamamos «acantilado» y dividimos los niveles (L0~L4) a lo largo de ella.",
   "학습범위 밖": "Fuera del rango de estudio",
-  "활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.": "1 forma base, que reúne todas las formas conjugadas = 1 palabra (artículos·preposiciones también cuentan). El rango de estudio llega hasta el puesto 1.238, el final de L4, y las palabras hasta el puesto 2.000 solo aparecen en la lista como «Fuera del rango de estudio»."
+  "활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.": "1 forma base, que reúne todas las formas conjugadas = 1 palabra (artículos·preposiciones también cuentan). El rango de estudio llega hasta el puesto 1.238, el final de L4, y las palabras hasta el puesto 2.000 solo aparecen en la lista como «Fuera del rango de estudio».",
+  "영상은 한국어로 나옵니다": "El video está en coreano",
+  "📍 모음 위치": "📍 Posición de las vocales"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

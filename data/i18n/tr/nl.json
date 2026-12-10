@@ -969,7 +969,9 @@
   "절벽 단어 — L0→L4 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오는 단어가 「회화」 구간으로 뒤에 붙습니다.": "Klifwoorden — lessen van 20 woorden in de volgorde L0→L4. Tik op ‘Inclusief dialoogwoorden’ en de woorden uit de dialogen van deze app komen achteraan als niveau ‘Dialogen’.",
   "프랑스어권 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 많이 쓰는 원형 2,500개를 100%로 놓으면 처음 39개 단어가 60%, 198개면 82%를 덮습니다. 그 뒤로는 단어를 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽을 따라 구간(L0~L4)을 나눕니다.": "Maar heel weinig woorden komen vaak voor in de dialogen van Franstalige films en series. Als de 2.500 meest gebruikte grondvormen 100% zijn, dekken de eerste 39 woorden 60% en 198 woorden 82%. Daarna stijgt het deel dat je verstaat, hoeveel woorden je ook nog leert, maar langzaam — deze steile helling noemen we de ‘klif’, en langs de klif verdelen we de niveaus (L0~L4).",
   "학습범위 밖": "Buiten het leerbereik",
-  "활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.": "1 grondvorm (alle vervoegingen samengenomen) = 1 woord (lidwoorden en voorzetsels tellen ook mee). Het leerbereik loopt tot rang 1.238, het einde van L4; woorden tot rang 2.000 staan alleen in de lijst als ‘Buiten het leerbereik’."
+  "활용형을 원형으로 모은 기본형 1개 = 단어 1개(관사·전치사도 각각). 학습 범위는 L4 끝 1,238위까지이고, 2,000위까지는 「학습범위 밖」으로 목록에만 보입니다.": "1 grondvorm (alle vervoegingen samengenomen) = 1 woord (lidwoorden en voorzetsels tellen ook mee). Het leerbereik loopt tot rang 1.238, het einde van L4; woorden tot rang 2.000 staan alleen in de lijst als ‘Buiten het leerbereik’.",
+  "영상은 한국어로 나옵니다": "De video is in het Koreaans",
+  "📍 모음 위치": "📍 Klinkerposities"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

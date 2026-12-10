@@ -1,0 +1,104 @@
+{
+ "ep": "l2_work_09",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Hugo, t'as fini le rapport ? Le chef le veut à midi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Presque. Dis, un juge, ça peut tomber amoureux de la victime ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Dans mon histoire. Y a un meurtre, et le juge…"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Attends. T'écris une histoire de meurtre au bureau ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Chut ! Ouais. Le juge cherche la vérité, mais la victime est pas vraiment morte."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Elle est pas morte ? C'est plus un meurtre, alors."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Si, mais ça, personne le sait. Sauf un agent secret, qui l'a sauvée."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Et le rapport, qui va le sauver ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Toi ? Allez, je te donne un rôle. Tu deviens le chef de la police."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Le chef ? Bon… Mais je meurs pas à la fin, hein ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Ça dépend. Tu finis le rapport avant midi ?"
+    ]
+   ]
+  }
+ }
+}

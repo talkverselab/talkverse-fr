@@ -1,0 +1,88 @@
+{
+ "ep": "l1_love_02",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Attends, attends. Je peux pas y aller maintenant."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ? Pourquoi ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "J'ai peur de ta mère."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "De ma mère ? Mais elle t'aime déjà !"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Elle va me poser beaucoup de questions, non ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Oui. Sur toi, sur ta vie, sur tout."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Et je dis quoi, moi ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Rien. Tu dis bonjour et tu la laisses parler."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Comme toi, alors."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Très drôle. Allez, on y va, elle nous attend à la maison."
+    ]
+   ]
+  }
+ }
+}

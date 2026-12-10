@@ -1,0 +1,136 @@
+{
+ "ep": "l3_love_03",
+ "cast": {
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Excusez-moi, vous fumez ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Non, pas du tout."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Moi non plus. Je cherchais juste une raison de sortir de la salle. Il fait trop chaud, là-dedans."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Je comprends. Vous êtes du côté de la mariée, non ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "C'est exact. Je suis son témoin. Et vous, le témoin du marié ? Vous avez pleuré pendant tout le discours, non ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Ça s'est vu tant que ça ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Un peu, oui."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Ne riez pas. C'était très beau, ce qu'ils se sont dit."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Je ne ris pas, au contraire. Quand j'étais petite, je rêvais d'un mariage comme ça, avec un prince et tout."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Et maintenant ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Maintenant, je cherche juste quelqu'un qui danse mal, mais qui danse quand même."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "C'est peut-être une question personnelle, mais… vous êtes venue seule ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Oui. Et vous ?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Pareil. Et je danse très mal, je vous préviens."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Parfait. Alors levez votre coupe : aux témoins qui pleurent !"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Aux témoins qui dansent mal. On peut se dire tu, non ?"
+    ]
+   ]
+  }
+ }
+}

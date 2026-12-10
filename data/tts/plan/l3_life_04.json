@@ -1,0 +1,136 @@
+{
+ "ep": "l3_life_04",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors, t'as choisi la couleur pour le mur ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Oui, la voilà. Un vert très clair, c'est calme."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Du vert ? Moi, je voyais plutôt un jaune soleil. Il faut créer de la joie !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Léa, c'est chez moi. Je veux pas me réveiller dans un citron."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Bon, bon. On commence par où ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Par le haut. Fais attention à la prise, là, faut pas mettre de peinture dessus."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Oui chef. Dis, ta table, c'est toi qui l'as construite ? Elle est un peu de travers, non ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Elle est pas de travers. C'est le mur qui est pas droit."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Bien sûr."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Attends, pourquoi tu continues pas ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Ben, y a plus rien. Et on a fait que la moitié du mur."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "J'en ai pris un seul. Je pensais que ça suffirait."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "C'était un peu court. Mais regarde, moitié vert, moitié blanc… C'est merveilleux, on dirait que c'est fait exprès !"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Tu trouves ?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Oui ! Tu viens de créer un style. Les gens donnent beaucoup d'argent pour ça."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Bon. On dit à tout le monde que c'était voulu."
+    ]
+   ]
+  }
+ }
+}

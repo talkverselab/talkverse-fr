@@ -1,0 +1,104 @@
+{
+ "ep": "l2_meet_04",
+ "cast": {
+  "C": "woman_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Elle est magnifique, cette reine, vous ne trouvez pas ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Oui. Vous connaissez son histoire ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Un peu. Et vous ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Bien sûr ! C'est une reine très triste, que son peuple n'a jamais aimée."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Ah bon ? Et les fleurs blanches, dans sa main ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Euh… un cadeau du roi, à mon avis. Pour lui demander pardon."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Intéressant. Vous inventez tout, n'est-ce pas ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Pas du tout ! Enfin… un petit peu. Comment vous le savez ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Je travaille ici. Je raconte son histoire au public tous les jours."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Quelle honte !"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Mais non ! Votre histoire est plutôt jolie. La vraie est moins belle."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors gardez la mienne pour le public de demain !"
+    ]
+   ]
+  }
+ }
+}

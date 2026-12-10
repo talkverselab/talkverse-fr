@@ -1,0 +1,88 @@
+{
+ "ep": "l1_shop_02",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Je cherche un truc pour mon père, mais j'ai aucune idée."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Un livre ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Il en a déjà trop."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Alors ça ! Regarde, c'est beau, non ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Non, il a déjà la même chose à la maison."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Bon. Et ça, là ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Non plus."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Tu dis non à tout ! Il aime quoi, ton père ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Rien ! Il dit toujours : « J'ai besoin de rien. »"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Alors donne-lui rien. Mais dans un beau papier !"
+    ]
+   ]
+  }
+ }
+}

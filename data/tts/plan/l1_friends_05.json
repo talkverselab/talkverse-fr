@@ -1,0 +1,89 @@
+{
+ "ep": "l1_friends_05",
+ "cast": {
+  "B": "camille",
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour ! Qu'est-ce que vous prenez ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour. Deux cafés, s'il vous plaît."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Non, attends ! Moi, je voudrais un thé."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ok. Donc un café et un thé."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ou alors… un petit café au lait ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Tu changes tout le temps ! Le monsieur attend."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Alors, deux cafés ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Oui, voilà, deux cafés. C'est très bien comme ça."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tout ça pour ça !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Et après, je prends un thé."
+    ]
+   ]
+  }
+ }
+}

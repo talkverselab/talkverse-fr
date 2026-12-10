@@ -1,0 +1,88 @@
+{
+ "ep": "l1_life_01",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "T'es où ? Il est déjà une heure du matin !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Je suis chez un ami, maman."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Chez un ami ? Quel ami ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Tu le connais pas. Mais tout va bien !"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Ton papa et moi, on s'inquiète ! Tu rentres quand ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Demain. Maman, j'ai plus dix ans !"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Pour ta maman, tu es toujours un enfant."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Je sais. Bon, je t'appelle demain, ok ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Ok. Et cet ami… c'est juste un ami ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Maman !"
+    ]
+   ]
+  }
+ }
+}

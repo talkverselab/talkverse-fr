@@ -1,0 +1,112 @@
+{
+ "ep": "l2_love_02",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Allô ? Enfin ! J'ai essayé de t'appeler toute la journée."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Je sais, pardon. Mon patron m'a gardé jusqu'à huit heures."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Et t'avais pas une seule minute pour me répondre ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Mon téléphone était au fond de mon sac. Je te jure que je mens pas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Ah ouais ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Tu me fais pas confiance ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Si. Mais j'ai imaginé plein de choses, moi. Un accident, la police…"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "La police ? Carrément ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Te moque pas. J'étais vraiment pas bien."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Pardonne-moi. Dès que j'ai quitté le travail, j'ai couru."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Couru ? Pour aller où ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Ouvre ta porte, tu vas voir. Et dépêche-toi, il fait froid dehors."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Quoi ? T'es là ? Attends, j'arrive !"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "l2_travel_07",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Regarde tout ce bois ! Ce soir, on mange chaud."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Hugo, il est mouillé, ton bois. Il était sous les arbres ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ben oui, par terre. C'est là qu'on trouve le bois, non ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Ça brûle pas, du bois comme ça."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Mais si. Laisse-moi faire, j'ai vu ça dans une vidéo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Une vidéo…"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Attends, ça vient, ça vient… Aïe !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Tu t'es blessé ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Non, c'est rien. J'ai juste les mains toutes sales."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Tant pis pour le feu. On mange froid et on se repose, d'accord ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Froid ? Jamais. Attends, j'ai une idée. Donne-moi la carte."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shout",
+     "La carte ? Non ! Sans elle, on retrouve pas la voiture demain !"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Bon, on mange froid. Mais c'est moi qui choisis la musique."
+    ]
+   ]
+  }
+ }
+}

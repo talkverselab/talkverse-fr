@@ -1,0 +1,88 @@
+{
+ "ep": "l1_life_02",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "T'as pas vu mes clés ? Je les trouve pas."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Encore ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Oui, encore. Je les mets toujours ici, moi !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Regarde dans ton sac."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Déjà fait. Rien du tout. Je perds la tête !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Et la porte ? Tu as regardé sur la porte ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Sur la porte ? Pourquoi sur la porte ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Parce que tu les laisses toujours là. Viens voir."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Non… Elles ont passé toute la nuit là ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Voilà. Et après, c'est moi, la tête en l'air ?"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "l2_love_01",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Alors, pour samedi, t'as un plan ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Ouais, deux idées. Le marché du matin, ou le bord de l'eau. Tu préfères lequel ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Euh, les deux me vont. C'est toi qui choisis."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ah non, je te laisse le choix. C'est pas un contrôle, hein."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors le bord de l'eau. Y a du soleil, et la vue est belle, il paraît."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ? Je pensais que tu préférais le marché."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Le marché, j'y vais chaque samedi avec ma mère. Avec toi, je veux un lieu… nouveau."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Ça me plaît."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Et ensuite, s'il fait trop chaud, on prend une glace ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Et s'il fait froid ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Alors tu me prêtes ta veste. C'est normal, non ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Je prends deux vestes, alors. Une pour toi, une pour moi."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Non. Une seule, ça suffit."
+    ]
+   ]
+  }
+ }
+}

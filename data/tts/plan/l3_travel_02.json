@@ -1,0 +1,136 @@
+{
+ "ep": "l3_travel_02",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "{name}, on peut encore descendre, non ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Léa, les portes sont fermées. C'est un vol d'une heure, c'est rien."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Une heure ! Tu sais combien de secondes ça fait ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Non, et toi non plus. Essaie de te calmer. Respire."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Je crains le pire, c'est plus fort que moi. Et si on tombe ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "On tombera pas. L'avion, c'est moins dangereux que ta façon de conduire."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Très drôle. Donne-moi ta main, au moins."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Tiens. Ferme les yeux et pense à la mer, au soleil."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "T'es un ange. Ça va déjà mieux."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Tu vois bien. Il fallait juste un peu de courage."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "{name} ? L'avion commence à rouler. Et tu me fais mal à la main."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Pardon. C'est rien, c'est juste que ça bouge beaucoup, non ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Une seconde. C'est toi qui as peur, maintenant ?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "stiff",
+     "Pas du tout."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Ta main est toute froide, {name}."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "shy",
+     "Bon, un peu. Garde-la encore deux minutes."
+    ]
+   ]
+  }
+ }
+}

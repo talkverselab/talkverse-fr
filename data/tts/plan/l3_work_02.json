@@ -1,0 +1,128 @@
+{
+ "ep": "l3_work_02",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Entrez, {name}. Alors, ces résultats ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Bonjour, madame. Euh, ils ne sont pas exactement ceux qu'on avait prévus."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "C'est-à-dire ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Selon le rapport de ce matin, on a perdu deux gros clients ce mois-ci."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Deux ? Vous étiez censé m'en parler tout de suite, non ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Je sais. Pour être honnête, je craignais votre réaction."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Ma réaction ? Je ne mange personne, vous savez."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Non, bien sûr. Mais le but, c'était dix nouveaux contrats, et on en a signé six."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Six sur dix."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Oui. Et les deux clients trouvaient nos prix trop élevés. J'ai une idée pour les faire revenir, si vous avez cinq minutes."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "J'en ai dix. Il fallait du courage pour venir me dire ça."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Merci, madame. Donc, vous n'êtes pas en colère ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Si, un peu. Mais surtout contre moi. C'est moi qui ai choisi ces prix."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah. Alors mon idée va peut-être vous plaire."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "neutral",
+     "On verra. Fermez la porte, et montrez-moi ça."
+    ]
+   ]
+  }
+ }
+}

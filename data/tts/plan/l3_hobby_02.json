@@ -1,0 +1,128 @@
+{
+ "ep": "l3_hobby_02",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors, {name}, montrez-moi votre travail de la semaine."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Voilà. Mais je vous préviens, ce n'est pas terrible."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Mais c'est très bien ! Ces couleurs vives, ce vert… C'est excellent. Vous avez une manière très personnelle de peindre."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Merci, mais…"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Et cette image, au centre ! Un monstre qui sort de la mer, c'est ça ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Non. C'est mon chat. Et vous tenez la feuille à l'envers."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Votre chat ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Ce n'est pas grave. Ma mère a cru que c'était une voiture."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Attendez. Je suis professeur, je dois le voir. Dans cette position… oui, je vois les oreilles. Il dort près de la fenêtre, non ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Exact ! Vous êtes la première à le voir."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Vous voyez, il existe, ce chat. Il faut juste que vous lui donniez des yeux."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Des yeux. Attendez, je prends des notes."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Et la semaine prochaine, on essaie un chien ?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Lorsque j'aurai fini le chat, oui. Dans six mois, donc."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Six mois ? Alors je garde le monstre, il me plaît bien."
+    ]
+   ]
+  }
+ }
+}

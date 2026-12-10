@@ -1,0 +1,88 @@
+{
+ "ep": "l1_hobby_03",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Et voilà ! T'as encore perdu !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Non… Je comprends rien à ce jeu !"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "On arrête ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shout",
+     "Jamais ! Encore une fois."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Tu dis ça depuis une heure."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Cette fois, tu vas perdre. Tu vas voir !"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Et… perdu ! Désolée."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "T'es pas désolée ! Bon, on fait un autre jeu ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Si tu veux. Mais tu vas encore perdre."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Bon. Alors on va juste écouter de la musique."
+    ]
+   ]
+  }
+ }
+}

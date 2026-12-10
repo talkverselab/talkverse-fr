@@ -1,0 +1,112 @@
+{
+ "ep": "l2_travel_06",
+ "cast": {
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Excusez-moi, monsieur. On arrive bientôt à Lyon ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Lyon ? On est passés il y a dix minutes."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ? Mais ma montre devait sonner !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Elle a sonné. Tout le train l'a entendue, sauf vous."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Et personne ne m'a rien dit ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Vous dormiez si bien."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Je fais quoi, maintenant ? Je dois être à Lyon ce soir, sinon je perds ma chambre."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ne vous inquiétez pas. Vous descendez au prochain arrêt, dans cinq minutes."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Et après ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Vous prenez le train d'en face, vers Lyon. Il part à six heures."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Et mon billet ? Je dois encore payer ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Normalement, oui. Mais bon, je vais régler ça pour vous."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Merci ! Cette fois, je reste debout."
+    ]
+   ]
+  }
+ }
+}

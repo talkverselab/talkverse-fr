@@ -1,0 +1,128 @@
+{
+ "ep": "l3_meet_03",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Salut ! C'est toi qui vis juste en haut ? Moi, c'est Camille, je viens d'arriver."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Oui, c'est moi. Bienvenue ! Moi, c'est {name}."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Merci. Bon, je vais être franche : j'ai une question un peu étrange."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ah ? Dis-moi, je t'écoute."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Tous les soirs, très tard, j'entends un bruit bizarre. Quelqu'un qui parle tout seul, pendant une heure."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Ah... ça."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Oui, ça. Ça m'empêche de dormir, et je commence à en avoir marre."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "C'est moi. Je prends un bain tous les soirs, et je répète mon français à voix haute."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Dans ton bain ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Ben oui, c'est le seul endroit calme ! Mais je savais pas que les murs étaient comme ça."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Les murs, ici, c'est du papier. Hier, j'ai même appris un mot grâce à toi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ? Lequel ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Aucune idée. Tu l'as répété sept fois, et je l'ai quand même oublié."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Pardon, vraiment. Je vais probablement changer d'heure. Avant le dîner, ça te va ?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Ça me va. Mais parle plus fort, alors. C'est dans ma nature, j'aime profiter des cours des autres."
+    ]
+   ]
+  }
+ }
+}

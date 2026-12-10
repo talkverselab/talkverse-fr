@@ -1,0 +1,128 @@
+{
+ "ep": "l3_shop_01",
+ "cast": {
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour. C'est à vous. Je vous écoute."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour. Je voudrais changer des dollars, s'il vous plaît. On m'a dit que votre banque le faisait."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Bien sûr. Vous avez de la chance, on vient de finir la mise à jour du système. Ce matin, rien ne marchait."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Tant mieux. Voilà, un billet de cent."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Merci. Attendez... Il y a une trace étrange sur celui-ci."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Une trace ? Où ça ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Là, dans le coin. On dirait du café."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "C'est probablement du thé, en fait. Mais c'est un vrai billet, je vous le promets !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Je vous crois. Mais avec une trace comme ça, la machine le refuse. Ce n'est pas ma décision, vous savez."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Et si j'en ai un autre ? Un instant... Voilà. Celui-ci est propre."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Parfait, la machine le prend. Signez ici, s'il vous plaît."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Merci. Et l'autre billet, j'en fais quoi ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Gardez-le pour vos prochaines vacances. Là-bas, personne ne regardera le coin."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Bonne idée. Et la prochaine fois, je bois mon thé loin de mon argent."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Très bien."
+    ]
+   ]
+  }
+ }
+}

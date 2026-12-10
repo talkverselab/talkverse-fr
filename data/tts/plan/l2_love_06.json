@@ -1,0 +1,112 @@
+{
+ "ep": "l2_love_06",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Théo ? Tu pleures ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Non ! Je suis en train de couper des oignons. Reste pas là, c'est une surprise !"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Ça fait une heure que tu prépares cette surprise. T'es sûr que ça va ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Tout va très bien. J'ai tout appris hier soir, sur mon téléphone."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Et la grosse boîte cachée derrière la porte, c'est quoi ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Quelle boîte ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Celle-là. Avec le nom du restaurant d'en face écrit dessus."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Bon, ça va. J'ai tout brûlé, deux fois. Alors j'ai commandé, au cas où."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "T'as fait tout ça pour moi ? C'est trop gentil."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Je voulais te faire plaisir. C'est pas terrible, non ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Pas du tout. Tu as pleuré pour moi devant des oignons, c'est beau."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Alors on mange ce qui est dans la boîte, et on dit que c'est moi ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Avec plaisir, chef."
+    ]
+   ]
+  }
+ }
+}

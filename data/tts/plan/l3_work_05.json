@@ -1,0 +1,120 @@
+{
+ "ep": "l3_work_05",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Du poisson ! Ça a l'air trop bon."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Une seconde. Il sent bizarre, non ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Je sens rien du tout. J'ai le nez bouché depuis trois jours."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Encore malade ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "C'est rien, c'est pas une maladie grave. J'ai juste le nez qui marche plus."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Le mien, il marche très bien. Et ce poisson, il est pas frais, crois-moi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "N'importe quoi. Tout le monde en prend, et personne dit rien."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Vas-y, alors. Juste un petit bout, pour voir."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Bon… Ah oui. Il a un drôle de goût, c'est vrai."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Je te l'avais dit ! Même avec ton nez, tu le sens."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Quel dommage, j'avais tellement faim. On fait quoi, du coup ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Y a un bon café au coin de la rue. C'est moi qui paie, mais tu gardes ta maladie pour toi."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Ça marche. Et pour te remercier, je t'embrasse !"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Même pas en rêve ! Toi, tu marches loin derrière moi."
+    ]
+   ]
+  }
+ }
+}

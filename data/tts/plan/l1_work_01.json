@@ -1,0 +1,88 @@
+{
+ "ep": "l1_work_01",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Bonjour. Je peux entrer ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Bien sûr, entre ! C'est ton premier jour, c'est ça ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Oui. Je cherche un monsieur, mais je ne sais plus son nom."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Il est comment ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Je sais pas. On m'a dit : grand, et il parle beaucoup."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Grand, et il parle beaucoup… c'est moi, ça !"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Pardon, monsieur ! Je dois vous appeler comment ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Hugo. Et ici, on se dit tu, même quand on est nouveau."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Ok… Hugo. Je commence par quoi ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Par un café, comme tout le monde. Allez, viens !"
+    ]
+   ]
+  }
+ }
+}

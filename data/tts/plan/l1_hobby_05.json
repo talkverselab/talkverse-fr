@@ -1,0 +1,89 @@
+{
+ "ep": "l1_hobby_05",
+ "cast": {
+  "B": "lea",
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Regarde, y a beaucoup de gens ! C'est bien, non ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Trop de gens. Je sais pas danser, moi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour ! C'est votre première fois ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Oui… Ça se voit ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Un peu. Il faut juste écouter la musique. Des questions ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Oui, une. Je peux sortir quand ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Dans une heure !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Reste avec moi. Tu fais comme moi, c'est tout."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Attends… J'aime bien ça ! On revient quand ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Tu vois ! Tu veux plus sortir, maintenant ?"
+    ]
+   ]
+  }
+ }
+}

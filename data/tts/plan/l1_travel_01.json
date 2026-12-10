@@ -1,0 +1,88 @@
+{
+ "ep": "l1_travel_01",
+ "cast": {
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour monsieur. Je voudrais aller à Lyon."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "C'est pour maintenant ou pour demain ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Pour maintenant. Je dois arriver à Lyon ce soir."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Le dernier train est déjà parti."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Comment ? Déjà ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Oui. Mais vous pouvez prendre le premier demain."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Bon… Je vais prendre ça. J'ai quelque chose à vous demander."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Oui, je vous écoute."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Est-ce que vous connaissez un petit hôtel ici ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Je ne sais pas. Mais vous pouvez rester ici toute la nuit."
+    ]
+   ]
+  }
+ }
+}

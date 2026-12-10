@@ -1,0 +1,136 @@
+{
+ "ep": "l3_shop_04",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Alors, il est pas génial, ce bar ? Ici, tout le monde peut chanter."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "C'est sympa, ouais. Tant que c'est les autres, moi, ça me va."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Justement... J'ai une petite surprise pour toi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Hugo. Qu'est-ce que t'as fait ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Rien de grave ! J'ai juste mis ton nom sur la liste. C'est à toi dans trois chansons."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Quoi ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tu m'as dit que tu chantais dans ton bain !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dans mon bain, oui ! La porte fermée, sans personne ! Pas devant cent personnes !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Ils sont même pas cent. Et tu chantes mieux que le dernier, je te jure."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "C'est foutu, je vais mourir de honte. Par pitié, va enlever mon nom."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Trop tard, le patron a déjà lu la liste."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "annoyed",
+     "T'es mon pire ennemi, tu le sais, ça ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Mais non, je suis ton meilleur ami. La preuve : je monte avec toi, et on va partager le micro."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Toi ? Tu connais même pas les paroles."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Justement. À côté de moi, tout le monde va t'adorer."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "stiff",
+     "Bon. Une chanson, une seule. Et c'est toi qui paies les verres."
+    ]
+   ]
+  }
+ }
+}

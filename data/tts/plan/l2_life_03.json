@@ -1,0 +1,104 @@
+{
+ "ep": "l2_life_03",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Ah ! Y a plus de lumière. C'est à cause du vent, tu crois ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Sûrement. Oh, regarde le ciel par la fenêtre ! C'est trop beau."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Léa, on voit rien. Ça va durer combien de temps ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Je sais pas. T'as des bougies ? Et du feu ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Les bougies, à droite, contre le mur. Mais j'ai pas de feu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Pas grave. Reste là, bouge pas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "C'était quoi, ce bruit ? T'es encore vivante ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Rien, c'est moi. J'ai trouvé la table… avec ma jambe."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Ça va ? T'as besoin d'aide ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Non non. Moi j'adore, on dirait un soir de Noël."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, la lumière !"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Déjà ? Attends, j'éteins. C'était mieux ainsi."
+    ]
+   ]
+  }
+ }
+}

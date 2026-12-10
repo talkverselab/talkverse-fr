@@ -1,0 +1,128 @@
+{
+ "ep": "l3_love_04",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Hugo, trois jours sans réponse. Trois jours ! J'existe encore pour toi ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Bien sûr que t'existes. C'est juste… compliqué."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Compliqué ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Ouais. Chaque fois que je voulais t'écrire, mon cerveau s'arrêtait. Je trouvais rien d'assez bien."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Donc t'as rien envoyé du tout. Bravo, excellente idée."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Je sais, c'est nul."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Moi, j'ai cru que t'avais perdu tout intérêt. J'allais abandonner, tu sais."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Abandonner ? Non ! C'est tout le contraire. Tu me plais trop, et du coup je fais n'importe quoi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "C'est vrai ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Regarde, j'ai douze messages jamais envoyés. Celui-ci, je l'ai écrit à trois heures du matin."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Fais voir… « Tu dors ? » C'est ça, ton grand message ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "J'ai mis une heure à l'écrire !"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "T'es pas possible. Bon, la prochaine fois, envoie-le. Même nul."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Promis. Attends, je t'en envoie un tout de suite. Voilà : « Tu dors ? »"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Non. Et toi, t'es bête."
+    ]
+   ]
+  }
+ }
+}

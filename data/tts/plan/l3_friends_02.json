@@ -1,0 +1,120 @@
+{
+ "ep": "l3_friends_02",
+ "cast": {
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Bonsoir. Excusez-moi, mais il est minuit passé."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, bonsoir. La musique est trop forte, c'est ça ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Un peu, oui. J'entends tout, et en plus vos amis dansent juste au-dessus de ma chambre."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Excusez-nous, vraiment. C'est l'anniversaire d'une copine, on n'a pas vu l'heure."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Je comprends, mais je me lève à cinq heures. Il faut que ça cesse, ou au moins que vous baissiez le son."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Bien sûr. On baisse tout de suite, je vous le promets."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Merci. Je ne suis pas en colère, vous savez. Je veux juste dormir."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Non non, vous avez raison. On doit respecter les voisins."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Dites, c'était quoi, la chanson d'avant ? Celle avec la guitare."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Pardon ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Ma femme et moi, on dansait dessus quand on était jeunes. Ça m'a fait quelque chose."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Ah bon ? Attendez, je vous la remets ! Vous voulez entrer cinq minutes ? Il reste de la bière."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Oh non, il est tard… Bon, une seule danse, alors."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Une seule, promis. Et après, on baisse."
+    ]
+   ]
+  }
+ }
+}

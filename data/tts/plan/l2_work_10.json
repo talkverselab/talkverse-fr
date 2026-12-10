@@ -1,0 +1,112 @@
+{
+ "ep": "l2_work_10",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bienvenue, Majesté ! Tout le monde vous attend dans la grande salle."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Merci. Prenez cette rose !"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Aïe ! Léa, tu me la lances pas à la tête ! Tu me la donnes."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Une reine lance ce qu'elle veut."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Non. Dans le texte, tu dois descendre vers moi et me la donner doucement."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "C'est moins drôle. Et mes cheveux, je les mets comme ça ou comme ça ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Tes cheveux, on s'en fiche ! On joue dans une semaine et tu sais pas ton texte."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Je le sais. Presque."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Presque. Bon, on reprend. Bienvenue, Majesté !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Merci. Prenez cette rose… Aïe ! Je me suis blessée avec !"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Montre. C'est rien, mademoiselle la reine. Y a même pas de sang."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "stiff",
+     "Pas mademoiselle. Majesté."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ah, ça, tu le sais par cœur."
+    ]
+   ]
+  }
+ }
+}

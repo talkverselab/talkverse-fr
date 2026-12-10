@@ -1,0 +1,112 @@
+{
+ "ep": "l2_work_03",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Camille, t'as pas vu un papier sur mon bureau ? Il a disparu !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Quel papier ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Le contrat pour le client. Je l'ai posé là ce matin, y a aucun doute."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Et pourquoi tu me regardes comme ça ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Tu jettes tout ce qui traîne ! Hier, t'as jeté mon café."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Il était froid, ton café. Et t'as aucune preuve."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Personne vient ici, sauf toi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Évidemment, c'est toujours moi ! Bon, jette un œil dans ton sac, pour voir."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Pourquoi mon sac ? C'est idiot, il peut pas être là."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "stiff",
+     "Regarde."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "… Il est là. Je l'ai remis dans mon sac pour pas le perdre."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Incroyable. Et pourtant, c'est moi qui jette tout."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Pardon. Je t'offre un café ? Un chaud, cette fois."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "ep": "l3_meet_05",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bonjour ! Vous montez aussi ? C'est votre premier jour, non ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Bonjour ! Oui, je commence aujourd'hui. Ça se voit tant que ça ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Un peu. Vous regardez partout, comme tous les nouveaux."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "C'est vrai. J'ai le sentiment que je vais me perdre dans cette société."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Mais non. Au début, c'est normal. Vous allez dans quelle équipe ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "L'équipe des nouveaux projets, tout en haut. Enfin, je crois."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Très bien. C'est une bonne équipe, vous verrez."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Dites, je peux vous poser une question ? Il paraît que la patronne est terrible."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Ah bon ? Qui vous a dit ça ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Tout le monde ! Il paraît qu'elle change de décision sept fois par jour, et que personne ne veut lui parler."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Sept fois ? Ça dépend des jours. Parfois, c'est seulement trois."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Vous la connaissez ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Assez bien, oui. Avec elle, la base, c'est simple : il faut arriver à l'heure et dire la vérité."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "polite",
+     "Merci du conseil. Et vous, vous travaillez dans quel service ?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Moi ? La patronne, c'est moi. Bienvenue chez nous, et profitez bien de votre premier jour !"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "flustered",
+     "Oh... Merci, madame. Demain, je monte à pied."
+    ]
+   ]
+  }
+ }
+}

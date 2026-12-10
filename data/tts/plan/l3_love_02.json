@@ -1,0 +1,128 @@
+{
+ "ep": "l3_love_02",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Voilà, on est arrivés. C'est ici, chez toi ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Oui, c'est ici. Merci pour la soirée, c'était vraiment sympa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Ouais, très sympa. Bon… tu veux pas rentrer ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "J'essaie. Ils ont changé le code de la porte ce matin, et je l'ai pas noté."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Sérieux ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Te moque pas ! Y a de la lumière à la fenêtre du voisin, je vais l'appeler."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Attends, on a tout le temps. La rue est vide, il fait bon, et moi, j'ai pas envie de partir."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Donc on va rester debout devant la porte toute la nuit ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Pourquoi pas ? Ça me va très bien."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "T'es dingue. Tiens, regarde, quelqu'un sort ! C'est le voisin."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Dommage. Je commençais à aimer cette porte. Bon, le métro est tout proche, je remonte par là."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ou alors… tu veux monter boire un thé ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Un thé ? À minuit ?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "J'ai que ça. C'est oui ou c'est non ?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "C'est oui. Mais cette fois, note le code."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "ep": "l3_travel_01",
+ "cast": {
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour, votre billet, s'il vous plaît."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Bonjour. Tenez, le voilà."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Merci. Il y a un petit problème. Ce billet est pour demain."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Pour demain ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Vous voyez, c'est écrit ici. Le neuf. Et aujourd'hui, nous sommes le huit."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Ce n'est pas possible ! J'ai dû me tromper en l'achetant hier soir."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Ça arrive souvent. Mais vous êtes aussi en première classe, avec un billet de seconde."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "J'ai pris la première place libre, au milieu du train. Excusez-moi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Normalement, vous devez payer un nouveau billet, plus cher."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Bien sûr. C'est combien ? Il faut absolument que j'arrive dans le nord ce soir."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Qu'est-ce qu'il y a de si important dans le nord ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Ma grand-mère a cent ans aujourd'hui. Toute la famille m'attend."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Cent ans ! Bon, allez en seconde, deux voitures plus loin. Il y a encore de la place."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "worried",
+     "Et pour le billet ?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Quel billet ? Je n'ai rien vu. Embrassez votre grand-mère pour moi."
+    ]
+   ]
+  }
+ }
+}

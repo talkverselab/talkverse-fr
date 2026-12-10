@@ -1,0 +1,80 @@
+{
+ "ep": "l1_hobby_01",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Hugo ! C'est quoi, cette musique ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "C'est bien, non ? J'écoute ça tout le temps."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Bien ? J'entends rien quand tu parles !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Quoi ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Moins fort, Hugo !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Voilà. Moi, mon truc, c'est ça. Et le tien ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Moi, j'aime la musique de ma mère. Écoute."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Mais… je connais ça ! Ma mère aime ça aussi !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Tu vois ? Et là, tu m'entends bien !"
+    ]
+   ]
+  }
+ }
+}

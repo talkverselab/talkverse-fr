@@ -1,0 +1,112 @@
+{
+ "ep": "l2_life_06",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Léa ! Ton chat est encore sur mon lit !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Et alors ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "J'ai mis des draps blancs ce matin. Regarde, il y a des poils partout dessus !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Chut… Regarde comme il est content, mon chéri. Son petit corps a besoin de dormir."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Le mien aussi ! Tu m'aides à le sortir de là ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Non, non. On réveille pas un chat qui dort."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Bon. Allez, dégage, le chat ! Va dans le salon."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Hé ! Tu lui parles pas comme ça. Il comprend tout."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Tant mieux. Alors il comprend que c'est mon lit."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Pour lui, c'est sa maison. C'est lui le maître ici, tu sais."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ah ouais ? Et c'est lui qui lave les draps ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "annoyed",
+     "Bon, bon. Je le prends avec moi. Mais tu lui demandes pardon."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Pardon, monsieur le chat. Bonne nuit quand même."
+    ]
+   ]
+  }
+ }
+}

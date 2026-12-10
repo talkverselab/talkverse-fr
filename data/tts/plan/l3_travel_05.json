@@ -1,0 +1,136 @@
+{
+ "ep": "l3_travel_05",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Camille, tu dors ? Y a un bruit dehors."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Le vent. Dors."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Non, ça bouge. Ça fait le tour de la tente. Et si c'était un loup ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Un loup ? T'as trop regardé la télé."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Je rigole pas ! Y en a par ici, je l'ai entendu à la radio. Le gouvernement veut même les protéger."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Justement. S'il faut les protéger, c'est qu'il en reste pas beaucoup."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Il suffit d'un seul. Tu crois que c'est méchant, un loup ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Moins que moi quand on me réveille. Bon, je sors voir."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "T'es dingue ! Et tu vas te défendre avec quoi ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Avec ma chaussure. Tiens, {name}, viens voir ton animal."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "C'est quoi ? C'est gros ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Énorme. Et il a très faim."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "annoyed",
+     "Arrête, c'est pas drôle. C'est un loup ou pas ?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "C'est un chat. Un gros chat noir, et il est en train de finir notre poisson."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Le poisson de demain ? Alors lui, il est vraiment méchant !"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "gentle",
+     "Trop tard, il est parti avec. Bonne nuit, {name}."
+    ]
+   ]
+  }
+ }
+}

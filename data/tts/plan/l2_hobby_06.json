@@ -1,0 +1,112 @@
+{
+ "ep": "l2_hobby_06",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Alors, ça te plaît ? Je voulais t'amener à ce cours de théâtre depuis des mois !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Léa, j'ai lu mon rôle. Je suis un soldat, j'ai pas un mot à dire."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Et alors ? C'est un rôle très important !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Je reste debout près d'une porte pendant toute la pièce."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Tu surveilles la porte. Sans toi, n'importe qui entre chez le roi !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Et toi, t'as combien de lignes à apprendre par cœur ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Cent, je crois."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Cent lignes, et moi rien. C'est pas juste."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Attends. À la fin, ton soldat est présent quand la reine pleure, non ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "stiff",
+     "Oui. Debout. Sans rien dire."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors regarde-moi avec des yeux tristes. Tout le monde va te regarder."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Des yeux tristes. Super. Trois mois de cours pour ça."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Les plus grands ont tous commencé comme ça."
+    ]
+   ]
+  }
+ }
+}

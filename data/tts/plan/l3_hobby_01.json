@@ -1,0 +1,128 @@
+{
+ "ep": "l3_hobby_01",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "{name}, rappelle-moi pourquoi on est debout à sept heures un dimanche."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Parce que tu t'es inscrit à cette course. C'est toi qui as eu l'idée !"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "C'était une blague ! Dix kilomètres, tu te rends compte ? J'ai pas couru depuis dix ans."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Le départ est dans cinq minutes. Trop tard pour abandonner."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Et si je tombe ? Y a des secours, au moins ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Oui, regarde, le camion vert, juste là. Ils t'attendent déjà."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Super. Je sens que je vais finir dedans."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Arrête. Tu cours tous les matins derrière ton bus, t'es prêt."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Très drôle."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Allez, respire. On part ensemble, on arrive ensemble. Et si on survit, je t'offre le déjeuner."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Tu jures ? Tu m'abandonnes pas au troisième kilomètre ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Juré. Je reste à côté de toi jusqu'au bout."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Bon. C'est parti… Mais pourquoi tu marches ? Cours !"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shout",
+     "Hugo, attends-moi ! T'avais dit ensemble !"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "On se retrouve au déjeuner ! Et c'est toi qui paies !"
+    ]
+   ]
+  }
+ }
+}

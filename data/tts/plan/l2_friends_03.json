@@ -1,0 +1,104 @@
+{
+ "ep": "l2_friends_03",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour madame. Hugo est là ? On devait se voir à trois heures."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, vous êtes {name} ! Hugo n'est pas encore rentré, comme d'habitude."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Ah bon ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Mais entrez, je vous en prie ! On reçoit si peu ses amis, ici."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Merci. Oh, ce gamin sur la photo, c'est lui ? Il avait quel âge ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Cinq ans. C'était l'été, à la ferme de mon père. Hugo est né dans ce village."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Il vous ressemble beaucoup. Et il paraît très heureux."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Heureux ? Il venait de pousser sa sœur dans l'eau."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ? Il ne m'a jamais raconté ça."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Ça ne m'étonne pas. Il n'en est pas très fier."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Je peux prendre la photo en photo ? Juste pour moi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Bien sûr. Mais ce n'est pas moi qui vous l'ai montrée, d'accord ?"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "ep": "l1_love_04",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Voilà, c'est chez moi. Merci pour ce soir."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Déjà ? On est arrivés trop vite."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Hugo, t'as vu l'heure ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Et alors ? La nuit est belle. On reste encore un peu ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Non, je dois rentrer. Je travaille demain."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Bon… On se revoit quand ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Demain soir, peut-être ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Demain soir, très bien. Bonne nuit, alors."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Bonne nuit… Hugo, tu pars pas ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Si, si. Je veux juste te voir entrer."
+    ]
+   ]
+  }
+ }
+}

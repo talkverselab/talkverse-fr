@@ -1,0 +1,88 @@
+{
+ "ep": "l1_work_04",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Tu vois la fille qui parle avec Hugo ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Celle avec le café ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Oui. Elle est nouvelle. Elle a quoi, vingt ans ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Plus, je crois."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Elle est comme moi, le premier jour. Elle connaît personne."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "T'es sûre ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Mais oui. Je vais lui dire bonjour."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Oui, c'est vrai, elle est nouvelle. C'est notre nouvelle chef."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ? Notre chef ? C'est pas vrai !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Si. Et elle nous regarde, là."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "l2_hobby_01",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Bon sang, quatre à zéro ! Contre une équipe de gamins, en plus !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ils avaient presque notre âge, Théo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Peut-être. Mais toi, sur la dernière balle, pourquoi t'as pas bougé ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "J'ai mal au dos depuis hier. Et toi, t'as crié pendant tout le match."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Je crie pas, je donne mon avis à l'équipe."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Très fort, alors. Les gars en avaient marre."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Ah ouais ? Qui a dit ça ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Chacun, plus ou moins. On est juste trop lâches pour te le dire."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Bon. C'est peut-être un peu ma faute aussi. Je suis pas fier de moi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Tu peux répéter ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Non. La prochaine fois, je crie plus, c'est promis."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Et moi, je cours. Enfin, si mon dos le veut bien."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Pareil pour ma grande bouche."
+    ]
+   ]
+  }
+ }
+}

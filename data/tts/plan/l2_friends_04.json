@@ -1,0 +1,104 @@
+{
+ "ep": "l2_friends_04",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Attends, mon seigneur peut jeter des sorts : il détruit ton camp en un seul tour."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "tsukkomi",
+     "C'est faux. C'est écrit où, ça ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Nulle part. Mais c'est mon jeu, je connais les règles."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Ah bon ? Tout à l'heure, tes soldats pouvaient même pas sortir du camp."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ça, c'était au début. Les règles changent pendant la partie."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "N'importe quoi ! Tu changes les règles chaque fois que tu perds."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Par exemple ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Par exemple, quand t'as tiré trois cartes au lieu d'une."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "J'avais mal compté, c'est tout. Bon, on se bat ou on parle ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "On se bat. Mais alors, mon soldat a aussi le droit de détruire ton seigneur."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ? C'est pas dans les règles, ça !"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Maintenant, si. C'est toi qui me l'as appris."
+    ]
+   ]
+  }
+ }
+}

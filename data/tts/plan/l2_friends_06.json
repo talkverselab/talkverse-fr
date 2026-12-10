@@ -1,0 +1,104 @@
+{
+ "ep": "l2_friends_06",
+ "cast": {
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Excusez-moi ! Vous n'avez pas vu un gros chien, près de la porte ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Un chien ? Il y en a plein ici. Il est comment ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Gros, blanc, avec les yeux bleus. C'est le chien d'un ami, je le surveillais."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Surveiller... de loin, alors."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "J'ai regardé mon téléphone une minute, et il est parti chasser un oiseau !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Calmez-vous, il ne peut pas être très loin. Il aime manger ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Beaucoup trop. Pourquoi ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Parce qu'un gros chien blanc vient de manger mon déjeuner, dans mon bureau."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Oh non, pardon ! Je vous en paie un autre tout de suite."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Ce n'est pas la peine. Mais dites à votre ami que son chien a bon goût."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Mon ami ne doit rien savoir. Ça reste entre nous, hein ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Entre nous trois, alors. Lui, il a tout vu."
+    ]
+   ]
+  }
+ }
+}

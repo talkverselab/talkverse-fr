@@ -1,0 +1,112 @@
+{
+ "ep": "l2_work_07",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Madame, excusez-moi. Il faut sortir de la salle, s'il vous plaît."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Maintenant ? Mais le film n'est pas fini !"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Je sais. Mais ça sonne partout, c'est pour votre sécurité."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Ça sonne ? Je croyais que c'était dans le film."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Non, madame. Tout le monde est déjà descendu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Il reste dix minutes ! Je veux savoir qui a tué le mari."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Descendez d'abord, sinon l'agent de sécurité va venir vous chercher."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Dites-moi la fin, alors. Vous la connaissez, non ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Je n'ai pas le droit de la raconter."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "stiff",
+     "Alors je reste."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Bon… C'est sa sœur. Voilà. On descend, maintenant ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Sa sœur ? Je le savais ! Bon, je vous suis."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Merci. Et revenez demain, vous êtes la bienvenue pour les dix dernières minutes."
+    ]
+   ]
+  }
+ }
+}

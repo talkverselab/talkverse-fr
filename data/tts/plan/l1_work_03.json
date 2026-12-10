@@ -1,0 +1,88 @@
+{
+ "ep": "l1_work_03",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Théo, t'es où ? On t'attend !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ? Pourquoi ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "La réunion a déjà commencé, sans toi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Mais non, c'est demain !"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Non, c'est maintenant. Je t'ai déjà appelé deux fois."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Non… Désolé, vraiment désolé. J'arrive."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "T'es où, là ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Chez moi. Dis que j'ai mal à la tête, ok ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Trop tard. Le chef veut te parler."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Alors j'ai vraiment mal à la tête."
+    ]
+   ]
+  }
+ }
+}

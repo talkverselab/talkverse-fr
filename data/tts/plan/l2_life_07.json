@@ -1,0 +1,104 @@
+{
+ "ep": "l2_life_07",
+ "cast": {
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Excusez-moi ! Ceci est à vous, je crois."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Mon dossier ! Je le cherche depuis ce matin. Vous l'avez trouvé où ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Dans l'escalier. Vous avez de la chance, les poubelles partent à midi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Merci beaucoup. Je suis vraiment content."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "C'est normal. Et bravo pour votre histoire. Le début est très bien."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Vous avez lu ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Juste une page ! Enfin, deux ou trois. Pour trouver votre nom."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Mon nom est écrit dessus, en grand."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Ah oui, tiens. Mais dites-moi, le capitaine, il retourne chez sa femme à la fin ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Pas encore décidé. Je n'ai pas terminé."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Alors faites attention à ce dossier. Moi, je veux connaître la fin."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Promis. La prochaine fois, je le laisse devant votre porte."
+    ]
+   ]
+  }
+ }
+}

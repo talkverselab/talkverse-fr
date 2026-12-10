@@ -1,0 +1,128 @@
+{
+ "ep": "l3_friends_04",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Allez, viens ! Le cours de danse commence dans cinq minutes."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Léa, je sais pas danser. J'ai aucun don pour ça."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Mais si ! C'est le niveau débutant, et le cours est très court. Personne va te regarder."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Tu m'avais dit qu'on allait juste boire un verre."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Après, c'est promis. Tiens, la prof approche. Souris un peu !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "C'est ce que je fais. C'est de la douleur, pas de la joie."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Toi et tes blagues. Tu vas voir, c'est merveilleux quand on se laisse aller."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Comme ça ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Attends… comment tu fais ça avec tes pieds ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Je sais pas. Je suis la musique, c'est tout."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "annoyed",
+     "Sérieux ? La prof t'a dit bravo trois fois ! À moi, rien."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "C'est toi qui voulais venir, non ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Oui, mais c'était pour briller, moi ! Pas pour te regarder."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Bon, on revient la semaine prochaine ?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Oui, mais ailleurs. Dans un cours où tu sais rien faire."
+    ]
+   ]
+  }
+ }
+}

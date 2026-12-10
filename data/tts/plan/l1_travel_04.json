@@ -1,0 +1,88 @@
+{
+ "ep": "l1_travel_04",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "On y va en taxi ou à pied ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "À pied ! C'est juste là."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Hugo, ça fait une heure. J'ai mal aux pieds."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Mais non. On arrive."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tu dis ça depuis tout à l'heure. Je vais mourir ici."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Bon, ouais, c'est vrai. C'est un peu plus loin."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Un peu ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Bon, t'as raison. On prend un taxi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Merci ! Mais le taxi, il est où ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "C'est une bonne question."
+    ]
+   ]
+  }
+ }
+}

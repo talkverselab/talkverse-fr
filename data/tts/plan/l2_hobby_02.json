@@ -1,0 +1,112 @@
+{
+ "ep": "l2_hobby_02",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Léa, on est où, là ? Je vois plus le chemin."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "T'inquiète. On suit le soleil, et on arrive en haut."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Suivre le soleil ? C'est ça, ton plan ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Ben oui. Regarde, y a plusieurs pierres posées là. Quelqu'un est passé avant nous."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ou alors c'est juste des pierres."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "T'es pas drôle. Respire, écoute… C'est beau, non ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "C'est beau, mais j'ai un trou dans ma chaussure et j'ai froid aux pieds."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Encore dix minutes. Si y a rien, on fait demi-tour, promis."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Dix minutes, pas plus. Je vais compter."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Oh ! Viens voir ! Viens au bord, mais doucement."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Quelle vue !"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Tu vois ? Le soleil avait raison."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Ouais. Mais pour le retour, c'est moi qui choisis le chemin."
+    ]
+   ]
+  }
+ }
+}

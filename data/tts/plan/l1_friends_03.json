@@ -1,0 +1,88 @@
+{
+ "ep": "l1_friends_03",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "On regarde un film ce soir ? J'en ai un très bien !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Un film qui fait peur, encore ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Oui, pourquoi ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "J'aime pas ça. Après, je dors pas de la nuit."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Mais c'est pas vrai ! C'est juste dans ta tête."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dans ma tête, oui. Et la nuit, elle parle beaucoup, ma tête."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Il faut essayer, pour une fois ! Je suis là, moi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Bon, ok. Mais tu pars pas avant la fin."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Attends… C'est quoi, là, à la porte ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Voilà. Même toi, t'as peur !"
+    ]
+   ]
+  }
+ }
+}

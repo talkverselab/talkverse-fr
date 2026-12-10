@@ -1,0 +1,104 @@
+{
+ "ep": "l2_meet_01",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bonsoir ! Attends, je te reconnais, toi. T'es le frère de Lucas, non ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Euh, non. J'ai pas de frère, moi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ? Pourtant t'as le même visage que ce mec, c'est fou."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ah bon ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Bon, excuse-moi. Du coup, tu connais qui ici ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Seulement Camille. C'est une copine du boulot, c'est elle qui m'a dit de venir."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Camille ? C'est ma meilleure pote ! Pourquoi elle nous a jamais présentés ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Elle m'a raconté plein de trucs sur toi, par contre."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Oh non. Elle t'a raconté quoi, au juste ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Que tu parles à tout le monde, et que tu te trompes souvent de personne."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Bon, ça me semble juste, ouais. Je suis Théo, enchanté quand même."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "{name}. Et sûrement pas le frère de Lucas."
+    ]
+   ]
+  }
+ }
+}

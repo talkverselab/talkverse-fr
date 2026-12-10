@@ -1,0 +1,104 @@
+{
+ "ep": "l2_meet_05",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Salut ! Tu joues avec notre groupe ? Il nous manque quelqu'un."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Avec plaisir. C'est quoi, le jeu ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Une mission dans l'espace. Moi, je suis le capitaine, donc c'est moi qui donne les ordres."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "D'accord, capitaine. Et moi, je fais quoi ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Toi, tu gardes cette arme et tu attends mes ordres."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Attends. Tu connais les règles, au moins ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Euh… pas vraiment. C'est la première fois que je joue."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Ben oui ! Un bon capitaine n'a pas besoin de tout savoir."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Et tu veux mener le groupe ? Donne-moi ça, je lis les règles."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Bon, d'accord. Mais si on réussit la mission, c'est grâce à moi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Et si on perd, c'est ta faute, capitaine."
+    ]
+   ]
+  }
+ }
+}

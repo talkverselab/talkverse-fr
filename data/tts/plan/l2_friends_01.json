@@ -1,0 +1,112 @@
+{
+ "ep": "l2_friends_01",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Enfin ! Ça fait une heure que je t'attends, Hugo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Désolé, je me suis couché tard hier. Je suis encore fatigué."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Sérieux ? Moi, j'ai presque tout fait sans toi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Presque tout ? Alors y a plus rien à faire, c'est cool."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Très drôle. Il reste le canapé, et je peux pas le porter sans toi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Bon, ça va. Je pousse, et toi tu regardes ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Non, chacun prend un bord. Et dépêche-toi, je dois rendre le camion dans une heure."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Mon dos ! Attends, je respire un peu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Deux mètres, Hugo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Justement. Mon dos sait compter, et il sent chaque mètre."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "annoyed",
+     "T'es venu me rendre service ou me faire perdre ma journée ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Les deux. Allez, on pousse, et ensuite tu me paies une pizza."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Ça marche. Mais avant, le canapé."
+    ]
+   ]
+  }
+ }
+}

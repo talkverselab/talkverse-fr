@@ -1,0 +1,136 @@
+{
+ "ep": "l3_hobby_05",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour, je souhaite m'inscrire à la sortie de dimanche. C'est bien vous, la responsable ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "C'est moi. Vous avez déjà marché en montagne ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Un peu. Enfin… une fois, quand j'étais gosse."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Je vois. Dimanche, c'est vingt kilomètres. Départ à six heures, et on remonte par le nord."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Vingt ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Vingt. Il y a du danger par endroits, et le téléphone ne passe pas. Lorsque quelqu'un tombe, les secours mettent deux heures à arriver."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Très bien. Et… il reste des places ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "La liste est vide. Personne ne veut venir, je ne comprends pas pourquoi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Vraiment, vous ne voyez pas ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Non. Le directeur dit que je fais peur aux gens. Vous trouvez, vous ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Vous voulez la vérité ? Un peu, oui."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Bon. Alors disons dix kilomètres, départ à neuf heures, et on s'arrête pour déjeuner."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Là, ça me va."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "polite",
+     "Parfait. Votre nom ? Et un numéro personnel, en cas de problème."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "worried",
+     "{name}. Mais on a dit qu'il n'y avait plus de danger, non ?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Presque plus. À dimanche !"
+    ]
+   ]
+  }
+ }
+}

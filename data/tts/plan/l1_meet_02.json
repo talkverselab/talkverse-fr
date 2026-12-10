@@ -1,0 +1,88 @@
+{
+ "ep": "l1_meet_02",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Salut ! L'homme à la porte, c'est qui ? Ton frère ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Non ! Lui, c'est mon père. Le fils, c'est moi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Ton père ? Vraiment ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ouais, je sais. Tout le monde le prend pour mon frère."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Mon Dieu. Et moi, je lui ai dit : salut, ça va ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "C'est rien ! Il aime bien ça, tu sais."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "C'est vrai ? Dieu merci !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Mais oui. Entre, toute la famille est là."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Ta mère aussi ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Oui. Mais à elle, tu dis vous. Elle, c'est autre chose."
+    ]
+   ]
+  }
+ }
+}

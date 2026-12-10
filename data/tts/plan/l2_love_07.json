@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_07",
+ "cast": {
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Vous voyez le seigneur, en face de vous ? Il a perdu cette guerre à cause d'une lettre."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Une lettre ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Une fausse lettre d'amour. Il est parti retrouver la dame, et son camp est resté vide."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "C'est fou, une telle histoire. Vous travaillez ici depuis longtemps ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Moi ? Je ne travaille pas ici."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Pardon ? Mais alors, tout ce que vous m'avez raconté..."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Est peut-être faux, en effet. Je n'ai rien vérifié."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Vous racontez n'importe quoi aux gens, comme ça, pour le plaisir ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Pas à tout le monde. Vous aviez l'air de vous ennuyer devant ce tableau."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Exactement. Et à présent, je veux connaître la suite de l'histoire."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "La suite, je la raconte seulement autour d'un café."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Celui d'en face, par exemple ? Je crois qu'un seigneur y a perdu une guerre."
+    ]
+   ]
+  }
+ }
+}

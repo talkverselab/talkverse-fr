@@ -1,0 +1,112 @@
+{
+ "ep": "l2_love_08",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "J'ai un truc à te dire. J'ai signé ce matin, pour le poste."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Le poste de trois mois ? Celui qui est loin ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Trois mois, oui. Ça commence au début du mois prochain."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Et tu me le dis comme ça ? Ça n'a aucun sens, on en a même pas parlé !"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Je sais. Mais c'était ce matin ou jamais."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Peu importe. Tu vas partir, et moi je reste ici, c'est ça ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tu me laisses finir ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Vas-y."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Celui-là, j'ai dit non. J'ai signé pour l'autre, à dix minutes de chez toi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Tout près ? Mais pourquoi tu l'as pas dit tout de suite ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Je voulais voir ta tête. Ça fait plaisir, t'as presque pleuré."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "J'ai pas pleuré. J'avais un truc dans les yeux."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Dans le cœur, plutôt."
+    ]
+   ]
+  }
+ }
+}

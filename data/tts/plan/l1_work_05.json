@@ -1,0 +1,88 @@
+{
+ "ep": "l1_work_05",
+ "cast": {
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour monsieur. J'ai un petit problème."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Je vous écoute."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Mon ordinateur ne marche plus. J'ai tout essayé, c'est fou !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Tout, vraiment ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Oui ! J'ai même demandé à tout le monde ici."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Je peux regarder quelque chose, s'il vous plaît ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Bien sûr."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Voilà. Ça, vous devez le mettre là."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Non… C'est tout ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Ce n'est rien. Ça arrive à tout le monde… ou presque."
+    ]
+   ]
+  }
+ }
+}

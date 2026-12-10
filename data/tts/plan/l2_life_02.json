@@ -1,0 +1,112 @@
+{
+ "ep": "l2_life_02",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Allô ? T'es où ? Je suis en bas depuis dix minutes !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Hein ? En bas ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ton rendez-vous chez le docteur ! Je dois t'emmener, t'as oublié ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Oh non. Je dormais encore, tu viens de me réveiller."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Sérieux ? Bouge-toi, on doit être là-bas à neuf heures !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "J'arrive, je descends te rejoindre. Aïe, ma jambe…"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Justement, c'est pour ta jambe qu'on y va. Allez, je t'attends."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Attends. Je regarde un truc sur mon téléphone."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Quoi encore ? Y a déjà du monde sur la route !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Camille… Le rendez-vous, c'est demain. Pas aujourd'hui."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Quoi ? Je me suis levée tôt pour rien ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Pas pour rien. Puisque t'es là, monte. Je fais du café."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Avec des croissants. Tu me dois bien ça."
+    ]
+   ]
+  }
+ }
+}

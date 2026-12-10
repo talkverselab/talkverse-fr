@@ -1,0 +1,112 @@
+{
+ "ep": "l2_shop_06",
+ "cast": {
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour. Je voudrais fermer mon compte, s'il vous plaît."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Fermer votre compte ? Il y a un problème avec nous ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Non, non. Je change de ville, c'est tout."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Je vois. Alors remplissez ceci, et je prépare votre dossier."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Voilà, c'est fait. On peut tout terminer aujourd'hui ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Ah… ça ne va pas être possible. Le système ne veut plus marcher depuis ce matin."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Encore ? La semaine dernière aussi !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Je sais, je suis désolé. Sans lui, je ne peux même pas utiliser mon ordinateur."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Et je fais comment, moi ? Je pars demain matin."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Laissez-moi le dossier. Je termine tout dès que ça reprend, et je vous appelle."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "C'est promis ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Promis. Et si vous revenez un jour, on vous ouvre un nouveau compte tout de suite !"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Avec ce système ? Je vais réfléchir."
+    ]
+   ]
+  }
+ }
+}

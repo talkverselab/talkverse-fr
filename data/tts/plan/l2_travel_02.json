@@ -1,0 +1,112 @@
+{
+ "ep": "l2_travel_02",
+ "cast": {
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonsoir. Je ne veux pas vous déranger, mais j'ai un problème avec ma chambre."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Je vous écoute."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Il y a un bébé juste à côté. Avec ses cris, c'est impossible de dormir."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Je comprends. Mais toutes nos chambres sont prises ce soir."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Toutes ? Vous en êtes certain ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Un instant, je regarde… Il en reste une, la numéro six."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Elle est calme ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Très calme. Mais elle est petite, et elle n'a pas de vue sur la mer."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ça ne fait rien. Je veux dormir, pas regarder la mer."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Dans ce cas, voici la clé. Permettez-moi de vous offrir le petit-déjeuner."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "C'est gentil, merci. Et les voisins de la six, ils sont comment ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Des gens très calmes. Sauf leurs deux bébés, peut-être."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Deux bébés ? Je vais dormir dans ma voiture."
+    ]
+   ]
+  }
+ }
+}

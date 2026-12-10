@@ -1,0 +1,120 @@
+{
+ "ep": "l3_friends_03",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Théo, faut qu'on parle. Tu te souviens des deux cents euros ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Quels deux cents euros ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Tu sais très bien. Ceux que je t'ai passés cet hiver, pour payer ta chambre."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, ça ! Oui oui, je sais. T'inquiète, j'ai pas oublié."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Ça fait quatre mois. J'aimerais bien récupérer mon fric, là."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Je comprends. Écoute, je peux te donner la moitié aujourd'hui."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "La moitié ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Et le reste le mois prochain, je t'assure. J'ai eu plein de soucis avec mon boulot, ces derniers temps."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Pourtant, t'es parti trois jours à la mer, non ? J'ai vu les photos."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Euh… c'était prévu depuis longtemps. Payé d'avance, tu vois."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "annoyed",
+     "Tu te fiches de moi ? C'est pas une blague, j'en ai besoin."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Pardon, t'as raison. Tiens, voilà cent euros. Et c'est moi qui paie les cafés."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Avec quel argent ? Le mien ?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Bon… alors c'est toi qui vas payer, et je te dois cent quatre euros."
+    ]
+   ]
+  }
+ }
+}

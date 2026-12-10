@@ -1,0 +1,88 @@
+{
+ "ep": "l1_hobby_04",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "On sort ce soir ? J'ai trouvé un bon film !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ce soir ? Je sais pas… Je veux rester à la maison."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Encore ? Tu sors jamais !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Bon, bon. C'est un film sur quoi ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Je sais pas. Mais les gens disent que c'est très beau."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Les gens… Et c'est à quelle heure ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Dans une heure. Il faut partir vite !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Dans une heure ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Oui ! Viens, tu vas aimer, tu vas voir."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Bon, ok. Mais demain, on reste à la maison !"
+    ]
+   ]
+  }
+ }
+}

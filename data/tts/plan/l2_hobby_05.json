@@ -1,0 +1,112 @@
+{
+ "ep": "l2_hobby_05",
+ "cast": {
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors, qui peut me dire comment cette guerre a commencé ? Vous, au fond ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Moi ? Euh... Un soldat américain a volé une carte, je crois."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Une carte. Vous avez appris ça où ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Dans un film. Un très bon film."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Je vois. C'est un bel exemple, mais c'est faux du début à la fin."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Même le soldat ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Surtout le soldat. Dans ce cours, on vérifie d'abord, on parle après."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Mais le film était plus simple que vos livres..."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Sans doute. Mes livres n'ont pas de musique, et personne ne s'embrasse à la fin."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "C'est dommage. Avec ça, on apprend plus vite."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Très bien. Pour la semaine prochaine, vous me faites une recherche sur ce film."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Sur le film ? Avec plaisir !"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Sur tout ce qui est faux dedans. Ça va vous prendre un mois."
+    ]
+   ]
+  }
+ }
+}

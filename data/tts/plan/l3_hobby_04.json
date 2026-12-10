@@ -1,0 +1,128 @@
+{
+ "ep": "l3_hobby_04",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Camille, me dis rien ! J'en suis à la moitié du livre."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "T'inquiète, je dis rien, promis. Juste… t'aimes bien le prince ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Oui, c'est mon préféré, et de loin. Pourquoi ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Pour rien."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "C'est quoi, ce soupir ? Camille. Il lui arrive quelque chose ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "J'ai rien dit ! Profite bien de lui tant qu'il est là, c'est tout."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Il meurt ? Non, non, non. Dis-moi qu'il meurt pas !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Tu m'as dit de rien dire. Faut savoir."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Je te préviens, si tu parles, je te parle plus pendant une semaine."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tu me menaces, maintenant ? Pour un prince qui existe même pas ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "annoyed",
+     "Il existe dans ma tête ! Quand j'étais gosse, je rêvais déjà d'histoires comme ça."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Bon, bon. Il meurt pas. Par contre, le loup…"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Camille !"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Quoi ? T'as demandé pour le prince, pas pour le loup."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "annoyed",
+     "T'es terrible. Je prends le livre et je vais lire ailleurs, loin de toi."
+    ]
+   ]
+  }
+ }
+}

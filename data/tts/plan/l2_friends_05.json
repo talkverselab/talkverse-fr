@@ -1,0 +1,112 @@
+{
+ "ep": "l2_friends_05",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Alors, ce film ? Me dis pas que t'as pleuré."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Un peu. À la fin, quand le soldat américain retrouve sa mère..."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ? Moi, j'ai trouvé ça trop long, surtout au début."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "T'as pas de cœur. La seconde partie est trop triste, sa mère le reconnaît même pas !"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "C'est du cinéma, {name}. Avec une musique douce pour te faire pleurer."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Et ça marche ! J'ai pas dit un mot pendant dix minutes."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "J'ai vu, oui. Tu faisais un drôle de bruit avec ton nez."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "C'est pas vrai... Et toi, alors ? T'as les yeux rouges."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Moi ? Je suis fatiguée, c'est tout."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Mais oui, c'est ça. Je t'ai vue cacher ton visage derrière ton sac."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Bon, d'accord, j'ai pleuré un peu. Tu le dis à personne."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Promis. Enfin, peut-être à Hugo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Je te déteste."
+    ]
+   ]
+  }
+ }
+}

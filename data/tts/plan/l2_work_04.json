@@ -1,0 +1,112 @@
+{
+ "ep": "l2_work_04",
+ "cast": {
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Asseyez-vous. Voici ma première question : pourquoi voulez-vous ce poste ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "J'ai envie de quelque chose de différent. Je fais le même boulot depuis quatre ans."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Je vois. Et quelle est votre plus grande force ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Je reste calme, même dans une situation difficile."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Très bien. Changeons de sujet : votre point faible ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Je suppose que… je déteste me lever tôt."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Pardon ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Excusez-moi, ce n'était pas la bonne réponse. Je peux la changer ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Au moins, vous êtes honnête. Mais ici, on commence à six heures."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Six heures ? Du matin ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Du matin. Vous êtes toujours capable d'accepter le poste ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Absolument. Avec assez d'argent, je me lève à l'heure que vous voulez."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Bonne réponse, cette fois."
+    ]
+   ]
+  }
+ }
+}

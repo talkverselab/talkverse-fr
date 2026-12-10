@@ -1,0 +1,136 @@
+{
+ "ep": "l3_travel_03",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Hugo, on est où, là ? On a déjà roulé trois heures."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Tranquille. On va vers le nord, la mer est au nord. C'est simple."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "T'as pas regardé la carte une seule fois !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Pas besoin. Tu peux mettre la radio, plutôt ? J'ai envie de chanter."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Y a plus de radio ici. On est au milieu de nulle part."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Tu vois tout en noir. Y a une maison, là-bas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Une maison vide."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "C'était quoi, ce bruit ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Me dis pas que… Si. On a crevé."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Bon, c'est pas grave, j'ai tout ce qu'il faut derrière."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Tu sais changer une roue, au moins ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Non. Mais toi, tu sais tout faire, non ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Va au diable ! Hors de question que je fasse ça sans toi."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "sad",
+     "Ça va, ça va, je t'aide. C'est dommage, on aurait vu la mer avant la nuit."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "neutral",
+     "Tais-toi une seconde. Ce bruit, derrière la maison… c'est la mer !"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Je te l'ai dit. Toujours vers le nord."
+    ]
+   ]
+  }
+ }
+}

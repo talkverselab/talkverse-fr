@@ -1,0 +1,80 @@
+{
+ "ep": "l1_hobby_02",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Théo ! Pas si vite !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Déjà ? On court depuis dix minutes !"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Dix minutes ? Pour moi, c'est une heure. Je suis mort."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "C'est ta première fois, ou quoi ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Oui ! Et la dernière, je crois."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Bon, on s'arrête un peu. Prends ton temps."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Merci."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ça va venir. Il faut juste un peu de temps."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Ok. Mais après, on rentre moins vite !"
+    ]
+   ]
+  }
+ }
+}

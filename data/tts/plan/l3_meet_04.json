@@ -1,0 +1,136 @@
+{
+ "ep": "l3_meet_04",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hé ! On se connaît, non ? La soirée chez Léa, le mois dernier."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Ah oui, bien sûr ! Salut... toi. Ça va ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Toi ? T'as oublié mon nom, c'est ça ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Pas du tout ! Ma mémoire marche à cent pour cent."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Alors prouve-le. Je m'appelle comment ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Attends, je l'ai sur le bout de la langue... Thomas ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "T'as raté. Moi, c'est Théo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Théo, voilà ! J'allais le dire, je te jure."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Mais oui, bien sûr. Et on a parlé de quoi, ce soir-là ? Et pendant combien de temps ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "T'es commissaire ou quoi ? Bon, ok. J'avais l'esprit ailleurs ce soir-là, et j'ai tout oublié."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Enfin la vérité ! Moi, je suis franc, alors je préfère ça."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Et toi, alors ? Tu te souviens de mon nom, toi ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Évidemment. Tu t'appelles... euh..."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Ah ! Tu vois !"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "shy",
+     "Ok, ok. Je me souviens de ton visage, mais pas de ton nom. On est pareils, toi et moi."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors on a mérité de tout recommencer. Salut, moi c'est {name}. Je t'offre un verre au bar ?"
+    ]
+   ]
+  }
+ }
+}

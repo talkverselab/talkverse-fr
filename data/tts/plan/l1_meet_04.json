@@ -1,0 +1,80 @@
+{
+ "ep": "l1_meet_04",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Salut ! C'est ton premier jour ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Oui. Moi, c'est {name}. Je travaille avec toi, je crois."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Moi, c'est Théo. Alors, tu as déjà vu notre patron ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Pas encore. Mais on dit qu'il parle un peu trop."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Qui dit ça ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Tout le monde. Une heure pour dire bonjour !"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "C'est vrai. Et le patron, c'est moi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Toi ? Pardon… J'ai rien dit !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Mais t'as raison, je parle trop. Viens, on va travailler."
+    ]
+   ]
+  }
+ }
+}

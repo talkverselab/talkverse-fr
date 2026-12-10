@@ -1,0 +1,136 @@
+{
+ "ep": "l3_meet_01",
+ "cast": {
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonsoir ! Cette place est libre ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Oui, oui, asseyez-vous. Vous êtes de quel côté, vous ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Du côté du marié. C'est mon cousin. Et vous ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Moi, je suis avec une amie de la mariée. Je ne connais presque personne ici."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Ce n'est pas grave, tout le monde est gentil ici. Enfin, presque."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Dites, vous savez qui chante, là ? Ça fait trois chansons de suite."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, lui... Pourquoi ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Par pitié, il faut que quelqu'un l'arrête ! Il chante faux, et il recommence à chaque fois."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "C'est mon père."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Pardon ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "L'oncle du marié. Il a épousé ma mère il y a longtemps, et depuis, il chante à tous les mariages."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Oh non... Excusez-moi, je ne savais pas !"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Ne vous excusez pas, vous avez raison. Dans la famille, on en a marre aussi. Mais regardez sa joie quand il chante !"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "C'est vrai, il est heureux, ça se voit. Bon, il a mérité une dernière chanson, non ?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Parfait, parce qu'il vient de prendre la liste. Il en reste sept, je crois."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "shout",
+     "Encore sept ?"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_life_04",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Non mais écoute-le ! Le président dit encore que tout va bien !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Théo, je mange. Je voudrais juste être tranquille."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Tranquille ? Le système est mauvais, le peuple est fatigué, et toi, tu manges !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "J'ai faim."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "T'as entendu ses propos sur le travail ? C'est pas humain !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tu cries sur la télé toute la sainte journée. Elle t'entend pas, tu sais."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Je crie pas, je donne mon avis. C'est important, la politique."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "D'accord. Et t'as voté, la dernière fois ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Euh… non. Ce jour-là, j'ai dormi jusqu'à midi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Voilà. Alors arrête la télé et viens manger."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Bon… Y a quoi à manger ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Des pâtes. Et c'est pas la faute du président."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "l2_shop_05",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bonjour ! Je peux vous aider ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour. Je cherche des fleurs pour Noël. Quelque chose de joli, mais pas trop cher."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Pour Noël ? Alors des roses rouges ! L'amour à Noël, c'est tellement beau."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Pour mes parents."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Ah, pardon ! Alors plutôt ces fleurs blanches. Elles tiennent deux semaines."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Elles sont magnifiques. Je les prends."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Très bien. Et sur la carte, j'écris quoi ? Avec tout mon amour ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Non ! Juste joyeux Noël, s'il vous plaît."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Vraiment ? C'est un peu triste, pour des parents."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Bon… Joyeux Noël, je vous aime. Ça vous va ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Parfait ! Ils vont être contents. Vous voyez, c'est quand même une histoire d'amour."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Si vous voulez. Je vous dois combien ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Vingt euros. Et la carte, c'est cadeau."
+    ]
+   ]
+  }
+ }
+}

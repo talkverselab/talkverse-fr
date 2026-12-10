@@ -1,0 +1,88 @@
+{
+ "ep": "l1_love_03",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Il m'appelle jamais. Je comprends pas."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Et toi, tu l'appelles ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Moi ? Non… J'attends."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tu attends quoi ? Il faut lui parler, c'est tout !"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Et s'il pense à une autre fille ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Peut-être. Ou peut-être qu'il a peur, comme toi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Tu crois ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Je sais pas. Appelle-le maintenant. Je reste ici."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Maintenant ? Attends… C'est lui ! Il m'appelle !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Ben voilà. Bon, moi, je sors."
+    ]
+   ]
+  }
+ }
+}

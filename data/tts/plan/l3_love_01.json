@@ -1,0 +1,120 @@
+{
+ "ep": "l3_love_01",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Léa, tu sais quel jour on est, aujourd'hui ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Aujourd'hui ? On est jeudi, non ? Pourquoi ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Jeudi. Très bien. Bon, laisse tomber."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Attends, c'est quoi, ce soupir ? On dirait que tu m'en veux."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "C'est mon anniversaire, Léa. Toute la journée, j'ai attendu un message, et rien. Même mon voisin me l'a souhaité !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Sérieux ? Ton voisin ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Et ça te fait rire, en plus ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Un peu, ouais. Bon, arrête de faire la tête. Ferme les yeux, on va dans la cuisine."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Attends… pourquoi il y a du vin et deux coupes sur la table ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Je prépare cette soirée depuis une semaine, voilà pourquoi. J'ai fait semblant d'oublier toute la journée, c'était terrible !"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "C'est vrai ? Alors j'avais tort de t'en vouloir."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Complètement ! Allez, joyeux anniversaire, {name} !"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Merci, Léa. Mais la prochaine fois, envoie-moi quand même un petit message le matin."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Jamais de la vie. J'adore ta tête quand tu boudes."
+    ]
+   ]
+  }
+ }
+}

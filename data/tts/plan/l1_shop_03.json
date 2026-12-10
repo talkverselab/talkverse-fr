@@ -1,0 +1,89 @@
+{
+ "ep": "l1_shop_03",
+ "cast": {
+  "B": "lea",
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Attends… J'ai pas mon argent ! Il est à la maison."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Encore ? La dernière fois aussi !"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Je sais, je sais. Désolée !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Bon, laisse. C'est pour moi, ce soir."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Merci ! Je te donne tout demain, c'est sûr."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Tu dis toujours ça."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Ça fait douze euros, s'il vous plaît."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Attendez… Mon Dieu. Moi aussi, j'ai rien !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ? Toi aussi ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "C'est rien. Vous revenez demain, je vous connais bien."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "ep": "l1_friends_04",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Tu viens chez moi ce soir ? Y a tout le monde !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Ce soir ? Je sais pas trop…"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Pourquoi ? T'as un truc à faire ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Non, rien."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Alors viens ! Tu restes toujours chez toi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Parce que j'aime bien ça ! Et je connais personne, là."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Tu me connais, moi. Passe juste un moment, et après tu pars."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Un moment… Ça veut dire quoi, pour toi ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Une heure. Bon, deux."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Bon, ok, je passe. Mais dans deux heures, je rentre !"
+    ]
+   ]
+  }
+ }
+}

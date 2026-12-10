@@ -1,0 +1,120 @@
+{
+ "ep": "l3_work_01",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "La machine à café marche plus. Encore !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "On se calme, il est même pas neuf heures. T'as essayé combien de fois ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Trois fois. J'ai répété exactement ce que tu m'as montré hier, et y a rien qui sort."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Bizarre. Hier, elle marchait très bien."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Ouais, hier, c'est fini. Moi, sans café, je sers à rien le matin."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Seulement le matin ? Je croyais que c'était toute la journée."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Très drôle. Tu peux trouver une solution, au lieu de rire ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Fais voir. Dis donc, t'as rien remarqué derrière ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Derrière ? Non, pourquoi ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Regarde. La prise est par terre. Quelqu'un l'a enlevée pour son téléphone."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Sérieux ? C'est dingue, ça. J'allais appeler le chef pour ça !"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Voilà, c'est reparti. Deux secondes et t'as ton café."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Merci. Tu dis rien aux autres, promis ?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Trop tard, je l'ai déjà écrit à toute l'équipe. Avec une photo."
+    ]
+   ]
+  }
+ }
+}

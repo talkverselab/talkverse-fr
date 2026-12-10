@@ -1,0 +1,112 @@
+{
+ "ep": "l2_travel_03",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Attends. Ce cheval noir, on l'a déjà vu, non ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Mais non. C'est un cheval différent."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "C'est le même, je m'en souviens ! On tourne en rond dans ce bois."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Calme-toi, je connais cet endroit. C'est à gauche, juste après l'eau."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Et on passe comment ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "On saute."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Sauter ? C'est pas un jeu ! C'est dangereux, et il fait presque noir."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Aucun risque. Donne-moi ton bras, et tu me lâches pas."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Si je tombe, je te jure…"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Tu vois ? T'en es capable. Et regarde, là, derrière les arbres !"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "La voiture ! Et le cheval noir, juste à côté."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Bon, d'accord. C'était le même cheval."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Bravo. La prochaine fois, c'est moi qui lis la carte."
+    ]
+   ]
+  }
+ }
+}

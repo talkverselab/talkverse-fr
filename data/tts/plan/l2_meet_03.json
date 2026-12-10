@@ -1,0 +1,104 @@
+{
+ "ep": "l2_meet_03",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour ! C'est vous, pour le rendez-vous ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Oui, c'est moi ! Asseyez-vous. Je vous ai fait signe, vous ne m'avez pas vue ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Pardon, je cherchais un type avec un sac rouge."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Un type ? Moi j'attends quelqu'un pour parler anglais."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Anglais ? Ah non, moi c'est pour une chambre à louer."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Oh. Donc on s'est trompés de table, tous les deux."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "C'est clair, oui. Et il est où, votre Anglais ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Aucune idée."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Le mien a déjà vingt minutes de retard. Je crois qu'il ne va pas venir."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Bon, on se dit tu ? Puisque personne ne vient, reste un peu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Je veux bien. Mais mon anglais est vraiment nul."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Génial, le mien aussi. On continue en français, alors."
+    ]
+   ]
+  }
+ }
+}

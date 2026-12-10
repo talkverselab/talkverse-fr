@@ -1,0 +1,89 @@
+{
+ "ep": "l1_shop_05",
+ "cast": {
+  "B": "camille",
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Alors, vous prenez quoi, ce soir ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Pour moi, une pizza, s'il vous plaît."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Moi, rien, merci. J'ai pas faim."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Tu es sûre ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Sûre. Je prends juste un peu de ta pizza, après."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Je te connais. « Un peu », avec toi, c'est jamais un peu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Mais non ! Juste pour voir si elle est bonne."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Tu vas arrêter ? T'as pris la moitié d'un coup !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Elle est vraiment bonne. On en prend une autre ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "OK. Mais l'autre, tu vas juste la regarder !"
+    ]
+   ]
+  }
+ }
+}

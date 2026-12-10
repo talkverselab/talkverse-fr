@@ -1,0 +1,88 @@
+{
+ "ep": "l1_friends_01",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Tu vas me rendre mon livre quand ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Quel livre ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tu sais bien. Tu l'as depuis un an !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Oui, ça ! Je l'ai pas encore fini."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Un an pour un petit livre ? Tu me tues."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Je lis pas vite, c'est tout. Et il est très bien !"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Alors rends-le-moi demain. J'en ai besoin."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Demain… Tu me laisses encore deux jours pour finir ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Deux jours, pas un de plus."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Bon, ok. Mais je te dis pas qui meurt !"
+    ]
+   ]
+  }
+ }
+}

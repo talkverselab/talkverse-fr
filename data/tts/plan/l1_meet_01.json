@@ -1,0 +1,88 @@
+{
+ "ep": "l1_meet_01",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Salut ! On se connaît, non ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Non, je crois pas. Moi, c'est {name}."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Moi, c'est Camille. Tu connais du monde ici ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Personne. Mon seul ami ici parle avec tout le monde."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Alors reste avec moi ! C'est quoi ton nom, déjà ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "{name}. Je te l'ai déjà dit !"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Désolée ! J'ai vraiment un problème avec les noms."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Pas de problème, Chloé."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ? Moi, c'est Camille !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Je sais. Maintenant, tu comprends."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "ep": "l1_friends_02",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "T'es où ? Je t'attends depuis une heure !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "J'arrive, j'arrive ! Deux minutes."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Deux minutes ? Tu dis toujours ça."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Non, c'est vrai ! Je suis déjà dans le bus."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Dans le bus ? J'entends de la musique, là."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Bon, ok… Je suis encore chez moi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Et voilà !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Attends ! Je pars maintenant, je te dis !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Viens vite. En vrai, moi aussi, je suis encore chez moi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ? Et tu me dis ça maintenant ?"
+    ]
+   ]
+  }
+ }
+}

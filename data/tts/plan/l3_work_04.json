@@ -1,0 +1,120 @@
+{
+ "ep": "l3_work_04",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors, {name}, que signifie « donner sa langue au chat » ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Euh… donner sa langue ? À un chat ? C'est horrible, non ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Mais non ! Cherchez un peu. Quand est-ce qu'on dit ça ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Aucune idée. Vous pouvez répéter, s'il vous plaît ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Donner sa langue au chat. On le dit quand on ne trouve pas la réponse et qu'on arrête de chercher."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Ah, d'accord ! Donc là, maintenant, je donne ma langue au chat ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Exactement !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Mais pourquoi un chat ? Pourquoi pas un chien, ou un autre animal ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Bonne question. Selon certains, le chat garde bien les secrets. Mais personne n'en est vraiment sûr."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Votre langue est quand même spéciale. Hier, c'était « avoir une faim de loup »."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Et vous vous en souvenez ! Alors, qu'est-ce que ça veut dire ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Avoir très, très faim. Comme moi en ce moment, d'ailleurs."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Message reçu. Encore une question, et on va déjeuner."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Une question ? Alors je donne ma langue au chat tout de suite !"
+    ]
+   ]
+  }
+ }
+}

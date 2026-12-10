@@ -1,0 +1,80 @@
+{
+ "ep": "l1_meet_05",
+ "cast": {
+  "C": "kid"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Dis, t'as vu ma maman ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Ta maman ? Non. Tu es tout seul ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Oui. Elle est partie par là, je crois."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "OK, on va la chercher. Donne-moi la main."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Non ! Je te connais pas. C'est quoi, ton nom ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "{name}. Et toi ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Moi, c'est Léo. Bon, maintenant, je te connais."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Regarde ! La femme, là… c'est ta maman ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Maman ! Tu es partie où ? Je t'ai cherchée, moi !"
+    ]
+   ]
+  }
+ }
+}

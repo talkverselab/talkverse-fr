@@ -1,0 +1,136 @@
+{
+ "ep": "l3_shop_02",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Regarde cette carte ! Il y a au moins cent thés. Je vais jamais réussir à choisir."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Prends ton temps. Moi, c'est simple : un thé noir, nature, sans rien."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Nature ? Mais c'est triste ! Écoute celui-ci : thé russe, très fort, pour les nuits froides."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ça a l'air bien. Prends-le."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Oui, mais y a aussi le thé à la rose. Et le thé vert... non, attends."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Léa. Le serveur est déjà passé trois fois."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Je sais, je sais ! C'est une décision difficile, tu comprends pas."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "J'ai une idée. Tu prends le russe, je prends la rose, et on peut partager."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Mais toi, tu voulais ton thé nature !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Tant pis. Je préfère boire un thé bizarre que rester ici jusqu'à demain."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "T'es un amour. Bon, c'est décidé : le russe et la rose."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Enfin !"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "worried",
+     "Attends. Et si le russe est trop fort pour moi ?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Alors tu bois la rose, et moi le russe."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "worried",
+     "Et si j'aime aucun des deux ?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Alors tu regardes, et moi, je profite des deux."
+    ]
+   ]
+  }
+ }
+}

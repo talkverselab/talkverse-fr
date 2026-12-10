@@ -1,0 +1,88 @@
+{
+ "ep": "l1_love_05",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Tu regardes qui, comme ça ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Personne… Bon, le grand, là, à la porte."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Lui ? Vraiment ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Oui. Il est très beau. Mais il parle avec beaucoup de gens."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Va lui parler ! Y a moins de gens maintenant."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Non, non. Je sais pas quoi dire."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tu dis salut, c'est tout."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Et toi, tu le connais ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Un peu, oui. C'est mon frère."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shout",
+     "Ton frère ? Et tu me le dis maintenant ?"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_travel_08",
+ "cast": {
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Bonjour. J'ai perdu ma montre dans le musée, ce matin."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Une montre ? Dans quelle salle ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "La salle sur la guerre, je crois."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, la montre du colonel ! Elle est toujours là, personne n'y touche."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Non, non. La mienne. Elle est petite, noire…"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Celle du colonel est en or. Il l'a portée pendant toute la guerre."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Monsieur, je ne parle pas de sa montre. Je parle de la mienne !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, pardon. Un agent a retrouvé quelque chose ce matin. Attendez."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Merci."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Voilà. Une montre noire et une lettre d'amour. Elle est à vous aussi, la lettre ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Non, juste la montre. Mais… elle est pour qui, cette lettre ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Aucune idée. Elle reste ici une semaine. Revenez voir, si vous voulez."
+    ]
+   ]
+  }
+ }
+}

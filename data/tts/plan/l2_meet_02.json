@@ -1,0 +1,104 @@
+{
+ "ep": "l2_meet_02",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Bonsoir. Excusez-moi de frapper si tard, je suis votre voisine d'à côté."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bonsoir, madame. Il y a un problème ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Oui, le bruit. Ça va durer encore longtemps ? Mon mari se lève très tôt demain."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Le bruit ? Mais je ne fais rien, je lis seulement."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Ah bon ? Pourtant ça vient de votre mur. On dirait qu'on bouge une table."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Attendez… Écoutez. Vous entendez, là ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Ah oui. Encore !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ça vient d'en haut, pas de chez moi. Moi aussi, ça me réveille la nuit."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Oh, je suis vraiment désolée. Je me suis trompée de porte, alors."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Ce n'est pas grave. On monte lui dire ensemble ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Maintenant ? Bon, d'accord. Mais c'est vous qui frappez."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Ça marche. Et vous, vous parlez."
+    ]
+   ]
+  }
+ }
+}

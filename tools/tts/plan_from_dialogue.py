@@ -6,6 +6,14 @@
 import json, os, re, sys
 import ttslib as L
 NAMES = {'Camille': 'camille', 'Léa': 'lea', 'Hugo': 'hugo', 'Théo': 'theo'}
+# 새 회화 140편 조연(2026-12-11, 문법 세션이 2060 VoxCPM2 회화 음성을 맡으며 넣음 — 편에 cast 가 없을 때만 쓰는 공용 목소리.
+# 이름만으로 성별이 안 갈리는 Dentiste·Guide·Responsable·Réceptionniste·Fleuriste·Témoin·Prof 는 문법 세션이 정함)
+EXTRA = {'Cliente': 'woman_m', 'Dame': 'woman_o', 'Directrice': 'woman_m', 'Femme': 'woman_m', 'Gardienne': 'woman_m', 'Inconnue': 'woman_y',
+         'Maman': 'woman_m', 'Mère de Hugo': 'woman_m', 'Professeure': 'woman_m', 'Vendeuse': 'woman_y', 'Voisine': 'woman_m',
+         'Fleuriste': 'woman_m', 'Guide': 'woman_y', 'Responsable': 'woman_m', 'Réceptionniste': 'woman_y',
+         'Contrôleur': 'man_m', 'Employé': 'man_y', 'Gardien': 'man_m', 'Guichetier': 'man_m', 'Inconnu': 'man_y', 'Invité': 'man_y',
+         'Professeur': 'man_m', 'Recruteur': 'man_m', 'Serveur': 'man_y', 'Technicien': 'man_y', 'Vendeur': 'man_y', 'Voisin': 'man_m',
+         'Dentiste': 'man_m', 'Témoin': 'man_m', 'Prof': 'man_m', 'Petit garçon': 'kid'}
 CLEAN = re.compile('\\([^)]*\\)|[\U0001F000-\U0001FAFF☀-➿️‍]')
 
 
@@ -16,9 +24,7 @@ def clean(s):
 def segs(t, key, text):
     if t.get(key):
         return [list(s) for s in t[key]]
-    if not t.get('emotion'):
-        raise ValueError(f"턴 {t['num']} emotion·segs 없음")
-    return [[t['emotion'], clean(text)]]
+    return [[t.get('emotion') or 'neutral', clean(text)]]   # 감정 칸이 빈 턴(새 회화 14턴)은 neutral 로 읽는다(12-11)
 
 
 def plan(ep):
@@ -26,7 +32,7 @@ def plan(ep):
     cast = {}
     for k, v in d['speakers'].items():
         if k != 'A':
-            cast[k] = d.get('cast', {}).get(k) or NAMES.get(v)
+            cast[k] = d.get('cast', {}).get(k) or NAMES.get(v) or EXTRA.get(v)
             if not cast[k]:
                 raise ValueError(f'{k}={v} 목소리 없음 — 편에 cast 를 적을 것')
     turns = {}

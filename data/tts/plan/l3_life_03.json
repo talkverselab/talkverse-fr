@@ -1,0 +1,120 @@
+{
+ "ep": "l3_life_03",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Camille, t'as pas vu ma boîte dans le frigo ? La bleue."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Quelle boîte ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Mon déjeuner de demain. J'avais même marqué mon nom dessus."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Ah. Y avait quoi dedans ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Du riz avec du poulet. J'ai passé une heure dans la cuisine hier soir."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Ça avait l'air bon, oui."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ça avait l'air… Attends. C'est toi qui l'as mangé ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Juste la moitié ! Je suis rentrée tard, j'avais trop faim, et y avait rien d'autre."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Mais tu t'en fiches, de mon nom ? C'était écrit en gros !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Je sais, je sais, je suis coupable. Mais c'était vraiment bon, si ça peut t'aider."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "annoyed",
+     "Ça m'aide pas du tout. Tu me prives de déjeuner, là."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Bon, je te prépare un truc ce soir. Et je t'offre une bière pour me faire pardonner."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "La bière qui est dans le frigo ? C'est la mienne aussi."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Ah… Alors je vais faire des courses. Tout de suite."
+    ]
+   ]
+  }
+ }
+}

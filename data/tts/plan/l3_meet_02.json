@@ -1,0 +1,128 @@
+{
+ "ep": "l3_meet_02",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Salut ! On se connaît pas, non ? C'est la première fois que je te vois dans cette classe."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Salut ! Ouais, c'est mon premier jour. Moi, c'est {name}."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Hugo. Le professeur est sympa, mais il a une mémoire incroyable. J'ai raté un cours une fois, et il s'en souvient encore."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ah bon ? Je vais faire attention, alors."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Et t'as déjà fait du russe avant, ou c'est le début ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Du russe ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Ben oui, du russe. On est en cours de russe, là."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Attends, c'est pas le cours de français, salle sept ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Ici, c'est la salle six. Le français, c'est juste à côté."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Non, non, non... Et j'ai déjà signé la liste en entrant !"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Sérieux ? Alors c'est trop tard. Camarade de classe un jour, camarade de classe toujours !"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "annoyed",
+     "Arrête, c'est pas drôle. Il faut que j'y aille, le cours a probablement commencé."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Tant pis. Mais si t'en as marre du français, tu sais où me trouver !"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Promis. Et toi, si ton russe se passe mal, tu peux recommencer à côté, avec moi."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Ça marche. Allez, cours !"
+    ]
+   ]
+  }
+ }
+}

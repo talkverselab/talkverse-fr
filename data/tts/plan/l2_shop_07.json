@@ -1,0 +1,112 @@
+{
+ "ep": "l2_shop_07",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "T'as les places ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Ouais, deux places au milieu. Tu vas voir, c'est le film dont je t'ai parlé."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Celui avec le capitaine ? Tu me racontes rien, hein."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Promis. Je te dis juste que le public adore la dernière scène."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Hugo…"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Quoi ? Je dis pas que c'est le capitaine qui vole l'arme !"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Mais si ! Tu viens de me raconter la fin !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Oups. Mais attends, c'est pas le plus important. Il y a aussi sa sœur qui…"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Stop ! Tout le monde t'entend. Regarde derrière nous."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Ah ouais… Pardon, tout le monde ! J'ai rien dit, le capitaine est très gentil !"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "J'ai honte. J'ai vraiment honte."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Allez, je t'offre le pop-corn. Un grand, pour me faire pardonner."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "annoyed",
+     "Un très grand. Et tu dis plus un mot jusqu'à la fin."
+    ]
+   ]
+  }
+ }
+}

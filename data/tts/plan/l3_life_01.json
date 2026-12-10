@@ -1,0 +1,120 @@
+{
+ "ep": "l3_life_01",
+ "cast": {
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour, asseyez-vous. Alors, dites-moi, où avez-vous mal ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Bonjour. J'ai une dent qui me fait mal depuis trois jours."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "De quel côté ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "En bas, à droite. La douleur ne cesse jamais, même la nuit."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Très bien. Ouvrez la bouche. N'ayez pas peur, je m'approche juste pour regarder."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Vous êtes sûre ? J'ai un peu peur, pour tout vous dire."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Tout le monde a peur ici, c'est normal. Ah, je vois. Vous avez mangé du pop-corn ces derniers jours ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Euh… oui, au cinéma, il y a trois jours. Pourquoi ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Il y en a un petit bout juste là, sous la dent. Votre dent n'a rien du tout."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "C'est vrai ? Trois jours de douleur pour du pop-corn ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ça arrive très souvent, je vous assure. Voilà, c'est enlevé."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Déjà ? Je n'ai rien senti."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "polite",
+     "Tant mieux. Prenez quand même soin de vos dents, et revenez dans six mois."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Promis. Et la prochaine fois, au cinéma, je ne mangerai rien."
+    ]
+   ]
+  }
+ }
+}

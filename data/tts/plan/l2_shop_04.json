@@ -1,0 +1,104 @@
+{
+ "ep": "l2_shop_04",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bon, aide-moi. Je cherche un cadeau de Noël pour quelqu'un."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Pour ton frère ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Non. C'est un secret."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Allez, raconte ! Je dis rien, promis."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Non non. Dis-moi seulement, tu préfères ce sac ou ce livre de voyage ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Moi ? Le livre, sûrement. Mais c'est pas pour moi, hein ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Euh… non. C'est pour un copain. Un garçon qui te ressemble beaucoup."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Hugo. Tu mens très mal, tu sais."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Bon, d'accord, c'est pour toi. Voilà, t'as gagné, y a plus de surprise."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Mais si ! Je vais tout oublier, promis."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Puisque t'es là, tu peux aussi le payer, non ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Bien essayé. Je t'attends dehors."
+    ]
+   ]
+  }
+ }
+}

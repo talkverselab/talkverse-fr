@@ -1,0 +1,136 @@
+{
+ "ep": "l3_friends_01",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bon, on regarde quoi ce soir ? J'ai une série super intéressante."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ça parle de quoi ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "C'est un commandant de police qui cherche un tueur. Y a de la drogue, du fric, des avocats bizarres…"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Encore une histoire de flics, avec des combats partout ? T'en as pas marre ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Non, cette fois, c'est différent, je t'assure. J'ai regardé la saison entière en deux jours."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Sérieux ? Moi, je dors toujours avant la moitié."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Pas avec celle-là. Dès le début, tu veux savoir qui est le coupable."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Bon, d'accord. Mais tu me dis rien, hein ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Promis. De toute façon, tu vas jamais croire que c'est sa femme."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shout",
+     "Hugo ! Tu viens de me dire qui c'est !"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Pardon ! Non mais c'était une blague, c'est pas elle."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "annoyed",
+     "Tu te fiches de moi ? Je te crois plus du tout."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Allez, fais pas la tête. On peut regarder autre chose."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Non non, on regarde ça. Je veux voir si tu dis la vérité."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Et si c'est vraiment elle, tu me pardonnes ?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jamais."
+    ]
+   ]
+  }
+ }
+}

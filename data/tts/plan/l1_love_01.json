@@ -1,0 +1,81 @@
+{
+ "ep": "l1_love_01",
+ "cast": {
+  "B": "lea",
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Vous voulez autre chose ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Non merci. J'attends quelqu'un."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Salut ! Me voilà !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Léa, t'as vu l'heure ? Je t'attends depuis une heure !"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Je sais, désolée. J'ai perdu mon téléphone chez moi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Encore ? Tu le perds tout le temps !"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Oui, mais je suis venue très vite. Juste pour te voir."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Bon, ça va. Mais c'est toi qui paies !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Ok, ok ! On prend quoi ?"
+    ]
+   ]
+  }
+ }
+}

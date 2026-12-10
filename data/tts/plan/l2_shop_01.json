@@ -1,0 +1,112 @@
+{
+ "ep": "l2_shop_01",
+ "cast": {
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Et voilà pour vous, le poisson du jour. Bon appétit !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Pardon, mais je n'ai pas choisi le poisson. J'ai pris le poulet."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Ah bon ? Pourtant j'ai écrit poisson pour cette table."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Non, le poulet."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Oh, excusez-moi. C'est sûrement pour la dame à côté. Je vais le ramener."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Attendez. Ça va prendre combien de temps, le poulet ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Un bon quart d'heure. On a beaucoup de clients ce soir."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Un quart d'heure ? J'ai trop faim, moi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Je comprends. Je peux vous offrir un verre pour attendre."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Non, laissez. Il a l'air très bon, ce poisson, en fait."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Vous le gardez, alors ? C'est un bon choix, vraiment."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Je le garde. Mais le verre, je ne le refuse pas."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Très bien, je vous l'apporte tout de suite."
+    ]
+   ]
+  }
+ }
+}

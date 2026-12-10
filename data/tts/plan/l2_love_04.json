@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_04",
+ "cast": {
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Oh, pardon. Vous vouliez le journal ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Non non, je vous en prie, prenez-le. Je peux très bien le lire après vous."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Merci. En fait, je cherche juste une page. Celle sur les pays où il fait bon vivre."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ah oui ? Et dans lequel on est le plus heureux, cette année ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Aucune idée. C'est pour ça que je cherche."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "À mon avis, ce n'est pas ici. Les gens ne se parlent jamais."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Et nous, alors ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "C'est vrai. Vous êtes la première personne que j'ai rencontrée ici."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Alors je pose le journal entre nous. On peut le lire à deux."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Bonne idée. Mais on peut se dire tu, peut-être ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Si tu veux. Tu viens ici chaque matin ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Presque. Mais à partir de demain, chaque matin, c'est sûr."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_travel_09",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ce soir, à l'hôtel, on regarde le film sur la guerre ? Celui avec l'histoire d'amour."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ouais, si tu veux. Il est bien ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Trop bien ! Elle arrive à le sauver à la fin, tu vas pleurer."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shout",
+     "Léa !"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Tu viens de me dire la fin !"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Mais non. Je t'ai pas dit qu'il était blessé, ni qu'elle lui cachait la vérité."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Maintenant, si. Tu me fais ça à chaque fois !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Pardon… Parfois je parle trop vite. Mais y a tant de choses que tu sais pas !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Comme quoi ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Comme… non. Je dis plus rien."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Trop tard. Ce soir, je suis libre de choisir : un film que t'as jamais vu."
+    ]
+   ]
+  }
+ }
+}

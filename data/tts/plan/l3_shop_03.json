@@ -1,0 +1,136 @@
+{
+ "ep": "l3_shop_03",
+ "cast": {
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bonjour ! Vous cherchez quelque chose ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour. Oui, une crème pour les mains. J'ai la peau très sèche en ce moment."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Montrez-moi. Ah oui, surtout au bout des doigts. C'est le froid."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "C'est ça. Vous avez quelque chose de simple ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "J'ai mieux que simple. Celle-ci est très riche, et elle sent la rose. Vos mains ont mérité ça."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Elle est jolie. C'est combien ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Cent euros."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Cent euros ? Pour mes doigts ? Je ne suis pas si riche !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Je comprends. Alors prenez celui-ci, pour le bain. Il est à moitié prix cette semaine, profitez-en."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Mais je cherche une crème, pas un bain. Et celle-là, tout en bas ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Celle-là ? C'est la plus simple. Elle marche bien, mais elle ne sent rien."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Parfait. Mes mains n'ont pas besoin de sentir la rose."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Comme vous voulez. Mais essayez quand même la première, juste un peu. C'est offert."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Bon... C'est vrai qu'elle est douce."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Vous voyez ! Alors, laquelle je vous mets ?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "La simple. Mais je reviens demain, pour essayer encore un peu."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "l2_travel_01",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "C'est pas vrai… On a manqué l'avion."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "De quatre minutes ! Mais attends, j'ai une idée."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Laquelle ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Le bateau ! Y en a un ce soir, et on arrive demain matin."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Le bateau ? Je déteste ça. Je suis malade quand ça bouge."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Mais c'est mon rêve, une nuit en mer ! Et c'est pas dangereux."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Je sais. Mais ça vaut pas la peine, pour une nuit sans dormir."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Tu vas dormir, je te dis. La mer est super calme ce soir."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "T'en es certaine ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Absolument. Et le prochain avion, c'est dans trois jours."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Trois jours ? Bon, d'accord pour le bateau."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Super ! Grâce à moi, tu vas voir la mer la nuit."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Grâce à toi, je vais surtout voir les toilettes."
+    ]
+   ]
+  }
+ }
+}

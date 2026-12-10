@@ -1,0 +1,112 @@
+{
+ "ep": "l2_love_03",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Qu'est-ce qu'il fait froid ! J'ai du mal à respirer."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Toi, t'as toujours froid. T'as qu'à me suivre, je connais un chemin."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Attends, c'est pas par là. Chez toi, on tourne à droite."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Je sais. Mais cette rue est plus jolie."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Plus jolie et surtout plus longue. Presque le double."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Et alors ? Tu veux déjà rentrer ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Non, pas du tout. J'aime me coucher tard, en général."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Parfait. Parce que j'ai menti, tout à l'heure."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Menti ? Sur quoi ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Cette rue est pas plus jolie. Elle est simplement plus longue."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Ah. Donc tu voulais rester plus longtemps avec moi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "J'ai pas dit ça. C'est toi qui l'as dit."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors on fait encore un tour ? J'ai plus froid du tout."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "ep": "l3_travel_04",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Voilà, bienvenue dans mon quartier ! Le plus beau de la planète."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Théo, je voulais voir la ville, pas ta rue."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Mais c'est ici, la vraie ville ! Là-bas, y a que des gens qui font des photos."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Justement. Moi aussi, je veux faire des photos."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Plus tard. D'abord, goûte ce pain. Il est encore chaud, tout frais."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Bon, si tu veux. Ouais, pas mal. Pas mal du tout."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Et là, c'est la place où mes parents se sont embrassés la première fois."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Une rencontre un soir de fête, sous la pluie. Mon père la raconte encore à chaque repas."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "J'adore. Et ce petit café, là, avec les chats devant la porte ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Ça, c'est le bonheur. On s'assoit, on regarde les gens, on fait rien."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "On peut rester un peu ? Juste une heure."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Une heure ? Et ta ville, tes photos ?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Elle a pas bougé depuis des siècles, la ville. Elle peut attendre demain."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "T'es déjà du quartier, toi."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "ep": "l3_life_05",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour madame. Je peux vous parler deux minutes ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bien sûr. Un souci qui concerne l'appartement ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Pas vraiment. C'est à propos de la cour. Tous les matins, vers six heures, quelqu'un chante."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Ah bon ? Et ça vous dérange ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Un peu, oui. Ma chambre donne sur la cour, et le chant me réveille. Je ne dors plus."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Je vois. Et il chante bien, au moins ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Honnêtement ? Non. Il y met toute son âme, mais il n'a aucun don."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Aucun don…"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Vous savez qui c'est ? J'aimerais prendre contact avec lui, gentiment. Il faut que ça cesse."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "stiff",
+     "Oui, je sais qui c'est. C'est moi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Pardon ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "annoyed",
+     "Je chante en nettoyant la cour. Ça fait trente ans, et personne ne m'a jamais rien dit."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Oh. Excusez-moi, je ne savais pas. Ce n'est pas si mal, en fait."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Trop tard. Mais je vous respecte, vous êtes honnête, vous. Demain, je commencerai à sept heures."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "shy",
+     "Sept heures et demie ?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "N'exagérez pas."
+    ]
+   ]
+  }
+ }
+}

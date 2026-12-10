@@ -1,0 +1,104 @@
+{
+ "ep": "l2_life_01",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Théo, la vaisselle est là depuis trois jours. Y a plus rien de propre."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Je sais, je sais. Je la fais ce soir."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "T'as dit ça hier. Et avant-hier aussi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Mais je bosse tôt en ce moment, c'est dur !"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Moi aussi je bosse. Et j'enlève quand même mes affaires de la table."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Oh, ça va. C'est pas la fin du monde."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ah oui ? Regarde la cuisine."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Bon, un point pour toi. Mais puisque ça te dérange autant, fais-la, toi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Je rigole ! Je la fais maintenant. Mais toi, tu sors les poubelles."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ça marche. Et demain, on continue comme ça ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Demain, on mange dehors. Comme ça, pas de vaisselle."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_life_05",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Bon. Tu tiens bien le volant, et tu pars tout doucement."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Comme ça ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Attention ! La voiture blanche !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Je l'ai vue, Camille. Elle est très loin."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Pardon. C'est la voiture de mes parents. S'il lui arrive quelque chose, je suis morte."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Reste tranquille. Je conduis pas si mal, non ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Non, c'est vrai… Attention, attention, le feu !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Il est vert ! Si tu cries encore, j'arrête la voiture et on va marcher."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "D'accord, d'accord. Je dis plus rien. Promis."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Merci. Alors, je vais où maintenant ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "À droite. Non, à gauche ! Trop tard. Bon, on retourne là-bas et on reprend."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Tu sais quoi ? T'as de la chance que je t'aime bien."
+    ]
+   ]
+  }
+ }
+}

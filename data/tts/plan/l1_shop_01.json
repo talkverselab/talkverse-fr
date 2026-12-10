@@ -1,0 +1,89 @@
+{
+ "ep": "l1_shop_01",
+ "cast": {
+  "B": "camille",
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Et pour vous ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour ! Je voudrais un croissant, s'il vous plaît."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Très bien. C'est mon dernier croissant."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Le dernier ? Alors il est pour moi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Pourquoi toi ? J'ai demandé avant !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Oui, mais moi, j'ai vraiment faim."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Moi aussi ! Bon. Un peu pour toi, un peu pour moi ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Ça marche. Mais moi, je prends un peu plus."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Voilà votre croissant. Et un petit truc en plus, pour vous deux."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Merci ! Le truc en plus, il est pour moi."
+    ]
+   ]
+  }
+ }
+}

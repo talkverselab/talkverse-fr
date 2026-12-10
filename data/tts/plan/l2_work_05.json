@@ -1,0 +1,112 @@
+{
+ "ep": "l2_work_05",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Théo, s'il te plaît. Tu peux parler moins fort ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Pardon, c'était un coup de fil important."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Quatre appels depuis ce matin ! Avec tes cris et tes rires, je souffre, moi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Mes cris ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tout le monde t'entend, ici. Regarde autour de toi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Bon, d'accord. Tu veux la paix, c'est ça ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Juste un peu de silence. J'ai tellement de boulot."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors je te propose un truc. Y a un endroit super calme, juste à côté."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Le petit bureau ? Y a toujours quelqu'un qui dort là-bas."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Pas aujourd'hui. Je vais y passer mes appels, moi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ? Tu ferais ça pour moi ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Évidemment. Et là-bas, personne me dit de me taire."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Ferme bien la porte, surtout."
+    ]
+   ]
+  }
+ }
+}

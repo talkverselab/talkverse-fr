@@ -1,0 +1,128 @@
+{
+ "ep": "l3_hobby_03",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Attention, le monstre arrive par la gauche ! Reste bien derrière moi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Je fais quoi, moi ? J'attaque ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Non ! Tu bouges pas. Tu gardes ta position et tu me laisses faire, d'accord ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "C'est nul, je veux attaquer aussi. Je sers à rien, derrière toi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "{name}, il te reste presque plus de vie. Si t'y vas, tu tiens pas deux secondes."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Et la bombe ? J'ai une grosse bombe, là, regarde."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Surtout pas la bombe ! Pas ici, on est trop proches du mur !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Trop tard."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Je l'ai déjà lancée. Elle est partie toute seule."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Mais c'est pas vrai ! On est morts tous les deux ! Une heure de jeu pour rien !"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Peut-être, mais le monstre est mort aussi, non ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Attends… oui. Niveau terminé. On a gagné ?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Tu vois ? Je retire ce que j'ai dit, ce jeu est génial."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "tsukkomi",
+     "T'es un danger, toi. Bon, on recommence, et cette fois tu touches à rien."
+    ]
+   ]
+  }
+ }
+}

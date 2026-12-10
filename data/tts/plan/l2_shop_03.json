@@ -1,0 +1,104 @@
+{
+ "ep": "l2_shop_03",
+ "cast": {
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Oh non ! Excusez-moi, madame, j'ai cassé un verre."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shout",
+     "Ne bougez pas ! Il y a des bouts de verre partout."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Pardon, vraiment. Je l'ai seulement touché, et il est tombé."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Ça arrive. Restez là, je m'en occupe."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Il coûtait combien ? Je vais le payer, bien sûr."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Trente euros. C'était le dernier, en plus."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Trente euros, pour un seul verre ? Ça fait une somme…"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Je sais. Mais c'est pareil pour tous les clients."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Bon, d'accord."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Attendez… Regardez ce bout, là. Il était déjà cassé avant, ce verre."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Ah bon ? Donc ce n'est pas ma faute ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Non, vous ne payez rien. Un pardon, ça suffit. Mais ne touchez plus à rien !"
+    ]
+   ]
+  }
+ }
+}

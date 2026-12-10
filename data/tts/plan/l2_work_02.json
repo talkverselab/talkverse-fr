@@ -1,0 +1,104 @@
+{
+ "ep": "l2_work_02",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour madame, excusez-moi de vous déranger si tôt."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Vous ne me dérangez pas. Qu'est-ce qui se passe ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Je suis malade depuis hier soir. Je voulais vous prévenir, je ne peux pas venir aujourd'hui."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Vous avez vu un médecin ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Pas encore, j'y vais à quatre heures. Je vous rappelle juste après, c'est certain."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Ce n'est pas la peine. La santé d'abord, le projet peut attendre."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Je vous remercie. Mais… vous avez une drôle de voix, vous aussi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Ça s'entend tellement ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Un peu, oui."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Je suis dans mon lit, dans le même état que vous."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Alors personne ne répond au bureau, ce matin ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Personne, sauf le chef. Surtout, ne lui dites rien !"
+    ]
+   ]
+  }
+ }
+}

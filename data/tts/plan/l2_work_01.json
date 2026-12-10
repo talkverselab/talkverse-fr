@@ -1,0 +1,96 @@
+{
+ "ep": "l2_work_01",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Tu fais quoi encore au bureau ? Il est six heures !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Le chef vient de me donner un nouveau projet. Il le veut pour lundi matin."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Ouais. Tout faire en deux jours, c'est complètement impossible."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Justement, j'ai une idée. Je reste avec toi ce soir, et on finit ça à deux."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Toi ? Tu détestes rester tard. T'as envie de quoi, au juste ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "De rien ! Bon… samedi, ma sœur se marie."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Et alors ? C'est quoi le rapport ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Et lundi, après le mariage, je serai pas en état de travailler. Tu prends mes appels ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Je comprends mieux ! OK, mais c'est toi qui vas payer le dîner."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ça marche. Allez, au boulot !"
+    ]
+   ]
+  }
+ }
+}

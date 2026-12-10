@@ -1,0 +1,112 @@
+{
+ "ep": "l2_travel_05",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Ça sent tellement bon ici ! On dîne là, non ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Attends, je regarde leurs prix… C'est cher, quand même."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Et alors ? C'est notre dernier soir dans cette ville. On va pas manger un sandwich !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "D'accord. Mais ils prennent pas la carte, ici. Que les espèces."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "C'est grave ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Oui ! J'ai plus d'argent sur moi. J'ai tout donné pour le bateau, ce matin."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Pauvre {name} ! Bon, je t'offre le dîner."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ? T'es sûre ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Oui. Et à boire aussi. Mais au retour, c'est toi qui paies tout."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Tout ? Ça veut dire quoi, tout ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "On verra. Allez, on entre !"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "sad",
+     "En fait, un sandwich, c'était pas mal non plus."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Trop tard. Allez, santé !"
+    ]
+   ]
+  }
+ }
+}

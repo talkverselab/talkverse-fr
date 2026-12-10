@@ -1,0 +1,112 @@
+{
+ "ep": "l2_friends_02",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Dis donc, pourquoi ma sœur t'appelle tous les soirs ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Ta sœur ? Euh… pour rien. Elle voulait simplement un avis."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Un avis sur quoi ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Sur… un téléphone. Elle veut en acheter un."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Arrête, tu sais pas mentir. J'ai vu plusieurs messages par erreur."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Par erreur ? Sérieux ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Bon, presque. Son téléphone était posé sur la table, c'est pas ma faute."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Alors tu as tout découvert. La soirée de samedi, le lieu, tout ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Une fête ? Je savais rien, ni le jour ni le lieu ! J'ai lu « ne lui dis rien »."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Oh non. Je viens de tout te dire, là."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Ouais. Et moi qui imaginais un truc grave !"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Surtout, fais comme si tu savais rien, samedi."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "T'inquiète. Samedi, je crie très fort, et tout le monde me croit."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "ep": "l1_life_03",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Tu peux arrêter ta musique ? J'essaie de travailler."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Quoi ? J'entends rien !"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Voilà, c'est ça, le problème !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Mais j'en ai besoin ! Sans musique, c'est pas une vie."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Et moi, j'ai besoin de finir ça avant demain."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Ok, ok. Je mets moins fort."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Merci."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "C'est bon, là ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Très bien. Attends… c'est quoi, cette musique ? J'aime bien !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Tu vois ! Viens écouter, tu finis après."
+    ]
+   ]
+  }
+ }
+}

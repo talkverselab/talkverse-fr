@@ -1,0 +1,80 @@
+{
+ "ep": "l1_meet_03",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Attends ! C'est moi, Léa !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Moi ? On se connaît ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Mais oui ! On s'est vus chez Théo, l'an dernier. Non ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Je crois pas. Je connais aucun Théo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Non ? Désolée ! Je cherche un ami, et il est comme toi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Comme moi ? Il est beau, alors."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Pas mal, oui. Mais toi, t'es mieux… J'ai rien dit !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Si, si, j'ai entendu. Et ton ami, tu le cherches encore ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Quel ami ?"
+    ]
+   ]
+  }
+ }
+}

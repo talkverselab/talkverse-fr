@@ -1,0 +1,120 @@
+{
+ "ep": "l3_work_03",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, j'ai un truc à te dire. Je quitte mon boulot."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Quoi ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Je veux changer de métier. Dix ans dans un bureau, ça suffit. J'ai besoin de liberté."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Et tu vas faire quoi, exactement ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Ouvrir un petit café, dans mon quartier. J'adore faire la cuisine, tu le sais bien."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Camille, tu adores manger. C'est pas pareil."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Très drôle. Je suis sérieuse ! Ici, j'ai toute la charge de l'équipe et personne me dit merci."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Je comprends. C'est pas mon rôle de te faire peur, mais un café, c'est se lever à cinq heures, même le dimanche."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Je préfère ça plutôt que de regretter toute ma vie. Le bonheur, c'est pas juste de l'argent."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "D'accord, d'accord. Et ton chef, il a dit quoi ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Rien encore. Je lui parle demain matin… enfin, je crois."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Tu crois ? La semaine dernière, c'était déjà demain."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Bon, d'accord, j'ai un peu peur. Tu viens avec moi ?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Hors de question. Par contre, le premier café, il est pour moi."
+    ]
+   ]
+  }
+ }
+}

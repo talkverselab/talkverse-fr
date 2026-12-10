@@ -1,0 +1,112 @@
+{
+ "ep": "l2_travel_10",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Bienvenue, qu'il disait ! Tu parles. Regarde la salle de bain."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Elle est un peu sale, ouais."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Un peu ? Y a des cheveux partout ! Et la porte reste ouverte, elle ferme pas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "C'est juste pour deux nuits, Camille."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Non. J'envoie un message au propriétaire. Il va nous expliquer ça."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Il est une heure du matin. Il dort."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Et alors ? Nous, on peut pas dormir."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Moi, si. J'ai conduit toute la journée, je veux juste me reposer."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Trop facile. Et demain, tu vas dire que t'as mal dormi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Bon, envoie ton message. Mais sois gentille."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Trop tard, c'est parti. Oh… il répond déjà."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Il dit quoi ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Qu'il monte régler ça tout de suite. Il vit juste en bas."
+    ]
+   ]
+  }
+ }
+}

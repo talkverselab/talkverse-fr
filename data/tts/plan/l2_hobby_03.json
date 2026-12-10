@@ -1,0 +1,112 @@
+{
+ "ep": "l2_hobby_03",
+ "cast": {
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour. Excusez-moi, vous vendez cet appareil photo ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Bien sûr, tout est à vendre ici. Lequel ? Le noir ou le petit ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Le petit. Il est ancien, non ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Très ancien. C'est un appareil allemand, il a presque mon âge."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Il marche encore ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Il marche très bien. Je m'en suis servi tout l'été."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Vous le vendez combien ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Soixante euros. À ce prix-là, c'est presque un cadeau."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Soixante ? Je n'ai pas un million, moi. Quarante, ça irait ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shout",
+     "Quarante ? Pas moyen ! Cinquante, et je vous donne le sac avec."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Laissez-moi réfléchir. Quarante-cinq ? Il manque une pièce, là, regardez."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Vous avez l'œil, dites donc. Bon, quarante-cinq, mais c'est mon dernier prix."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Ça marche. De toute façon, je n'avais que quarante-cinq euros sur moi."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "l2_work_06",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Théo, t'es prêt pour demain ? On parle de la guerre à dix heures."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Presque."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Presque ? Ta partie, c'est la lettre du colonel. Tu l'as lue, au moins ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Pas encore. Mais je vais tout expliquer sans papier, c'est plus vivant."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Sans papier ? Tu sais même pas pourquoi il écrit cette lettre !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Si. Il écrit à sa femme parce que la guerre est bientôt finie."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Non ! Il lui dit la vérité : il va pas rentrer."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Ah ouais… C'est pas la même histoire, du coup."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Ça fait une semaine que je t'ai tout envoyé !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Je sais. Je lis tout ce soir, promis."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Ce soir, tu sors avec Hugo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Bon, alors tu fais ma partie, et moi je tiens la lettre. Ça marche ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tu tiens la lettre… D'accord. Mais dans le bon sens, s'il te plaît."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_shop_02",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors, cette veste ? Elle me va bien, non ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Euh… Tu veux vraiment mon avis ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Vas-y."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Enlève-la. Tout de suite. Elle a une forme bizarre, on dirait un sac."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "T'es dure ! Moi je la trouve géniale."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Et la couleur, c'est encore pire. Tu vas vraiment porter ça au bureau ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Pourquoi pas ? Ça fait jeune."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Ça fait surtout peur. Mon conseil, prends la noire, elle est plus simple."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "La noire, tout le monde a la même. J'ai décidé, je prends celle-là."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Bon, c'est toi qui choisis. Mais je marche pas à côté de toi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Attends, je regarde le prix… Ah oui, quand même."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Tu vois. Même le prix est d'accord avec moi."
+    ]
+   ]
+  }
+ }
+}

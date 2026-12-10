@@ -1,0 +1,88 @@
+{
+ "ep": "l1_travel_03",
+ "cast": {
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonsoir. Est-ce que je peux changer de chambre, s'il vous plaît ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Qu'est-ce qui se passe ? Il y a un problème ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Elle ne me plaît pas. C'est vraiment trop petit."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Désolée. Il me reste une chambre plus grande."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Très bien, je la prends !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Mais c'est deux fois plus pour la nuit."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Deux fois ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Oui. C'est une chambre toute nouvelle, et on voit la mer."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Bon. La petite chambre me plaît déjà beaucoup mieux."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Je vois. Bonne nuit !"
+    ]
+   ]
+  }
+ }
+}

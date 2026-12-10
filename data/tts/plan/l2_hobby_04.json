@@ -1,0 +1,112 @@
+{
+ "ep": "l2_hobby_04",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bon, c'est simple. Tu tires sur les vaisseaux rouges, pas sur les bleus."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Rouges, compris. Et le gros, juste en face ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Celui-là, non ! C'est notre camp !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Trop tard."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Tu viens de détruire notre camp. En une minute. Personne n'a jamais fait ça."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Il était pas bleu, il était presque vert !"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Peu importe la couleur, y avait notre nom écrit dessus !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Bon, encore une fois. Je reste derrière toi, sur la même ligne."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Voilà. La voie est libre, avance doucement... Mais pourquoi tu tires ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Y avait un truc qui bougeait devant moi !"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "C'était moi ! Tu m'as tiré dans le dos !"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Pardon. Regarde le bon côté : je tire de mieux en mieux."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "annoyed",
+     "Donne-moi cette manette."
+    ]
+   ]
+  }
+ }
+}

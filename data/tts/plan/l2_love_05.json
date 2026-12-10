@@ -1,0 +1,112 @@
+{
+ "ep": "l2_love_05",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "T'as vu la fin ? Le flic qui est amoureux de la fille qu'il surveille !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Attends, quoi ? J'en suis au début de la saison deux !"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Ah. Pardon."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Léa... Il est amoureux d'elle ? Mais c'est elle qui a mis son frère en prison !"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Exactement ! C'est ça qui est beau. Bon, j'arrête, je dis plus rien."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Merci."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Juste une chose : le baiser sous la pluie, tu vas adorer."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Quel baiser ? Arrête ! Tu fais ça à chaque fois !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Pardon, pardon ! C'est plus fort que moi, j'adore ce genre d'histoires."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Alors on regarde la suite ensemble, ce soir. Comme ça, tu peux plus rien me cacher."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Toute la saison ? Avec moi ? C'est un rendez-vous, ça ?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Ça dépend. Tu te tais pendant le baiser ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Promis. Enfin... j'essaie."
+    ]
+   ]
+  }
+ }
+}

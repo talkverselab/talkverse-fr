@@ -1,0 +1,89 @@
+{
+ "ep": "l1_shop_04",
+ "cast": {
+  "B": "theo",
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Elle est bien, cette veste, non ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Pas vraiment, non."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Pourquoi ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Elle est trop petite. C'est pour un enfant, ça !"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Tu vas arrêter, oui ? Bon, et l'autre, là ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "C'est mieux. Un peu. Mais t'as vu le prix ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Quoi ? C'est quoi, ce prix ? Ils sont fous !"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Bonjour ! Vous cherchez quelque chose ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Oui, oui… On cherche la porte."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Elle est par là. Viens, on sort vite !"
+    ]
+   ]
+  }
+ }
+}

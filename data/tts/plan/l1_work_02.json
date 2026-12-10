@@ -1,0 +1,88 @@
+{
+ "ep": "l1_work_02",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "{name}, t'as un moment ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Pour toi ? Non."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Je dois finir ce truc pour demain. Sans toi, je peux pas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Encore ? T'as déjà dit ça la dernière fois."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Oui, mais là, j'ai un vrai problème."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Bon. On fait ça quand ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Ce soir. Et peut-être un peu cette nuit."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Cette nuit ? T'es folle ou quoi ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Allez. Demain, c'est moi qui te donne un coup de main."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Ouais, ouais. Tu dis toujours ça."
+    ]
+   ]
+  }
+ }
+}

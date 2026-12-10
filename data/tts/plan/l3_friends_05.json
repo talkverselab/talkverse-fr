@@ -1,0 +1,128 @@
+{
+ "ep": "l3_friends_05",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Tiens ! Tu te souviens encore de moi ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Oh, Camille. Ça fait que deux semaines."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Trois. Depuis que t'as une copine, plus de nouvelles. Aucun contact."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "C'est pas vrai, je t'ai écrit la semaine dernière."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Un pouce. Tu m'as envoyé un pouce."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Bon, c'est vrai, j'ai pas assuré. Mais c'est le début, on passe tout notre temps ensemble."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Je vois ça. Écoute, ta relation me concerne pas, et je suis contente pour toi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Mais ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Mais tu me manques, voilà. Je veux pas te priver d'elle, je veux juste un café de temps en temps."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "T'es en colère ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Non. Un peu. Samedi, j'ai fêté mon nouveau boulot toute seule."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Oh non, ton boulot… J'ai complètement oublié. J'ai honte."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Ouais, t'es coupable. Mais tu peux encore te faire pardonner."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Samedi soir, toi, moi, et le meilleur restaurant du centre. C'est moi qui invite."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Ça marche. Et viens avec ta copine, je veux voir qui a pris ma place."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "ep": "l3_shop_05",
+ "cast": {
+  "C": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bonsoir. Vous avez réservé ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Bonsoir. Oui, une table pour deux, à sept heures. Au nom de {name}."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Voyons... Je ne vous trouve pas sur la liste de ce soir."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "C'est étrange. J'ai appelé hier, pourtant."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Ah, voilà. Sept heures, deux personnes... mais demain soir."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Demain ?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Oui, demain. C'est écrit là, regardez."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Non, non, c'est impossible. Demain, je serai dans l'avion. C'est mon dernier soir de vacances !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Je suis désolé, mais ce soir, tout est plein. Même un ministre devrait attendre."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "S'il vous plaît. Je rêve de ce dîner depuis une semaine. Je ne peux pas rater ça."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Bon. Une table va probablement se libérer vers neuf heures. Mais il faut être patient."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Neuf heures ? Je vais mourir de faim avant."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors attendez au bar. Rien ne vous empêche de commencer là-bas, avec un verre et du pain."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Au bar... Bon, ça me va. Mon ami arrive, il va me tenir compagnie."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "polite",
+     "Parfait. Et pour demain soir, je libère votre table ?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Oui. Enfin, non, gardez-la ! Si mon avion part sans moi, je reviens."
+    ]
+   ]
+  }
+ }
+}

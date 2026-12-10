@@ -1,0 +1,104 @@
+{
+ "ep": "l2_work_08",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "T'as vu la nouvelle loi ? Franchement, c'est bête."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Ah non. On parle pas de politique au travail."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Pourquoi ? On est libres de discuter, non ?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Parce que la dernière fois, tu m'as plus parlé pendant deux jours."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Normal. Tu m'as traitée d'enfant !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "J'ai dit que t'écoutais pas. C'est pas pareil."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Je t'écoute, là. Vas-y, dis-moi la vérité : t'es pour ou contre ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Contre."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ? Moi aussi !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Attends… On est d'accord ? Pour une fois ?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Ouais. C'est un peu triste, non ? J'avais plein de choses à te dire."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "T'inquiète. Je te donne ma parole : demain, on sera pas d'accord."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "l2_travel_04",
+ "cast": {
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Voici la chambre du roi. Ce lit est très vieux, il a quatre cents ans."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Incroyable. Il est encore en bon état."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Oui, car il faut le protéger jour et nuit."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Le roi dormait vraiment ici ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Oui, avec quatre gardes autour de lui. Excusez-moi… vous faites quoi, là ?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Rien ! Je m'assieds juste un instant."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Sur le lit du roi ? Levez-vous, s'il vous plaît. C'est absolument interdit."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Pardon, pardon !"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Il y a un papier, juste devant vous."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Je l'ai vu… mais trop tard."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Bon. Pour cette fois, je n'appelle pas le garde. Mais la visite continue debout, Votre Majesté."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Très drôle. Et le roi, il avait le droit de s'asseoir, lui ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Évidemment. Ici, c'était lui le chef."
+    ]
+   ]
+  }
+ }
+}

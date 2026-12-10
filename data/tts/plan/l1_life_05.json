@@ -1,0 +1,88 @@
+{
+ "ep": "l1_life_05",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Voilà, c'est le jour. Je pars."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Déjà ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Oui. Le train est dans une heure."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "La maison va être trop grande sans toi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "C'est une nouvelle vie, tu sais. J'ai un peu peur."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Toi, peur ? Tu vas te faire des amis le premier jour !"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Peut-être. Mais personne comme toi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Bon. Et tu vas revenir me voir quand ?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Dans deux jours. J'ai encore tous mes trucs ici !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Deux jours ? Bon, alors pars vite !"
+    ]
+   ]
+  }
+ }
+}

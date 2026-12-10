@@ -1,0 +1,88 @@
+{
+ "ep": "l1_life_04",
+ "cast": {
+  "B": "theo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Il est où, mon gâteau ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Quel gâteau ?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Le dernier. Je l'ai mis là pour ce soir !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Oui, ce gâteau… Il est très bon, vraiment."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Je vais te tuer."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Attends ! Y a pas ton nom sur le gâteau, donc…"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Donc quoi ? Le premier arrivé prend tout ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Désolé. Je t'en trouve un autre demain."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Demain ? Mes amis arrivent dans une heure !"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Ok, ok, j'y vais ! J'en prends deux, un pour moi."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "ep": "l1_travel_02",
+ "cast": {
+  "B": "lea"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Léa, on est déjà passés par ici, non ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Pas du tout, j'en suis sûre."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Si ! Regarde, c'est la même petite porte."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "C'est vrai… Bon, on est un peu perdus."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Un peu ? Il fait nuit, et on est partis sans téléphone !"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Et alors ? La nuit, c'est beau. Et t'es avec moi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "T'es vraiment folle."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Peut-être. Allez, on passe par là."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Pourquoi par là ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Je sais pas. Mais j'entends de la musique."
+    ]
+   ]
+  }
+ }
+}

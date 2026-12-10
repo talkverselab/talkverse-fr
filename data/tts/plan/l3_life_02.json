@@ -1,0 +1,120 @@
+{
+ "ep": "l3_life_02",
+ "cast": {
+  "B": "hugo"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Hugo, c'est quoi, ce camion ? Il est beaucoup trop grand !"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "T'as dit que t'avais beaucoup de cartons, non ? J'ai pris le plus grand."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "J'ai un lit, une table et dix cartons. Pas une maison entière !"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Bon, au moins, tout rentre dedans en une fois."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Et t'es garé complètement de travers. Personne peut passer."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Deux minutes ! On charge vite, et on y va."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "On doit traverser tout le centre pour aller chez moi. Avec ça, à cette heure ?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "T'inquiète, j'ai tout prévu. On a une heure d'avance, et à l'arrivée on aura même le temps de manger."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Voilà, tout est dedans. Pourquoi on part pas ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "J'essaie. Le moteur fait un drôle de bruit."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Sérieux ? Me dis pas qu'on est en panne."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Mais non. Ah… en fait, c'est juste qu'il y a plus d'essence."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "annoyed",
+     "Hugo…"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "La bonne nouvelle, c'est qu'on a une heure d'avance pour pousser."
+    ]
+   ]
+  }
+ }
+}

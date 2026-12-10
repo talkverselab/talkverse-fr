@@ -263,3 +263,5 @@
 - **코드 약속**: 화면 문구는 `tr()`/`trf()`(사전 `lib/core/l10n_dict.dart`, const 불가) · 플랫폼 판단은 `lib/core/platform.dart` 만 · 아래 고정 버튼·목록 바닥에 `bottomInset(context)` · 대상어 문장 칸 이름은 `es`(복제 흔적).
 - **음성학 자료(문법 세션, 12-02)**: M6 `~/talkverse/grammar-anim/phon/`(안내 `phon/data/README.md`) — 언어별 음소 목록(자동 추출·검수 전, 프랑스어 항목은 쓰기 전에 직접 검수), 조음 요점, 입 단면 조음도. 읽기만 하고 필요한 것만 복사. 조음도는 사용 조건이 세트마다 달라 앱에 넣기 전에 그 폴더의 안내를 확인.
 - **출시국 43개국(12-02 확정, uk 전달 12-03) — `~/talkverse/LAUNCH_COUNTRIES.md`**: 첫 출시는 한국 1개국, 중국 본토 제외, 스토어 등록 때 이 43개국만, 인도는 현지 가격. 프랑스어에 걸리는 점: 프랑스·캐나다(퀘벡)는 들어 있고 벨기에·스위스·룩셈부르크·아프리카 프랑스어권은 없음 — 스토어 설명문·등록 문서에 나라를 쓸 때 이 목록대로. 앱 문장·음성은 프랑스 표준 기준 그대로.
+
+- **(2026-12-11 07:45) 새 회화 140편 음성 — 문법 세션이 2060 VoxCPM2 로 돌리는 중**(사용자 문법 창 「VoxCPM 회화 음성 맡아서 스페인어부터 해」, 스페인어 다음 차례; 이 저장소에서는 음성 파일만 건드림). 감정 계획 140편, `plan_from_dialogue.py` 에 조연 공용 목소리 표 `EXTRA`(편에 cast 가 없을 때만; 성별이 이름으로 안 갈리는 Dentiste·Guide·Responsable·Réceptionniste·Fleuriste·Témoin·Prof 는 문법 세션이 정함 — 틀렸으면 편에 cast 를 적고 그 편만 다시), 감정 칸이 빈 14턴은 neutral. `run_all.py` 에 `TTS_ENGINE=vox`·`TTS_EPS`·PAUSE. 작업 폴더 `~/tts_work/fr/run_1211`(go.sh, run.log, done.txt). 끝나면 `data/tts/audio_fr.json` 커밋. 언어감각 10편은 이번에 안 함.

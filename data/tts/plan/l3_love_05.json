@@ -1,0 +1,128 @@
+{
+ "ep": "l3_love_05",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Alors, ce vin, t'en penses quoi ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Il est… vif. Avec une petite note de fruits rouges en fin de bouche."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "C'est exact. Moi, je le trouve un peu vert, mais excellent quand même."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Un peu vert, oui. Exactement."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "{name}, c'est du blanc."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Je sais bien que c'est du blanc ! Les fruits rouges, c'était une image."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Et ta manière de tenir le verre ? On dirait qu'il va t'attaquer."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Bon, ça va. J'y connais rien. J'ai lu trois lignes sur mon téléphone avant de venir."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Sérieux ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "T'as dit que t'adorais le vin ! Je voulais pas avoir l'air bête."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Moi ? J'ai dit ça pour faire bien. En vrai, j'y connais rien non plus."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Mais alors… « un peu vert », ça veut dire quoi ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Aucune idée. Je l'ai entendu dans un film."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "On est terribles, tous les deux."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Un sacré rendez-vous, ouais. Bon, on prend quoi, maintenant ? Moi, j'ai rêvé d'un thé toute la soirée."
+    ]
+   ]
+  }
+ }
+}

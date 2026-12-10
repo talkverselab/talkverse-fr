@@ -1,0 +1,112 @@
+{
+ "ep": "l2_meet_06",
+ "cast": {
+  "B": "camille"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Salut. Toi aussi, tu dois choisir un sujet pour la semaine prochaine ?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Ouais. Je pense à l'histoire du peuple juif en France."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Ah non ! C'est mon sujet, ça. Je l'ai demandé au prof tout à l'heure."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Sérieux ? Et il a dit oui ?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Pas encore. Mais c'est le sujet dont je rêve depuis des mois."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Moi aussi ! Mon grand-père m'en a parlé toute ma vie."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Bon. Sinon, tu peux prendre les présidents. C'est bien aussi, les présidents."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Les présidents ? Non merci. Prends-les, toi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Et maintenant ?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "On le fait à deux. Chacun sa part, et tout le monde est content."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "À deux… Pourquoi pas. Mais c'est moi qui parle en premier."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Ça marche. À propos, tu t'appelles comment ?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Camille. Et je parle beaucoup, je te préviens."
+    ]
+   ]
+  }
+ }
+}

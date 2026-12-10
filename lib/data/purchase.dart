@@ -86,17 +86,28 @@ class Purchase {
     if (ownStream && isAndroid) unawaited(restore(silent: true));
   }
 
-  /// 스토어에서 상품·가격을 받는다. 12초 안에 못 받으면 'failed'(끝없이 기다리지 않음). 결제 화면의 「다시 시도」도 이것.
-  static Future<void> loadProducts() async {
+  /// 스토어에서 상품·가격을 받는다. 모두 합쳐 10초 안에 못 받으면 'failed'(끝없이 기다리지 않음, uk 12-10). 결제 화면의 「다시 시도」도 이것.
+  /// 받는 중에 또 부르면 새로 시작하지 않고 하던 것을 기다린다(겹침 방지).
+  static Future<void>? _loading;
+  static Future<void> loadProducts() => _loading ??= _loadProducts().whenComplete(() => _loading = null);
+
+  static Future<void> _loadProducts() async {
     productsState.value = 'loading';
+    if (!(isIOS || isAndroid)) {
+      productsState.value = 'failed';
+      return;
+    }
     try {
-      if (!await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 6))) {
-        productsState.value = 'failed';
-        return;
-      }
-      final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 12));
-      products.value = {for (final d in r.productDetails) d.id: d};
-      productsState.value = products.value.isEmpty ? 'failed' : 'ok';
+      await (() async {
+        if (!await InAppPurchase.instance.isAvailable()) {
+          productsState.value = 'failed';
+          return;
+        }
+        final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id});
+        products.value = {for (final d in r.productDetails) d.id: d};
+        productsState.value = products.value.isEmpty ? 'failed' : 'ok';
+      })()
+          .timeout(const Duration(seconds: 10));
     } catch (_) {
       productsState.value = 'failed';
     }

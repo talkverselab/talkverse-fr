@@ -5,6 +5,7 @@ import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 import '../core/l10n_account.dart';
 import '../core/theme.dart';
 import '../data/account.dart';
+import '../widgets/legal_links.dart';
 
 /// 로그인 — Talkverse 공용 계정. 서버에 설정된 제공자만 버튼으로 보인다(iOS 는 Apple 네이티브 항상).
 class LoginScreen extends StatefulWidget {
@@ -111,6 +112,9 @@ class _LoginScreenState extends State<LoginScreen> {
                     const SizedBox(height: 10),
                     FilledButton(onPressed: busy != null ? null : _goEmail, child: Text(ta('로그인'))),
                   ],
+                  // 동의 문구 + 이용약관·개인정보처리방침(심사 점검, uk 12-10 공지)
+                  const SizedBox(height: 20),
+                  LegalLinks(lead: ta('로그인하면 이용약관에 동의하고, 개인정보처리방침에 따른 정보(이메일·이름·계정 ID) 수집에 동의하는 것으로 봅니다.')),
                 ],
               ),
             ),

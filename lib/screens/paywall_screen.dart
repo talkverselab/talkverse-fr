@@ -38,6 +38,13 @@ class PaywallScreen extends StatefulWidget {
 class _PaywallScreenState extends State<PaywallScreen> {
   String? _sel; // 미리 고르지 않는다
 
+  @override
+  void initState() {
+    super.initState();
+    // 창을 열 때 상품이 아직 없으면 그때 받기 시작(받는 중이면 겹치지 않고 기다림, 10초 제한 — uk 12-10)
+    if (Purchase.products.value.isEmpty) Purchase.loadProducts();
+  }
+
   String _title(Plan p) => switch ((p.bundle, p.months)) {
         (false, 1) => tr('1개월'),
         (false, 3) => tr('3개월'),

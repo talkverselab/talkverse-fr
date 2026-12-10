@@ -574,18 +574,8 @@ class _MenuTile extends StatelessWidget {
               TileBadge(text: item.badge, size: 44, color: item.color),
               const SizedBox(height: 8),
               // 이름이 긴 언어(영어 등)에서 두 줄이 되어도 칸(높이 150)을 넘지 않게 줄 수를 묶는다
-              Text(
-                item.label,
-                textAlign: TextAlign.center,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
-                  fontSize: 13,
-                  height: 1.15,
-                  fontWeight: FontWeight.w600,
-                  color: AppColors.tinta,
-                ),
-              ),
+              // 칸 폭보다 긴 낱말(Pronunciation·Klippenwörter 등)은 낱말 중간에서 끊지 않고 글자를 줄인다(uk 12-10)
+              _WordFitText(item.label),
               const SizedBox(height: 2),
               Flexible(child: Text(
                 item.soon ? tr('준비 중') : item.sub,
@@ -601,6 +591,29 @@ class _MenuTile extends StatelessWidget {
       ),
     );
   }
+}
+
+/// 타일 이름 — 두 줄까지, 가장 긴 낱말 하나가 칸 폭에 들어가도록 글자 크기를 줄인다(최소 9).
+class _WordFitText extends StatelessWidget {
+  final String text;
+  const _WordFitText(this.text);
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(builder: (context, c) {
+        const base = TextStyle(fontSize: 13, height: 1.15, fontWeight: FontWeight.w600, color: AppColors.tinta);
+        var size = 13.0;
+        if (c.maxWidth.isFinite) {
+          final scaler = MediaQuery.textScalerOf(context);
+          var widest = 0.0;
+          for (final w in text.split(RegExp(r'\s+'))) {
+            if (w.isEmpty) continue;
+            final tp = TextPainter(text: TextSpan(text: w, style: base), textDirection: TextDirection.ltr, textScaler: scaler)..layout();
+            if (tp.width > widest) widest = tp.width;
+          }
+          if (widest > c.maxWidth) size = (13 * c.maxWidth / widest * 0.98).clamp(9.0, 13.0);
+        }
+        return Text(text, textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis, style: base.copyWith(fontSize: size));
+      });
 }
 
 class _ComingSoon extends StatelessWidget {

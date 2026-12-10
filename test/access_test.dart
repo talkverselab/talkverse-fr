@@ -106,7 +106,10 @@ void main() {
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
     await t.pumpWidget(const MaterialApp(home: Scaffold(body: PaywallScreen())));
+    // 창을 열면 상품을 다시 받기 시작한다(10초 제한) — 스토어가 없는 시험 환경은 10초 뒤 'failed'
     await t.pump();
+    await t.pump(const Duration(seconds: 11));
+    expect(Purchase.productsState.value, 'failed');
     expect(find.text('다시 시도'), findsOneWidget);
     expect(find.text('닫기'), findsOneWidget);
     expect(find.byType(CircularProgressIndicator), findsNothing);

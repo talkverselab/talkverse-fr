@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/material.dart' as m show Text;
 
 import '../core/theme.dart';
 import '../core/tr_text.dart';
@@ -62,7 +63,7 @@ class _UiLangSelectScreenState extends State<UiLangSelectScreen> {
                         side: BorderSide(color: code == _pick ? AppColors.beni : Colors.black12, width: code == _pick ? 2 : 1),
                       ),
                       child: ListTile(
-                        title: Text(name, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+                        title: m.Text(name, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)), // 언어 이름은 제 글자 그대로 — 번역하지 않는다(uk 12-09 12:20)
                         trailing: code == _pick ? const Icon(Icons.check_circle_rounded, color: AppColors.beni) : null,
                         onTap: () => setState(() => _pick = code),
                       ),
@@ -77,7 +78,7 @@ class _UiLangSelectScreenState extends State<UiLangSelectScreen> {
                 height: 52,
                 child: FilledButton(
                   onPressed: _busy ? null : _confirm,
-                  child: Text(_busy ? '…' : 'OK · ${UiLang.nameOf(_pick)}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
+                  child: m.Text(_busy ? '…' : 'OK · ${UiLang.nameOf(_pick)}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800)),
                 ),
               ),
             ),

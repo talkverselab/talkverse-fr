@@ -165,12 +165,26 @@ class Dialogue {
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
     if (raw.contains('{name}')) return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : '나';
+    // 역할 이름(Serveur·Vendeuse 등)은 화면 언어로 — 사람 이름(Camille·Léa…)은 그대로(uk 12-09 21:30)
+    final role = kRoleKo[raw];
+    if (role != null) return UiLang.tr(role);
     return raw.replaceAll(RegExp(r'[{}]'), '');
   }
 
   /// 목소리 성별 — A 는 학습자 성별, 나머지는 인물 성별.
   String voiceGender(String sp) => sp == 'A' ? LearnerPrefs.gender.value : (genders[sp] ?? LearnerPrefs.voiceGender(sp));
 }
+
+/// 대사 꼬리표의 역할 이름(프랑스어) → 한국어. 화면에는 UiLang.tr 로 화면 언어가 나온다.
+const kRoleKo = {
+  'Agent de sécurité': '보안 요원', 'Agente': '직원', 'Bibliothécaire': '사서', 'Cheffe': '팀장', 'Client': '손님', 'Cliente': '손님',
+  'Collègue': '동료', 'Conseillère': '상담원', 'Contrôleur': '검표원', 'Contrôleuse': '검표원', 'Dame': '아주머니', 'Dentiste': '치과 의사',
+  'Directeur': '부장', 'Directrice': '부장', 'Employé': '직원', 'Femme': '여자', 'Fleuriste': '꽃집 주인', 'Gardien': '관리인', 'Gardienne': '관리인',
+  'Guichetier': '매표원', 'Guide': '가이드', 'Inconnu': '낯선 사람', 'Inconnue': '낯선 사람', 'Invité': '손님', 'Maman': '엄마',
+  'Manager': '매니저', 'Mère de Hugo': '위고의 엄마', 'Petit garçon': '꼬마', 'Pharmacienne': '약사', 'Prof': '선생님', 'Professeur': '선생님',
+  'Professeure': '선생님', 'RH': '인사 담당자', 'Recruteur': '면접관', 'Responsable': '책임자', 'Réceptionniste': '접수 직원', 'Serveur': '종업원',
+  'Spectateur': '관객', 'Technicien': '수리 기사', 'Témoin': '목격자', 'Vendeur': '점원', 'Vendeuse': '점원', 'Voisin': '이웃', 'Voisine': '이웃',
+};
 
 class DialogueService {
   DialogueService._();

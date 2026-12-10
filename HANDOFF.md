@@ -1,7 +1,11 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-12-10(빌드 57)
 
-## 지금 상태(12-10)
-- **최종 빌드: Android 57**(c583227, https://apps.talkverse.uk/DnBeJ/1248, PC 백업, BUILD_DONE). 56 = 심사 점검(로그인 동의·약관 링크, 이용권 10초, 내려받기 화면, 타일 끊김, 역할 이름), 57 = 구간·이름·홈 코스. iOS 단독 빌드는 하지 않는다.
+## 영어 화면 네 곳 확인(12-10 저녁, uk — 사용자 지시로 토큰 아끼려 찍지 않고 끝냄)
+- **빌드 58**(095afae, https://apps.talkverse.uk/DnBeJ/1331, PC 백업은 미룸(PC 옮기는 중), 서버 원고 rev 19): 언어감각 묶음·회차 제목·💡 설명·「다른 곳」 메모를 tr() 로 넘김, 영상 아래 「The video is in Korean」(한국어 화면 밖에서만), 글자 카드의 한글 독음·한국어 비교·모음 그림 한국어 점은 한국어 화면에서만(표 기본 = IPA), 영어 「1 episode」·「every month」. 새 문구 2줄 20개 언어.
+- **못 한 것(다시 열면)**: `integration_test/en_check_test.dart`(컷마다 남은 한글을 HANGUL: 로 찍음)로 언어감각·동사 활용·커리큘럼·알파벳 네 곳을 실제로 찍어 확인 → READY/shots/fr/en_check/ + en_check.jpg. 어근·접사 사전은 fr 에 없음. 프로+OPI 상품 없음. 「나」 ja 私·zh-Hant 我 맞음.
+
+## 지금 상태(12-10 낮)
+- **최종 빌드: Android 58**(위) · 57(c583227, https://apps.talkverse.uk/DnBeJ/1248, PC 백업, BUILD_DONE). 56 = 심사 점검(로그인 동의·약관 링크, 이용권 10초, 내려받기 화면, 타일 끊김, 역할 이름), 57 = 구간·이름·홈 코스. iOS 단독 빌드는 하지 않는다.
 - **서버 원고 rev 18**, 뜻풀이 묶음 20개 언어(묶음 01~24). 커리큘럼은 앱 안 `assets/curriculum_fr.json` rev 5(서버 `talkverse.uk/api/curriculum/fr` 는 rev 3 그대로 — 앱 것이 커서 앱 것을 쓴다. 서버 쪽을 바꾸려면 사용자 「커리큘럼 바꿔」).
 - **사용자 결정 12-10(fr 창)**: 새 회화 140편을 심사에 보인다 · 구간·이름·홈 코스 진행. 구간 L0 1~39 · L1 ~198 · L2 ~718 · L3 ~932 · L4 ~1,238(원형 상위 2,500 = 100%, L0 60% · L1 나머지 55% · L2~L4 나머지 60·70·80%), 1,239~2,000위 「학습범위 밖」(`lib/core/cliff.dart`, 내부 키 R1~R6). 회화 단계 L1~L4(옛 R0 = L1 짧은 회화, 옛 R5 = L4 심화 회화). 홈 코스 L1 62 · L2 71 · L3 51 · L4 21편.
 - **무료**: 1단계(옛 R0·R1 22편) + 새 회화 L1 절반(20)·L2·L3 다섯 편(`Access.newDialogueFree`). 화면 목록 `tool/usage_catalog.json` 231개(무료 72) — uk 가 올림.

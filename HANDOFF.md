@@ -1,5 +1,8 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-12-10(빌드 57)
 
+## 지도 이름표 번역(12-13 오후, uk) — 빌드 60
+- 빌드 60 https://apps.talkverse.uk/DnBeJ/1407(로컬 M6, PC 백업), 서버 원고 rev 21. 장소 이름·묶음 제목 29개가 뜻풀이 묶음 25 에만 있고 화면 번역 묶음(`tr()`)에 없어 다른 화면 언어에서 한국어로 보이던 것 — 추출기가 `map_places.json`·`fr_l0_bundles.json` 도 읽게(hi a00368d) 하고 번역을 `data/i18n/tr/*.json` 으로 옮김. 테스트가 모든 언어 묶음에 이름표가 있는지 본다. 영어 화면 지도 확인함.
+
 ## 외부 앱 리뷰 수정 + L0 동네 지도(12-13, uk 전달·사용자 지시) — 빌드 59
 - **빌드 59**(81b6027, https://apps.talkverse.uk/DnBeJ/1386, PC 백업) — **로컬 M6 빌드**(빌드 자물쇠 `~/talkverse/READY/.build_lock`). 커밋은 `[skip ci]`. Gradle 9.3.1·AGP 9.1.1·Kotlin 2.4.0 으로 올리고 CI `release.yml` 의 Flutter 를 3.50.1 로 바꿨지만 **CI 로는 아직 한 번도 안 돌려 봄** — 다음 push 때 Release APK 가 되는지 확인(안 되면 로컬 빌드 + 이 줄 고치기). 다음 빌드 번호는 60 이상(CI run 번호가 59 를 넘었는지 확인).
 - 서버 원고 rev 20, 뜻풀이 묶음 01~25(25 = L0 묶음 제목·장소 이름).

@@ -98,6 +98,17 @@ def main():
         for m in re.finditer(r"\b(?:trf?|taf?)\(\s*'((?:[^'\\$]|\\.)*)'", Path(p).read_text(encoding='utf-8')):
             text = re.sub(r"\\(.)", lambda x: {'n': '\n', 't': '\t'}.get(x[1], x[1]), m[1])
             if HAN.search(text): S.setdefault(text, Path(p).name)
+    # 코드 밖 화면 문구: L0 동네 지도 장소 이름·상황 묶음 제목(12-13, hi a00368d 본보기) — 화면에서 tr() 로 옮긴다
+    for f, field in (('assets/data/map_places.json', 'name'), ('assets/data/sentences/fr_l0_bundles.json', 'title')):
+        fp = ROOT / f
+        if not fp.exists():
+            continue
+        d = json.loads(fp.read_text(encoding='utf-8'))
+        items = d if isinstance(d, list) else next((v for v in d.values() if isinstance(v, list)), [])
+        for it in items:
+            t = it.get(field) if isinstance(it, dict) else None
+            if isinstance(t, str) and HAN.search(t):
+                S.setdefault(t, fp.name) if isinstance(S, dict) else S.add(t)
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({'s': sorted(S), 't': sorted(T)}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')

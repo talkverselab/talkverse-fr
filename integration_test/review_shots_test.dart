@@ -97,13 +97,12 @@ void main() {
     Future<void> tour(String lang, {bool full = true}) async {
       await step(t, '01_home_$lang', () async => t.tap(nav('홈')));
       await step(t, '02_learn_$lang', () async => t.tap(nav('학습')));
-      if (full) {
-        await step(t, '03_achievements_$lang', () async => t.tap(nav('달성률')));
-        await step(t, '04_l0_sentences_$lang', () async {
-          await learnMenu(t);
-          await tapText(t, '자주 쓰는 문장');
-        });
-      }
+      if (full) await step(t, '03_achievements_$lang', () async => t.tap(nav('달성률')));
+      // L0 동네 지도 — 영어 화면에서도 이름표·묶음 제목이 옮겨졌는지(uk 12-13)
+      await step(t, '04_l0_sentences_$lang', () async {
+        await learnMenu(t);
+        await tapText(t, '자주 쓰는 문장');
+      });
       await step(t, '05_conversation_list_$lang', () async {
         await learnMenu(t);
         await tapText(t, 'Conversation', raw: true);

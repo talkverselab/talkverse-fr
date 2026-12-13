@@ -44,6 +44,17 @@ void main() {
     expect(L0Data.reviewOf(all, 2).map((x) => x.id), b.first.ids);
   });
 
+  test('지도 이름표·묶음 제목이 모든 화면 언어 번역 묶음에 있다(uk 12-13)', () {
+    final names = [
+      for (final p in (jsonDecode(File('assets/data/map_places.json').readAsStringSync())['places'] as List)) p['name'] as String,
+      for (final b in (jsonDecode(File('assets/data/sentences/fr_l0_bundles.json').readAsStringSync())['sets'] as List)) b['title'] as String,
+    ];
+    for (final f in Directory('assets/data/i18n').listSync().whereType<File>().where((f) => f.path.endsWith('.json'))) {
+      final s = (jsonDecode(f.readAsStringSync())['s'] as Map).cast<String, dynamic>();
+      expect(names.where((n) => (s[n] ?? '').toString().isEmpty), isEmpty, reason: f.path);
+    }
+  });
+
   test('옛 하루 기록 → 묶음 기록(1일차를 봤으면 1~20번 문장만 든 묶음)', () async {
     L0Data.bundles = L0Data.parseBundles(File('assets/data/sentences/fr_l0_bundles.json').readAsStringSync());
     addTearDown(() => L0Data.bundles = const []);

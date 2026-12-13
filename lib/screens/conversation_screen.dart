@@ -3,7 +3,7 @@ import '../core/tr_text.dart';
 
 import '../core/theme.dart';
 import '../main.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/fr_decor.dart';
 import 'episode_screen.dart';
 import '../core/l10n.dart';
 

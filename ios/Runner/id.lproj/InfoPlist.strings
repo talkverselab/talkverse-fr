@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Bahasa Prancis Universe";
+"NSMicrophoneUsageDescription" = "Merekam pelafalan Anda pada latihan berbicara kalimat untuk dinilai.";
+"NSSpeechRecognitionUsageDescription" = "Mengenali bahasa Prancis yang Anda ucapkan dan memberi tahu kata yang terlewat.";

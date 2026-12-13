@@ -1,5 +1,5 @@
 {
- "build": 57,
+ "build": 59,
  "pages": [
   {
    "page": "r0_culture_d1",
@@ -1029,57 +1029,97 @@
   {
    "page": "l0/day1",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 1일차"
+   "title": "자주 쓰는 문장 — 첫 인사"
   },
   {
    "page": "l0/day2",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 2일차"
+   "title": "자주 쓰는 문장 — 부탁하고 대답하기"
   },
   {
    "page": "l0/day3",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 3일차"
+   "title": "자주 쓰는 문장 — 같이 가기"
   },
   {
    "page": "l0/day4",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 4일차"
+   "title": "자주 쓰는 문장 — 여기·누구·내 거"
   },
   {
    "page": "l0/day5",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 5일차"
+   "title": "자주 쓰는 문장 — 무슨 일이야?"
   },
   {
    "page": "l0/day6",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 6일차"
+   "title": "자주 쓰는 문장 — 못 해·다 봤어"
   },
   {
    "page": "l0/day7",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 7일차"
+   "title": "자주 쓰는 문장 — 생각과 짐작"
   },
   {
    "page": "l0/day8",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 8일차"
+   "title": "자주 쓰는 문장 — 얘기 좀 하자"
   },
   {
    "page": "l0/day9",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 9일차"
+   "title": "자주 쓰는 문장 — 같이 가자·괜찮아질 거야"
   },
   {
    "page": "l0/day10",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 10일차"
+   "title": "자주 쓰는 문장 — 좋을 대로"
   },
   {
    "page": "l0/day11",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 11일차"
+   "title": "자주 쓰는 문장 — 나도·너는?"
+  },
+  {
+   "page": "l0/day12",
+   "tier": "free",
+   "title": "자주 쓰는 문장 — 주문하고 물어보기"
+  },
+  {
+   "page": "l0/day13",
+   "tier": "free",
+   "title": "자주 쓰는 문장 — 어디에 있어?"
+  },
+  {
+   "page": "l0/day14",
+   "tier": "free",
+   "title": "자주 쓰는 문장 — 친구와 가족"
+  },
+  {
+   "page": "l0/day15",
+   "tier": "free",
+   "title": "자주 쓰는 문장 — 약속·먹기"
+  },
+  {
+   "page": "l0/day16",
+   "tier": "free",
+   "title": "자주 쓰는 문장 — 할 수 있어·해 줄게"
+  },
+  {
+   "page": "l0/day17",
+   "tier": "free",
+   "title": "자주 쓰는 문장 — 하지 마·그게 다야"
+  },
+  {
+   "page": "l0/day18",
+   "tier": "free",
+   "title": "자주 쓰는 문장 — 이제 뭐 할까·왔어"
+  },
+  {
+   "page": "l0/day19",
+   "tier": "free",
+   "title": "자주 쓰는 문장 — 자기소개·사랑해"
   },
   {
    "page": "sense/L1-talk",

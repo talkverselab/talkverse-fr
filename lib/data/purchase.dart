@@ -124,7 +124,14 @@ class Purchase {
     }
     status.value = 'pending';
     // 자동 갱신 구독도 이 호출로 산다(in_app_purchase 는 구독·비소모성을 같은 경로로 처리).
-    return InAppPurchase.instance.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: d));
+    try {
+      final ok = await InAppPurchase.instance.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: d));
+      if (!ok) status.value = 'error';
+      return ok;
+    } catch (_) {
+      status.value = 'error'; // 스토어 호출 예외 — 'pending' 에 멈추지 않게(외부 리뷰 12-13)
+      return false;
+    }
   }
 
   /// 구매 복원(스토어 심사 요구). 결과는 [status] 로: 'restored' 또는 'nothing'.
@@ -140,10 +147,10 @@ class Purchase {
     _restoredAny = false;
     status.value = 'pending';
     try {
-      await InAppPurchase.instance.restorePurchases();
+      await InAppPurchase.instance.restorePurchases().timeout(const Duration(seconds: 20));
     } catch (_) {
       _restoring = false;
-      status.value = 'error';
+      status.value = _restoredAny ? 'restored' : 'error'; // 예외·시간 초과 — 'pending' 에 멈추지 않게
       return;
     }
     // 복원할 것이 없으면 스트림에 아무것도 안 오는 플랫폼이 있다 — 잠시 뒤 결과를 정한다
@@ -177,6 +184,12 @@ class Purchase {
         case PurchaseStatus.restored:
           if (id != null) {
             await _grant(id, pd);
+            final exp = owned.value[id] ?? 0;
+            if (pd.status == PurchaseStatus.restored && exp != 0 && exp <= DateTime.now().millisecondsSinceEpoch) {
+              // 기한 지난 구독은 「복원됨」으로 세지 않는다(외부 리뷰 12-13)
+              if (ownStream && pd.pendingCompletePurchase) await InAppPurchase.instance.completePurchase(pd);
+              continue;
+            }
             _restoredAny = true;
             // 조용한 시작 복원은 화면을 건드리지 않는다(결제 시트가 닫히지 않게)
             if (pd.status == PurchaseStatus.purchased || _restoring) status.value = pd.status == PurchaseStatus.restored ? 'restored' : 'done';
@@ -245,9 +258,9 @@ class Purchase {
             body: jsonEncode({...jsonDecode(s) as Map<String, dynamic>, 'client_id': Account.clientId})).timeout(const Duration(seconds: 15));
         if (r.statusCode == 200) {
           sent = true;
-        } else if (r.statusCode >= 500 || r.statusCode == 401) {
-          left.add(s); // 서버 준비 전·일시 오류 → 다시
-        } // 400(잘못된 영수증)은 버린다
+        } else if (r.statusCode != 400) {
+          left.add(s); // 401·403·404·409·429·5xx 등 → 남겨 두고 다시
+        } // 400(잘못된 영수증)만 버린다
       } catch (_) {
         left.add(s);
       }

@@ -196,11 +196,11 @@ class Achieve {
 
     final areas = [
       AchArea('sense', '🧠', tr('언어감각 익히기'), senseDone, senseIds.length, '{0} / {1}회'),
-      AchArea('l0', '🗣️', tr('L0 자주 쓰는 문장'), l0Days, l0All, '{0} / {1}일'),
+      AchArea('l0', '🗣️', tr('자주 쓰는 문장'), l0Days, l0All, '{0} / {1}묶음'),
       for (final r in dlg.regions)
         AchArea('dlg_$r', '💬', const {'R0', 'R5'}.contains(r) ? tr(DialogueService.levelKo[r] ?? r) : trf('{0} 회화', [DialogueService.levelKo[r] ?? r]), dn(r), dlg.count(r), '{0} / {1}편'),
       AchArea('grammar', '📐', tr('문법'), grammarDone, steps.length, '{0} / {1}스텝'),
-      AchArea('cliff', '⛰️', tr('절벽 단어'), cliffWords, cliffAll.length, '{0} / {1}낱말'),
+      AchArea('cliff', '⛰️', tr('자주 쓰는 단어'), cliffWords, cliffAll.length, '{0} / {1}낱말'),
       AchArea('alpha', '🔤', tr('알파벳과 발음'), alphaSeen, alphaAll.length, '{0} / {1}칸'),
       AchArea('speak', '🎙️', tr('문장 말하기'), speakPassed, turnsAll, '{0} / {1}문장'),
       AchArea('cards', '🃏', tr('문장 카드'), turnsLearned, turnsAll, '{0} / {1}문장'),
@@ -226,7 +226,7 @@ class Achieve {
       b('sense1', '🧠', tr('감각의 시작'), tr('언어감각 한 회 끝내기'), c.senseDone >= 1),
       b('sense', '🎓', tr('언어감각 완주'), tr('언어감각을 모두 끝내기'), has('sense')),
       b('l0d1', '🌱', tr('L0 첫날'), tr('L0 첫날 문장 보기'), c.l0Days >= 1),
-      b('l0half', '🌿', tr('L0 절반'), tr('L0 묶음을 절반 보기'), l0All > 0 && c.l0Days * 2 >= l0All),
+      b('l0half', '🌿', tr('자주 쓰는 문장 절반'), tr('자주 쓰는 문장 묶음을 절반 보기'), l0All > 0 && c.l0Days * 2 >= l0All),
       b('l0', '🌳', tr('L0 완주'), tr('L0 문장을 끝까지 보기'), has('l0')),
       b('l0k100', '💯', tr('문장 100개'), tr('말할 수 있는 L0 문장 100개'), c.l0Known >= 100),
       b('dlg1', '💬', tr('첫 회화'), tr('회화 한 편 끝까지 듣기'), c.dlgDone >= 1),
@@ -236,8 +236,8 @@ class Achieve {
       b('dlgAll', '🏆', tr('회화 정복'), tr('회화를 모두 듣기'), c.dlgAll > 0 && c.dlgDone >= c.dlgAll),
       b('gram1', '📐', tr('첫 문법'), tr('문법 테스트 한 스텝 끝내기'), c.grammarDone >= 1),
       b('speak1', '🎉', tr('첫 말하기'), tr('문장 말하기에서 한 문장 통과하기'), c.speakPassed >= 1),
-      b('cliff20', '⛰️', tr('낱말 20개'), tr('절벽 단어 퀴즈에서 낱말 20개 맞히기'), c.cliffWords >= 20),
-      b('cliff200', '🏔️', tr('낱말 200개'), tr('절벽 단어 퀴즈에서 낱말 200개 맞히기'), c.cliffWords >= 200),
+      b('cliff20', '⛰️', tr('낱말 20개'), tr('자주 쓰는 단어 퀴즈에서 낱말 20개 맞히기'), c.cliffWords >= 20),
+      b('cliff200', '🏔️', tr('낱말 200개'), tr('자주 쓰는 단어 퀴즈에서 낱말 200개 맞히기'), c.cliffWords >= 200),
       b('streak3', '✨', tr('3일 연속'), tr('3일 이어서 공부하기'), c.streak >= 3),
       b('streak7', '🔥', tr('7일 연속'), tr('7일 이어서 공부하기'), c.streak >= 7),
       b('streak30', '🌟', tr('30일 연속'), tr('30일 이어서 공부하기'), c.streak >= 30),

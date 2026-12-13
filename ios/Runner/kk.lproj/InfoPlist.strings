@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Француз тілі әлемі";
+"NSMicrophoneUsageDescription" = "Сөйлем айту жаттығуында айтылымыңызды жазып алып, бағалайды.";
+"NSSpeechRecognitionUsageDescription" = "Айтқан французша сөзіңізді танып, түсіп қалған сөздерді хабарлайды.";

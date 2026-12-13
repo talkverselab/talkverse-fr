@@ -23,12 +23,32 @@ void main() {
     expect(all.where((x) => x.fr.isEmpty || x.rd.isEmpty || x.ko.isEmpty), isEmpty);
   });
 
-  test('하루 20문장 — 2일차 누적 복습은 앞 20문장', () {
+  test('묶음 표가 없으면 하루 20문장 — 2일차 누적 복습은 앞 20문장', () {
+    L0Data.bundles = const [];
     expect(L0Data.newOf(all, 1).length, 20);
     expect(L0Data.reviewOf(all, 1), isEmpty);
     expect(L0Data.reviewOf(all, 2).map((x) => x.id), L0Data.newOf(all, 1).map((x) => x.id));
     expect(L0Data.dayCount(all), (all.length / 20).ceil());
     expect(L0Data.rate({all[0].id}, all.take(4).toList()), 25);
+  });
+
+  test('상황 묶음(L0 지도, 12-13) — 문장 전부를 차례대로 한 번씩, 장소는 지도 장소 10곳, 묶음은 12문장 안팎', () {
+    L0Data.bundles = L0Data.parseBundles(File('assets/data/sentences/fr_l0_bundles.json').readAsStringSync());
+    addTearDown(() => L0Data.bundles = const []);
+    final b = L0Data.bundles;
+    expect([for (final x in b) ...x.ids], all.map((x) => x.id).toList());
+    final places = (jsonDecode(File('assets/data/map_places.json').readAsStringSync())['places'] as List).map((p) => p['id']).toSet();
+    expect(b.map((x) => x.place).toSet(), places);
+    expect(b.every((x) => x.ids.length >= 8 && x.ids.length <= 15), isTrue);
+    expect(L0Data.dayCount(all), b.length);
+    expect(L0Data.reviewOf(all, 2).map((x) => x.id), b.first.ids);
+  });
+
+  test('옛 하루 기록 → 묶음 기록(1일차를 봤으면 1~20번 문장만 든 묶음)', () async {
+    L0Data.bundles = L0Data.parseBundles(File('assets/data/sentences/fr_l0_bundles.json').readAsStringSync());
+    addTearDown(() => L0Data.bundles = const []);
+    SharedPreferences.setMockInitialValues({'fr_l0_days_v1': ['1'], 'l0_days_v1': ['1']});
+    expect(await L0Progress.days(), {'1'});
   });
 
   test('칭찬 — 처음·연속·고지', () async {

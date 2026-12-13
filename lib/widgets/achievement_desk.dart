@@ -6,7 +6,7 @@ import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../services/achievement_service.dart';
 import '../services/dialogue_service.dart';
-import 'spanish_decor.dart';
+import 'fr_decor.dart';
 
 /// 편 끝 순간 연출(시안 02): 장면 컷 살짝 확대 + 강조색 한 번 + 짧은 진동, 「한 장면을 마쳤어요」. 폭죽 없음.
 class EpisodeDoneOverlay extends StatefulWidget {

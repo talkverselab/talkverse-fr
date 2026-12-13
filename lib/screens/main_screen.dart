@@ -5,7 +5,7 @@ import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../main.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/fr_decor.dart';
 import 'about_screen.dart';
 import 'alphabet_chart_screen.dart';
 import 'l0_course_screen.dart';
@@ -424,10 +424,10 @@ class _MenuGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final groups = <(String, List<_MenuItem>)>[
       (tr('정규과정'), [
-        _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: tr('하루 20문장 · 누적 복습'), badge: 'L0', color: AppColors.beni,
+        _MenuItem(label: tr('자주 쓰는 문장'), sub: tr('하루 20문장 · 누적 복습'), badge: '💬', color: AppColors.beni, // 화면에 L0·S1 같은 안쪽 코드를 쓰지 않는다(외부 리뷰 12-13)
           ach: 'l0',
           builder: (_) => const L0CourseScreen()),
-        _MenuItem(label: tr('언어감각 익히기'), sub: tr('S1 관사부터 S10까지 · 대화 통째로 외우기'), badge: '感', color: AppColors.ai,
+        _MenuItem(label: tr('언어감각 익히기'), sub: tr('관사부터 차례로 · 대화 통째로 외우기'), badge: '💡', color: AppColors.ai,
           ach: 'sense',
           builder: (_) => const SenseCourseScreen()),
       ]),
@@ -460,7 +460,7 @@ class _MenuGrid extends StatelessWidget {
           builder: (_) => const SentenceFlashcardScreen()),
       ]),
       (tr('단어'), [
-        _MenuItem(label: tr('절벽 단어'), sub: 'L0~L3', badge: 'F', color: AppColors.francais,
+        _MenuItem(label: tr('자주 쓰는 단어'), sub: tr('많이 쓰는 순서로 20개씩'), badge: 'F', color: AppColors.francais,
           ach: 'cliff',
           builder: (_) => const WordFreqScreen()),
         _MenuItem(label: tr('단어'), sub: 'Vocabulaire', badge: 'W', color: AppColors.oliva, soon: true,

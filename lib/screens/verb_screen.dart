@@ -10,7 +10,7 @@ import '../core/theme.dart';
 import '../data/db/app_database.dart';
 import '../main.dart';
 import '../services/tts_service.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/fr_decor.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
 

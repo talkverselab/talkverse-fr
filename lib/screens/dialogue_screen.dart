@@ -13,7 +13,7 @@ import '../services/dialogue_service.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 import '../widgets/episode_play_pane.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/fr_decor.dart';
 import 'dialogue_card_screen.dart';
 
 /// 회화 홈(주제 목록) → 편 목록 → 편 화면 — 일본어앱 Grok UXUI 시안 02 「만화책 읽기형」을 옮김(2026-11-02).

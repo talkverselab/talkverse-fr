@@ -26,9 +26,9 @@ for f in sorted(glob.glob(f'{A}/dialogues/R[0-5]/*/*.json')):
     e = J(f)
     add(e['id'], 'free' if is_free(e['id']) else 'pro', e.get('title') or e['id'])
 
-n = len(J(f'{A}/sentences/fr_l0_sentences.json')['sentences'])
-for d in range(1, -(-n // 20) + 1):
-    add(f'l0/day{d}', 'free', f'L0 자주 쓰는 문장 {d}일차')
+# L0 = 상황 묶음(지도 핀, uk 12-13) — page id 는 l0/day<묶음 차례>
+for d, b in enumerate(J(f'{A}/sentences/fr_l0_bundles.json')['sets'], 1):
+    add(f'l0/day{d}', 'free', f'자주 쓰는 문장 — {b["title"]}')
 
 levels = [l for l in J(f'{A}/grammar/sense_course.json')['levels'] if l.get('lessons')]
 for i, lv in enumerate(levels):

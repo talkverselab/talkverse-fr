@@ -6,7 +6,7 @@ import 'package:french_universe/services/usage.dart';
 void main() {
   test('결제 화면 한 줄·환불 기준 문구', () {
     expect(Usage.storeRefundLine, '환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.');
-    expect(Usage.refundLine(30), contains('30%'));
+    expect(Usage.refundLine(30), '환불은 구입한 스토어의 정책에 따릅니다.');
     expect(Usage.lang, 'fr');
   });
 

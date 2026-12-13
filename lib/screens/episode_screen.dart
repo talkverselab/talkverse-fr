@@ -12,7 +12,7 @@ import '../data/db/app_database.dart';
 import '../main.dart';
 import '../services/tts_service.dart';
 import '../services/ko_reading.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/fr_decor.dart';
 import 'sentence_flashcard_screen.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';

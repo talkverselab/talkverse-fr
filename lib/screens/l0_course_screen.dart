@@ -14,6 +14,7 @@ import '../services/ko_reading.dart';
 import '../services/dialogue_audio.dart';
 import '../services/script_sync.dart';
 import '../services/usage.dart';
+import '../widgets/l0_map.dart';
 
 /// L0 「자주 쓰는 문장」 — 하루 20문장, 2일차부터 맨 위에 누적 복습(베트남어앱 l0_course_screen 과 같은 과정, 2026-12-02 사용자 「L0는 리뷰없이 바로 게시」).
 /// 누적 복습 = 한국어 뜻을 보고 말해 본 뒤 카드를 뒤집고 **아는 문장만 체크**. 달성률 = 복습한 문장 가운데 아는 문장의 비율. 꾸짖는 말은 없다.
@@ -23,25 +24,58 @@ class L0Item {
   const L0Item(this.id, this.fr, this.rd, this.ko);
 }
 
+/// 상황 묶음 하나(uk 12-13 L0 상황 지도) — `assets/data/sentences/fr_l0_bundles.json`. place = map_places.json 의 장소 id.
+class L0Bundle {
+  final String id, title, place;
+  final List<String> ids;
+  const L0Bundle(this.id, this.title, this.place, this.ids);
+}
+
 class L0Data {
-  static const perDay = 20;
+  static const perDay = 20; // 묶음 표를 못 읽을 때만(옛 「하루 20문장」)
   static const asset = 'assets/data/sentences/fr_l0_sentences.json';
+  static const bundleAsset = 'sentences/fr_l0_bundles.json';
   static Future<List<L0Item>>? _f;
 
+  /// 상황 묶음(배우는 차례). 비면 옛 20문장 나눔.
+  static List<L0Bundle> bundles = const [];
+
   /// 서버 원고가 새것이면 그것을(새 빌드 없이 문장 고침), 없으면 앱 안 것 — [ScriptSync].
-  static Future<List<L0Item>> load() => _f ??= ScriptSync.instance.load(asset.substring('assets/data/'.length)).then(parse);
+  static Future<List<L0Item>> load() => _f ??= () async {
+        try {
+          bundles = parseBundles(await ScriptSync.instance.load(bundleAsset));
+        } catch (_) {
+          bundles = const [];
+        }
+        return parse(await ScriptSync.instance.load(asset.substring('assets/data/'.length)));
+      }();
+
+  static List<L0Bundle> parseBundles(String raw) => [
+        for (final b in ((jsonDecode(raw) as Map<String, dynamic>)['sets'] as List).cast<Map<String, dynamic>>())
+          L0Bundle(b['id'] as String, b['title'] as String, b['place'] as String, (b['ids'] as List).cast<String>()),
+      ];
 
   /// 서버 원고가 새로 들어오면 읽어 둔 것을 버린다.
   static void clear() => _f = null;
+
+  /// 묶음 [day](1부터)의 이름 — 묶음 표가 없으면 「N일차」.
+  static String title(int day) => bundles.isEmpty || day > bundles.length ? trf('{0}일차', [day]) : tr(bundles[day - 1].title);
 
   static List<L0Item> parse(String raw) => [
         for (final x in (jsonDecode(raw) as Map<String, dynamic>)['sentences'] as List)
           L0Item(x['id'] as String, x['fr'] as String, x['rd'] as String? ?? '', x['ko'] as String? ?? ''),
       ];
 
-  static int dayCount(List<L0Item> all) => (all.length / perDay).ceil();
-  static List<L0Item> newOf(List<L0Item> all, int day) => all.skip((day - 1) * perDay).take(perDay).toList();
-  static List<L0Item> reviewOf(List<L0Item> all, int day) => all.take((day - 1) * perDay).toList();
+  static int dayCount(List<L0Item> all) => bundles.isNotEmpty ? bundles.length : (all.length / perDay).ceil();
+  static List<L0Item> _pick(List<L0Item> all, Iterable<String> ids) {
+    final by = {for (final x in all) x.id: x};
+    return [for (final id in ids) if (by[id] != null) by[id]!];
+  }
+
+  static List<L0Item> newOf(List<L0Item> all, int day) =>
+      bundles.isNotEmpty ? _pick(all, bundles[day - 1].ids) : all.skip((day - 1) * perDay).take(perDay).toList();
+  static List<L0Item> reviewOf(List<L0Item> all, int day) =>
+      bundles.isNotEmpty ? _pick(all, [for (final b in bundles.take(day - 1)) ...b.ids]) : all.take((day - 1) * perDay).toList();
   static int rate(Set<String> known, List<L0Item> items) =>
       items.isEmpty ? 0 : (items.where((x) => known.contains(x.id)).length * 100 / items.length).round();
 
@@ -96,14 +130,30 @@ class L0Cheer {
 class L0Progress {
   static Future<Set<String>> _get(String k) async => ((await Prefs.getInstance()).getStringList(k) ?? const []).toSet();
   static Future<Set<String>> known() => _get('l0_known_v1');
-  static Future<Set<String>> days() => _get('l0_days_v1');
+  /// 본 묶음(차례 번호). 옛 기록(`l0_days_v1` = 20문장 하루)은 처음 한 번 묶음 기록으로 옮긴다 — 그날 문장이 모두 든 묶음을 본 것으로.
+  static Future<Set<String>> days() async {
+    final p = await Prefs.getInstance();
+    final cur = p.getStringList('l0_bundles_v1');
+    if (cur != null) return cur.toSet();
+    final old = (p.getStringList('l0_days_v1') ?? const []).map(int.tryParse).whereType<int>().toSet();
+    final out = <String>{};
+    if (old.isNotEmpty && L0Data.bundles.isNotEmpty) {
+      final seen = <int>{for (final d in old) for (var i = (d - 1) * L0Data.perDay + 1; i <= d * L0Data.perDay; i++) i};
+      for (var i = 0; i < L0Data.bundles.length; i++) {
+        final nums = L0Data.bundles[i].ids.map((x) => int.tryParse(x.substring(1)) ?? -1);
+        if (nums.every(seen.contains)) out.add('${i + 1}');
+      }
+    }
+    if (L0Data.bundles.isNotEmpty) await p.setStringList('l0_bundles_v1', out.toList());
+    return out;
+  }
   static Future<void> setKnown(Set<String> s) async {
     await (await Prefs.getInstance()).setStringList('l0_known_v1', s.toList());
     await Achieve.touch();
   }
   static Future<void> markDay(int day) async {
     final s = await days()..add('$day');
-    await (await Prefs.getInstance()).setStringList('l0_days_v1', s.toList());
+    await (await Prefs.getInstance()).setStringList('l0_bundles_v1', s.toList());
     await Achieve.touch();
   }
 }
@@ -116,6 +166,7 @@ class L0CourseScreen extends StatefulWidget {
 
 class _L0CourseScreenState extends State<L0CourseScreen> {
   List<L0Item>? _all;
+  List<L0Place> _places = const [];
   Set<String> _known = {}, _days = {};
 
   @override
@@ -126,13 +177,47 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
 
   Future<void> _load() async {
     final all = await L0Data.load();
+    final places = await L0Place.load();
     final k = await L0Progress.known(), d = await L0Progress.days();
     if (!mounted) return;
     setState(() {
       _all = all;
+      _places = places;
       _known = k;
       _days = d;
     });
+  }
+
+  Future<void> _open(int d) async {
+    await openPane(context, (_) => L0DayScreen(day: d));
+    _load();
+  }
+
+  /// 핀을 누르면 그 장소의 묶음 — 하나면 바로 열고, 여럿이면 고르는 창.
+  Future<void> _openPlace(L0Place p) async {
+    final ds = [for (var i = 0; i < L0Data.bundles.length; i++) if (L0Data.bundles[i].place == p.id) i + 1];
+    if (ds.isEmpty) return;
+    if (ds.length == 1) return _open(ds.first);
+    final d = await showModalBottomSheet<int>(
+      context: context,
+      showDragHandle: true,
+      backgroundColor: Colors.white,
+      builder: (c) => SafeArea(
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          Text('${p.emoji} ${tr(p.name)}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+          const SizedBox(height: 6),
+          for (final d in ds)
+            ListTile(
+              title: Text(L0Data.title(d), style: const TextStyle(fontWeight: FontWeight.w700)),
+              subtitle: Text(trf('새 문장 {0}개', [L0Data.bundles[d - 1].ids.length]), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
+              trailing: _days.contains('$d') ? const Icon(Icons.check_circle, color: AppColors.matcha) : const Icon(Icons.chevron_right, color: AppColors.muted),
+              onTap: () => Navigator.pop(c, d),
+            ),
+          const SizedBox(height: 8),
+        ]),
+      ),
+    );
+    if (d != null) await _open(d);
   }
 
   @override
@@ -140,13 +225,26 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
     final all = _all;
     return Scaffold(
       backgroundColor: AppColors.washi,
-      appBar: AppBar(title: Text(tr('L0 자주 쓰는 문장'))),
+      appBar: AppBar(title: Text(tr('자주 쓰는 문장'))),
       body: all == null
           ? const Center(child: CircularProgressIndicator())
           : ListView(padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)), children: [
-              Text(trf('프랑스어 화자가 정말 많이 쓰는 문장 {0}개. 하루 20문장씩, 둘째 날부터는 먼저 지금까지 배운 문장을 다시 말해 봐요.', [all.length]),
+              Text(trf('프랑스어 화자가 정말 많이 쓰는 문장 {0}개. 동네 지도의 장소마다 상황별로 12문장 안팎씩 묶었어요. 둘째 묶음부터는 먼저 지금까지 배운 문장을 다시 말해 봐요.', [all.length]),
                   style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, height: 1.5)),
               const SizedBox(height: 10),
+              // L0 상황 지도(uk 12-13) — 핀 = 장소, 숫자 = 끝낸 묶음/전체
+              if (_places.isNotEmpty && L0Data.bundles.isNotEmpty) ...[
+                L0PlaceMap(
+                  places: _places,
+                  done: {
+                    for (final p in _places)
+                      p.id: [for (var i = 0; i < L0Data.bundles.length; i++) if (L0Data.bundles[i].place == p.id && _days.contains('${i + 1}')) i].length,
+                  },
+                  total: {for (final p in _places) p.id: L0Data.bundles.where((b) => b.place == p.id).length},
+                  onTap: _openPlace,
+                ),
+                const SizedBox(height: 12),
+              ],
               _Meter(label: tr('말할 수 있는 문장'), pct: L0Data.rate(_known, all), sub: '${all.where((x) => _known.contains(x.id)).length}/${all.length}'),
               const SizedBox(height: 14),
               for (var d = 1; d <= L0Data.dayCount(all); d++)
@@ -157,15 +255,12 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: const BorderSide(color: AppColors.line)),
                     child: ListTile(
                       key: ValueKey('l0-day-$d'),
-                      title: Text(trf('{0}일차', [d]), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                      title: Text(L0Data.title(d), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
                       subtitle: Text(
                           d == 1 ? trf('새 문장 {0}개', [L0Data.newOf(all, d).length]) : trf('누적 복습 {0}문장 · 새 문장 {1}개', [L0Data.reviewOf(all, d).length, L0Data.newOf(all, d).length]),
                           style: const TextStyle(fontSize: 12, color: AppColors.muted)),
                       trailing: _days.contains('$d') ? const Icon(Icons.check_circle, color: AppColors.matcha) : const Icon(Icons.chevron_right, color: AppColors.muted),
-                      onTap: () async {
-                        await openPane(context, (_) => L0DayScreen(day: d));
-                        _load();
-                      },
+                      onTap: () => _open(d),
                     ),
                   ),
                 ),
@@ -223,7 +318,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
     final prev = L0Data.reviewOf(all, d), items = L0Data.newOf(all, d);
     return Scaffold(
       backgroundColor: AppColors.washi,
-      appBar: AppBar(title: Text(trf('{0}일차', [d])), actions: const [KoReadingToggleAction()]),
+      appBar: AppBar(title: Text(L0Data.title(d)), actions: const [KoReadingToggleAction()]),
       body: ListView(padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)), children: [
         if (prev.isNotEmpty) ...[
           Container(

@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Франц хэлний ертөнц";
+"NSMicrophoneUsageDescription" = "Өгүүлбэр хэлэх дасгалд таны дуудлагыг бичиж үнэлнэ.";
+"NSSpeechRecognitionUsageDescription" = "Таны хэлсэн франц хэлийг таньж, алдсан үгсийг хэлж өгнө.";

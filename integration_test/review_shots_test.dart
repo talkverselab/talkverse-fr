@@ -101,7 +101,7 @@ void main() {
         await step(t, '03_achievements_$lang', () async => t.tap(nav('달성률')));
         await step(t, '04_l0_sentences_$lang', () async {
           await learnMenu(t);
-          await tapText(t, 'L0 자주 쓰는 문장');
+          await tapText(t, '자주 쓰는 문장');
         });
       }
       await step(t, '05_conversation_list_$lang', () async {
@@ -120,7 +120,7 @@ void main() {
       });
       await step(t, '08_words_$lang', () async {
         await learnMenu(t);
-        await tapText(t, '절벽 단어');
+        await tapText(t, '자주 쓰는 단어');
       }, back: false);
       if (full) {
         await step(t, '10_alphabet_$lang', () async {

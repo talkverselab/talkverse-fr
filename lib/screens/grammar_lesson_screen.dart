@@ -7,7 +7,7 @@ import '../services/usage.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/fr_decor.dart';
 import 'grammar_test_screen.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';

@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "프랑스어유니버스";
+"NSMicrophoneUsageDescription" = "문장 말하기 연습에서 발음을 녹음해 판정합니다.";
+"NSSpeechRecognitionUsageDescription" = "말한 프랑스어를 인식해 빠진 단어를 알려 줍니다.";

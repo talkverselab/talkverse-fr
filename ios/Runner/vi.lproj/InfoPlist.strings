@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Vũ trụ tiếng Pháp";
+"NSMicrophoneUsageDescription" = "Ghi âm phát âm của bạn trong bài luyện nói câu để chấm điểm.";
+"NSSpeechRecognitionUsageDescription" = "Nhận dạng tiếng Pháp bạn nói và cho biết những từ còn thiếu.";

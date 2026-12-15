@@ -1,5 +1,12 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-12-10(빌드 57)
 
+## 토크버스 필수 회화(12-14, uk 전달·사용자 지시) — 빌드 없음
+- 앱 코드: 편 파일의 `series` 를 읽어 회화 화면 맨 위 줄 「⭐ 토크버스 필수 회화」에 「★ 필수 n」 카드로(`lib/services/dialogue_service.dart` `series`·`essential`·`essentials`, `lib/screens/dialogue_screen.dart` `_EssentialRow`). 편 id 를 코드에 박지 않음 — 서버 원고에서 series 를 넣고 빼면 빌드 없이 올라오고 내려감(`test/essential_test.dart`). 필수 편은 무료(`Access.dialogueFree`), 주제 줄·코스에서는 빠짐.
+- 원고 5편 `assets/data/dialogues/R1/*/tv_01~05.json`(도구 `data/newdlg/TV/build_tv.py`) — 숫자(전화번호 두 자리씩)·시간(moins le quart)·요일(미용실)·돈(바게트 1,20 €)·큰 숫자(파리 9㎡ 월세). 제미나이 검수 1회 반영(답 `data/newdlg/TV/gemini_review_20261214.txt`). 서버 원고 rev 22 에 올라가 있음.
+- **Opus 가 쓴 판** — uk 12-14 지시로 Fable 하위 에이전트가 다시 써야 함. Fable 한도 12-19 13:00 뒤 다시 쓰고(검수 → 서버 원고만, 빌드 없음) 그림 요청서 `~/talkverse/READY/fr_tv_scene_request_20261214.md` 를 고친다(지금은 「그림에 넘기지 않음」 표시).
+- **빌드 61 은 하지 않음** — 12-14 12:20 「빌드는 사용자가 말할 때 한 번에」. 시뮬레이터 컷도 그때.
+- **번역 남음**: 5편 제목·장면·뜻(뜻풀이 묶음 26 원본만 만듦 `data/i18n/content_chunks/26.json`), 뱃지 두 문구만 vi(b8ba227d)·ko 묶음 것을 그대로 씀.
+
 ## 지도 이름표 번역(12-13 오후, uk) — 빌드 60
 - 빌드 60 https://apps.talkverse.uk/DnBeJ/1407(로컬 M6, PC 백업), 서버 원고 rev 21. 장소 이름·묶음 제목 29개가 뜻풀이 묶음 25 에만 있고 화면 번역 묶음(`tr()`)에 없어 다른 화면 언어에서 한국어로 보이던 것 — 추출기가 `map_places.json`·`fr_l0_bundles.json` 도 읽게(hi a00368d) 하고 번역을 `data/i18n/tr/*.json` 으로 옮김. 테스트가 모든 언어 묶음에 이름표가 있는지 본다. 영어 화면 지도 확인함.
 

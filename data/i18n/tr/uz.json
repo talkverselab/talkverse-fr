@@ -1024,7 +1024,9 @@
   "식당": "Restoran",
   "병원": "Kasalxona",
   "공원": "Bogʻ",
-  "버스 정류장": "Avtobus bekati"
+  "버스 정류장": "Avtobus bekati",
+  "필수": "Muhim",
+  "토크버스 필수 회화": "Talkverse majburiy suhbatlari"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

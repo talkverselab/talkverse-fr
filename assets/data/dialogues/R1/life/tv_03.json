@@ -1,0 +1,173 @@
+{
+ "id": "tv_03",
+ "region": "R1",
+ "island": "life",
+ "kind": "long",
+ "title": "요일 필수 회화 · 미용실 예약",
+ "emoji": "💇",
+ "scene": "A 가 미용실에 전화 대신 직접 와서 예약을 잡는다. 월요일·일요일은 쉬는 곳이 많다",
+ "where": "동네 미용실",
+ "speakers": {
+  "A": "{name}",
+  "B": "Coiffeuse"
+ },
+ "register": "polite",
+ "twist": 14,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "basics"
+ ],
+ "goal": "요일: lundi~dimanche, c'est fermé·c'est complet·prochain",
+ "expressions": [
+  "c'est fermé",
+  "c'est complet",
+  "prochain"
+ ],
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour ! Je voudrais prendre rendez-vous.",
+   "rd": "봉주르 ! 즈 부드레 프랑드르 랑데부.",
+   "ko": "안녕하세요! 예약하고 싶어요.",
+   "note": "prendre rendez-vous = 예약을 잡다",
+   "tags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Bien sûr. Le lundi, c'est fermé. Mardi ?",
+   "rd": "비앙 쉬르. 르 랑디, 쎄 페르메. 마르디 ?",
+   "ko": "물론이죠. 월요일은 쉬어요. 화요일은요?",
+   "note": "lundi = 월요일 · mardi = 화요일 · c'est fermé = 문 닫아요",
+   "tags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Le mardi, j'ai cours. Et mercredi ?",
+   "rd": "르 마르디, 줴 꾸르. 에 메르크르디 ?",
+   "ko": "화요일은 수업이 있어요. 수요일은요?",
+   "note": "j'ai cours = 수업이 있다 · mercredi = 수요일",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Mercredi, c'est complet. Vendredi ?",
+   "rd": "메르크르디, 쎄 꽁쁠레. 방드르디 ?",
+   "ko": "수요일은 꽉 찼어요. 금요일은요?",
+   "note": "c'est complet = 다 찼어요 · vendredi = 금요일",
+   "tags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Le vendredi, j'ai sport. Et samedi ?",
+   "rd": "르 방드르디, 줴 스뽀르. 에 삼디 ?",
+   "ko": "금요일은 운동해요. 토요일은요?",
+   "note": "samedi = 토요일",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Samedi, c'est complet. Le dimanche, c'est fermé.",
+   "rd": "삼디, 쎄 꽁쁠레. 르 디망슈, 쎄 페르메.",
+   "ko": "토요일은 꽉 찼어요. 일요일은 쉬어요.",
+   "note": "dimanche = 일요일",
+   "tags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Et jeudi ? Jeudi, je suis libre !",
+   "rd": "에 죄디 ? 죄디, 즈 쉬 리브르 !",
+   "ko": "목요일은요? 목요일엔 시간 돼요!",
+   "note": "jeudi = 목요일 · libre = 시간이 비어 있는",
+   "tags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Jeudi… Oui, à dix heures, ça va.",
+   "rd": "죄디… 위, 아 디 죄르, 싸 바.",
+   "ko": "목요일… 네, 10시 괜찮아요.",
+   "note": "ça va = 괜찮아요",
+   "tags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Parfait ! Jeudi prochain, à dix heures.",
+   "rd": "빠르페 ! 죄디 프로샹, 아 디 죄르.",
+   "ko": "좋아요! 다음 주 목요일 10시요.",
+   "note": "prochain = 다음",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Prochain ? Mais aujourd'hui, c'est jeudi.",
+   "rd": "프로샹 ? 메 오주르뒤, 쎄 죄디.",
+   "ko": "다음 주요? 근데 오늘이 목요일이에요.",
+   "note": "aujourd'hui = 오늘",
+   "tags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Ah bon ? On est jeudi aujourd'hui ?",
+   "rd": "아 봉 ? 옹 네 죄디 오주르뒤 ?",
+   "ko": "그래요? 오늘이 목요일이에요?",
+   "note": "on est jeudi = 오늘은 목요일이다",
+   "tags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Oui. Et il est dix heures moins cinq.",
+   "rd": "위. 에 일 레 디 죄르 무앵 생끄.",
+   "ko": "네. 그리고 지금 10시 5분 전이에요.",
+   "note": "moins cinq = 5분 전",
+   "tags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Alors… je repasse dans cinq minutes ?",
+   "rd": "알로르… 즈 르빠쓰 당 생 미뉘뜨 ?",
+   "ko": "그럼… 5분 뒤에 다시 들를까요?",
+   "note": "je repasse = 다시 들를게요",
+   "tags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "Mais non ! Asseyez-vous.",
+   "rd": "메 농 ! 아쎄이에 부.",
+   "ko": "아니에요! 앉으세요.",
+   "note": "asseyez-vous = 앉으세요",
+   "tags": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "id": "tv_05",
+ "region": "R1",
+ "island": "life",
+ "kind": "long",
+ "title": "큰 숫자 필수 회화 · 파리의 9제곱미터",
+ "emoji": "🏠",
+ "scene": "파리에서 집을 구하는 A. 중개인이 아주 작은 원룸을 보여 주며 월세·보증금·매매가를 말한다",
+ "where": "파리의 원룸",
+ "speakers": {
+  "A": "{name}",
+  "B": "Agente"
+ },
+ "register": "polite",
+ "twist": 14,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "basics"
+ ],
+ "goal": "큰 숫자: huit cent cinquante·mille huit cent trente-cinq·quatre-vingt-dix mille·trois millions, le loyer·la caution",
+ "expressions": [
+  "le loyer",
+  "la caution",
+  "par mois"
+ ],
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Voici le studio. Neuf mètres carrés.",
+   "rd": "부아씨 르 스뛰디오. 뇌프 메트르 꺄레.",
+   "ko": "여기가 원룸이에요. 9제곱미터.",
+   "note": "un studio = 원룸 · mètres carrés = 제곱미터",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "C'est petit… C'est combien, le loyer ?",
+   "rd": "쎄 쁘띠… 쎄 꽁비앵, 르 루아이에 ?",
+   "ko": "작네요… 월세는 얼마예요?",
+   "note": "le loyer = 월세",
+   "tags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Huit cent cinquante euros par mois.",
+   "rd": "위 쌍 생깡뜨 외로 빠르 무아.",
+   "ko": "한 달에 850유로요.",
+   "note": "huit cent cinquante = 850 · par mois = 한 달에",
+   "tags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Huit cent cinquante euros ? Pour neuf mètres carrés ?",
+   "rd": "위 쌍 생깡뜨 외로 ? 뿌르 뇌프 메트르 꺄레 ?",
+   "ko": "850이요? 9제곱미터에?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "C'est Paris ! Et la caution, c'est un mois.",
+   "rd": "쎄 빠리 ! 에 라 꼬씨옹, 쎄 땅 무아.",
+   "ko": "파리잖아요! 그리고 보증금은 한 달 치예요.",
+   "note": "la caution = 보증금",
+   "tags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Et les frais d'agence, c'est cent trente-cinq euros.",
+   "rd": "에 레 프레 다장스, 쎄 쌍 트랑뜨 생끄 외로.",
+   "ko": "그리고 중개 수수료가 135유로예요.",
+   "note": "les frais d'agence = 중개 수수료",
+   "tags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Donc… mille huit cent trente-cinq euros !",
+   "rd": "동끄… 밀 위 쌍 트랑뜨 생끄 외로 !",
+   "ko": "그러니까… 1835유로!",
+   "note": "850 + 850 + 135 = 1835 · mille = 1000",
+   "tags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Sinon, vous pouvez acheter : quatre-vingt-dix mille euros.",
+   "rd": "씨농, 부 뿌베 아슈떼 : 꺄트르 뱅 디 밀 외로.",
+   "ko": "아니면 사셔도 돼요. 9만 유로예요.",
+   "note": "quatre-vingt-dix mille = 90 000",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Quatre-vingt-dix mille ! Et l'immeuble entier ?",
+   "rd": "꺄트르 뱅 디 밀 ! 에 리뫼블 앙띠에 ?",
+   "ko": "9만! 그럼 건물 전체는요?",
+   "note": "l'immeuble = 건물 · entier = 전체",
+   "tags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Oh… à peu près trois millions d'euros.",
+   "rd": "오… 아 뾔 프레 트루아 밀리옹 되로.",
+   "ko": "음… 300만 유로쯤이요.",
+   "note": "trois millions = 300만 · à peu près = 대략",
+   "tags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Trois millions… Et la cuisine, elle est où ?",
+   "rd": "트루아 밀리옹… 에 라 뀌진, 엘 레 우 ?",
+   "ko": "300만… 부엌은 어디 있어요?",
+   "note": "la cuisine = 부엌",
+   "tags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "La cuisine ? Vous êtes dedans.",
+   "rd": "라 뀌진 ? 부 제뜨 드당.",
+   "ko": "부엌이요? 지금 그 안에 계세요.",
+   "note": "dedans = 안에",
+   "tags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Et la chambre ?",
+   "rd": "에 라 샹브르 ?",
+   "ko": "그럼 침실은요?",
+   "note": "la chambre = 침실",
+   "tags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "Aussi ! Bienvenue chez vous !",
+   "rd": "오씨 ! 비앵브뉘 셰 부 !",
+   "ko": "여기도요. 새집에 오신 걸 환영해요!",
+   "note": "chez vous = 당신 집",
+   "tags": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

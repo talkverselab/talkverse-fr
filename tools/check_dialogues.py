@@ -28,7 +28,7 @@ def check(path):
     if e: return d, e
     reg, kind, ts = d['region'], d['kind'], d['turns']
     if Path(path).stem != d['id']: e.append('파일명 ≠ id')
-    lo, hi = TURNS[reg]
+    lo, hi = (10, 18) if d.get('series') else TURNS[reg]  # 토크버스 필수 회화(12-14): 기초 하나를 한 장면으로, 편당 14줄 안팎
     if not lo <= len(ts) <= hi: e.append(f'턴 수 {len(ts)} (기준 {lo}~{hi})')
     if d['twist_type'] not in TYPES: e.append(f"twist_type {d['twist_type']}")
     if not len(ts) / 2 - 1 <= d['twist'] <= len(ts): e.append(f"반전 턴 {d['twist']} 위치")

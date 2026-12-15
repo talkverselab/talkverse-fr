@@ -38,7 +38,7 @@ void main() {
     expect(ids.where((id) => svc.byId(id) == null), isEmpty);
     expect(ids.toSet().length, 205); // 새 회화 140편도 코스에 넣음(사용자 2026-12-10)
     expect(ids.length, 205);
-    expect(svc.all.length, 205);
+    expect(svc.all.where((d) => !d.essential).length, 205); // 토크버스 필수 회화(12-14)는 코스 밖, 회화 목록 맨 위 줄
   });
 
   test('서버 rev 가 크면 받아 쓰고 다음 실행에도 남는다 · 작거나 깨지면 그대로', () async {

@@ -109,6 +109,11 @@ def main():
             t = it.get(field) if isinstance(it, dict) else None
             if isinstance(t, str) and HAN.search(t):
                 S.setdefault(t, fp.name) if isinstance(S, dict) else S.add(t)
+    # 토크버스 필수 회화(12-14) 편 제목 — 회화 목록 맨 위 줄이 tr() 로 옮긴다(서버 원고 series 가 있는 편)
+    for fp in sorted((ROOT / 'assets/data/dialogues').glob('R*/*/*.json')):
+        d = json.loads(fp.read_text(encoding='utf-8'))
+        if d.get('series') and HAN.search(d.get('title', '')):
+            S.setdefault(d['title'], fp.name) if isinstance(S, dict) else S.add(d['title'])
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({'s': sorted(S), 't': sorted(T)}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')

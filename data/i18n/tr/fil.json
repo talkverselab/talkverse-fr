@@ -1024,7 +1024,9 @@
   "식당": "Restawran",
   "병원": "Ospital",
   "공원": "Parke",
-  "버스 정류장": "Hintayan ng bus"
+  "버스 정류장": "Hintayan ng bus",
+  "필수": "Kailangan",
+  "토크버스 필수 회화": "Mga Mahahalagang Usapan ng Talkverse"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

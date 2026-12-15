@@ -1,5 +1,5 @@
 {
- "build": 59,
+ "build": 61,
  "pages": [
   {
    "page": "r0_culture_d1",
@@ -97,6 +97,11 @@
    "title": "조금만 잘라 줘"
   },
   {
+   "page": "tv_02",
+   "tier": "pro",
+   "title": "시간 읽기 필수 회화 · 6시 45분, 영화관 앞"
+  },
+  {
    "page": "l1_hobby_01",
    "tier": "free",
    "title": "위고 방에서 음악 소리가 커서 말이 안 들린다"
@@ -155,6 +160,21 @@
    "page": "r1_life_d1",
    "tier": "free",
    "title": "양말 한 짝"
+  },
+  {
+   "page": "tv_01",
+   "tier": "pro",
+   "title": "숫자 외우기 필수 회화 · 번호 줄래?"
+  },
+  {
+   "page": "tv_03",
+   "tier": "pro",
+   "title": "요일 필수 회화 · 미용실 예약"
+  },
+  {
+   "page": "tv_05",
+   "tier": "pro",
+   "title": "큰 숫자 필수 회화 · 파리의 9제곱미터"
   },
   {
    "page": "l1_love_01",
@@ -245,6 +265,11 @@
    "page": "l1_shop_05",
    "tier": "pro",
    "title": "식당에서 배 안 고프다던 카미유가 내 피자를 절반이나 가져간다"
+  },
+  {
+   "page": "tv_04",
+   "tier": "pro",
+   "title": "돈 필수 회화 · 바게트 1유로 20"
   },
   {
    "page": "r1_study_d1",

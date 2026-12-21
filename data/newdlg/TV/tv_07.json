@@ -1,0 +1,196 @@
+{
+ "id": "tv_07",
+ "region": "R1",
+ "island": "friends",
+ "kind": "long",
+ "title": "tu 와 vous 필수 회화 · 고양이한테도 vous?",
+ "emoji": "🐱",
+ "scene": "테오의 부모님 집에 처음 놀러 간 A. 어른께는 vous, 친구·고양이에게는 tu — 그런데 어머니가 말을 놓자고 한다",
+ "where": "테오의 부모님 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo",
+  "C": "Sylvie"
+ },
+ "register": "casual",
+ "twist": 15,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "basics"
+ ],
+ "goal": "tu 와 vous: tu vas ↔ vous allez, 어른·처음 보는 사람은 vous, 친구·아이·동물은 tu, se tutoyer(말 놓기)",
+ "expressions": [
+  "Vous allez bien",
+  "on dit tu",
+  "On se tutoie"
+ ],
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "topic_reason": "한국어 편 07(호칭) 자리 — 프랑스어에서 사람을 부르는 예절은 tu/vous 가 전부라, 누구에게 무엇을 쓰고 언제 말을 놓는지를 한 장면에 담았다.",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Bonjour ! Tu vas bien ?",
+   "rd": "봉주르 ! 뛰 바 비앙 ?",
+   "ko": "안녕하세요! 잘 지내?",
+   "note": "처음 뵙는 어른께 tu 로 말해 버렸다",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Chut ! On dit vous à ma mère !",
+   "rd": "쉬뜨 ! 옹 디 부 아 마 메르 !",
+   "ko": "쉿! 우리 엄마한테는 vous 라고 해야지!",
+   "note": "vous = 어른·처음 보는 사람에게 쓰는 높임 「당신」",
+   "tags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Oh, pardon, madame ! Vous allez bien ?",
+   "rd": "오, 빠르동, 마담 ! 부 잘레 비앙 ?",
+   "ko": "앗, 죄송합니다! 잘 지내세요?",
+   "note": "tu vas → vous allez",
+   "tags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "fr": "Très bien, merci. Et vous ?",
+   "rd": "트레 비앙, 메르씨. 에 부 ?",
+   "ko": "잘 지내요, 고마워요. 그쪽은요?",
+   "note": "Et vous ? = 당신은요? · 친구에게는 Et toi ?",
+   "tags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Théo, et à toi, je dis vous ?",
+   "rd": "떼오, 에 아 뚜아, 즈 디 부 ?",
+   "ko": "테오, 그럼 너한테도 vous 라고 해?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Mais non ! Entre amis, on dit tu.",
+   "rd": "메 농 ! 앙트르 아미, 옹 디 뛰.",
+   "ko": "아니지! 친구끼리는 tu 라고 해.",
+   "note": "entre amis = 친구끼리",
+   "tags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Et au chat ? Vous avez faim, monsieur ?",
+   "rd": "에 오 샤 ? 부 자베 팽, 무씨외 ?",
+   "ko": "그럼 고양이한테는? 시장하십니까, 선생님?",
+   "note": "vous avez faim = 배고프세요",
+   "tags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "C'est un chat ! On lui dit tu.",
+   "rd": "쎄 땅 샤 ! 옹 뤼 디 뛰.",
+   "ko": "고양이잖아! 고양이한테는 tu 지.",
+   "note": "아이·동물에게는 tu",
+   "tags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "fr": "Vous êtes drôle ! On se tutoie ?",
+   "rd": "부 제뜨 드롤 ! 옹 스 뛰뚜아 ?",
+   "ko": "재미있는 분이네요! 우리 말 놓을까요?",
+   "note": "se tutoyer = 서로 tu 로 말하다 · 보통 윗사람이 먼저 권한다",
+   "tags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "On se… quoi ?",
+   "rd": "옹 스… 꾸아 ?",
+   "ko": "우리 뭘… 한다고요?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Se tutoyer. Ça veut dire : se dire tu.",
+   "rd": "스 뛰뚜아예. 싸 뵈 디르 : 스 디르 뛰.",
+   "ko": "se tutoyer. 서로 tu 로 말한다는 뜻이야.",
+   "note": "ça veut dire = ~라는 뜻이다 · 반대말 se vouvoyer = 서로 vous 로 말하다",
+   "tags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "D'accord ! Alors… tu vas bien, madame ?",
+   "rd": "다꼬르 ! 알로르… 뛰 바 비앙, 마담 ?",
+   "ko": "좋아요! 그럼… 잘 지내, 사모님?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "fr": "Madame et tu ? Non, appelle-moi Sylvie !",
+   "rd": "마담 에 뛰 ? 농, 아뺄 무아 씰비 !",
+   "ko": "사모님인데 반말? 아니, 실비라고 불러!",
+   "note": "tu 로 말하는 사이는 madame 대신 이름을 부른다 · appelle-moi ~ = 나를 ~라고 불러",
+   "tags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Merci, Sylvie ! Tu es très gentille.",
+   "rd": "메르씨, 씰비 ! 뛰 에 트레 장띠유.",
+   "ko": "고마워, 실비! 정말 친절하네.",
+   "note": "gentille = 친절한(여성형)",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Et vous, Théo, vous allez bien ?",
+   "rd": "에 부, 떼오, 부 잘레 비앙 ?",
+   "ko": "그리고 테오 씨, 잘 지내십니까?",
+   "note": "이번에는 친구에게 vous 를 써 버렸다",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "fr": "Vous ? Moi ? On est fâchés ?",
+   "rd": "부 ? 무아 ? 옹 네 파셰 ?",
+   "ko": "vous? 나한테? 우리 싸웠어?",
+   "note": "친구에게 갑자기 vous 를 쓰면 거리를 두는 말로 들린다 · fâché = 화난, 사이가 틀어진",
+   "tags": [],
+   "emotion": "surprised"
+  }
+ ]
+}

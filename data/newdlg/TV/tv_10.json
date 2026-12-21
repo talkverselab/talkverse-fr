@@ -1,0 +1,195 @@
+{
+ "id": "tv_10",
+ "region": "R1",
+ "island": "friends",
+ "kind": "long",
+ "title": "과거 필수 회화 2 · 월요일이 싫었어",
+ "emoji": "☔",
+ "scene": "비 오는 월요일, 손님 없는 랑그 카페. 카미유가 예전에는 월요일이 싫었다고 말한다. 늘 그랬던 일은 imparfait, 어느 날 한 번 일어난 일은 passé composé",
+ "where": "랑그 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "basics"
+ ],
+ "goal": "imparfait 대 passé composé: je détestais·il pleuvait·c'était(늘·배경) ↔ a ouvert·a dit·j'ai bu(한 번 일어난 일), avant·un jour·depuis",
+ "expressions": [
+  "je détestais",
+  "c'était",
+  "j'ai bu"
+ ],
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "topic_reason": "한국어 편 10(시제 2) 자리 — 한국어는 「-었어」 하나인 과거가 프랑스어에서는 imparfait(늘 그랬던 일·배경)와 passé composé(한 번 일어난 일)로 갈려, 초급을 벗어날 때 가장 오래 헷갈린다.",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Tu sais, avant, je détestais le lundi.",
+   "rd": "뛰 쎄, 아방, 즈 데떼스떼 르 랑디.",
+   "ko": "있잖아, 전에는 나 월요일이 정말 싫었어.",
+   "note": "je détestais = 싫어했다(imparfait: 예전에 늘 그랬던 일) · avant = 전에는",
+   "tags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Tu détestais… c'est le passé, ça ?",
+   "rd": "뛰 데떼스떼… 쎄 르 빠쎄, 싸 ?",
+   "ko": "détestais… 그거 과거야?",
+   "note": "le passé = 과거",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Oui, l'imparfait. C'était comme ça tous les lundis.",
+   "rd": "위, 랭빠르페. 쎄떼 꼼 싸 뚜 레 랑디.",
+   "ko": "응, 반과거야. 월요일마다 늘 그랬거든.",
+   "note": "c'était = ~였다 · tous les lundis = 월요일마다",
+   "tags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Et pourquoi tu détestais le lundi ?",
+   "rd": "에 뿌르꾸아 뛰 데떼스떼 르 랑디 ?",
+   "ko": "근데 왜 월요일이 싫었어?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Il pleuvait, j'étais fatiguée, le café était vide.",
+   "rd": "일 쁠뢰베, 제떼 파띠게, 르 꺄페 에떼 비드.",
+   "ko": "비는 오고, 나는 피곤하고, 카페는 텅 비어 있었어.",
+   "note": "배경·상태는 imparfait: il pleuvait(비가 오곤 했다)·j'étais·était · vide = 텅 빈",
+   "tags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Et un jour, ça a changé ?",
+   "rd": "에 앙 주르, 싸 아 샹제 ?",
+   "ko": "그러다 어느 날 바뀌었어?",
+   "note": "un jour = 어느 날 · ça a changé = 바뀌었다",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Oui. Un lundi, quelqu'un a ouvert la porte.",
+   "rd": "위. 앙 랑디, 껠깡 아 우베르 라 뽀르뜨.",
+   "ko": "응. 어느 월요일에 누가 문을 열었어.",
+   "note": "a ouvert = 열었다(ouvrir) · quelqu'un = 누군가",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "A ouvert… c'est le passé composé ?",
+   "rd": "아 우베르… 쎄 르 빠쎄 꽁뽀제 ?",
+   "ko": "a ouvert… 그건 복합과거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "Oui. Une fois, un jour : passé composé.",
+   "rd": "위. 윈 푸아, 앙 주르 : 빠쎄 꽁뽀제.",
+   "ko": "응. 딱 한 번, 어느 날 일어난 일은 복합과거.",
+   "note": "늘 그랬던 일·배경 = imparfait ↔ 한 번 일어난 일 = passé composé",
+   "tags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Et cette personne, elle a fait quoi ?",
+   "rd": "에 쎗뜨 뻬르쏜, 엘 라 페 꾸아 ?",
+   "ko": "그 사람이 뭘 했는데?",
+   "note": "cette personne = 그 사람 · personne 는 여성 명사라 남자여도 elle 로 받는다",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Elle a dit : « Bonjour, je suis un chocolat. »",
+   "rd": "엘 라 디 : \"봉주르, 즈 쉬 장 쇼꼴라.\"",
+   "ko": "이렇게 말했어. \"안녕하세요, 저는 코코아입니다.\"",
+   "note": "주문은 Je voudrais un chocolat · un chocolat = 코코아(핫초코)",
+   "tags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Oh non… C'était moi !",
+   "rd": "오 농… 쎄떼 무아 !",
+   "ko": "아, 안 돼… 그거 나였잖아!",
+   "note": "c'était moi = 그게 나였다",
+   "tags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Oui. Et depuis, j'aime bien le lundi.",
+   "rd": "위. 에 드쀠, 젬 비앙 르 랑디.",
+   "ko": "응. 그 뒤로 나 월요일이 좋아.",
+   "note": "depuis = 그 뒤로 · j'aime bien = 꽤 좋아하다",
+   "tags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Moi, avant, je n'aimais pas le café.",
+   "rd": "무아, 아방, 즈 네메 빠 르 꺄페.",
+   "ko": "나는 전에는 커피를 안 좋아했어.",
+   "note": "je n'aimais pas = 좋아하지 않았다(imparfait)",
+   "tags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Et maintenant ?",
+   "rd": "에 맹뜨낭 ?",
+   "ko": "지금은?",
+   "note": "maintenant = 지금",
+   "tags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Cette semaine, j'ai bu douze cafés.",
+   "rd": "쎗뜨 스멘, 줴 뷔 두즈 꺄페.",
+   "ko": "이번 주에만 커피 열두 잔 마셨어.",
+   "note": "j'ai bu = 마셨다(boire, passé composé)",
+   "tags": [],
+   "emotion": "shy"
+  }
+ ]
+}

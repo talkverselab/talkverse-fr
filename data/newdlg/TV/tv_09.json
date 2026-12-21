@@ -1,0 +1,195 @@
+{
+ "id": "tv_09",
+ "region": "R1",
+ "island": "friends",
+ "kind": "long",
+ "title": "과거 필수 회화 · 산은 멀쩡, 침대가 위험",
+ "emoji": "🚲",
+ "scene": "월요일 랑그 카페. 테오가 팔에 붕대를 감고 왔다. 주말 이야기를 하면서 과거를 avoir 로 만드는 동사와 être 로 만드는 동사가 갈린다",
+ "where": "랑그 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Théo"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "basics"
+ ],
+ "goal": "passé composé: avoir 동사(j'ai pris·j'ai mangé·j'ai dormi)와 être 동사(je suis parti·monté·descendu·rentré·resté·tombé)",
+ "expressions": [
+  "je suis parti",
+  "je suis tombé",
+  "j'ai mangé"
+ ],
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "topic_reason": "한국어 편 09(시제) 자리 — 프랑스어 과거의 첫 고비는 「avoir 냐 être 냐」라서, 움직임 동사만 être 로 가는 것을 주말 이야기 하나로 되풀이해 익힌다.",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Oh là là, ton bras ! Tu as fait quoi ?",
+   "rd": "오 라 라, 똥 브라 ! 뛰 아 페 꾸아 ?",
+   "ko": "세상에, 네 팔! 뭐 하다 그랬어?",
+   "note": "tu as fait = 너는 했다(avoir + fait) · le bras = 팔",
+   "tags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Samedi, j'ai pris mon vélo. Je suis parti tôt.",
+   "rd": "삼디, 줴 프리 몽 벨로. 즈 쉬 빠르띠 또.",
+   "ko": "토요일에 자전거를 탔어. 일찍 출발했지.",
+   "note": "j'ai pris = 탔다(avoir) · je suis parti = 떠났다(être)",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Tu as parti où ?",
+   "rd": "뛰 아 빠르띠 우 ?",
+   "ko": "어디로 떠났어?",
+   "note": "일부러 틀린 문장 — partir 에 avoir 를 썼다",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Je suis parti ! Partir, c'est avec être.",
+   "rd": "즈 쉬 빠르띠 ! 빠르띠르, 쎄 따벡 에트르.",
+   "ko": "je suis parti 지! partir 는 être 랑 써.",
+   "note": "오고 가는 동사 가운데 정해진 몇 개(aller·venir·partir·arriver…)만 être 로 과거를 만든다 · marcher(걷다)·courir(뛰다)는 움직여도 avoir",
+   "tags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Pardon. Tu es parti où ?",
+   "rd": "빠르동. 뛰 에 빠르띠 우 ?",
+   "ko": "미안. 어디로 떠났어?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "À la montagne. Je suis monté tout en haut !",
+   "rd": "아 라 몽따뉴. 즈 쉬 몽떼 뚜 땅 오 !",
+   "ko": "산으로. 꼭대기까지 올라갔어!",
+   "note": "je suis monté = 올라갔다 · tout en haut = 맨 꼭대기",
+   "tags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Bravo ! Et après, tu as descendu ?",
+   "rd": "브라보 ! 에 아프레, 뛰 아 데쌍뒤 ?",
+   "ko": "대단해! 그다음엔 내려왔어?",
+   "note": "일부러 틀린 문장 — descendre 도 움직임 동사",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Je suis descendu ! Monter, descendre, tomber : être.",
+   "rd": "즈 쉬 데쌍뒤 ! 몽떼, 데쌍드르, 똥베 : 에트르.",
+   "ko": "je suis descendu 지! monter, descendre, tomber 는 être.",
+   "note": "monter = 올라가다 · descendre = 내려가다 · tomber = 넘어지다, 떨어지다",
+   "tags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Tomber ? Tu es tombé de vélo ?",
+   "rd": "똥베 ? 뛰 에 똥베 드 벨로 ?",
+   "ko": "tomber? 자전거에서 넘어졌어?",
+   "note": "tu es tombé = 넘어졌다",
+   "tags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Non. J'ai roulé, j'ai mangé, je suis rentré.",
+   "rd": "농. 줴 룰레, 줴 망제, 즈 쉬 랑트레.",
+   "ko": "아니. 달리고, 먹고, 집에 돌아왔어.",
+   "note": "rouler·manger 는 avoir · rentrer(돌아오다)는 être",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Et ton bras, alors ?",
+   "rd": "에 똥 브라, 알로르 ?",
+   "ko": "그럼 팔은 어쩌다가?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Dimanche, je suis resté au lit. J'ai dormi…",
+   "rd": "디망슈, 즈 쉬 레스떼 오 리. 줴 도르미…",
+   "ko": "일요일엔 침대에만 있었어. 자다가…",
+   "note": "rester(머물다)도 être · dormir(자다)는 avoir · le lit = 침대",
+   "tags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Et… ?",
+   "rd": "에… ?",
+   "ko": "그러다가…?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "Et je suis tombé du lit.",
+   "rd": "에 즈 쉬 똥베 뒤 리.",
+   "ko": "그러다 침대에서 떨어졌어.",
+   "note": "tomber du lit = 침대에서 떨어지다",
+   "tags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Donc la montagne, ça va. Mais le lit…",
+   "rd": "동끄 라 몽따뉴, 싸 바. 메 르 리…",
+   "ko": "그러니까 산은 멀쩡했는데, 침대가…",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "fr": "Le lit, c'est très dangereux !",
+   "rd": "르 리, 쎄 트레 당즈뢰 !",
+   "ko": "침대는 진짜 위험해!",
+   "note": "dangereux = 위험한",
+   "tags": [],
+   "emotion": "stiff"
+  }
+ ]
+}

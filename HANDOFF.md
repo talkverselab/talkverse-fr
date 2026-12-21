@@ -1,5 +1,14 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-12-10(빌드 57)
 
+## 필수 회화 10편 Fable 판 초안(12-21, uk 전달·사용자 지시) — 커밋만, 서버·빌드·번역·음성·그림 없음
+- `data/newdlg/TV/tv_01~10.json` = **Fable 하위 에이전트가 쓴 초안 10편**(`draft: true`, `topic_reason`). 01~05(숫자·시간·요일·돈·큰 숫자)는 Opus 판을 버리고 새로 씀, 06~10 은 새 편(명사의 성 · tu/vous · avoir 로 말하는 나이·상태 · passé composé 의 avoir/être · imparfait 대 passé composé). 제미나이 검수 1회씩 반영(답 `gemini_review_20261221.txt`·`gemini_review_tv01_05_20261221.txt`), `tools/check_dialogues.py` 오류 0.
+- **앱·서버(rev 22)의 tv_01~05 는 아직 옛 Opus 판**(`assets/data/dialogues/R1/*/tv_0N.json`). 사용자가 서버 올림을 말하면: 초안 10편을 assets 로 옮기고(`draft` 빼기) `test/essential_test.dart` 의 편 수(5)·`build_tv.py`(옛 판 도구, 지워도 됨)를 맞춘 뒤 `script_publish.py --publish`.
+- 아티팩트 「프랑스어 필수 회화」 https://claude.ai/artifact/APJubxU8oNzHQoEdvCpUC1 (slug 4bffa57c-2694-4586-a53a-1e99130c41f2) — 만드는 도구 `data/newdlg/TV/build_artifact.py <out.html>`, 원고를 고치면 같은 주소로 다시 올린다.
+- 남은 확인: 전화번호 06 39 98 75 80(허구용 대역이라는 것은 제미나이 답뿐, 공식 문서 확인 안 함) · A 가 일부러 틀리는 줄(06-3·7, 08-2·6·8·12, 09-3·7, 10-11)의 음성 처리 · 09-8 monter/descendre + 목적어는 avoir 를 note 에 넣을지 · 05-15 `Désolée`(중개인 여성). 메모 `notes_20261221.md`·`notes_tv01_05_20261221.md`.
+- 그림 요청서 `~/talkverse/READY/fr_tv_scene_request_20261214.md` 는 옛 판 기준 — 새 원고로 다시 써야 함(첫 줄에 표시).
+- 12-21 회화 장면 그림 계획 178편 `~/talkverse/grammar-anim/anim/conv_new/plans_1221/fr.json`(skip 0) — 그림이 `READY/grok_conv_fr_20261221/` 에 차면 uk 가 대사 대조 검수를 부탁함.
+- 12-21 규칙: 하위 에이전트는 전부 Fable, 빌드는 사용자가 「빌드」라고 할 때만.
+
 ## 토크버스 필수 회화(12-14, uk 전달·사용자 지시) — 빌드 없음
 - 앱 코드: 편 파일의 `series` 를 읽어 회화 화면 맨 위 줄 「⭐ 토크버스 필수 회화」에 「★ 필수 n」 카드로(`lib/services/dialogue_service.dart` `series`·`essential`·`essentials`, `lib/screens/dialogue_screen.dart` `_EssentialRow`). 편 id 를 코드에 박지 않음 — 서버 원고에서 series 를 넣고 빼면 빌드 없이 올라오고 내려감(`test/essential_test.dart`). 필수 편은 무료(`Access.dialogueFree`), 주제 줄·코스에서는 빠짐.
 - 원고 5편 `assets/data/dialogues/R1/*/tv_01~05.json`(도구 `data/newdlg/TV/build_tv.py`) — 숫자(전화번호 두 자리씩)·시간(moins le quart)·요일(미용실)·돈(바게트 1,20 €)·큰 숫자(파리 9㎡ 월세). 제미나이 검수 1회 반영(답 `data/newdlg/TV/gemini_review_20261214.txt`). 서버 원고 rev 22 에 올라가 있음.

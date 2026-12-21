@@ -1,0 +1,120 @@
+Vous êtes un relecteur francophone natif (France métropolitaine, français standard parlé). Voici 5 courts dialogues d'une application d'apprentissage du français pour débutants coréens (niveau A1-A2). Chaque dialogue fait mémoriser un point de base (nombres, heure, jours, argent, grands nombres) grâce à une scène drôle avec une chute. « A » est l'apprenant étranger (prénom Min) ; les autres personnages sont des Français de 20-30 ans ou des commerçants. Registre : oral familier mais correct, public à partir de 12 ans. Entre parenthèses, après « note : », figure la traduction française de l'explication montrée à l'apprenant.
+
+IMPORTANT — éléments volontaires, à ne pas corriger :
+- 01-3, 01-7, 01-11 : A note les mots un par un comme des chiffres (erreur voulue, d'où 12 chiffres en 01-12).
+- 01-15 : « à quatre fois cinq heures » est une plaisanterie de A (il applique le « calcul » appris : 4 × 5 = 20 h).
+- 02-1, 02-7 : Théo donne l'heure du film et du rendez-vous en système 12 heures sans préciser « du soir » ; c'est la cause du malentendu (A vient à 7 h 15 du matin).
+- 04-4 : A entend seulement « vingt » et comprend 20 euros (voulu).
+- 05-12, 05-14 : plaisanterie de A (louer un seul mètre carré et dormir debout).
+- 03-14 : lapsus voulu de Léa.
+
+Merci de relever :
+1. Les répliques qui sonnent peu naturelles ou fausses pour un Français de France dans cette situation : donnez le numéro (ex. 04-7), la phrase corrigée et une raison en une ligne. Gardez des phrases courtes et simples (niveau débutant), sans vocabulaire plus difficile que l'original.
+2. Les explications fausses ou trompeuses sur la lecture des nombres, de l'heure, des prix, des jours (dans les répliques ou dans les notes), et toute erreur de calcul.
+3. Votre avis précis sur ces lignes dont l'auteur doute :
+ - 01-12 « Il en faut dix ! » : naturel ? Ou plutôt « Un numéro, c'est dix chiffres ! » ?
+ - 01-15 « Je t'appelle ce soir, à quatre fois cinq heures ? » : la plaisanterie est-elle comprise par un Français ?
+ - 02-1 : dire l'heure d'une séance de cinéma « à sept heures et demie » (12 h) entre amis, est-ce plausible, sachant que c'est la cause du quiproquo ?
+ - 02-14 « Bon… à dans douze heures. » : naturel à l'oral ? Ou « On se voit dans douze heures. » ?
+ - 03-8 « Vendredi et samedi, je suis chez ma mère. » (présent pour le futur proche) : naturel ?
+ - 03-12 « Et demain, lundi : fermé. » : acceptable à l'oral (ce sera lu par une voix) ?
+ - 03-13 « Mais… tu es libre, le dimanche ? » dit un dimanche pour demander si elle est libre maintenant : naturel, ou faut-il « aujourd'hui » ?
+ - 04-7 « Un euro trente pièce. » : naturel dans une boulangerie ? (ou « l'unité », « chacun »)
+ - 04-13 « Ça fait pile cinq euros. » : naturel ? (ou « cinq euros tout rond »)
+ - 05-4 « Et par an ? » : naturel ? (ou « Et sur un an ? », « Et à l'année ? »)
+ - 05-12 / 05-14 : la plaisanterie est-elle comprise et drôle ?
+4. Les chutes sont-elles drôles/compréhensibles pour un Français ? (une ligne par dialogue)
+5. Question annexe : en France, la tranche de numéros de mobile réservée par le régulateur aux œuvres de fiction / audiovisuelles est-elle bien 06 39 98 XX XX ? Le numéro 06 39 98 75 80 est-il donc sans risque dans une fiction ?
+
+Ne citez pas les lignes sans problème. Répondez en français, sous forme de liste par numéro de ligne.
+
+
+## Dialogue 01 — Les nombres 0-99
+Scène : Au café. A demande son numéro de téléphone à Camille. Thème : numéro lu deux par deux, 75 = soixante-quinze, 80 = quatre-vingts, 98 = quatre-vingt-dix-huit. Chute : lignes 15-16.
+01-1. A : Camille, tu me donnes ton numéro ?
+01-2. Camille : Avec plaisir ! Zéro six, trente-neuf…  (note : zéro six = début d'un numéro de mobile ; le numéro de ce dialogue, 06 39 98 75 80, est inventé)
+01-3. A : Attends ! Zéro, six, trois, neuf ?
+01-4. Camille : Oui, mais on lit deux par deux : trente-neuf.  (note : un numéro français a dix chiffres, lus deux par deux, en cinq groupes)
+01-5. A : D'accord. Zéro six, trente-neuf. Et après ?
+01-6. Camille : Après, quatre-vingt-dix-huit.  (note : quatre-vingt-dix-huit = 4×20+18 = 98)
+01-7. A : Quatre, vingt, dix, huit ? C'est trop long !
+01-8. Camille : Non ! Quatre fois vingt, plus dix-huit. Un seul nombre !  (note : fois = multiplication ; plus = addition)
+01-9. A : C'est un numéro ou un calcul ?
+01-10. Camille : Les deux ! Et la fin : soixante-quinze, quatre-vingts.  (note : soixante-quinze = 60+15 = 75 ; quatre-vingts = 4×20 = 80)
+01-11. A : Soixante, quinze, quatre-vingts… Voilà, c'est noté !
+01-12. Camille : Fais voir… Douze chiffres ? Il en faut dix !  (note : 06 39 98 60 15 80 = douze chiffres ; un chiffre = un seul signe)
+01-13. A : Mais tu as dit : soixante, quinze !
+01-14. Camille : Soixante-quinze : sept, cinq. Soixante plus quinze !  (note : de 70 à 79 on dit soixante + 10 à 19 : 71 soixante et onze, 75 soixante-quinze)
+01-15. A : Compris. Je t'appelle ce soir, à quatre fois cinq heures ?
+01-16. Camille : À vingt heures ? D'accord. J'attends ton appel !  (note : vingt heures = 20 h (8 heures du soir))
+
+## Dialogue 02 — L'heure
+Scène : Lignes 1-8 : en journée, Théo et A prennent rendez-vous pour un film le lendemain. Lignes 9-15 : le lendemain à 7 h 15 du matin, A téléphone devant le cinéma fermé. Thème : et quart, et demie, moins le quart / dix-neuf heures trente, du matin, du soir. Chute : ligne 10.
+02-1. Théo : Demain, le film est à sept heures et demie.
+02-2. A : Et demie… ça veut dire sept heures trente ?
+02-3. Théo : Oui ! Et sept heures et quart, c'est sept heures quinze.  (note : et quart = 15 minutes (un quart d'heure))
+02-4. A : Et sept heures quarante-cinq ?
+02-5. Théo : Huit heures moins le quart.  (note : moins le quart = 15 minutes avant ; 7 h 45 se dit « huit heures moins le quart »)
+02-6. A : Moins le quart ? Encore un calcul !
+02-7. Théo : Eh oui. Rendez-vous à sept heures et quart ?
+02-8. A : Sept heures et quart, devant le cinéma. Noté !
+02-9. A : Allô, Théo ? Il est sept heures et quart !
+02-10. Théo : Hein ? Mais… il est sept heures du matin !
+02-11. A : Oui ! Je suis devant le cinéma. Tu es où ?
+02-12. Théo : Dans mon lit ! Le film, c'est à dix-neuf heures trente !  (note : quand on donne l'heure sur 24 heures, on n'emploie pas et quart / et demie : on dit quinze, trente)
+02-13. A : Dix-neuf heures ? Tu as dit sept heures !
+02-14. Théo : Sept heures du soir ! Bon… à dans douze heures.  (note : 7 h 15 du matin + 12 heures = 19 h 15 ; « heure » désigne à la fois l'heure qu'il est et la durée : douze heures)
+02-15. A : Dix-neuf heures quinze… Cette fois, j'ai compris.
+
+## Dialogue 03 — Les jours de la semaine
+Scène : Un dimanche après-midi, sur un banc dans un parc. A propose à Léa (qui dessine) d'aller au musée la semaine prochaine. Thème : lundi…dimanche, le lundi / lundi, hier, aujourd'hui, demain. Chute : ligne 14.
+03-1. A : Léa, on va au musée la semaine prochaine ?
+03-2. Léa : Bonne idée ! Mais quel jour ?
+03-3. A : Lundi ? Mardi ?  (note : les jours s'écrivent avec une minuscule)
+03-4. Léa : Le lundi, le musée est fermé. Mardi, j'ai cours.  (note : le lundi = tous les lundis ↔ lundi = lundi prochain)
+03-5. A : Et mercredi ? Jeudi ?
+03-6. Léa : Mercredi, j'ai cours aussi. Jeudi, je travaille.
+03-7. A : Vendredi, alors ?
+03-8. Léa : Vendredi et samedi, je suis chez ma mère.
+03-9. A : Et dimanche ? Il reste dimanche !
+03-10. Léa : Dimanche prochain ? C'est loin… On est quel jour, aujourd'hui ?  (note : on est quel jour ? = quel jour sommes-nous ?)
+03-11. A : Aujourd'hui ? Hier, c'était samedi. Donc on est dimanche !
+03-12. Léa : Et demain, lundi : fermé. Alors on y va maintenant !
+03-13. A : Maintenant ? Mais… tu es libre, le dimanche ?  (note : libre : même forme au masculin et au féminin ; le dimanche = tous les dimanches)
+03-14. Léa : Pour toi, oui. Euh… pour le musée !
+
+## Dialogue 04 — L'argent
+Scène : Le matin, dans une boulangerie de quartier. Thème : un euro vingt, centimes, ça fait, je vous rends, la monnaie. Chute : ligne 12 (la monnaie rendue = le prix d'une baguette).
+04-1. La boulangère : Bonjour ! Vous désirez ?
+04-2. A : Bonjour ! Une baguette, s'il vous plaît. C'est combien ?
+04-3. La boulangère : Un euro vingt.  (note : un euro vingt = 1,20 € — on omet souvent le mot centimes)
+04-4. A : Vingt euros ? Pour une baguette ?
+04-5. La boulangère : Mais non ! Un euro et vingt centimes.  (note : 100 centimes = 1 euro)
+04-6. A : Ouf ! Et un croissant, c'est combien ?
+04-7. La boulangère : Un euro trente pièce.  (note : pièce = par unité ; un euro trente = 1,30 €)
+04-8. A : Alors une baguette et deux croissants.
+04-9. La boulangère : Ça fait trois euros quatre-vingts.  (note : ça fait = le total est ; 1,20 + 1,30 × 2 = 3,80)
+04-10. A : Voilà cinq euros.
+04-11. La boulangère : Merci. Je vous rends un euro vingt.  (note : je vous rends = je vous rends la monnaie ; 5 − 3,80 = 1,20)
+04-12. A : Un euro vingt ? Alors encore une baguette !
+04-13. La boulangère : Encore une ? Voilà. Ça fait pile cinq euros.  (note : pile = exactement ; 3,80 + 1,20 = 5,00)
+04-14. A : Parfait ! Pas de monnaie, pas de calcul !
+04-15. La boulangère : Vous comptez bien ! Vous cherchez du travail ?
+
+## Dialogue 05 — Les grands nombres
+Scène : A cherche un logement à Paris. Une agente immobilière lui montre un studio de 9 m². Thème : 650, 7 800, 100 000, 5 000 000. Chute : lignes 12-14.
+05-1. L'agente : Voici le studio : neuf mètres carrés.
+05-2. A : Neuf ? C'est petit… Et le loyer ?
+05-3. L'agente : Six cent cinquante euros par mois.
+05-4. A : Six cent cinquante ! Et par an ?
+05-5. L'agente : Sept mille huit cents euros.  (note : 650 × 12 = 7 800 ; mille ne prend jamais de s ; cent prend un s seulement s'il n'est suivi d'aucun nombre : huit cents)
+05-6. A : Sept mille huit cents… Et si j'achète ?
+05-7. L'agente : Cent mille euros.  (note : cent mille = 100 000 ; pas de « un » devant cent et mille)
+05-8. A : Cent mille ! Et l'immeuble entier ?
+05-9. L'agente : Oh… environ cinq millions d'euros.  (note : « de » seulement après million : cinq millions d'euros ↔ cent mille euros)
+05-10. A : Cent, mille, cent mille, un million… Ça monte vite !  (note : 100, 1 000, 100 000, 1 000 000 ; 10 000 = dix mille, 100 000 000 = cent millions)
+05-11. L'agente : C'est Paris ! Alors, vous le prenez ?
+05-12. A : Je prends un mètre carré. Un seul.
+05-13. L'agente : Un seul ? Pour quoi faire ?
+05-14. A : Ça fait soixante-douze euros par mois. Je dors debout !  (note : 650 ÷ 9 = environ 72 ; soixante-douze = 60+12 = 72)
+05-15. L'agente : Désolée ! C'est neuf mètres carrés ou rien.  (note : désolée = forme féminine (un homme écrit désolé))

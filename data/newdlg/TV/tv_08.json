@@ -1,0 +1,195 @@
+{
+ "id": "tv_08",
+ "region": "R1",
+ "island": "life",
+ "kind": "long",
+ "title": "나이와 avoir 필수 회화 · 수프는 몇 살?",
+ "emoji": "🍲",
+ "scene": "셰어하우스 부엌. 위고가 수프를 끓이며 나이를 묻는다. 프랑스어는 나이도 배고픔도 더위도 「가지고 있다(avoir)」로 말한다",
+ "where": "셰어하우스 부엌",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "register": "casual",
+ "twist": 15,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "basics"
+ ],
+ "goal": "avoir 로 말하는 나이·상태: j'ai vingt-cinq ans·j'ai faim·j'ai soif·j'ai sommeil·j'ai froid·j'ai chaud, 사물은 être chaud",
+ "expressions": [
+  "tu as quel âge",
+  "j'ai faim",
+  "j'ai chaud"
+ ],
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "topic_reason": "한국어 편 08(나이) 자리 — 프랑스어는 나이를 être 가 아닌 avoir 로 말하고 배고픔·추위·졸음까지 같은 틀이라, 영어·한국어 식으로 je suis 를 쓰는 실수를 한 번에 잡는다.",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "fr": "Dis, {name}, tu as quel âge ?",
+   "rd": "디, {name}, 뛰 아 껠 라주 ?",
+   "ko": "있잖아, {name}, 너 몇 살이야?",
+   "note": "tu as quel âge ? = 몇 살이야? · 나이는 avoir 로 묻는다",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "fr": "Je suis vingt-cinq ans.",
+   "rd": "즈 쉬 뱅뜨 생 깡.",
+   "ko": "나는 스물다섯 살이야.",
+   "note": "일부러 틀린 문장 — 나이에 être(je suis)를 썼다",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "fr": "Non ! On dit : j'ai vingt-cinq ans.",
+   "rd": "농 ! 옹 디 : 줴 뱅뜨 생 깡.",
+   "ko": "아니! j'ai vingt-cinq ans 이라고 해.",
+   "note": "j'ai ~ ans = ~살이다(직역: ~해를 가지고 있다)",
+   "tags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "fr": "J'ai vingt-cinq ans… comme j'ai un vélo ?",
+   "rd": "줴 뱅뜨 생 깡… 꼼 줴 앙 벨로 ?",
+   "ko": "스물다섯 살을 「가지고」 있다… 자전거를 가진 것처럼?",
+   "note": "j'ai un vélo = 자전거가 있다",
+   "tags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Exactement ! Moi, j'ai vingt-six ans.",
+   "rd": "에그작뜨망 ! 무아, 줴 뱅뜨 시 장.",
+   "ko": "바로 그거야! 나는 스물여섯 살이야.",
+   "note": "six ans 은 이어서 「시 장」",
+   "tags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "D'accord. Et là, je suis faim.",
+   "rd": "다꼬르. 에 라, 즈 쉬 팽.",
+   "ko": "알았어. 그리고 지금 나는 배고픔이야.",
+   "note": "일부러 틀린 문장 — faim 은 「배고픔」이라는 명사",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Non plus ! On dit : j'ai faim.",
+   "rd": "농 쁠뤼 ! 옹 디 : 줴 팽.",
+   "ko": "그것도 아니야! j'ai faim 이라고 해.",
+   "note": "j'ai faim = 배고파(직역: 배고픔을 가지고 있다) · non plus = 그것도 아니다",
+   "tags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "fr": "J'ai faim, j'ai soif… et je suis sommeil ?",
+   "rd": "줴 팽, 줴 수아프… 에 즈 쉬 쏘메이 ?",
+   "ko": "배고파, 목말라… 그리고 나는 졸음이야?",
+   "note": "j'ai soif = 목말라",
+   "tags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "fr": "J'ai sommeil ! Et aussi : j'ai froid, j'ai chaud.",
+   "rd": "줴 쏘메이 ! 에 오씨 : 줴 프루아, 줴 쇼.",
+   "ko": "j'ai sommeil 이지! 그리고 또 있어. 추워, 더워.",
+   "note": "j'ai sommeil = 졸려 · j'ai froid = 추워 · j'ai chaud = 더워",
+   "tags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "fr": "Avoir, avoir, avoir… Vous avez tout, en France !",
+   "rd": "아부아르, 아부아르, 아부아르… 부 자베 뚜, 앙 프랑스 !",
+   "ko": "avoir, avoir, avoir… 프랑스 사람들은 다 가졌네!",
+   "note": "vous avez tout = 여러분은 다 가지고 있다",
+   "tags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "fr": "Eh oui ! Tiens, goûte ma soupe.",
+   "rd": "에 위 ! 띠앙, 구뜨 마 수쁘.",
+   "ko": "그럼! 자, 내 수프 맛 좀 봐.",
+   "note": "goûte = 맛봐 · tiens = 자, 여기",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Aïe ! Elle a chaud, ta soupe !",
+   "rd": "아이 ! 엘 라 쇼, 따 수쁘 !",
+   "ko": "앗 뜨거! 네 수프가 더워해!",
+   "note": "일부러 틀린 문장 — 다음 줄을 보세요",
+   "tags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Non ! La soupe est chaude. Toi, tu as chaud.",
+   "rd": "농 ! 라 수쁘 에 쇼드. 뚜아, 뛰 아 쇼.",
+   "ko": "아니! 수프는 「뜨거운」 거고, 「더운」 건 너지.",
+   "note": "사물이 뜨겁다 = être chaud(e) · 사람이 덥다 = avoir chaud",
+   "tags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Compris. Et elle a quel âge, ta soupe ?",
+   "rd": "꽁프리. 에 엘 라 껠 라주, 따 수쁘 ?",
+   "ko": "알았어. 그런데 네 수프는 몇 살이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Euh… elle a trois jours.",
+   "rd": "외… 엘 라 트루아 주르.",
+   "ko": "어… 사흘 됐어.",
+   "note": "물건·음식이 얼마나 됐는지도 avoir: elle a trois jours",
+   "tags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "fr": "Finalement, je n'ai plus faim.",
+   "rd": "피날망, 즈 네 쁠뤼 팽.",
+   "ko": "생각해 보니 나 이제 배 안 고파.",
+   "note": "je n'ai plus faim = 이제 배고프지 않다 · finalement = 결국, 생각해 보니",
+   "tags": [],
+   "emotion": "stiff"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "id": "tv_03",
+ "region": "R1",
+ "island": "friends",
+ "kind": "long",
+ "title": "요일 필수 회화 · 너라면 일요일도",
+ "emoji": "🗓️",
+ "scene": "일요일 오후 공원 벤치. A 가 그림 그리는 레아에게 다음 주에 미술관에 가자고 한다. 월요일부터 하나씩 물어보는데 되는 요일이 없다",
+ "where": "공원 벤치",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "basics"
+ ],
+ "goal": "요일: lundi~dimanche, le lundi(월요일마다) ↔ lundi(이번 월요일), hier·aujourd'hui·demain, on est quel jour ?",
+ "expressions": [
+  "le lundi",
+  "on est quel jour",
+  "c'était samedi"
+ ],
+ "series": "토크버스 필수 회화",
+ "draft": true,
+ "topic_reason": "약속·수업·가게 쉬는 날이 모두 요일로 정해지고, le lundi(월요일마다)와 lundi(이번 월요일)의 차이, 어제·오늘·내일까지 알아야 날을 잡을 수 있다.",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Léa, on va au musée la semaine prochaine ?",
+   "rd": "레아, 옹 바 오 뮈제 라 스멘 프로셴 ?",
+   "ko": "레아, 다음 주에 미술관 갈래?",
+   "note": "la semaine prochaine = 다음 주 · le musée = 미술관, 박물관",
+   "tags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Bonne idée ! Mais quel jour ?",
+   "rd": "본 이데 ! 메 껠 주르 ?",
+   "ko": "좋은 생각이야! 근데 무슨 요일에?",
+   "note": "quel jour ? = 무슨 요일?, 어느 날?",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Lundi ? Mardi ?",
+   "rd": "랑디 ? 마르디 ?",
+   "ko": "월요일? 화요일?",
+   "note": "lundi = 월요일 · mardi = 화요일 · 요일은 소문자로 쓴다",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Le lundi, le musée est fermé. Mardi, j'ai cours.",
+   "rd": "르 랑디, 르 뮈제 에 페르메. 마르디, 줴 꾸르.",
+   "ko": "월요일마다 미술관은 쉬어. 화요일엔 수업이 있어.",
+   "note": "le lundi = 월요일마다 ↔ lundi = 이번(다가오는) 월요일 · fermé = 문 닫은 · j'ai cours = 수업이 있다",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "Et mercredi ? Jeudi ?",
+   "rd": "에 메르크르디 ? 죄디 ?",
+   "ko": "그럼 수요일? 목요일?",
+   "note": "mercredi = 수요일 · jeudi = 목요일",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Mercredi, j'ai cours aussi. Jeudi, je travaille.",
+   "rd": "메르크르디, 줴 꾸르 오씨. 죄디, 즈 트라바유.",
+   "ko": "수요일에도 수업이 있어. 목요일엔 일해.",
+   "note": "je travaille = 일한다 · aussi = ~도",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Vendredi, alors ?",
+   "rd": "방드르디, 알로르 ?",
+   "ko": "그럼 금요일은?",
+   "note": "vendredi = 금요일",
+   "tags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Vendredi et samedi, je suis chez ma mère.",
+   "rd": "방드르디 에 삼디, 즈 쉬 셰 마 메르.",
+   "ko": "금요일이랑 토요일엔 엄마 집에 있어.",
+   "note": "samedi = 토요일 · chez ma mère = 우리 엄마 집에",
+   "tags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Et dimanche ? Il reste dimanche !",
+   "rd": "에 디망슈 ? 일 레스뜨 디망슈 !",
+   "ko": "그럼 일요일은? 일요일이 남았어!",
+   "note": "dimanche = 일요일 · il reste = ~이 남아 있다",
+   "tags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Dimanche prochain ? C'est loin… On est quel jour, aujourd'hui ?",
+   "rd": "디망슈 프로샹 ? 쎄 루앙… 옹 네 껠 주르, 오주르뒤 ?",
+   "ko": "다음 주 일요일? 멀다… 오늘 무슨 요일이지?",
+   "note": "on est quel jour ? = 오늘 무슨 요일이야? · aujourd'hui = 오늘 · loin = 먼",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Aujourd'hui ? Hier, c'était samedi. Donc on est dimanche !",
+   "rd": "오주르뒤 ? 이에르, 쎄떼 삼디. 동끄 옹 네 디망슈 !",
+   "ko": "오늘? 어제가 토요일이었어. 그러니까 오늘은 일요일!",
+   "note": "hier = 어제 · c'était = ~였다 · on est dimanche = 오늘은 일요일이다",
+   "tags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Et demain, lundi : fermé. Alors on y va maintenant !",
+   "rd": "에 드맹, 랑디 : 페르메. 알로르 옹 니 바 맹뜨낭 !",
+   "ko": "그리고 내일은 월요일이라 쉬어. 그럼 지금 가자!",
+   "note": "demain = 내일 · on y va = (거기) 가자 · maintenant = 지금",
+   "tags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Maintenant ? Mais… tu es libre, aujourd'hui ?",
+   "rd": "맹뜨낭 ? 메… 뛰 에 리브르, 오주르뒤 ?",
+   "ko": "지금? 근데… 너 오늘 시간 돼?",
+   "note": "libre = 시간이 비어 있는(남녀 같은 꼴)",
+   "tags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "Pour toi, oui. Euh… pour le musée !",
+   "rd": "뿌르 뚜아, 위. 외… 뿌르 르 뮈제 !",
+   "ko": "너라면, 응. 어… 그러니까 미술관이라면!",
+   "note": "pour toi = 너를 위해서라면 — 속마음이 먼저 나와서 얼른 말을 바꿨다",
+   "tags": [],
+   "emotion": "shy"
+  }
+ ]
+}

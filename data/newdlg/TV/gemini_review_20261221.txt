@@ -1,0 +1,35 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. Répliques peu naturelles ou fausses (hors erreurs volontaires de A)
+07-2 : « Chut ! À ma mère, tu dis vous ! » → Trop formel/maladroit à l'oral ; plus naturel : « Chut ! Tu vouvoies ma mère ! » ou « Chut ! On dit vous à ma mère ! »
+07-15 : « Et vous, Théo, vous allez bien ? » → Si le mauvais choix tu/vous est volontaire, la forme est ok ; sinon, à l'oral on dit plutôt « Et toi, Théo, ça va ? »
+08-10 : « Vous avez tout, en France ! » → Un peu sec pour un colocataire ; plus naturel : « T'as tout, en France ! » ou « Vous avez de tout, en France ! »
+08-15 : « Euh… elle a trois jours. » → Compréhensible, mais plus naturel : « Euh… elle date de trois jours. » ou « Elle a trois jours, oui. »
+09-1 : « Oh là là, ton bras ! Tu as fait quoi ? » → Naturel pour un accident, mais pour une blessure on dirait plutôt : « Oh là là, ton bras ! Tu t'es fait quoi ? »
+09-4 : « Je suis parti ! Partir, c'est avec être. » → Un peu scolaire ; plus naturel : « Je suis parti ! Avec partir, c'est être. »
+09-9 : « Tomber ? Tu es tombé de vélo ? » → Plus naturel : « Tu es tombé à vélo ? » (ou « Tu es tombé de ton vélo ? »).
+10-13 : « Oui. Et depuis, j'aime bien le lundi. » → Aimer bien s'emploie surtout pour les personnes ou en nuance légère ; pour un jour, « j'aime bien les lundis » ou « j'aime le lundi » passe mieux.
+2. Explications de grammaire fausses ou trompeuses
+06-8 (note) : « devant un nom féminin qui commence par une voyelle, on emploie mon/ton au lieu de ma/ta » → Faux/incomplet : c'est vrai pour les voyelles et le h muet, et surtout ça ne concerne pas la (l'amie, l'école).
+08-5 (note) : « “six ans” se prononce avec liaison [si-zan] » → Faux : six devant ans se prononce [si-zã] (voyelle nasale, pas an ouvert).
+08-13 (note) : « une chose est chaude = être chaud(e) » → Trompeur : être chaud à l'oral familier (surtout pour une personne ou un projet) peut avoir un sens argotique/sexuel ; à garder pour les objets/plats.
+09-4 (note) : « les verbes de déplacement (aller, venir, partir, arriver…) forment le passé composé avec être » → Trompeur : marcher, courir, rouler sont des verbes de déplacement et prennent avoir.
+09-8 : « Monter, descendre, tomber : être. » → Incomplet : monter et descendre prennent avoir avec un COD (j'ai monté les valises).
+10-1 (note) : « je détestais = imparfait : quelque chose qui était toujours vrai autrefois » → Trompeur : l'imparfait exprime surtout une habitude, une description ou une action en cours, pas une vérité générale figée.
+10-9 (note) : « habitude / décor = imparfait ↔ événement arrivé une fois = passé composé » → Simplification limite : le passé composé peut aussi exprimer une répétition bornée (trois fois).
+3. Avis précis sur les lignes dont l'auteur doute
+06-5 / 06-6 : Très compréhensible et drôle pour un public ado/jeune adulte, à condition de garder un ton léger.
+06-13 : Compris dans le contexte, mais un peu abrupt ; « Donc y a de la place ? » sonnerait plus oral.
+07-2 : Peu naturel tel quel ; « Tu vouvoies ma mère ! » est plus idiomatique.
+07-11 : Acceptable comme glose débutant, même si « se dire tu » est un peu littéral.
+08-15 : Compréhensible, mais « elle date de trois jours » est plus naturel pour un plat.
+09-1 : Fonctionne pour montrer avoir + fait, mais « Tu t'es fait quoi ? » est le vrai réflexe oral.
+09-8 : Acceptable à l'oral comme aide-mémoire rapide, avec la réserve du COD.
+09-9 : À vélo est le plus naturel pour l'activité ; de ton vélo / du vélo pour la chute physique.
+10-9 : Acceptable comme raccourci A1-A2, à nuancer plus tard avec la répétition.
+4. Chutes (compréhensibles et drôles ?)
+Dialogue 06 : Compréhensible et mignon, humour léger plus que franche rigolade.
+Dialogue 07 : Drôle et très efficace grâce au contraste vous soudain / on est fâchés.
+Dialogue 08 : Chute claire et drôle sur l'hygiène/fraîcheur de la soupe.
+Dialogue 09 : Bonne chute absurde, très compréhensible.
+Dialogue 10 : Compréhensible, mais le lien avec la chute de la ligne 12 est un peu lâche pour être vraiment drôle.

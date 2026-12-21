@@ -1,0 +1,114 @@
+Vous êtes un relecteur francophone natif (France métropolitaine, français standard parlé). Voici 5 courts dialogues d'une application d'apprentissage du français pour débutants coréens (niveau A1-A2). Chaque dialogue fait mémoriser un point de base grâce à une scène drôle avec une chute. « A » est l'apprenant (étranger) ; les autres personnages sont des Français de 20-30 ans. Registre : oral familier mais correct, public à partir de 12 ans. Entre parenthèses, après « note : », figure la traduction française de l'explication de grammaire montrée à l'apprenant quand il y en a une.
+
+IMPORTANT — erreurs volontaires : l'apprenant A fait exprès des fautes aux lignes 06-3, 06-7, 08-2, 08-6, 08-8, 08-12, 09-3, 09-7, et la citation de 10-11 (« je suis un chocolat »). Ne les corrigez pas. En 07-1, 07-12 et 07-15, le mauvais choix tu/vous est aussi voulu.
+
+Merci de relever :
+1. Les répliques qui sonnent peu naturelles ou fausses pour un Français de France dans cette situation : donnez le numéro (ex. 08-15), la phrase corrigée et une raison en une ligne. Gardez des phrases courtes et simples (niveau débutant).
+2. Les explications de grammaire fausses ou trompeuses (dans les répliques ou dans les notes).
+3. Votre avis précis sur ces lignes dont l'auteur doute :
+ - 06-5 / 06-6 « la table, c'est une fille ? » / « le canapé, c'est un garçon ! » (plaisanterie à la place de féminin/masculin) : acceptable et compréhensible ?
+ - 06-13 « Donc la place est libre ? » pour demander si « la place de copain » est libre : est-ce compris ? naturel ?
+ - 07-2 « À ma mère, tu dis vous ! » : naturel à l'oral ?
+ - 07-11 « Ça veut dire : se dire tu. » : correct comme définition simple ?
+ - 08-15 « elle a trois jours » pour une soupe faite il y a trois jours : naturel ?
+ - 09-1 « Tu as fait quoi ? » en voyant le bras blessé d'un ami : naturel ? (on voulait montrer avoir + fait dès la première ligne)
+ - 09-8 « Monter, descendre, tomber : être. » : acceptable comme règle abrégée dite à l'oral ?
+ - 09-9 « Tu es tombé de vélo ? » : de vélo / du vélo / à vélo ?
+ - 10-9 « Une fois, un jour : passé composé. » : acceptable comme règle abrégée ?
+4. Les chutes sont-elles drôles/compréhensibles pour un Français ? (une ligne par dialogue)
+
+Ne citez pas les lignes sans problème. Ne proposez pas de vocabulaire plus difficile que l'original. Répondez en français, sous forme de liste par numéro de ligne.
+
+
+## Dialogue 06 — Le genre des noms
+Scène : Chez Léa. A regarde une photo de famille. Thème : le genre des noms (mon/ma, le/la, mon/ton devant voyelle). Chute : ligne 13-14.
+06-1. A : C'est ta famille, sur la photo ?
+06-2. Léa : Oui ! Mon père, ma mère et mon frère.
+06-3. A : Et elle, c'est ton sœur ?
+06-4. Léa : Ma sœur ! Sœur, c'est féminin.
+06-5. A : D'accord. Et la table, c'est une fille aussi ?
+06-6. Léa : Oui, la table. Et le canapé, c'est un garçon !
+06-7. A : Et là, c'est ta amie ?
+06-8. Léa : Ton amie ! Devant une voyelle, on dit ton.  (note : devant un nom féminin qui commence par une voyelle, on emploie mon/ton au lieu de ma/ta : mon amie, ton école)
+06-9. A : Ton amie… mais c'est une fille !
+06-10. Léa : Eh oui. C'est comme ça, le français !
+06-11. A : Et ton copain, il est où ?
+06-12. Léa : Mon copain ? Je n'ai pas de copain…
+06-13. A : Ah… Donc la place est libre ?
+06-14. Léa : La place… Bravo, c'est féminin. Et oui, elle est libre.  (note : un nom féminin est repris par elle : la place → elle)
+
+## Dialogue 07 — Tu et vous
+Scène : A est invité pour la première fois chez les parents de Théo. Thème : tu / vous, se tutoyer. Chute : ligne 15-16.
+07-1. A : Bonjour ! Tu vas bien ?
+07-2. Théo : Chut ! À ma mère, tu dis vous !
+07-3. A : Oh, pardon, madame ! Vous allez bien ?
+07-4. Sylvie (mère de Théo) : Très bien, merci. Et vous ?
+07-5. A : Théo, et à toi, je dis vous ?
+07-6. Théo : Mais non ! Entre amis, on dit tu.
+07-7. A : Et au chat ? Vous avez faim, monsieur ?
+07-8. Théo : C'est un chat ! On lui dit tu.
+07-9. Sylvie (mère de Théo) : Vous êtes drôle ! On se tutoie ?  (note : se tutoyer = se dire tu ; en général c'est la personne plus âgée qui le propose)
+07-10. A : On se… quoi ?
+07-11. Théo : Se tutoyer. Ça veut dire : se dire tu.
+07-12. A : D'accord ! Alors… tu vas bien, madame ?
+07-13. Sylvie (mère de Théo) : Madame et tu ? Non, appelle-moi Sylvie !  (note : quand on se tutoie, on s'appelle par le prénom plutôt que madame)
+07-14. A : Merci, Sylvie ! Tu es très gentille.
+07-15. A : Et vous, Théo, vous allez bien ?
+07-16. Théo : Vous ? Moi ? On est fâchés ?  (note : dire soudain vous à un ami donne une impression de distance ; fâché = en colère, brouillé)
+
+## Dialogue 08 — L'âge et avoir
+Scène : Cuisine d'une colocation. Hugo prépare une soupe. Thème : avoir pour l'âge et les états (j'ai faim, j'ai chaud) vs être chaud pour les choses. Chute : lignes 15-16.
+08-1. Hugo : Dis, Min, tu as quel âge ?
+08-2. A : Je suis vingt-cinq ans.
+08-3. Hugo : Non ! On dit : j'ai vingt-cinq ans.
+08-4. A : J'ai vingt-cinq ans… comme j'ai un vélo ?
+08-5. Hugo : Exactement ! Moi, j'ai vingt-six ans.  (note : « six ans » se prononce avec liaison [si-zan])
+08-6. A : D'accord. Et là, je suis faim.
+08-7. Hugo : Non plus ! On dit : j'ai faim.
+08-8. A : J'ai faim, j'ai soif… et je suis sommeil ?
+08-9. Hugo : J'ai sommeil ! Et aussi : j'ai froid, j'ai chaud.
+08-10. A : Avoir, avoir, avoir… Vous avez tout, en France !
+08-11. Hugo : Eh oui ! Tiens, goûte ma soupe.
+08-12. A : Aïe ! Elle a chaud, ta soupe !
+08-13. Hugo : Non ! La soupe est chaude. Toi, tu as chaud.  (note : une chose est chaude = être chaud(e) ; une personne a chaud = avoir chaud)
+08-14. A : Compris. Et elle a quel âge, ta soupe ?
+08-15. Hugo : Euh… elle a trois jours.  (note : pour l'âge d'un objet ou d'un plat aussi on emploie avoir : elle a trois jours)
+08-16. A : Finalement, je n'ai plus faim.
+
+## Dialogue 09 — Le passé composé
+Scène : Lundi, au café. Théo arrive avec le bras bandé. Thème : passé composé avec avoir ou être. Chute : ligne 14.
+09-1. A : Oh là là, ton bras ! Tu as fait quoi ?
+09-2. Théo : Samedi, j'ai pris mon vélo. Je suis parti tôt.
+09-3. A : Tu as parti où ?
+09-4. Théo : Je suis parti ! Partir, c'est avec être.  (note : les verbes de déplacement (aller, venir, partir, arriver…) forment le passé composé avec être)
+09-5. A : Pardon. Tu es parti où ?
+09-6. Théo : À la montagne. Je suis monté tout en haut !
+09-7. A : Bravo ! Et après, tu as descendu ?
+09-8. Théo : Je suis descendu ! Monter, descendre, tomber : être.
+09-9. A : Tomber ? Tu es tombé de vélo ?
+09-10. Théo : Non. J'ai roulé, j'ai mangé, je suis rentré.  (note : rouler et manger : avoir ; rentrer : être)
+09-11. A : Et ton bras, alors ?
+09-12. Théo : Dimanche, je suis resté au lit. J'ai dormi…  (note : rester : être aussi ; dormir : avoir)
+09-13. A : Et… ?
+09-14. Théo : Et je suis tombé du lit.
+09-15. A : Donc la montagne, ça va. Mais le lit…
+09-16. Théo : Le lit, c'est très dangereux !
+
+## Dialogue 10 — Imparfait et passé composé
+Scène : Un lundi de pluie, café vide. Camille y travaille. Thème : imparfait (habitude, décor) vs passé composé (événement unique). Chute : ligne 12 (A avait dit un jour « je suis un chocolat » au lieu de « je voudrais un chocolat »).
+10-1. Camille : Tu sais, avant, je détestais le lundi.  (note : je détestais = imparfait : quelque chose qui était toujours vrai autrefois)
+10-2. A : Tu détestais… c'est le passé, ça ?
+10-3. Camille : Oui, l'imparfait. C'était comme ça tous les lundis.
+10-4. A : Et pourquoi tu détestais le lundi ?
+10-5. Camille : Il pleuvait, j'étais fatiguée, le café était vide.  (note : le décor et les états se mettent à l'imparfait : il pleuvait, j'étais, était)
+10-6. A : Et un jour, ça a changé ?
+10-7. Camille : Oui. Un lundi, quelqu'un a ouvert la porte.
+10-8. A : A ouvert… c'est le passé composé ?
+10-9. Camille : Oui. Une fois, un jour : passé composé.  (note : habitude / décor = imparfait ↔ événement arrivé une fois = passé composé)
+10-10. A : Et cette personne, elle a fait quoi ?  (note : « personne » est un nom féminin : on reprend par elle même pour un homme)
+10-11. Camille : Elle a dit : « Bonjour, je suis un chocolat. »  (note : pour commander on dit : Je voudrais un chocolat ; un chocolat = un chocolat chaud)
+10-12. A : Oh non… C'était moi !
+10-13. Camille : Oui. Et depuis, j'aime bien le lundi.  (note : depuis = depuis ce moment-là ; j'aime bien = j'apprécie)
+10-14. A : Moi, avant, je n'aimais pas le café.
+10-15. Camille : Et maintenant ?
+10-16. A : Cette semaine, j'ai bu douze cafés.

@@ -1,0 +1,39 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. Répliques peu naturelles ou fausses (hors éléments volontaires)
+01-12 — Correction : « Un numéro, c'est dix chiffres ! » — Raison : « Il en faut dix ! » est compréhensible, mais moins net et moins naturel que « dix chiffres » dans ce contexte.
+02-14 — Correction : « Bon… on se voit dans douze heures. » — Raison : « À dans douze heures » est un calque d'« à tout à l'heure » / « dans douze heures » qui sonne faux à l'oral.
+03-13 — Correction : « Mais… tu es libre, aujourd'hui ? » — Raison : Un dimanche, demander « tu es libre le dimanche ? » sonne comme une question générale sur les habitudes, pas sur l'instant présent.
+04-7 — Correction : « Un euro trente l'unité. » (ou « chacun ») — Raison : « Pièce » s'emploie surtout pour des objets ou des fruits/légumes, rarement pour des viennoiseries à l'oral.
+04-13 — Correction : « Ça fait cinq euros tout rond. » — Raison : « Pile » est possible, mais « tout rond » est encore plus idiomatique pour un prix exact.
+05-4 — Correction : « Et à l'année ? » — Raison : « Par an » est grammatical, mais « à l'année » est plus naturel pour un loyer.
+2. Explications fausses, trompeuses ou erreurs de calcul
+01-2 (note) — Incohérence interne : La note annonce 06 39 98 75 80, mais en 01-12 la note indique 06 39 98 60 15 80 (ce qui correspond à la mauvaise notation de Min, pas au numéro de Camille).
+01-10 — Erreur de cohérence avec la note 01-2 : Camille dit « soixante-quinze, quatre-vingts », alors que le numéro annoncé en 01-2 finit par 75 80 (soit « soixante-quinze, quatre-vingts » : OK sur les mots, mais incohérent avec 01-12 note qui écrit 60 15 80).
+01-14 — Formulation trompeuse : « Soixante-quinze : sept, cinq » est faux à l'oral et contredit la suite de la phrase (« Soixante plus quinze ! ») ainsi que la règle des nombres 70-79.
+02-12 (note) — Faux : En système 24 h, on dit tout à fait et quart ou et demie à l'oral (ex. « dix-neuf heures et demie » est courant, même si « dix-neuf heures trente » est très fréquent).
+02-14 (note) — Calcul faux : 7 h 15 du matin + 12 heures = 19 h 15, mais la réplique 02-12 disait 19 h 30 (écart de 15 min entre la chute et la conclusion).
+04-3 (note) — Imprécision : À l'oral, on omet surtout le mot centimes après « vingt » (« un euro vingt »), pas forcément dans toutes les situations formelles ; acceptable en A1-A2 avec nuance.
+05-5 (note) — Règle incomplète/trompeuse : Mille est invariable, et cent prend un s au pluriel quand il n'est pas suivi d'un autre adjectif numéral (ex. cent un, deux cent trois), pas seulement « aucun nombre » au sens large (ex. cent mille reste invariable).
+05-14 (note) — Approximation : 650 ÷ 9 ≈ 72,22 (la note le dit avec « environ 72 », donc acceptable).
+3. Avis précis sur les lignes douteuses
+01-12 — « Un numéro, c'est dix chiffres ! » est plus naturel et plus clair pour un débutant que « Il en faut dix ! ».
+01-15 — La plaisanterie est compréhensible grâce au contexte et à la réponse 01-16, mais elle reste un peu artificielle à l'oral (un Français dirait plutôt « à quatre fois cinq heures, genre vingt heures ? »).
+02-1 — Peu plausible tel quel : entre amis en France, on dit très souvent « à 19 h 30 » ou « à 20 h » pour un film, et « sept heures et demie » sans précision ferait plutôt tiquer qu'il ne déclencherait un quiproquo crédible (sauf si le film est vraiment à 7 h 30 du matin, ce qui est absurde).
+02-14 — « On se voit dans douze heures. » est nettement plus naturel que « à dans douze heures ».
+03-8 — Naturel : le présent pour un futur proche planifié est tout à fait idiomatique.
+03-12 — Acceptable à l'oral comme mini-fiche télégraphique (« Et demain, lundi : fermé »), même si la syntaxe est très elliptique.
+03-13 — Préférer « aujourd'hui » ; « le dimanche » renvoie à une habitude récurrente.
+04-7 — Préférer « l'unité » ou « chacun » (ou « un euro trente le croissant »).
+04-13 — « Cinq euros tout rond » sonne plus naturel dans une boulangerie que « pile cinq euros ».
+05-4 — « Et à l'année ? » est le plus naturel pour un loyer.
+05-12 / 05-14 — Compréhensible, mais moyennement drôle : l'idée de louer 1 m² pour dormir debout est claire, mais « ça fait soixante-douze euros » casse un peu le rythme comique (trop technique pour une chute).
+4. Chutes : drôles et compréhensibles pour un Français ?
+Dialogue 01 — Compréhensible, sourire poli plutôt que gros rire (le gag du calcul est un peu forcé).
+Dialogue 02 — Compréhensible, mais le quiproquo de départ (cinéma à 7 h 15 / 19 h 30) paraît un peu tiré par les cheveux.
+Dialogue 03 — Très compréhensible et mignon (le lapsus fonctionne bien).
+Dialogue 04 — Compréhensible et assez malin (la boucle sur la monnaie est claire).
+Dialogue 05 — Compréhensible, mais la chute s'essouffle un peu sur le calcul final.
+5. Question annexe : numéros de fiction en France
+06 39 98 XX XX est bien la tranche de numéros mobiles réservée par l'ARCEP (dans le plan national de numérotation) aux œuvres audiovisuelles / fictions.
+06 39 98 75 80 est donc sans risque pour une fiction (non attribué à un abonné final et non appelable en usage normal).

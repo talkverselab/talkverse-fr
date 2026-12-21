@@ -1024,7 +1024,9 @@
   "식당": "Nhà hàng",
   "병원": "Bệnh viện",
   "공원": "Công viên",
-  "버스 정류장": "Trạm xe buýt"
+  "버스 정류장": "Trạm xe buýt",
+  "필수": "Thiết yếu",
+  "토크버스 필수 회화": "Hội thoại thiết yếu Talkverse"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

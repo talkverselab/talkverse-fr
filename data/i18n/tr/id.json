@@ -1024,7 +1024,9 @@
   "식당": "Restoran",
   "병원": "Rumah sakit",
   "공원": "Taman",
-  "버스 정류장": "Halte bus"
+  "버스 정류장": "Halte bus",
+  "필수": "Wajib",
+  "토크버스 필수 회화": "Percakapan Wajib Talkverse"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

@@ -100,6 +100,11 @@ class Dialogue {
   final List<String> expressions;
   final List<DialogueTurn> turns;
   final String? art;
+
+  /// 묶음 이름(편 파일의 `series`, 서버 원고) — 「토크버스 필수 회화」 편은 회화 목록 맨 위 줄에 「★ 필수」 뱃지로(uk 12-14, ko 68c3d3e).
+  /// 편 id 를 코드에 박지 않는다 — 서버 원고에서 series 를 넣거나 빼면 빌드 없이 올라오고 내려간다.
+  final String series;
+  bool get essential => series.isNotEmpty;
   const Dialogue({
     required this.id,
     required this.region,
@@ -112,6 +117,7 @@ class Dialogue {
     required this.expressions,
     required this.turns,
     this.art,
+    this.series = '',
   });
 
   /// 고정 인물 성별(인물표 `data/review/uxui/CHARACTERS.md`). 그 밖의 조연은 이름 끝으로 짐작.
@@ -136,6 +142,7 @@ class Dialogue {
       expressions: (j['expressions'] as List?)?.cast<String>() ?? const [],
       turns: ((j['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromJson(t as Map<String, dynamic>)).toList(),
       art: j['art'] as String?,
+      series: j['series'] as String? ?? '',
     );
   }
 
@@ -288,6 +295,9 @@ class DialogueService {
 
   List<Dialogue> list({String? region, String? island}) =>
       _all.where((d) => (region == null || d.region == region) && (island == null || d.island == island)).toList();
+
+  /// 필수 회화 편 — 단계·편 id 순.
+  List<Dialogue> get essentials => _all.where((d) => d.essential).toList()..sort((a, b) => a.id.compareTo(b.id));
 
   List<String> islandsOf(String region) {
     final has = _all.where((d) => d.region == region).map((d) => d.island).toSet();

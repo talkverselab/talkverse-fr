@@ -1024,7 +1024,9 @@
   "식당": "Restaurant",
   "병원": "Krankenhaus",
   "공원": "Park",
-  "버스 정류장": "Bushaltestelle"
+  "버스 정류장": "Bushaltestelle",
+  "필수": "Pflicht",
+  "토크버스 필수 회화": "Talkverse-Pflichtdialoge"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

@@ -32,6 +32,7 @@ class Access {
 
   /// 회화 편이 무료인가 — 무료 단계 목록에 있으면. 서버 목록이 없으면 R0·R1.
   static bool dialogueFree(Dialogue d) {
+    if (d.essential) return true; // 토크버스 필수 회화는 모두에게(uk 12-14)
     final m = _newId.firstMatch(d.id);
     if (m != null) return newDialogueFree(m.group(1)!, m.group(2)!, int.parse(m.group(3)!));
     final p = _plan;

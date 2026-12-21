@@ -1024,7 +1024,9 @@
   "식당": "Restaurante",
   "병원": "Hospital",
   "공원": "Parque",
-  "버스 정류장": "Ponto de ônibus"
+  "버스 정류장": "Ponto de ônibus",
+  "필수": "Essencial",
+  "토크버스 필수 회화": "Diálogos essenciais do Talkverse"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

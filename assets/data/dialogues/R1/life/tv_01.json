@@ -1,0 +1,174 @@
+{
+ "id": "tv_01",
+ "region": "R1",
+ "island": "life",
+ "kind": "long",
+ "title": "숫자 외우기 필수 회화 · 번호 줄래?",
+ "emoji": "📱",
+ "scene": "랑그 카페에서 A 가 카미유에게 전화번호를 묻는다. 프랑스 사람은 번호를 두 자리씩 읽는다",
+ "where": "랑그 카페",
+ "speakers": {
+  "A": "{name}",
+  "B": "Camille",
+  "C": "Serveur"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "basics"
+ ],
+ "goal": "0~99 숫자: 두 자리씩 읽는 전화번호, soixante-dix(60+10)·quatre-vingts(4×20)",
+ "expressions": [
+  "deux par deux",
+  "Allô",
+  "d'accord"
+ ],
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "Camille, tu me donnes ton numéro ?",
+   "rd": "꺄미유, 뛰 므 돈 똥 뉘메로 ?",
+   "ko": "카미유, 네 번호 줄래?",
+   "note": "ton numéro = 네 (전화)번호",
+   "tags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Alors, c'est le zéro six, douze, trente-quatre…",
+   "rd": "알로르, 쎄 르 제로 시스, 두즈, 트랑뜨 꺄트르…",
+   "ko": "좋아. 영육, 십이, 삼십사…",
+   "note": "zéro six = 06(휴대폰 번호 앞자리)",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Attends ! Zéro, six, un, deux…",
+   "rd": "아땅 ! 제로, 시스, 앙, 두…",
+   "ko": "잠깐! 영, 육, 일, 이…",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Non, on lit les numéros deux par deux.",
+   "rd": "농, 옹 리 레 뉘메로 두 빠르 두.",
+   "ko": "아니, 번호는 두 자리씩 읽어.",
+   "note": "deux par deux = 두 개씩 · 12 는 un, deux 가 아니라 douze",
+   "tags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "D'accord. Zéro six, douze, trente-quatre. Et après ?",
+   "rd": "다꼬르. 제로 시스, 두즈, 트랑뜨 꺄트르. 에 아프레 ?",
+   "ko": "알았어. 영육, 십이, 삼십사. 그다음은?",
+   "note": "après = 그다음",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Cinquante-six, soixante-dix-huit.",
+   "rd": "생깡뜨 시스, 수아쌍뜨 디즈 위뜨.",
+   "ko": "오십육, 칠십팔.",
+   "note": "soixante-dix-huit = 60+18 = 78",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Soixante-dix-huit ? Comme soixante plus dix-huit ?",
+   "rd": "수아쌍뜨 디즈 위뜨 ? 꼼 수아쌍뜨 쁠뤼스 디즈 위뜨 ?",
+   "ko": "칠십팔? 육십 더하기 십팔처럼?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Oui, soixante plus dix-huit ! Trop facile !",
+   "rd": "위, 수아쌍뜨 쁠뤼스 디즈 위뜨 ! 트로 파씰 !",
+   "ko": "응, 육십 더하기 십팔! 완전 쉽지!",
+   "note": "plus = 더하기 · trop facile = 완전 쉬워",
+   "tags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Et quatre-vingt-dix-neuf, alors ?",
+   "rd": "에 꺄트르 뱅 디즈 뇌프, 알로르 ?",
+   "ko": "그럼 구십구는?",
+   "note": "quatre-vingt-dix-neuf = 4×20+19 = 99",
+   "tags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Quatre fois vingt, plus dix-neuf. Ça fait quatre-vingt-dix-neuf.",
+   "rd": "꺄트르 푸아 뱅, 쁠뤼스 디즈 뇌프. 싸 페 꺄트르 뱅 디즈 뇌프.",
+   "ko": "사 곱하기 이십, 더하기 십구. 그래서 구십구.",
+   "note": "fois = 곱하기",
+   "tags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "C'est du calcul, pas un numéro !",
+   "rd": "쎄 뒤 깔뀔, 빠 장 뉘메로 !",
+   "ko": "이건 계산이지, 번호가 아니잖아!",
+   "note": "le calcul = 계산",
+   "tags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Appelle-moi ce soir !",
+   "rd": "아뺄 무아 스 수아르 !",
+   "ko": "오늘 저녁에 전화해!",
+   "note": "appelle-moi = 나한테 전화해",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Allô, Camille ? C'est moi !",
+   "rd": "알로, 꺄미유 ? 쎄 무아 !",
+   "ko": "여보세요, 카미유? 나야!",
+   "note": "Allô = (전화) 여보세요",
+   "tags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "fr": "Pizzeria Napoli, bonjour ! Je vous écoute ?",
+   "rd": "삣제리아 나뽈리, 봉주르 ! 즈 부 제꾸뜨 ?",
+   "ko": "피자집 나폴리입니다! 말씀하세요.",
+   "note": "번호를 한 자리 잘못 눌렀다",
+   "tags": [],
+   "emotion": "polite"
+  }
+ ]
+}

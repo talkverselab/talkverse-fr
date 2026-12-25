@@ -1,8 +1,14 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-12-10(빌드 57)
 
+## ▶ 지금 상태 (12-25, world 계정에서 재개)
+- **빌드 61 끝**: https://apps.talkverse.uk/DnBeJ/1530 (안드로이드, 커밋 11854af, 로컬 M6). 담긴 것: 첫 실행 내려받기 화면을 기기 언어로, 안드로이드 구독 바꾸기, 낱말 뜻 9개·욕 4개. 서버 원고는 rev 26. PC 백업은 PC 재개 뒤.
+- **아이폰(TestFlight)**: 안드로이드가 전 언어 끝난 뒤 uk 가 시작을 알리면, 같은 커밋(11854af)의 앱 코드로 `build_turn.sh` 줄 서서(NOTICES 맨 위 ③).
+- 폰에서 확인 안 한 것: 첫 실행 화면, 실제 스토어 결제로 월→연 바꾸기.
+- 기다리는 것: 새 그림(`~/talkverse/READY/fr_culture_art_request_20261225.md`)이 오면 대사와 대조, 녹음 43줄(`~/talkverse/READY/rerecord/fr.tsv`)은 PC 재개 뒤.
+
 ## 문화 점검 고치기(12-25, 사용자가 고르는 창으로 정함) — 서버 rev 26
 - 목록 `~/talkverse/READY/culture/fr.md`(상 7·중 24·하 47). **글 상·중은 모두 고침**: 회화 15편(욕설·술·잠자리 권유로 읽히는 말·유대 역사 농담·아이 안전 등, 도구 `data/newdlg/culture_fix.py`)과 번역 20개 언어(`content_chunks/27.json`, Opus 5.6) 서버에 올림. 하 등급은 안 고침.
-- **다음 빌드에 실릴 것**: 낱말 뜻 9개(`lemmas_fr.csv`), 카드에서 뺀 욕 4개(`kHiddenWords`), 안드로이드 구독 바꾸기(ba748ba).
+- **빌드 61 에 실림**: 낱말 뜻 9개(`lemmas_fr.csv`), 카드에서 뺀 욕 4개(`kHiddenWords`), 안드로이드 구독 바꾸기(ba748ba).
 - **다시 녹음할 43줄** `~/talkverse/READY/rerecord/fr.tsv` — 그때까지 바뀐 줄은 기기 TTS(글이 다르면 옛 녹음을 안 씀). PC 녹음은 사용자가 말할 때. l3_life_01·l3_love_03 은 글이 그대로라 남성 녹음이 계속 나옴.
 - **그림**: 요청서 `~/talkverse/READY/fr_culture_art_request_20261225.md`(데이트 4편 여성 학습자판 16장 `<편>_f` — 올리기만 하면 앱이 씀, 다시 그릴 장면 4편). 낱말 그림 3장은 uk 가 fr 목록에서 가림.
 - 회화에 술·욕설을 다시 쓰지 말 것.

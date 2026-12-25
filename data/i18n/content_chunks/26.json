@@ -1,9 +1,761 @@
 [
 {
-"ko": "랑그 카페에서 A 가 카미유에게 전화번호를 묻는다. 프랑스 사람은 번호를 두 자리씩 읽는다"
+"ko": "시간 읽기 필수 회화 · 열두 시간 뒤에 봐"
 },
 {
-"ko": "카미유, 네 번호 줄래?",
+"ko": "낮에 테오와 내일 영화 약속을 잡는다(1~8번). 다음 날 아침 7시 15분, A 가 문 닫힌 영화관 앞에서 전화를 건다(9~15번). 프랑스는 헷갈리지 않으려고 저녁 7시를 19시라고 말한다"
+},
+{
+"ko": "영화관 앞"
+},
+{
+"ko": "시간: et quart·et demie·moins le quart(12시간 말하기) ↔ dix-neuf heures trente(24시간 말하기), du matin·du soir"
+},
+{
+"ko": "내일 영화는 7시 반이야.",
+"fr": "Demain, le film est à sept heures et demie."
+},
+{
+"ko": "et demie = (몇 시) 반 · demain = 내일",
+"fr": "Demain, le film est à sept heures et demie."
+},
+{
+"ko": "반… 7시 30분이라는 뜻이야?",
+"fr": "Et demie… ça veut dire sept heures trente ?"
+},
+{
+"ko": "ça veut dire = ~라는 뜻이다",
+"fr": "Et demie… ça veut dire sept heures trente ?"
+},
+{
+"ko": "응! 그리고 7시 「4분의 1」은 7시 15분이야.",
+"fr": "Oui ! Et sept heures et quart, c'est sept heures quinze."
+},
+{
+"ko": "et quart = 15분(한 시간의 4분의 1)",
+"fr": "Oui ! Et sept heures et quart, c'est sept heures quinze."
+},
+{
+"ko": "그럼 7시 45분은?",
+"fr": "Et sept heures quarante-cinq ?"
+},
+{
+"ko": "8시 15분 전.",
+"fr": "Huit heures moins le quart."
+},
+{
+"ko": "moins le quart = 15분 전 · 7시 45분을 「8시 빼기 4분의 1」이라고 한다",
+"fr": "Huit heures moins le quart."
+},
+{
+"ko": "15분 전? 또 계산이야!",
+"fr": "Moins le quart ? Encore un calcul !"
+},
+{
+"ko": "encore = 또 · moins = 빼기",
+"fr": "Moins le quart ? Encore un calcul !"
+},
+{
+"ko": "그렇지. 7시 15분에 만날까?",
+"fr": "Eh oui. Rendez-vous à sept heures et quart ?"
+},
+{
+"ko": "rendez-vous = 약속, 만남",
+"fr": "Eh oui. Rendez-vous à sept heures et quart ?"
+},
+{
+"ko": "7시 15분, 영화관 앞. 적었어!",
+"fr": "Sept heures et quart, devant le cinéma. Noté !"
+},
+{
+"ko": "devant = ~ 앞에서",
+"fr": "Sept heures et quart, devant le cinéma. Noté !"
+},
+{
+"ko": "여보세요, 테오? 7시 15분이야!",
+"fr": "Allô, Théo ? Il est sept heures et quart !"
+},
+{
+"ko": "장면이 바뀐다 — 다음 날 아침, 영화관 앞에서 건 전화 · il est ~ heures = 지금 ~시다",
+"fr": "Allô, Théo ? Il est sept heures et quart !"
+},
+{
+"ko": "어? 근데… 지금 아침 7시잖아!",
+"fr": "Hein ? Mais… il est sept heures du matin !"
+},
+{
+"ko": "du matin = 아침(오전)의 · hein ? = 어?",
+"fr": "Hein ? Mais… il est sept heures du matin !"
+},
+{
+"ko": "응! 나 영화관 앞이야. 넌 어디야?",
+"fr": "Oui ! Je suis devant le cinéma. Tu es où ?"
+},
+{
+"ko": "tu es où ? = 어디야?",
+"fr": "Oui ! Je suis devant le cinéma. Tu es où ?"
+},
+{
+"ko": "침대지! 영화는 19시 30분이야!",
+"fr": "Dans mon lit ! Le film, c'est à dix-neuf heures trente !"
+},
+{
+"ko": "24시간으로 말할 때는 보통 et quart·et demie 를 쓰지 않고 quinze·trente 로 읽는다 · mon lit = 내 침대",
+"fr": "Dans mon lit ! Le film, c'est à dix-neuf heures trente !"
+},
+{
+"ko": "19시? 7시라고 했잖아!",
+"fr": "Dix-neuf heures ? Tu as dit sept heures !"
+},
+{
+"ko": "dix-neuf heures = 19시 = 저녁 7시",
+"fr": "Dix-neuf heures ? Tu as dit sept heures !"
+},
+{
+"ko": "저녁 7시! 열두 시간 뒤에 봐.",
+"fr": "Sept heures du soir ! On se voit dans douze heures."
+},
+{
+"ko": "du soir = 저녁의 · on se voit = (우리) 만나자, 보자 · 아침 7시 15분 + 12시간 = 19시 15분(약속 시각) · heure 는 「시」도 「시간」도 된다: douze heures = 열두 시간",
+"fr": "Sept heures du soir ! On se voit dans douze heures."
+},
+{
+"ko": "19시 15분… 이번엔 알아들었어.",
+"fr": "Dix-neuf heures quinze… Cette fois, j'ai compris."
+},
+{
+"ko": "cette fois = 이번에는 · j'ai compris = 알아들었다",
+"fr": "Dix-neuf heures quinze… Cette fois, j'ai compris."
+},
+{
+"ko": "요일 필수 회화 · 너라면 일요일도"
+},
+{
+"ko": "일요일 오후 공원 벤치. A 가 그림 그리는 레아에게 다음 주에 미술관에 가자고 한다. 월요일부터 하나씩 물어보는데 되는 요일이 없다"
+},
+{
+"ko": "요일: lundi~dimanche, le lundi(월요일마다) ↔ lundi(이번 월요일), hier·aujourd'hui·demain, on est quel jour ?"
+},
+{
+"ko": "레아, 다음 주에 미술관 갈래?",
+"fr": "Léa, on va au musée la semaine prochaine ?"
+},
+{
+"ko": "la semaine prochaine = 다음 주 · le musée = 미술관, 박물관",
+"fr": "Léa, on va au musée la semaine prochaine ?"
+},
+{
+"ko": "좋은 생각이야! 근데 무슨 요일에?",
+"fr": "Bonne idée ! Mais quel jour ?"
+},
+{
+"ko": "quel jour ? = 무슨 요일?, 어느 날?",
+"fr": "Bonne idée ! Mais quel jour ?"
+},
+{
+"ko": "월요일? 화요일?",
+"fr": "Lundi ? Mardi ?"
+},
+{
+"ko": "lundi = 월요일 · mardi = 화요일 · 요일은 소문자로 쓴다",
+"fr": "Lundi ? Mardi ?"
+},
+{
+"ko": "월요일마다 미술관은 쉬어. 화요일엔 수업이 있어.",
+"fr": "Le lundi, le musée est fermé. Mardi, j'ai cours."
+},
+{
+"ko": "le lundi = 월요일마다 ↔ lundi = 이번(다가오는) 월요일 · fermé = 문 닫은 · j'ai cours = 수업이 있다",
+"fr": "Le lundi, le musée est fermé. Mardi, j'ai cours."
+},
+{
+"ko": "그럼 수요일? 목요일?",
+"fr": "Et mercredi ? Jeudi ?"
+},
+{
+"ko": "mercredi = 수요일 · jeudi = 목요일",
+"fr": "Et mercredi ? Jeudi ?"
+},
+{
+"ko": "수요일에도 수업이 있어. 목요일엔 일해.",
+"fr": "Mercredi, j'ai cours aussi. Jeudi, je travaille."
+},
+{
+"ko": "je travaille = 일한다 · aussi = ~도",
+"fr": "Mercredi, j'ai cours aussi. Jeudi, je travaille."
+},
+{
+"ko": "그럼 금요일은?",
+"fr": "Vendredi, alors ?"
+},
+{
+"ko": "vendredi = 금요일",
+"fr": "Vendredi, alors ?"
+},
+{
+"ko": "금요일이랑 토요일엔 엄마 집에 있어.",
+"fr": "Vendredi et samedi, je suis chez ma mère."
+},
+{
+"ko": "samedi = 토요일 · chez ma mère = 우리 엄마 집에",
+"fr": "Vendredi et samedi, je suis chez ma mère."
+},
+{
+"ko": "그럼 일요일은? 일요일이 남았어!",
+"fr": "Et dimanche ? Il reste dimanche !"
+},
+{
+"ko": "dimanche = 일요일 · il reste = ~이 남아 있다",
+"fr": "Et dimanche ? Il reste dimanche !"
+},
+{
+"ko": "다음 주 일요일? 멀다… 오늘 무슨 요일이지?",
+"fr": "Dimanche prochain ? C'est loin… On est quel jour, aujourd'hui ?"
+},
+{
+"ko": "on est quel jour ? = 오늘 무슨 요일이야? · aujourd'hui = 오늘 · loin = 먼",
+"fr": "Dimanche prochain ? C'est loin… On est quel jour, aujourd'hui ?"
+},
+{
+"ko": "오늘? 어제가 토요일이었어. 그러니까 오늘은 일요일!",
+"fr": "Aujourd'hui ? Hier, c'était samedi. Donc on est dimanche !"
+},
+{
+"ko": "hier = 어제 · c'était = ~였다 · on est dimanche = 오늘은 일요일이다",
+"fr": "Aujourd'hui ? Hier, c'était samedi. Donc on est dimanche !"
+},
+{
+"ko": "그리고 내일은 월요일이라 쉬어. 그럼 지금 가자!",
+"fr": "Et demain, lundi : fermé. Alors on y va maintenant !"
+},
+{
+"ko": "demain = 내일 · on y va = (거기) 가자 · maintenant = 지금",
+"fr": "Et demain, lundi : fermé. Alors on y va maintenant !"
+},
+{
+"ko": "지금? 근데… 너 오늘 시간 돼?",
+"fr": "Maintenant ? Mais… tu es libre, aujourd'hui ?"
+},
+{
+"ko": "libre = 시간이 비어 있는(남녀 같은 꼴)",
+"fr": "Maintenant ? Mais… tu es libre, aujourd'hui ?"
+},
+{
+"ko": "너라면, 응. 어… 그러니까 미술관이라면!",
+"fr": "Pour toi, oui. Euh… pour le musée !"
+},
+{
+"ko": "pour toi = 너를 위해서라면 — 속마음이 먼저 나와서 얼른 말을 바꿨다",
+"fr": "Pour toi, oui. Euh… pour le musée !"
+},
+{
+"ko": "명사의 성 필수 회화 · 탁자는 여자, 소파는 남자"
+},
+{
+"ko": "레아의 방. A 가 가족 사진을 보며 묻는다. 프랑스어는 사람도 물건도 남성·여성이 있어서 mon/ma, le/la 가 갈린다"
+},
+{
+"ko": "레아의 방"
+},
+{
+"ko": "명사의 성: mon père·ma mère·ma sœur, le canapé·la table, 모음 앞 mon/ton amie, la place → elle"
+},
+{
+"ko": "사진 속 사람들, 너희 가족이야?",
+"fr": "C'est ta famille, sur la photo ?"
+},
+{
+"ko": "ta famille = 네 가족 · famille 는 여성 명사라 ta",
+"fr": "C'est ta famille, sur la photo ?"
+},
+{
+"ko": "응! 우리 아빠, 엄마, 그리고 남동생이야.",
+"fr": "Oui ! Mon père, ma mère et mon frère."
+},
+{
+"ko": "mon + 남성(père, frère) · ma + 여성(mère)",
+"fr": "Oui ! Mon père, ma mère et mon frère."
+},
+{
+"ko": "그럼 이 사람은 네 여동생이야?",
+"fr": "Et elle, c'est ton sœur ?"
+},
+{
+"ko": "일부러 틀린 문장 — sœur 는 여성이라 ton 을 못 쓴다",
+"fr": "Et elle, c'est ton sœur ?"
+},
+{
+"ko": "ma sœur 지! sœur 는 여성 명사야.",
+"fr": "Ma sœur ! Sœur, c'est féminin."
+},
+{
+"ko": "féminin = 여성(명사) ↔ masculin = 남성(명사)",
+"fr": "Ma sœur ! Sœur, c'est féminin."
+},
+{
+"ko": "알았어. 그럼 탁자도 여자야?",
+"fr": "D'accord. Et la table, c'est une fille aussi ?"
+},
+{
+"ko": "la table = 탁자(여성 명사) · une fille = 여자아이",
+"fr": "D'accord. Et la table, c'est une fille aussi ?"
+},
+{
+"ko": "응, 탁자는 여자. 그리고 소파는 남자야!",
+"fr": "Oui, la table. Et le canapé, c'est un garçon !"
+},
+{
+"ko": "le canapé = 소파(남성 명사) · 성은 le/la 와 함께 통째로 외운다",
+"fr": "Oui, la table. Et le canapé, c'est un garçon !"
+},
+{
+"ko": "그럼 여기 이 사람은 네 친구야?",
+"fr": "Et là, c'est ta amie ?"
+},
+{
+"ko": "일부러 틀린 문장 — 다음 줄을 보세요",
+"fr": "Et là, c'est ta amie ?"
+},
+{
+"ko": "ton amie 야! 모음 앞에서는 ton 이라고 해.",
+"fr": "Ton amie ! Devant une voyelle, on dit ton."
+},
+{
+"ko": "여성 명사라도 모음으로 시작하면 ma·ta 대신 mon·ton: mon amie, ton école · 소리 없는 h 앞도 같다: mon histoire · une voyelle = 모음",
+"fr": "Ton amie ! Devant une voyelle, on dit ton."
+},
+{
+"ko": "ton amie… 근데 여자잖아!",
+"fr": "Ton amie… mais c'est une fille !"
+},
+{
+"ko": "그러게. 프랑스어가 원래 그래!",
+"fr": "Eh oui. C'est comme ça, le français !"
+},
+{
+"ko": "c'est comme ça = 원래 그래",
+"fr": "Eh oui. C'est comme ça, le français !"
+},
+{
+"ko": "그럼 네 남자 친구는 어디 있어?",
+"fr": "Et ton copain, il est où ?"
+},
+{
+"ko": "ton copain = 네 남자 친구 · 여자 친구는 ta copine",
+"fr": "Et ton copain, il est où ?"
+},
+{
+"ko": "남자 친구? 나 남자 친구 없어…",
+"fr": "Mon copain ? Je n'ai pas de copain…"
+},
+{
+"ko": "je n'ai pas de ~ = ~이 없다",
+"fr": "Mon copain ? Je n'ai pas de copain…"
+},
+{
+"ko": "아… 그럼 그 자리 비어 있어?",
+"fr": "Ah… Donc la place est libre ?"
+},
+{
+"ko": "la place = 자리(여성 명사) · libre = 비어 있는",
+"fr": "Ah… Donc la place est libre ?"
+},
+{
+"ko": "la place… 잘했어, 여성 명사 맞아. 그리고 응, 비어 있어.",
+"fr": "La place… Bravo, c'est féminin. Et oui, elle est libre."
+},
+{
+"ko": "여성 명사는 elle 로 받는다: la place → elle",
+"fr": "La place… Bravo, c'est féminin. Et oui, elle est libre."
+},
+{
+"ko": "tu 와 vous 필수 회화 · 고양이한테도 vous?"
+},
+{
+"ko": "테오의 부모님 집에 처음 놀러 간 A. 어른께는 vous, 친구·고양이에게는 tu — 그런데 어머니가 말을 놓자고 한다"
+},
+{
+"ko": "테오의 부모님 집"
+},
+{
+"ko": "tu 와 vous: tu vas ↔ vous allez, 어른·처음 보는 사람은 vous, 친구·아이·동물은 tu, se tutoyer(말 놓기)"
+},
+{
+"ko": "안녕하세요! 잘 지내?",
+"fr": "Bonjour ! Tu vas bien ?"
+},
+{
+"ko": "처음 뵙는 어른께 tu 로 말해 버렸다",
+"fr": "Bonjour ! Tu vas bien ?"
+},
+{
+"ko": "쉿! 우리 엄마한테는 vous 라고 해야지!",
+"fr": "Chut ! On dit vous à ma mère !"
+},
+{
+"ko": "vous = 어른·처음 보는 사람에게 쓰는 높임 「당신」",
+"fr": "Chut ! On dit vous à ma mère !"
+},
+{
+"ko": "앗, 죄송합니다! 잘 지내세요?",
+"fr": "Oh, pardon, madame ! Vous allez bien ?"
+},
+{
+"ko": "잘 지내요, 고마워요. 그쪽은요?",
+"fr": "Très bien, merci. Et vous ?"
+},
+{
+"ko": "Et vous ? = 당신은요? · 친구에게는 Et toi ?",
+"fr": "Très bien, merci. Et vous ?"
+},
+{
+"ko": "테오, 그럼 너한테도 vous 라고 해?",
+"fr": "Théo, et à toi, je dis vous ?"
+},
+{
+"ko": "아니지! 친구끼리는 tu 라고 해.",
+"fr": "Mais non ! Entre amis, on dit tu."
+},
+{
+"ko": "entre amis = 친구끼리",
+"fr": "Mais non ! Entre amis, on dit tu."
+},
+{
+"ko": "그럼 고양이한테는? 시장하십니까, 선생님?",
+"fr": "Et au chat ? Vous avez faim, monsieur ?"
+},
+{
+"ko": "vous avez faim = 배고프세요",
+"fr": "Et au chat ? Vous avez faim, monsieur ?"
+},
+{
+"ko": "고양이잖아! 고양이한테는 tu 지.",
+"fr": "C'est un chat ! On lui dit tu."
+},
+{
+"ko": "아이·동물에게는 tu",
+"fr": "C'est un chat ! On lui dit tu."
+},
+{
+"ko": "재미있는 분이네요! 우리 말 놓을까요?",
+"fr": "Vous êtes drôle ! On se tutoie ?"
+},
+{
+"ko": "se tutoyer = 서로 tu 로 말하다 · 보통 윗사람이 먼저 권한다",
+"fr": "Vous êtes drôle ! On se tutoie ?"
+},
+{
+"ko": "우리 뭘… 한다고요?",
+"fr": "On se… quoi ?"
+},
+{
+"ko": "se tutoyer. 서로 tu 로 말한다는 뜻이야.",
+"fr": "Se tutoyer. Ça veut dire : se dire tu."
+},
+{
+"ko": "ça veut dire = ~라는 뜻이다 · 반대말 se vouvoyer = 서로 vous 로 말하다",
+"fr": "Se tutoyer. Ça veut dire : se dire tu."
+},
+{
+"ko": "좋아요! 그럼… 잘 지내, 사모님?",
+"fr": "D'accord ! Alors… tu vas bien, madame ?"
+},
+{
+"ko": "사모님인데 반말? 아니, 실비라고 불러!",
+"fr": "Madame et tu ? Non, appelle-moi Sylvie !"
+},
+{
+"ko": "tu 로 말하는 사이는 madame 대신 이름을 부른다 · appelle-moi ~ = 나를 ~라고 불러",
+"fr": "Madame et tu ? Non, appelle-moi Sylvie !"
+},
+{
+"ko": "고마워, 실비! 정말 친절하네.",
+"fr": "Merci, Sylvie ! Tu es très gentille."
+},
+{
+"ko": "gentille = 친절한(여성형)",
+"fr": "Merci, Sylvie ! Tu es très gentille."
+},
+{
+"ko": "그리고 테오 씨, 잘 지내십니까?",
+"fr": "Et vous, Théo, vous allez bien ?"
+},
+{
+"ko": "이번에는 친구에게 vous 를 써 버렸다",
+"fr": "Et vous, Théo, vous allez bien ?"
+},
+{
+"ko": "vous? 나한테? 우리 싸웠어?",
+"fr": "Vous ? Moi ? On est fâchés ?"
+},
+{
+"ko": "친구에게 갑자기 vous 를 쓰면 거리를 두는 말로 들린다 · fâché = 화난, 사이가 틀어진",
+"fr": "Vous ? Moi ? On est fâchés ?"
+},
+{
+"ko": "과거 필수 회화 · 산은 멀쩡, 침대가 위험"
+},
+{
+"ko": "월요일 랑그 카페. 테오가 팔에 붕대를 감고 왔다. 주말 이야기를 하면서 과거를 avoir 로 만드는 동사와 être 로 만드는 동사가 갈린다"
+},
+{
+"ko": "랑그 카페"
+},
+{
+"ko": "passé composé: avoir 동사(j'ai pris·j'ai mangé·j'ai dormi)와 être 동사(je suis parti·monté·descendu·rentré·resté·tombé)"
+},
+{
+"ko": "세상에, 네 팔! 뭐 하다 그랬어?",
+"fr": "Oh là là, ton bras ! Tu as fait quoi ?"
+},
+{
+"ko": "tu as fait = 너는 했다(avoir + fait) · le bras = 팔",
+"fr": "Oh là là, ton bras ! Tu as fait quoi ?"
+},
+{
+"ko": "토요일에 자전거를 탔어. 일찍 출발했지.",
+"fr": "Samedi, j'ai pris mon vélo. Je suis parti tôt."
+},
+{
+"ko": "j'ai pris = 탔다(avoir) · je suis parti = 떠났다(être)",
+"fr": "Samedi, j'ai pris mon vélo. Je suis parti tôt."
+},
+{
+"ko": "어디로 떠났어?",
+"fr": "Tu as parti où ?"
+},
+{
+"ko": "일부러 틀린 문장 — partir 에 avoir 를 썼다",
+"fr": "Tu as parti où ?"
+},
+{
+"ko": "je suis parti 지! partir 는 être 랑 써.",
+"fr": "Je suis parti ! Partir, c'est avec être."
+},
+{
+"ko": "오고 가는 동사 가운데 정해진 몇 개(aller·venir·partir·arriver…)만 être 로 과거를 만든다 · marcher(걷다)·courir(뛰다)는 움직여도 avoir",
+"fr": "Je suis parti ! Partir, c'est avec être."
+},
+{
+"ko": "미안. 어디로 떠났어?",
+"fr": "Pardon. Tu es parti où ?"
+},
+{
+"ko": "산으로. 꼭대기까지 올라갔어!",
+"fr": "À la montagne. Je suis monté tout en haut !"
+},
+{
+"ko": "je suis monté = 올라갔다 · tout en haut = 맨 꼭대기",
+"fr": "À la montagne. Je suis monté tout en haut !"
+},
+{
+"ko": "대단해! 그다음엔 내려왔어?",
+"fr": "Bravo ! Et après, tu as descendu ?"
+},
+{
+"ko": "일부러 틀린 문장 — descendre 도 움직임 동사",
+"fr": "Bravo ! Et après, tu as descendu ?"
+},
+{
+"ko": "je suis descendu 지! monter, descendre, tomber 는 être.",
+"fr": "Je suis descendu ! Monter, descendre, tomber : être."
+},
+{
+"ko": "monter = 올라가다 · descendre = 내려가다 · tomber = 넘어지다, 떨어지다",
+"fr": "Je suis descendu ! Monter, descendre, tomber : être."
+},
+{
+"ko": "tomber? 자전거에서 넘어졌어?",
+"fr": "Tomber ? Tu es tombé de vélo ?"
+},
+{
+"ko": "tu es tombé = 넘어졌다",
+"fr": "Tomber ? Tu es tombé de vélo ?"
+},
+{
+"ko": "아니. 달리고, 먹고, 집에 돌아왔어.",
+"fr": "Non. J'ai roulé, j'ai mangé, je suis rentré."
+},
+{
+"ko": "rouler·manger 는 avoir · rentrer(돌아오다)는 être",
+"fr": "Non. J'ai roulé, j'ai mangé, je suis rentré."
+},
+{
+"ko": "그럼 팔은 어쩌다가?",
+"fr": "Et ton bras, alors ?"
+},
+{
+"ko": "일요일엔 침대에만 있었어. 자다가…",
+"fr": "Dimanche, je suis resté au lit. J'ai dormi…"
+},
+{
+"ko": "rester(머물다)도 être · dormir(자다)는 avoir · le lit = 침대",
+"fr": "Dimanche, je suis resté au lit. J'ai dormi…"
+},
+{
+"ko": "그러다가…?",
+"fr": "Et… ?"
+},
+{
+"ko": "그러다 침대에서 떨어졌어.",
+"fr": "Et je suis tombé du lit."
+},
+{
+"ko": "tomber du lit = 침대에서 떨어지다",
+"fr": "Et je suis tombé du lit."
+},
+{
+"ko": "그러니까 산은 멀쩡했는데, 침대가…",
+"fr": "Donc la montagne, ça va. Mais le lit…"
+},
+{
+"ko": "침대는 진짜 위험해!",
+"fr": "Le lit, c'est très dangereux !"
+},
+{
+"ko": "dangereux = 위험한",
+"fr": "Le lit, c'est très dangereux !"
+},
+{
+"ko": "과거 필수 회화 2 · 월요일이 싫었어"
+},
+{
+"ko": "비 오는 월요일, 손님 없는 랑그 카페. 카미유가 예전에는 월요일이 싫었다고 말한다. 늘 그랬던 일은 imparfait, 어느 날 한 번 일어난 일은 passé composé"
+},
+{
+"ko": "imparfait 대 passé composé: je détestais·il pleuvait·c'était(늘·배경) ↔ a ouvert·a dit·j'ai bu(한 번 일어난 일), avant·un jour·depuis"
+},
+{
+"ko": "있잖아, 전에는 나 월요일이 정말 싫었어.",
+"fr": "Tu sais, avant, je détestais le lundi."
+},
+{
+"ko": "je détestais = 싫어했다(imparfait: 예전에 늘 그랬던 일) · avant = 전에는",
+"fr": "Tu sais, avant, je détestais le lundi."
+},
+{
+"ko": "détestais… 그거 과거야?",
+"fr": "Tu détestais… c'est le passé, ça ?"
+},
+{
+"ko": "le passé = 과거",
+"fr": "Tu détestais… c'est le passé, ça ?"
+},
+{
+"ko": "응, 반과거야. 월요일마다 늘 그랬거든.",
+"fr": "Oui, l'imparfait. C'était comme ça tous les lundis."
+},
+{
+"ko": "c'était = ~였다 · tous les lundis = 월요일마다",
+"fr": "Oui, l'imparfait. C'était comme ça tous les lundis."
+},
+{
+"ko": "근데 왜 월요일이 싫었어?",
+"fr": "Et pourquoi tu détestais le lundi ?"
+},
+{
+"ko": "비는 오고, 나는 피곤하고, 카페는 텅 비어 있었어.",
+"fr": "Il pleuvait, j'étais fatiguée, le café était vide."
+},
+{
+"ko": "배경·상태는 imparfait: il pleuvait(비가 오곤 했다)·j'étais·était · vide = 텅 빈",
+"fr": "Il pleuvait, j'étais fatiguée, le café était vide."
+},
+{
+"ko": "그러다 어느 날 바뀌었어?",
+"fr": "Et un jour, ça a changé ?"
+},
+{
+"ko": "un jour = 어느 날 · ça a changé = 바뀌었다",
+"fr": "Et un jour, ça a changé ?"
+},
+{
+"ko": "응. 어느 월요일에 누가 문을 열었어.",
+"fr": "Oui. Un lundi, quelqu'un a ouvert la porte."
+},
+{
+"ko": "a ouvert = 열었다(ouvrir) · quelqu'un = 누군가",
+"fr": "Oui. Un lundi, quelqu'un a ouvert la porte."
+},
+{
+"ko": "a ouvert… 그건 복합과거야?",
+"fr": "A ouvert… c'est le passé composé ?"
+},
+{
+"ko": "응. 딱 한 번, 어느 날 일어난 일은 복합과거.",
+"fr": "Oui. Une fois, un jour : passé composé."
+},
+{
+"ko": "늘 그랬던 일·배경 = imparfait ↔ 한 번 일어난 일 = passé composé",
+"fr": "Oui. Une fois, un jour : passé composé."
+},
+{
+"ko": "그 사람이 뭘 했는데?",
+"fr": "Et cette personne, elle a fait quoi ?"
+},
+{
+"ko": "cette personne = 그 사람 · personne 는 여성 명사라 남자여도 elle 로 받는다",
+"fr": "Et cette personne, elle a fait quoi ?"
+},
+{
+"ko": "이렇게 말했어. \"안녕하세요, 저는 코코아입니다.\"",
+"fr": "Elle a dit : « Bonjour, je suis un chocolat. »"
+},
+{
+"ko": "주문은 Je voudrais un chocolat · un chocolat = 코코아(핫초코)",
+"fr": "Elle a dit : « Bonjour, je suis un chocolat. »"
+},
+{
+"ko": "아, 안 돼… 그거 나였잖아!",
+"fr": "Oh non… C'était moi !"
+},
+{
+"ko": "c'était moi = 그게 나였다",
+"fr": "Oh non… C'était moi !"
+},
+{
+"ko": "응. 그 뒤로 나 월요일이 좋아.",
+"fr": "Oui. Et depuis, j'aime bien le lundi."
+},
+{
+"ko": "depuis = 그 뒤로 · j'aime bien = 꽤 좋아하다",
+"fr": "Oui. Et depuis, j'aime bien le lundi."
+},
+{
+"ko": "나는 전에는 커피를 안 좋아했어.",
+"fr": "Moi, avant, je n'aimais pas le café."
+},
+{
+"ko": "je n'aimais pas = 좋아하지 않았다(imparfait)",
+"fr": "Moi, avant, je n'aimais pas le café."
+},
+{
+"ko": "지금은?",
+"fr": "Et maintenant ?"
+},
+{
+"ko": "maintenant = 지금",
+"fr": "Et maintenant ?"
+},
+{
+"ko": "이번 주에만 커피 열두 잔 마셨어.",
+"fr": "Cette semaine, j'ai bu douze cafés."
+},
+{
+"ko": "j'ai bu = 마셨다(boire, passé composé)",
+"fr": "Cette semaine, j'ai bu douze cafés."
+},
+{
+"ko": "숫자 필수 회화 · 번호가 열두 자리?"
+},
+{
+"ko": "랑그 카페. A 가 카미유에게 전화번호를 묻는다. 프랑스 번호는 열 자리이고 두 자리씩 읽는데, 70·80·90 은 덧셈·곱셈으로 말한다. 장면은 카페 한 곳에서 끝까지 이어진다"
+},
+{
+"ko": "0~99 숫자: 두 자리씩 읽는 전화번호, soixante-quinze(60+15)·quatre-vingts(4×20)·quatre-vingt-dix-huit(4×20+18)"
+},
+{
+"ko": "카미유, 네 번호 좀 줄래?",
 "fr": "Camille, tu me donnes ton numéro ?"
 },
 {
@@ -11,507 +763,508 @@
 "fr": "Camille, tu me donnes ton numéro ?"
 },
 {
-"ko": "좋아. 영육, 십이, 삼십사…",
-"fr": "Alors, c'est le zéro six, douze, trente-quatre…"
+"ko": "좋지! 영육, 삼십구…",
+"fr": "Avec plaisir ! Zéro six, trente-neuf…"
 },
 {
-"ko": "zéro six = 06(휴대폰 번호 앞자리)",
-"fr": "Alors, c'est le zéro six, douze, trente-quatre…"
+"ko": "zéro six = 06(휴대폰 번호 앞자리) · 이 편의 번호 06 39 98 75 80 은 지어낸 번호다",
+"fr": "Avec plaisir ! Zéro six, trente-neuf…"
 },
 {
-"ko": "잠깐! 영, 육, 일, 이…",
-"fr": "Attends ! Zéro, six, un, deux…"
+"ko": "잠깐! 영, 육, 삼, 구?",
+"fr": "Attends ! Zéro, six, trois, neuf ?"
 },
 {
-"ko": "아니, 번호는 두 자리씩 읽어.",
-"fr": "Non, on lit les numéros deux par deux."
+"ko": "attends = 잠깐만",
+"fr": "Attends ! Zéro, six, trois, neuf ?"
 },
 {
-"ko": "deux par deux = 두 개씩 · 12 는 un, deux 가 아니라 douze",
-"fr": "Non, on lit les numéros deux par deux."
+"ko": "응, 근데 두 자리씩 읽어. 삼십구.",
+"fr": "Oui, mais on lit deux par deux : trente-neuf."
 },
 {
-"ko": "알았어. 영육, 십이, 삼십사. 그다음은?",
-"fr": "D'accord. Zéro six, douze, trente-quatre. Et après ?"
+"ko": "deux par deux = 둘씩 · 프랑스 전화번호는 열 자리를 두 자리씩 다섯 번 읽는다",
+"fr": "Oui, mais on lit deux par deux : trente-neuf."
 },
 {
-"ko": "après = 그다음",
-"fr": "D'accord. Zéro six, douze, trente-quatre. Et après ?"
+"ko": "알았어. 영육, 삼십구. 그다음은?",
+"fr": "D'accord. Zéro six, trente-neuf. Et après ?"
 },
 {
-"ko": "오십육, 칠십팔.",
-"fr": "Cinquante-six, soixante-dix-huit."
+"ko": "et après ? = 그다음은?",
+"fr": "D'accord. Zéro six, trente-neuf. Et après ?"
 },
 {
-"ko": "soixante-dix-huit = 60+18 = 78",
-"fr": "Cinquante-six, soixante-dix-huit."
+"ko": "그다음은 구십팔.",
+"fr": "Après, quatre-vingt-dix-huit."
 },
 {
-"ko": "칠십팔? 육십 더하기 십팔처럼?",
-"fr": "Soixante-dix-huit ? Comme soixante plus dix-huit ?"
+"ko": "사, 이십, 십, 팔? 너무 길잖아!",
+"fr": "Quatre, vingt, dix, huit ? C'est trop long !"
 },
 {
-"ko": "응, 육십 더하기 십팔! 완전 쉽지!",
-"fr": "Oui, soixante plus dix-huit ! Trop facile !"
+"ko": "낱말을 하나씩 숫자로 받아 적었다 · trop long = 너무 긴",
+"fr": "Quatre, vingt, dix, huit ? C'est trop long !"
 },
 {
-"ko": "plus = 더하기 · trop facile = 완전 쉬워",
-"fr": "Oui, soixante plus dix-huit ! Trop facile !"
+"ko": "아니! 사 곱하기 이십, 더하기 십팔. 숫자 하나야!",
+"fr": "Non ! Quatre fois vingt, plus dix-huit. Un seul nombre !"
 },
 {
-"ko": "그럼 구십구는?",
-"fr": "Et quatre-vingt-dix-neuf, alors ?"
+"ko": "fois = 곱하기 · plus = 더하기 · un seul = 단 하나",
+"fr": "Non ! Quatre fois vingt, plus dix-huit. Un seul nombre !"
 },
 {
-"ko": "quatre-vingt-dix-neuf = 4×20+19 = 99",
-"fr": "Et quatre-vingt-dix-neuf, alors ?"
+"ko": "이게 번호야, 계산이야?",
+"fr": "C'est un numéro ou un calcul ?"
 },
 {
-"ko": "사 곱하기 이십, 더하기 십구. 그래서 구십구.",
-"fr": "Quatre fois vingt, plus dix-neuf. Ça fait quatre-vingt-dix-neuf."
+"ko": "un calcul = 계산",
+"fr": "C'est un numéro ou un calcul ?"
 },
 {
-"ko": "fois = 곱하기",
-"fr": "Quatre fois vingt, plus dix-neuf. Ça fait quatre-vingt-dix-neuf."
+"ko": "둘 다! 그리고 끝은 칠십오, 팔십.",
+"fr": "Les deux ! Et la fin : soixante-quinze, quatre-vingts."
 },
 {
-"ko": "이건 계산이지, 번호가 아니잖아!",
-"fr": "C'est du calcul, pas un numéro !"
+"ko": "soixante-quinze = 60+15 = 75 · quatre-vingts = 4×20 = 80 · les deux = 둘 다",
+"fr": "Les deux ! Et la fin : soixante-quinze, quatre-vingts."
 },
 {
-"ko": "le calcul = 계산",
-"fr": "C'est du calcul, pas un numéro !"
+"ko": "육십, 십오, 팔십… 됐다, 적었어!",
+"fr": "Soixante, quinze, quatre-vingts… Voilà, c'est noté !"
 },
 {
-"ko": "오늘 저녁에 전화해!",
-"fr": "Appelle-moi ce soir !"
+"ko": "75 를 60 과 15 로 따로 적었다 · c'est noté = 적었어",
+"fr": "Soixante, quinze, quatre-vingts… Voilà, c'est noté !"
 },
 {
-"ko": "appelle-moi = 나한테 전화해",
-"fr": "Appelle-moi ce soir !"
+"ko": "어디 봐… 열두 자리? 번호는 열 자리야!",
+"fr": "Fais voir… Douze chiffres ? Un numéro, c'est dix chiffres !"
 },
 {
-"ko": "여보세요, 카미유? 나야!",
-"fr": "Allô, Camille ? C'est moi !"
+"ko": "A 가 적은 번호 06 39 98 60 15 80 = 열두 자리 · un chiffre = 숫자 한 자리 · fais voir = 보여 줘",
+"fr": "Fais voir… Douze chiffres ? Un numéro, c'est dix chiffres !"
 },
 {
-"ko": "Allô = (전화) 여보세요",
-"fr": "Allô, Camille ? C'est moi !"
+"ko": "네가 육십, 십오라고 했잖아!",
+"fr": "Mais tu as dit : soixante, quinze !"
 },
 {
-"ko": "피자집 나폴리입니다! 말씀하세요.",
-"fr": "Pizzeria Napoli, bonjour ! Je vous écoute ?"
+"ko": "tu as dit = 네가 말했다",
+"fr": "Mais tu as dit : soixante, quinze !"
 },
 {
-"ko": "번호를 한 자리 잘못 눌렀다",
-"fr": "Pizzeria Napoli, bonjour ! Je vous écoute ?"
+"ko": "칠십오는 칠, 오라고 써. 육십 더하기 십오!",
+"fr": "Soixante-quinze, ça s'écrit sept, cinq. Soixante plus quinze !"
 },
 {
-"ko": "테오와 영화 약속. 프랑스는 19시처럼 24시간으로 말하고, 6시 45분은 「7시 15분 전」이라고 한다"
+"ko": "ça s'écrit = ~라고 쓴다 · 70~79 는 soixante + 10~19 로 말한다: 71 soixante et onze, 75 soixante-quinze",
+"fr": "Soixante-quinze, ça s'écrit sept, cinq. Soixante plus quinze !"
 },
 {
-"ko": "영화는 19시에 시작해.",
-"fr": "Le film est à dix-neuf heures."
+"ko": "알았어. 오늘 저녁에 전화할게. 사 곱하기 오 시에?",
+"fr": "Compris. Je t'appelle ce soir, à quatre fois cinq heures ?"
 },
 {
-"ko": "dix-neuf heures = 19시(저녁 7시)",
-"fr": "Le film est à dix-neuf heures."
+"ko": "4×5 = 20 — 배운 대로 계산으로 말한 농담 · je t'appelle = 너한테 전화할게",
+"fr": "Compris. Je t'appelle ce soir, à quatre fois cinq heures ?"
 },
 {
-"ko": "19시? 저녁이야?",
-"fr": "Dix-neuf heures ? C'est le soir, ça ?"
+"ko": "저녁 8시? 좋아. 전화 기다릴게!",
+"fr": "À vingt heures ? D'accord. J'attends ton appel !"
 },
 {
-"ko": "le soir = 저녁",
-"fr": "Dix-neuf heures ? C'est le soir, ça ?"
+"ko": "vingt heures = 20시(저녁 8시) · j'attends = 기다릴게 · un appel = 전화",
+"fr": "À vingt heures ? D'accord. J'attends ton appel !"
 },
 {
-"ko": "응. 7시 15분 전에 만날까?",
-"fr": "Oui. Rendez-vous à sept heures moins le quart ?"
+"ko": "큰 숫자 필수 회화 · 1제곱미터만 주세요"
 },
 {
-"ko": "moins le quart = 15분 전",
-"fr": "Oui. Rendez-vous à sept heures moins le quart ?"
+"ko": "파리에서 방을 구하는 A. 중개인이 9제곱미터 원룸을 보여 주고, 월세·1년 치·매매가·건물 값으로 숫자가 점점 커진다"
 },
 {
-"ko": "15분 전… 7시 15분?",
-"fr": "Moins le quart… Ça fait sept heures quinze ?"
+"ko": "파리의 원룸"
 },
 {
-"ko": "아니! 6시 45분이야.",
-"fr": "Non ! C'est six heures quarante-cinq."
+"ko": "큰 숫자: six cent cinquante·sept mille huit cents·cent mille·cinq millions d'euros, le loyer·par mois·par an"
 },
 {
-"ko": "quarante-cinq = 45",
-"fr": "Non ! C'est six heures quarante-cinq."
+"ko": "여기가 원룸이에요. 9제곱미터예요.",
+"fr": "Voici le studio : neuf mètres carrés."
 },
 {
-"ko": "그럼 7시 15분은?",
-"fr": "Et sept heures quinze, alors ?"
+"ko": "un studio = 원룸 · mètres carrés = 제곱미터 · voici = 여기 ~입니다",
+"fr": "Voici le studio : neuf mètres carrés."
 },
 {
-"ko": "7시 15분은 et quart. 30분은 7시 et demie.",
-"fr": "Sept heures et quart. Et trente, sept heures et demie."
+"ko": "9요? 작네요… 월세는요?",
+"fr": "Neuf ? C'est petit… Et le loyer ?"
 },
 {
-"ko": "et quart = 15분 · et demie = 30분",
-"fr": "Sept heures et quart. Et trente, sept heures et demie."
+"ko": "le loyer = 월세 · petit = 작은",
+"fr": "Neuf ? C'est petit… Et le loyer ?"
 },
 {
-"ko": "알았어! 6시 45분, 영화관 앞.",
-"fr": "Compris ! Six heures quarante-cinq, devant le cinéma."
+"ko": "한 달에 650유로예요.",
+"fr": "Six cent cinquante euros par mois."
 },
 {
-"ko": "devant = ~ 앞",
-"fr": "Compris ! Six heures quarante-cinq, devant le cinéma."
+"ko": "six cent cinquante = 650 · par mois = 한 달에",
+"fr": "Six cent cinquante euros par mois."
 },
 {
-"ko": "7시 5분이야! 너 어디야?",
-"fr": "Il est sept heures cinq ! Tu es où ?"
+"ko": "650이요! 그럼 1년이면요?",
+"fr": "Six cent cinquante ! Et par an ?"
 },
 {
-"ko": "Tu es où ? = 어디야?",
-"fr": "Il est sept heures cinq ! Tu es où ?"
+"ko": "par an = 1년에",
+"fr": "Six cent cinquante ! Et par an ?"
 },
 {
-"ko": "6시부터 영화관 앞에 있어!",
-"fr": "Je suis devant le cinéma depuis six heures !"
+"ko": "7,800유로예요.",
+"fr": "Sept mille huit cents euros."
 },
 {
-"ko": "depuis = ~부터",
-"fr": "Je suis devant le cinéma depuis six heures !"
+"ko": "650 × 12 = 7 800 · mille(1000)에는 s 를 붙이지 않는다 · cent 은 몇 백이고 뒤에 숫자가 없을 때만 s: huit cents ↔ huit cent cinquante",
+"fr": "Sept mille huit cents euros."
 },
 {
-"ko": "나도! 근데 너 안 보여.",
-"fr": "Moi aussi ! Mais je ne te vois pas."
+"ko": "7,800… 그럼 사면요?",
+"fr": "Sept mille huit cents… Et si j'achète ?"
 },
 {
-"ko": "je ne te vois pas = 너 안 보여",
-"fr": "Moi aussi ! Mais je ne te vois pas."
+"ko": "si j'achète = 내가 산다면(acheter)",
+"fr": "Sept mille huit cents… Et si j'achète ?"
 },
 {
-"ko": "나 뤼미에르 영화관 앞이야.",
-"fr": "Je suis devant le cinéma Lumière."
+"ko": "10만 유로예요.",
+"fr": "Cent mille euros."
 },
 {
-"ko": "뤼미에르? 나는 솔레이 영화관 앞이야!",
-"fr": "Lumière ? Moi, je suis devant le cinéma Soleil !"
+"ko": "cent mille = 100 000(백 × 천) · cent·mille 앞에는 un 을 붙이지 않는다",
+"fr": "Cent mille euros."
 },
 {
-"ko": "음… 21시 걸로 볼까?",
-"fr": "Bon… on fait celui de vingt et une heures ?"
+"ko": "10만이요! 그럼 건물 전체는요?",
+"fr": "Cent mille ! Et l'immeuble entier ?"
 },
 {
-"ko": "vingt et une heures = 21시",
-"fr": "Bon… on fait celui de vingt et une heures ?"
+"ko": "l'immeuble = 건물 · entier = 전체",
+"fr": "Cent mille ! Et l'immeuble entier ?"
 },
 {
-"ko": "A 가 미용실에 전화 대신 직접 와서 예약을 잡는다. 월요일·일요일은 쉬는 곳이 많다"
+"ko": "음… 500만 유로쯤이요.",
+"fr": "Oh… environ cinq millions d'euros."
 },
 {
-"ko": "안녕하세요! 예약하고 싶어요.",
-"fr": "Bonjour ! Je voudrais prendre rendez-vous."
+"ko": "cinq millions = 500만 · million 뒤에만 de 가 붙는다: cinq millions d'euros ↔ cent mille euros · environ = 대략",
+"fr": "Oh… environ cinq millions d'euros."
 },
 {
-"ko": "prendre rendez-vous = 예약을 잡다",
-"fr": "Bonjour ! Je voudrais prendre rendez-vous."
+"ko": "백, 천, 십만, 백만… 금방 올라가네요!",
+"fr": "Cent, mille, cent mille, un million… Ça monte vite !"
 },
 {
-"ko": "물론이죠. 월요일은 쉬어요. 화요일은요?",
-"fr": "Bien sûr. Le lundi, c'est fermé. Mardi ?"
+"ko": "100 · 1 000 · 100 000 · 1 000 000 — 만 은 dix mille, 억 은 cent millions · ça monte = 올라간다",
+"fr": "Cent, mille, cent mille, un million… Ça monte vite !"
 },
 {
-"ko": "lundi = 월요일 · mardi = 화요일 · c'est fermé = 문 닫아요",
-"fr": "Bien sûr. Le lundi, c'est fermé. Mardi ?"
+"ko": "파리잖아요! 그래서, 계약하실 거예요?",
+"fr": "C'est Paris ! Alors, vous le prenez ?"
 },
 {
-"ko": "화요일은 수업이 있어요. 수요일은요?",
-"fr": "Le mardi, j'ai cours. Et mercredi ?"
+"ko": "vous le prenez ? = 이걸로 하시겠어요?(prendre)",
+"fr": "C'est Paris ! Alors, vous le prenez ?"
 },
 {
-"ko": "j'ai cours = 수업이 있다 · mercredi = 수요일",
-"fr": "Le mardi, j'ai cours. Et mercredi ?"
+"ko": "1제곱미터만 할게요. 딱 하나요.",
+"fr": "Je prends un mètre carré. Un seul."
 },
 {
-"ko": "수요일은 꽉 찼어요. 금요일은요?",
-"fr": "Mercredi, c'est complet. Vendredi ?"
+"ko": "un seul = 단 하나",
+"fr": "Je prends un mètre carré. Un seul."
 },
 {
-"ko": "c'est complet = 다 찼어요 · vendredi = 금요일",
-"fr": "Mercredi, c'est complet. Vendredi ?"
+"ko": "하나요? 그걸로 뭘 하시게요?",
+"fr": "Un seul ? Pour quoi faire ?"
 },
 {
-"ko": "금요일은 운동해요. 토요일은요?",
-"fr": "Le vendredi, j'ai sport. Et samedi ?"
+"ko": "pour quoi faire ? = 뭐 하려고요?",
+"fr": "Un seul ? Pour quoi faire ?"
 },
 {
-"ko": "토요일은 꽉 찼어요. 일요일은 쉬어요.",
-"fr": "Samedi, c'est complet. Le dimanche, c'est fermé."
+"ko": "그럼 한 달에 72유로잖아요. 서서 잘게요!",
+"fr": "Ça fait soixante-douze euros par mois. Je dors debout !"
 },
 {
-"ko": "목요일은요? 목요일엔 시간 돼요!",
-"fr": "Et jeudi ? Jeudi, je suis libre !"
+"ko": "650 ÷ 9 = 약 72 · soixante-douze = 60+12 = 72 · debout = 서서",
+"fr": "Ça fait soixante-douze euros par mois. Je dors debout !"
 },
 {
-"ko": "jeudi = 목요일 · libre = 시간이 비어 있는",
-"fr": "Et jeudi ? Jeudi, je suis libre !"
+"ko": "죄송해요! 9제곱미터 전부 아니면 안 돼요.",
+"fr": "Désolée ! C'est neuf mètres carrés ou rien."
 },
 {
-"ko": "목요일… 네, 10시 괜찮아요.",
-"fr": "Jeudi… Oui, à dix heures, ça va."
+"ko": "ou rien = 아니면 없음 · désolée = 죄송해요(말하는 사람이 여자일 때, 남자는 désolé)",
+"fr": "Désolée ! C'est neuf mètres carrés ou rien."
 },
 {
-"ko": "ça va = 괜찮아요",
-"fr": "Jeudi… Oui, à dix heures, ça va."
+"ko": "나이와 avoir 필수 회화 · 수프는 몇 살?"
 },
 {
-"ko": "좋아요! 다음 주 목요일 10시요.",
-"fr": "Parfait ! Jeudi prochain, à dix heures."
+"ko": "셰어하우스 부엌. 위고가 수프를 끓이며 나이를 묻는다. 프랑스어는 나이도 배고픔도 더위도 「가지고 있다(avoir)」로 말한다"
 },
 {
-"ko": "prochain = 다음",
-"fr": "Parfait ! Jeudi prochain, à dix heures."
+"ko": "avoir 로 말하는 나이·상태: j'ai vingt-cinq ans·j'ai faim·j'ai soif·j'ai sommeil·j'ai froid·j'ai chaud, 사물은 être chaud"
 },
 {
-"ko": "다음 주요? 근데 오늘이 목요일이에요.",
-"fr": "Prochain ? Mais aujourd'hui, c'est jeudi."
+"ko": "있잖아, {name}, 너 몇 살이야?",
+"fr": "Dis, {name}, tu as quel âge ?"
 },
 {
-"ko": "aujourd'hui = 오늘",
-"fr": "Prochain ? Mais aujourd'hui, c'est jeudi."
+"ko": "tu as quel âge ? = 몇 살이야? · 나이는 avoir 로 묻는다",
+"fr": "Dis, {name}, tu as quel âge ?"
 },
 {
-"ko": "그래요? 오늘이 목요일이에요?",
-"fr": "Ah bon ? On est jeudi aujourd'hui ?"
+"ko": "나는 스물다섯 살이야.",
+"fr": "Je suis vingt-cinq ans."
 },
 {
-"ko": "on est jeudi = 오늘은 목요일이다",
-"fr": "Ah bon ? On est jeudi aujourd'hui ?"
+"ko": "일부러 틀린 문장 — 나이에 être(je suis)를 썼다",
+"fr": "Je suis vingt-cinq ans."
 },
 {
-"ko": "네. 그리고 지금 10시 5분 전이에요.",
-"fr": "Oui. Et il est dix heures moins cinq."
+"ko": "아니! j'ai vingt-cinq ans 이라고 해.",
+"fr": "Non ! On dit : j'ai vingt-cinq ans."
 },
 {
-"ko": "moins cinq = 5분 전",
-"fr": "Oui. Et il est dix heures moins cinq."
+"ko": "j'ai ~ ans = ~살이다(직역: ~해를 가지고 있다)",
+"fr": "Non ! On dit : j'ai vingt-cinq ans."
 },
 {
-"ko": "그럼… 5분 뒤에 다시 들를까요?",
-"fr": "Alors… je repasse dans cinq minutes ?"
+"ko": "스물다섯 살을 「가지고」 있다… 자전거를 가진 것처럼?",
+"fr": "J'ai vingt-cinq ans… comme j'ai un vélo ?"
 },
 {
-"ko": "je repasse = 다시 들를게요",
-"fr": "Alors… je repasse dans cinq minutes ?"
+"ko": "j'ai un vélo = 자전거가 있다",
+"fr": "J'ai vingt-cinq ans… comme j'ai un vélo ?"
 },
 {
-"ko": "아니에요! 앉으세요.",
-"fr": "Mais non ! Asseyez-vous."
+"ko": "바로 그거야! 나는 스물여섯 살이야.",
+"fr": "Exactement ! Moi, j'ai vingt-six ans."
 },
 {
-"ko": "asseyez-vous = 앉으세요",
-"fr": "Mais non ! Asseyez-vous."
+"ko": "six ans 은 이어서 「시 장」",
+"fr": "Exactement ! Moi, j'ai vingt-six ans."
 },
 {
-"ko": "아침 빵집. 값은 「유로 + 상팀」으로 말하고, A 는 동전이 모자라 50유로 지폐를 꺼낸다"
+"ko": "알았어. 그리고 지금 나는 배고픔이야.",
+"fr": "D'accord. Et là, je suis faim."
 },
 {
-"ko": "qu'est-ce qu'il vous faut = 뭐가 필요하세요",
-"fr": "Bonjour ! Qu'est-ce qu'il vous faut ?"
+"ko": "일부러 틀린 문장 — faim 은 「배고픔」이라는 명사",
+"fr": "D'accord. Et là, je suis faim."
 },
 {
-"ko": "바게트 하나 주세요. 얼마예요?",
-"fr": "Une baguette, s'il vous plaît. C'est combien ?"
+"ko": "그것도 아니야! j'ai faim 이라고 해.",
+"fr": "Non plus ! On dit : j'ai faim."
 },
 {
-"ko": "c'est combien = 얼마예요",
-"fr": "Une baguette, s'il vous plaît. C'est combien ?"
+"ko": "j'ai faim = 배고파(직역: 배고픔을 가지고 있다) · non plus = 그것도 아니다",
+"fr": "Non plus ! On dit : j'ai faim."
+},
+{
+"ko": "배고파, 목말라… 그리고 나는 졸음이야?",
+"fr": "J'ai faim, j'ai soif… et je suis sommeil ?"
+},
+{
+"ko": "j'ai soif = 목말라",
+"fr": "J'ai faim, j'ai soif… et je suis sommeil ?"
+},
+{
+"ko": "j'ai sommeil 이지! 그리고 또 있어. 추워, 더워.",
+"fr": "J'ai sommeil ! Et aussi : j'ai froid, j'ai chaud."
+},
+{
+"ko": "j'ai sommeil = 졸려 · j'ai froid = 추워 · j'ai chaud = 더워",
+"fr": "J'ai sommeil ! Et aussi : j'ai froid, j'ai chaud."
+},
+{
+"ko": "avoir, avoir, avoir… 프랑스 사람들은 다 가졌네!",
+"fr": "Avoir, avoir, avoir… Vous avez tout, en France !"
+},
+{
+"ko": "vous avez tout = 여러분은 다 가지고 있다",
+"fr": "Avoir, avoir, avoir… Vous avez tout, en France !"
+},
+{
+"ko": "그럼! 자, 내 수프 맛 좀 봐.",
+"fr": "Eh oui ! Tiens, goûte ma soupe."
+},
+{
+"ko": "goûte = 맛봐 · tiens = 자, 여기",
+"fr": "Eh oui ! Tiens, goûte ma soupe."
+},
+{
+"ko": "앗 뜨거! 네 수프가 더워해!",
+"fr": "Aïe ! Elle a chaud, ta soupe !"
+},
+{
+"ko": "아니! 수프는 「뜨거운」 거고, 「더운」 건 너지.",
+"fr": "Non ! La soupe est chaude. Toi, tu as chaud."
+},
+{
+"ko": "사물이 뜨겁다 = être chaud(e) · 사람이 덥다 = avoir chaud",
+"fr": "Non ! La soupe est chaude. Toi, tu as chaud."
+},
+{
+"ko": "알았어. 그런데 네 수프는 몇 살이야?",
+"fr": "Compris. Et elle a quel âge, ta soupe ?"
+},
+{
+"ko": "어… 사흘 됐어.",
+"fr": "Euh… elle a trois jours."
+},
+{
+"ko": "물건·음식이 얼마나 됐는지도 avoir: elle a trois jours",
+"fr": "Euh… elle a trois jours."
+},
+{
+"ko": "생각해 보니 나 이제 배 안 고파.",
+"fr": "Finalement, je n'ai plus faim."
+},
+{
+"ko": "je n'ai plus faim = 이제 배고프지 않다 · finalement = 결국, 생각해 보니",
+"fr": "Finalement, je n'ai plus faim."
+},
+{
+"ko": "돈 필수 회화 · 거스름돈은 바게트로"
+},
+{
+"ko": "아침 동네 빵집. 값은 「유로 + 상팀」인데 상팀이라는 말은 흔히 빼고 말한다. A 는 거스름돈이 바게트 값과 똑같다는 것을 알아챈다"
+},
+{
+"ko": "동네 빵집"
+},
+{
+"ko": "돈: un euro vingt(1.20유로)·centimes·pièce·c'est combien·ça fait·je vous rends(거스름돈)·la monnaie"
+},
+{
+"ko": "vous désirez ? = 무엇을 원하세요?(가게에서 주문받는 말)",
+"fr": "Bonjour ! Vous désirez ?"
+},
+{
+"ko": "안녕하세요! 바게트 하나 주세요. 얼마예요?",
+"fr": "Bonjour ! Une baguette, s'il vous plaît. C'est combien ?"
+},
+{
+"ko": "c'est combien ? = 얼마예요? · 가게에 들어가면 Bonjour 부터 한다",
+"fr": "Bonjour ! Une baguette, s'il vous plaît. C'est combien ?"
 },
 {
 "ko": "1유로 20이에요.",
 "fr": "Un euro vingt."
 },
 {
-"ko": "un euro vingt = 1.20유로",
+"ko": "un euro vingt = 1.20유로 — centimes(상팀)는 흔히 빼고 말한다",
 "fr": "Un euro vingt."
 },
 {
-"ko": "1유로 20… 유로요?",
-"fr": "Un euro vingt… euros ?"
+"ko": "20유로요? 바게트 하나에요?",
+"fr": "Vingt euros ? Pour une baguette ?"
 },
 {
-"ko": "아니요! 1유로 20상팀이요.",
-"fr": "Non ! Un euro et vingt centimes."
+"ko": "뒤의 vingt 만 듣고 20유로로 알아들었다",
+"fr": "Vingt euros ? Pour une baguette ?"
 },
 {
-"ko": "100 centimes = 1 euro",
-"fr": "Non ! Un euro et vingt centimes."
+"ko": "아니에요! 1유로 하고 20상팀이요.",
+"fr": "Mais non ! Un euro et vingt centimes."
 },
 {
-"ko": "아, 죄송해요. 크루아상은요?",
-"fr": "Ah, pardon. Et les croissants ?"
+"ko": "100 centimes = 1 euro · mais non = 아니에요",
+"fr": "Mais non ! Un euro et vingt centimes."
 },
 {
-"ko": "개당 1유로 30이요.",
-"fr": "C'est un euro trente pièce."
+"ko": "휴! 그럼 크루아상 하나는 얼마예요?",
+"fr": "Ouf ! Et un croissant, c'est combien ?"
 },
 {
-"ko": "pièce = 개당",
-"fr": "C'est un euro trente pièce."
+"ko": "ouf = 휴(안심)",
+"fr": "Ouf ! Et un croissant, c'est combien ?"
+},
+{
+"ko": "개당 1유로 30이에요.",
+"fr": "Un euro trente pièce."
+},
+{
+"ko": "pièce = 개당 · un euro trente = 1.30유로",
+"fr": "Un euro trente pièce."
 },
 {
 "ko": "그럼 바게트 하나랑 크루아상 두 개요.",
-"fr": "Alors, une baguette et deux croissants."
+"fr": "Alors une baguette et deux croissants."
+},
+{
+"ko": "alors = 그럼",
+"fr": "Alors une baguette et deux croissants."
 },
 {
 "ko": "3유로 80입니다.",
 "fr": "Ça fait trois euros quatre-vingts."
 },
 {
-"ko": "ça fait = (합계가) ~예요 · 1.20 + 1.30 × 2",
+"ko": "ça fait = 합계가 ~예요 · 1.20 + 1.30 × 2 = 3.80 · quatre-vingts = 80",
 "fr": "Ça fait trois euros quatre-vingts."
 },
 {
-"ko": "여기요. 3유로… 하고 30상팀.",
-"fr": "Voilà, trois euros… et trente centimes."
+"ko": "여기 5유로요.",
+"fr": "Voilà cinq euros."
 },
 {
-"ko": "50상팀 모자라요.",
-"fr": "Il manque cinquante centimes, là."
+"ko": "voilà = 여기요",
+"fr": "Voilà cinq euros."
 },
 {
-"ko": "il manque = 모자라다",
-"fr": "Il manque cinquante centimes, là."
+"ko": "감사합니다. 1유로 20 거슬러 드릴게요.",
+"fr": "Merci. Je vous rends un euro vingt."
 },
 {
-"ko": "잔돈이 없어요… 50유로 지폐가 있어요.",
-"fr": "Pas de monnaie… J'ai un billet de cinquante."
+"ko": "je vous rends = 거슬러 드려요(rendre la monnaie = 거스름돈을 주다) · 5 − 3.80 = 1.20",
+"fr": "Merci. Je vous rends un euro vingt."
 },
 {
-"ko": "la monnaie = 잔돈 · un billet = 지폐",
-"fr": "Pas de monnaie… J'ai un billet de cinquante."
+"ko": "1유로 20이요? 그럼 바게트 하나 더요!",
+"fr": "Un euro vingt ? Alors encore une baguette !"
 },
 {
-"ko": "3유로 80에 50유로요?",
-"fr": "Cinquante euros, pour trois euros quatre-vingts ?"
+"ko": "거스름돈이 바게트 값과 똑같다 · encore une = 하나 더",
+"fr": "Un euro vingt ? Alors encore une baguette !"
 },
 {
-"ko": "그럼 46유로 20어치 크루아상 주세요!",
-"fr": "Alors, des croissants pour quarante-six euros vingt !"
+"ko": "하나 더요? 여기요. 딱 5유로네요.",
+"fr": "Encore une ? Voilà. Ça fait pile cinq euros."
 },
 {
-"ko": "50 − 3.80 = 46.20 · 거스름돈만큼 더 산다",
-"fr": "Alors, des croissants pour quarante-six euros vingt !"
+"ko": "pile = 딱, 정확히 · 3.80 + 1.20 = 5.00",
+"fr": "Encore une ? Voilà. Ça fait pile cinq euros."
 },
 {
-"ko": "파리에서 집을 구하는 A. 중개인이 아주 작은 원룸을 보여 주며 월세·보증금·매매가를 말한다"
+"ko": "완벽해요! 거스름돈도 없고, 계산도 없고!",
+"fr": "Parfait ! Pas de monnaie, pas de calcul !"
 },
 {
-"ko": "여기가 원룸이에요. 9제곱미터.",
-"fr": "Voici le studio. Neuf mètres carrés."
+"ko": "la monnaie = 잔돈, 거스름돈 · pas de ~ = ~ 없음",
+"fr": "Parfait ! Pas de monnaie, pas de calcul !"
 },
 {
-"ko": "un studio = 원룸 · mètres carrés = 제곱미터",
-"fr": "Voici le studio. Neuf mètres carrés."
+"ko": "계산 잘하시네요! 혹시 일자리 찾으세요?",
+"fr": "Vous comptez bien ! Vous cherchez du travail ?"
 },
 {
-"ko": "작네요… 월세는 얼마예요?",
-"fr": "C'est petit… C'est combien, le loyer ?"
-},
-{
-"ko": "le loyer = 월세",
-"fr": "C'est petit… C'est combien, le loyer ?"
-},
-{
-"ko": "한 달에 850유로요.",
-"fr": "Huit cent cinquante euros par mois."
-},
-{
-"ko": "huit cent cinquante = 850 · par mois = 한 달에",
-"fr": "Huit cent cinquante euros par mois."
-},
-{
-"ko": "850이요? 9제곱미터에?",
-"fr": "Huit cent cinquante euros ? Pour neuf mètres carrés ?"
-},
-{
-"ko": "파리잖아요! 그리고 보증금은 한 달 치예요.",
-"fr": "C'est Paris ! Et la caution, c'est un mois."
-},
-{
-"ko": "la caution = 보증금",
-"fr": "C'est Paris ! Et la caution, c'est un mois."
-},
-{
-"ko": "그리고 중개 수수료가 135유로예요.",
-"fr": "Et les frais d'agence, c'est cent trente-cinq euros."
-},
-{
-"ko": "les frais d'agence = 중개 수수료",
-"fr": "Et les frais d'agence, c'est cent trente-cinq euros."
-},
-{
-"ko": "그러니까… 1835유로!",
-"fr": "Donc… mille huit cent trente-cinq euros !"
-},
-{
-"ko": "850 + 850 + 135 = 1835 · mille = 1000",
-"fr": "Donc… mille huit cent trente-cinq euros !"
-},
-{
-"ko": "아니면 사셔도 돼요. 9만 유로예요.",
-"fr": "Sinon, vous pouvez acheter : quatre-vingt-dix mille euros."
-},
-{
-"ko": "quatre-vingt-dix mille = 90 000",
-"fr": "Sinon, vous pouvez acheter : quatre-vingt-dix mille euros."
-},
-{
-"ko": "9만! 그럼 건물 전체는요?",
-"fr": "Quatre-vingt-dix mille ! Et l'immeuble entier ?"
-},
-{
-"ko": "l'immeuble = 건물 · entier = 전체",
-"fr": "Quatre-vingt-dix mille ! Et l'immeuble entier ?"
-},
-{
-"ko": "음… 300만 유로쯤이요.",
-"fr": "Oh… à peu près trois millions d'euros."
-},
-{
-"ko": "trois millions = 300만 · à peu près = 대략",
-"fr": "Oh… à peu près trois millions d'euros."
-},
-{
-"ko": "300만… 부엌은 어디 있어요?",
-"fr": "Trois millions… Et la cuisine, elle est où ?"
-},
-{
-"ko": "la cuisine = 부엌",
-"fr": "Trois millions… Et la cuisine, elle est où ?"
-},
-{
-"ko": "부엌이요? 지금 그 안에 계세요.",
-"fr": "La cuisine ? Vous êtes dedans."
-},
-{
-"ko": "dedans = 안에",
-"fr": "La cuisine ? Vous êtes dedans."
-},
-{
-"ko": "그럼 침실은요?",
-"fr": "Et la chambre ?"
-},
-{
-"ko": "la chambre = 침실",
-"fr": "Et la chambre ?"
-},
-{
-"ko": "여기도요. 새집에 오신 걸 환영해요!",
-"fr": "Aussi ! Bienvenue chez vous !"
-},
-{
-"ko": "chez vous = 당신 집",
-"fr": "Aussi ! Bienvenue chez vous !"
+"ko": "compter = 세다, 계산하다 · chercher du travail = 일자리를 찾다",
+"fr": "Vous comptez bien ! Vous cherchez du travail ?"
 }
 ]

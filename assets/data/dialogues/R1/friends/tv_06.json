@@ -1,0 +1,173 @@
+{
+ "id": "tv_06",
+ "region": "R1",
+ "island": "friends",
+ "kind": "long",
+ "title": "명사의 성 필수 회화 · 탁자는 여자, 소파는 남자",
+ "emoji": "📷",
+ "scene": "레아의 방. A 가 가족 사진을 보며 묻는다. 프랑스어는 사람도 물건도 남성·여성이 있어서 mon/ma, le/la 가 갈린다",
+ "where": "레아의 방",
+ "speakers": {
+  "A": "{name}",
+  "B": "Léa"
+ },
+ "register": "casual",
+ "twist": 13,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "basics"
+ ],
+ "goal": "명사의 성: mon père·ma mère·ma sœur, le canapé·la table, 모음 앞 mon/ton amie, la place → elle",
+ "expressions": [
+  "c'est féminin",
+  "ton amie",
+  "la place est libre"
+ ],
+ "series": "토크버스 필수 회화",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "fr": "C'est ta famille, sur la photo ?",
+   "rd": "쎄 따 파미유, 쉬르 라 포또 ?",
+   "ko": "사진 속 사람들, 너희 가족이야?",
+   "note": "ta famille = 네 가족 · famille 는 여성 명사라 ta",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "fr": "Oui ! Mon père, ma mère et mon frère.",
+   "rd": "위 ! 몽 뻬르, 마 메르 에 몽 프레르.",
+   "ko": "응! 우리 아빠, 엄마, 그리고 남동생이야.",
+   "note": "mon + 남성(père, frère) · ma + 여성(mère)",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "fr": "Et elle, c'est ton sœur ?",
+   "rd": "에 엘, 쎄 똥 쐬르 ?",
+   "ko": "그럼 이 사람은 네 여동생이야?",
+   "note": "일부러 틀린 문장 — sœur 는 여성이라 ton 을 못 쓴다",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "fr": "Ma sœur ! Sœur, c'est féminin.",
+   "rd": "마 쐬르 ! 쐬르, 쎄 페미냉.",
+   "ko": "ma sœur 지! sœur 는 여성 명사야.",
+   "note": "féminin = 여성(명사) ↔ masculin = 남성(명사)",
+   "tags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "fr": "D'accord. Et la table, c'est une fille aussi ?",
+   "rd": "다꼬르. 에 라 따블, 쎄 뛴 피유 오씨 ?",
+   "ko": "알았어. 그럼 탁자도 여자야?",
+   "note": "la table = 탁자(여성 명사) · une fille = 여자아이",
+   "tags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "fr": "Oui, la table. Et le canapé, c'est un garçon !",
+   "rd": "위, 라 따블. 에 르 꺄나뻬, 쎄 땅 갸르쏭 !",
+   "ko": "응, 탁자는 여자. 그리고 소파는 남자야!",
+   "note": "le canapé = 소파(남성 명사) · 성은 le/la 와 함께 통째로 외운다",
+   "tags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "fr": "Et là, c'est ta amie ?",
+   "rd": "에 라, 쎄 따 아미 ?",
+   "ko": "그럼 여기 이 사람은 네 친구야?",
+   "note": "일부러 틀린 문장 — 다음 줄을 보세요",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "fr": "Ton amie ! Devant une voyelle, on dit ton.",
+   "rd": "똥 나미 ! 드방 윈 부아이엘, 옹 디 똥.",
+   "ko": "ton amie 야! 모음 앞에서는 ton 이라고 해.",
+   "note": "여성 명사라도 모음으로 시작하면 ma·ta 대신 mon·ton: mon amie, ton école · 소리 없는 h 앞도 같다: mon histoire · une voyelle = 모음",
+   "tags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "fr": "Ton amie… mais c'est une fille !",
+   "rd": "똥 나미… 메 쎄 뛴 피유 !",
+   "ko": "ton amie… 근데 여자잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "fr": "Eh oui. C'est comme ça, le français !",
+   "rd": "에 위. 쎄 꼼 싸, 르 프랑쎄 !",
+   "ko": "그러게. 프랑스어가 원래 그래!",
+   "note": "c'est comme ça = 원래 그래",
+   "tags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "fr": "Et ton copain, il est où ?",
+   "rd": "에 똥 꼬빵, 일 레 우 ?",
+   "ko": "그럼 네 남자 친구는 어디 있어?",
+   "note": "ton copain = 네 남자 친구 · 여자 친구는 ta copine",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "fr": "Mon copain ? Je n'ai pas de copain…",
+   "rd": "몽 꼬빵 ? 즈 네 빠 드 꼬빵…",
+   "ko": "남자 친구? 나 남자 친구 없어…",
+   "note": "je n'ai pas de ~ = ~이 없다",
+   "tags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "fr": "Ah… Donc la place est libre ?",
+   "rd": "아… 동끄 라 쁠라스 에 리브르 ?",
+   "ko": "아… 그럼 그 자리 비어 있어?",
+   "note": "la place = 자리(여성 명사) · libre = 비어 있는",
+   "tags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "La place… Bravo, c'est féminin. Et oui, elle est libre.",
+   "rd": "라 쁠라스… 브라보, 쎄 페미냉. 에 위, 엘 레 리브르.",
+   "ko": "la place… 잘했어, 여성 명사 맞아. 그리고 응, 비어 있어.",
+   "note": "여성 명사는 elle 로 받는다: la place → elle",
+   "tags": [],
+   "emotion": "shy"
+  }
+ ]
+}

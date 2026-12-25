@@ -3,16 +3,16 @@
  "region": "R1",
  "island": "friends",
  "kind": "long",
- "title": "시간 읽기 필수 회화 · 6시 45분, 영화관 앞",
+ "title": "시간 읽기 필수 회화 · 열두 시간 뒤에 봐",
  "emoji": "⏰",
- "scene": "테오와 영화 약속. 프랑스는 19시처럼 24시간으로 말하고, 6시 45분은 「7시 15분 전」이라고 한다",
+ "scene": "낮에 테오와 내일 영화 약속을 잡는다(1~8번). 다음 날 아침 7시 15분, A 가 문 닫힌 영화관 앞에서 전화를 건다(9~15번). 프랑스는 헷갈리지 않으려고 저녁 7시를 19시라고 말한다",
  "where": "영화관 앞",
  "speakers": {
   "A": "{name}",
   "B": "Théo"
  },
  "register": "casual",
- "twist": 14,
+ "twist": 10,
  "twist_type": "reveal",
  "flags": [],
  "purpose": [
@@ -21,153 +21,163 @@
  "domain": [
   "basics"
  ],
- "goal": "시간: dix-neuf heures(24시간)·et quart·et demie·moins le quart",
+ "goal": "시간: et quart·et demie·moins le quart(12시간 말하기) ↔ dix-neuf heures trente(24시간 말하기), du matin·du soir",
  "expressions": [
-  "moins le quart",
   "et quart",
-  "et demie"
+  "et demie",
+  "moins le quart"
  ],
  "series": "토크버스 필수 회화",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "fr": "Le film est à dix-neuf heures.",
-   "rd": "르 필름 에 따 디즈 뇌브 외르.",
-   "ko": "영화는 19시에 시작해.",
-   "note": "dix-neuf heures = 19시(저녁 7시)",
+   "fr": "Demain, le film est à sept heures et demie.",
+   "rd": "드맹, 르 필름 에 따 세뜨 외르 에 드미.",
+   "ko": "내일 영화는 7시 반이야.",
+   "note": "et demie = (몇 시) 반 · demain = 내일",
    "tags": [],
    "emotion": "cheerful"
   },
   {
    "num": 2,
    "speaker": "A",
-   "fr": "Dix-neuf heures ? C'est le soir, ça ?",
-   "rd": "디즈 뇌브 외르 ? 쎄 르 수아르, 싸 ?",
-   "ko": "19시? 저녁이야?",
-   "note": "le soir = 저녁",
+   "fr": "Et demie… ça veut dire sept heures trente ?",
+   "rd": "에 드미… 싸 뵈 디르 세뜨 외르 트랑뜨 ?",
+   "ko": "반… 7시 30분이라는 뜻이야?",
+   "note": "ça veut dire = ~라는 뜻이다",
    "tags": [],
    "emotion": "neutral"
   },
   {
    "num": 3,
    "speaker": "B",
-   "fr": "Oui. Rendez-vous à sept heures moins le quart ?",
-   "rd": "위. 랑데부 아 세뜨 외르 무앵 르 꺄르 ?",
-   "ko": "응. 7시 15분 전에 만날까?",
-   "note": "moins le quart = 15분 전",
-   "tags": [],
-   "emotion": "cheerful"
-  },
-  {
-   "num": 4,
-   "speaker": "A",
-   "fr": "Moins le quart… Ça fait sept heures quinze ?",
-   "rd": "무앵 르 꺄르… 싸 페 세뜨 외르 깽즈 ?",
-   "ko": "15분 전… 7시 15분?",
-   "note": "",
-   "tags": [],
-   "emotion": "worried"
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "fr": "Non ! C'est six heures quarante-cinq.",
-   "rd": "농 ! 쎄 시 죄르 꺄랑뜨 생끄.",
-   "ko": "아니! 6시 45분이야.",
-   "note": "quarante-cinq = 45",
-   "tags": [],
-   "emotion": "tsukkomi"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "fr": "Et sept heures quinze, alors ?",
-   "rd": "에 세뜨 외르 깽즈, 알로르 ?",
-   "ko": "그럼 7시 15분은?",
-   "note": "",
-   "tags": [],
-   "emotion": "neutral"
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "fr": "Sept heures et quart. Et trente, sept heures et demie.",
-   "rd": "세뜨 외르 에 꺄르. 에 트랑뜨, 세뜨 외르 에 드미.",
-   "ko": "7시 15분은 et quart. 30분은 7시 et demie.",
-   "note": "et quart = 15분 · et demie = 30분",
+   "fr": "Oui ! Et sept heures et quart, c'est sept heures quinze.",
+   "rd": "위 ! 에 세뜨 외르 에 꺄르, 쎄 세뜨 외르 깽즈.",
+   "ko": "응! 그리고 7시 「4분의 1」은 7시 15분이야.",
+   "note": "et quart = 15분(한 시간의 4분의 1)",
    "tags": [],
    "emotion": "gentle"
   },
   {
+   "num": 4,
+   "speaker": "A",
+   "fr": "Et sept heures quarante-cinq ?",
+   "rd": "에 세뜨 외르 꺄랑뜨 생끄 ?",
+   "ko": "그럼 7시 45분은?",
+   "note": "quarante-cinq = 45",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "fr": "Huit heures moins le quart.",
+   "rd": "위 뙤르 무앵 르 꺄르.",
+   "ko": "8시 15분 전.",
+   "note": "moins le quart = 15분 전 · 7시 45분을 「8시 빼기 4분의 1」이라고 한다",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "fr": "Moins le quart ? Encore un calcul !",
+   "rd": "무앵 르 꺄르 ? 앙꼬르 앙 깔뀔 !",
+   "ko": "15분 전? 또 계산이야!",
+   "note": "encore = 또 · moins = 빼기",
+   "tags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Eh oui. Rendez-vous à sept heures et quart ?",
+   "rd": "에 위. 랑데부 아 세뜨 외르 에 꺄르 ?",
+   "ko": "그렇지. 7시 15분에 만날까?",
+   "note": "rendez-vous = 약속, 만남",
+   "tags": [],
+   "emotion": "amused"
+  },
+  {
    "num": 8,
    "speaker": "A",
-   "fr": "Compris ! Six heures quarante-cinq, devant le cinéma.",
-   "rd": "꽁프리 ! 시 죄르 꺄랑뜨 생끄, 드방 르 씨네마.",
-   "ko": "알았어! 6시 45분, 영화관 앞.",
-   "note": "devant = ~ 앞",
+   "fr": "Sept heures et quart, devant le cinéma. Noté !",
+   "rd": "세뜨 외르 에 꺄르, 드방 르 씨네마. 노떼 !",
+   "ko": "7시 15분, 영화관 앞. 적었어!",
+   "note": "devant = ~ 앞에서",
    "tags": [],
    "emotion": "excited"
   },
   {
    "num": 9,
-   "speaker": "B",
-   "fr": "Il est sept heures cinq ! Tu es où ?",
-   "rd": "일 레 세뜨 외르 생끄 ! 뛰 에 우 ?",
-   "ko": "7시 5분이야! 너 어디야?",
-   "note": "Tu es où ? = 어디야?",
+   "speaker": "A",
+   "fr": "Allô, Théo ? Il est sept heures et quart !",
+   "rd": "알로, 떼오 ? 일 레 세뜨 외르 에 꺄르 !",
+   "ko": "여보세요, 테오? 7시 15분이야!",
+   "note": "장면이 바뀐다 — 다음 날 아침, 영화관 앞에서 건 전화 · il est ~ heures = 지금 ~시다",
    "tags": [],
-   "emotion": "annoyed"
+   "emotion": "cheerful"
   },
   {
    "num": 10,
-   "speaker": "A",
-   "fr": "Je suis devant le cinéma depuis six heures !",
-   "rd": "즈 쉬 드방 르 씨네마 드쀠 시 죄르 !",
-   "ko": "6시부터 영화관 앞에 있어!",
-   "note": "depuis = ~부터",
+   "speaker": "B",
+   "fr": "Hein ? Mais… il est sept heures du matin !",
+   "rd": "앵 ? 메… 일 레 세뜨 외르 뒤 마땡 !",
+   "ko": "어? 근데… 지금 아침 7시잖아!",
+   "note": "du matin = 아침(오전)의 · hein ? = 어?",
    "tags": [],
    "emotion": "surprised"
   },
   {
    "num": 11,
-   "speaker": "B",
-   "fr": "Moi aussi ! Mais je ne te vois pas.",
-   "rd": "무아 오씨 ! 메 즈 느 뜨 부아 빠.",
-   "ko": "나도! 근데 너 안 보여.",
-   "note": "je ne te vois pas = 너 안 보여",
+   "speaker": "A",
+   "fr": "Oui ! Je suis devant le cinéma. Tu es où ?",
+   "rd": "위 ! 즈 쉬 드방 르 씨네마. 뛰 에 우 ?",
+   "ko": "응! 나 영화관 앞이야. 넌 어디야?",
+   "note": "tu es où ? = 어디야?",
    "tags": [],
-   "emotion": "worried"
+   "emotion": "cheerful"
   },
   {
    "num": 12,
-   "speaker": "A",
-   "fr": "Je suis devant le cinéma Lumière.",
-   "rd": "즈 쉬 드방 르 씨네마 뤼미에르.",
-   "ko": "나 뤼미에르 영화관 앞이야.",
-   "note": "",
-   "tags": [],
-   "emotion": "neutral"
-  },
-  {
-   "num": 13,
    "speaker": "B",
-   "fr": "Lumière ? Moi, je suis devant le cinéma Soleil !",
-   "rd": "뤼미에르 ? 무아, 즈 쉬 드방 르 씨네마 솔레이 !",
-   "ko": "뤼미에르? 나는 솔레이 영화관 앞이야!",
-   "note": "",
+   "fr": "Dans mon lit ! Le film, c'est à dix-neuf heures trente !",
+   "rd": "당 몽 리 ! 르 필름, 쎄 따 디즈 뇌브 외르 트랑뜨 !",
+   "ko": "침대지! 영화는 19시 30분이야!",
+   "note": "24시간으로 말할 때는 보통 et quart·et demie 를 쓰지 않고 quinze·trente 로 읽는다 · mon lit = 내 침대",
    "tags": [],
    "emotion": "shout"
   },
   {
-   "num": 14,
+   "num": 13,
    "speaker": "A",
-   "fr": "Bon… on fait celui de vingt et une heures ?",
-   "rd": "봉… 옹 페 쓸뤼 드 뱅 떼 윈 외르 ?",
-   "ko": "음… 21시 걸로 볼까?",
-   "note": "vingt et une heures = 21시",
+   "fr": "Dix-neuf heures ? Tu as dit sept heures !",
+   "rd": "디즈 뇌브 외르 ? 뛰 아 디 세뜨 외르 !",
+   "ko": "19시? 7시라고 했잖아!",
+   "note": "dix-neuf heures = 19시 = 저녁 7시",
+   "tags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "fr": "Sept heures du soir ! On se voit dans douze heures.",
+   "rd": "세뜨 외르 뒤 수아르 ! 옹 스 부아 당 두 죄르.",
+   "ko": "저녁 7시! 열두 시간 뒤에 봐.",
+   "note": "du soir = 저녁의 · on se voit = (우리) 만나자, 보자 · 아침 7시 15분 + 12시간 = 19시 15분(약속 시각) · heure 는 「시」도 「시간」도 된다: douze heures = 열두 시간",
    "tags": [],
    "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "fr": "Dix-neuf heures quinze… Cette fois, j'ai compris.",
+   "rd": "디즈 뇌브 외르 깽즈… 쎗뜨 푸아, 줴 꽁프리.",
+   "ko": "19시 15분… 이번엔 알아들었어.",
+   "note": "cette fois = 이번에는 · j'ai compris = 알아들었다",
+   "tags": [],
+   "emotion": "shy"
   }
  ]
 }

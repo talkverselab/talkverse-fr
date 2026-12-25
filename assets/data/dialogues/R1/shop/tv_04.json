@@ -3,17 +3,17 @@
  "region": "R1",
  "island": "shop",
  "kind": "long",
- "title": "돈 필수 회화 · 바게트 1유로 20",
+ "title": "돈 필수 회화 · 거스름돈은 바게트로",
  "emoji": "🥖",
- "scene": "아침 빵집. 값은 「유로 + 상팀」으로 말하고, A 는 동전이 모자라 50유로 지폐를 꺼낸다",
+ "scene": "아침 동네 빵집. 값은 「유로 + 상팀」인데 상팀이라는 말은 흔히 빼고 말한다. A 는 거스름돈이 바게트 값과 똑같다는 것을 알아챈다",
  "where": "동네 빵집",
  "speakers": {
   "A": "{name}",
   "B": "Boulangère"
  },
  "register": "polite",
- "twist": 14,
- "twist_type": "chaos",
+ "twist": 12,
+ "twist_type": "reveal",
  "flags": [],
  "purpose": [
   "daily"
@@ -21,31 +21,31 @@
  "domain": [
   "basics"
  ],
- "goal": "돈: un euro vingt·centimes·pièce·ça fait·monnaie·billet",
+ "goal": "돈: un euro vingt(1.20유로)·centimes·pièce·c'est combien·ça fait·je vous rends(거스름돈)·la monnaie",
  "expressions": [
+  "c'est combien",
   "ça fait",
-  "monnaie",
-  "centimes"
+  "je vous rends"
  ],
  "series": "토크버스 필수 회화",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "fr": "Bonjour ! Qu'est-ce qu'il vous faut ?",
-   "rd": "봉주르 ! 께스 낄 부 포 ?",
+   "fr": "Bonjour ! Vous désirez ?",
+   "rd": "봉주르 ! 부 데지레 ?",
    "ko": "안녕하세요! 뭐 드릴까요?",
-   "note": "qu'est-ce qu'il vous faut = 뭐가 필요하세요",
+   "note": "vous désirez ? = 무엇을 원하세요?(가게에서 주문받는 말)",
    "tags": [],
    "emotion": "cheerful"
   },
   {
    "num": 2,
    "speaker": "A",
-   "fr": "Une baguette, s'il vous plaît. C'est combien ?",
-   "rd": "윈 바게뜨, 씰 부 쁠레. 쎄 꽁비앵 ?",
-   "ko": "바게트 하나 주세요. 얼마예요?",
-   "note": "c'est combien = 얼마예요",
+   "fr": "Bonjour ! Une baguette, s'il vous plaît. C'est combien ?",
+   "rd": "봉주르 ! 윈 바게뜨, 씰 부 쁠레. 쎄 꽁비앙 ?",
+   "ko": "안녕하세요! 바게트 하나 주세요. 얼마예요?",
+   "note": "c'est combien ? = 얼마예요? · 가게에 들어가면 Bonjour 부터 한다",
    "tags": [],
    "emotion": "polite"
   },
@@ -55,59 +55,59 @@
    "fr": "Un euro vingt.",
    "rd": "앙 뇌로 뱅.",
    "ko": "1유로 20이에요.",
-   "note": "un euro vingt = 1.20유로",
+   "note": "un euro vingt = 1.20유로 — centimes(상팀)는 흔히 빼고 말한다",
    "tags": [],
    "emotion": "polite"
   },
   {
    "num": 4,
    "speaker": "A",
-   "fr": "Un euro vingt… euros ?",
-   "rd": "앙 뇌로 뱅… 외로 ?",
-   "ko": "1유로 20… 유로요?",
-   "note": "",
+   "fr": "Vingt euros ? Pour une baguette ?",
+   "rd": "뱅 뙤로 ? 뿌르 윈 바게뜨 ?",
+   "ko": "20유로요? 바게트 하나에요?",
+   "note": "뒤의 vingt 만 듣고 20유로로 알아들었다",
    "tags": [],
    "emotion": "surprised"
   },
   {
    "num": 5,
    "speaker": "B",
-   "fr": "Non ! Un euro et vingt centimes.",
-   "rd": "농 ! 앙 뇌로 에 뱅 상띰.",
-   "ko": "아니요! 1유로 20상팀이요.",
-   "note": "100 centimes = 1 euro",
+   "fr": "Mais non ! Un euro et vingt centimes.",
+   "rd": "메 농 ! 앙 뇌로 에 뱅 쌍띰.",
+   "ko": "아니에요! 1유로 하고 20상팀이요.",
+   "note": "100 centimes = 1 euro · mais non = 아니에요",
    "tags": [],
    "emotion": "amused"
   },
   {
    "num": 6,
    "speaker": "A",
-   "fr": "Ah, pardon. Et les croissants ?",
-   "rd": "아, 빠르동. 에 레 크루아쌍 ?",
-   "ko": "아, 죄송해요. 크루아상은요?",
-   "note": "",
+   "fr": "Ouf ! Et un croissant, c'est combien ?",
+   "rd": "우프 ! 에 앙 크루아쌍, 쎄 꽁비앙 ?",
+   "ko": "휴! 그럼 크루아상 하나는 얼마예요?",
+   "note": "ouf = 휴(안심)",
    "tags": [],
-   "emotion": "shy"
+   "emotion": "cheerful"
   },
   {
    "num": 7,
    "speaker": "B",
-   "fr": "C'est un euro trente pièce.",
-   "rd": "쎄 땅 뇌로 트랑뜨 삐에스.",
-   "ko": "개당 1유로 30이요.",
-   "note": "pièce = 개당",
+   "fr": "Un euro trente pièce.",
+   "rd": "앙 뇌로 트랑뜨 삐에스.",
+   "ko": "개당 1유로 30이에요.",
+   "note": "pièce = 개당 · un euro trente = 1.30유로",
    "tags": [],
    "emotion": "polite"
   },
   {
    "num": 8,
    "speaker": "A",
-   "fr": "Alors, une baguette et deux croissants.",
-   "rd": "알로르, 윈 바게뜨 에 두 크루아쌍.",
+   "fr": "Alors une baguette et deux croissants.",
+   "rd": "알로르 윈 바게뜨 에 두 크루아쌍.",
    "ko": "그럼 바게트 하나랑 크루아상 두 개요.",
-   "note": "",
+   "note": "alors = 그럼",
    "tags": [],
-   "emotion": "cheerful"
+   "emotion": "polite"
   },
   {
    "num": 9,
@@ -115,59 +115,69 @@
    "fr": "Ça fait trois euros quatre-vingts.",
    "rd": "싸 페 트루아 죄로 꺄트르 뱅.",
    "ko": "3유로 80입니다.",
-   "note": "ça fait = (합계가) ~예요 · 1.20 + 1.30 × 2",
+   "note": "ça fait = 합계가 ~예요 · 1.20 + 1.30 × 2 = 3.80 · quatre-vingts = 80",
    "tags": [],
    "emotion": "polite"
   },
   {
    "num": 10,
    "speaker": "A",
-   "fr": "Voilà, trois euros… et trente centimes.",
-   "rd": "부알라, 트루아 죄로… 에 트랑뜨 상띰.",
-   "ko": "여기요. 3유로… 하고 30상팀.",
-   "note": "",
+   "fr": "Voilà cinq euros.",
+   "rd": "부알라 생 꾀로.",
+   "ko": "여기 5유로요.",
+   "note": "voilà = 여기요",
    "tags": [],
-   "emotion": "neutral"
+   "emotion": "polite"
   },
   {
    "num": 11,
    "speaker": "B",
-   "fr": "Il manque cinquante centimes, là.",
-   "rd": "일 망끄 생깡뜨 상띰, 라.",
-   "ko": "50상팀 모자라요.",
-   "note": "il manque = 모자라다",
+   "fr": "Merci. Je vous rends un euro vingt.",
+   "rd": "메르씨. 즈 부 랑 앙 뇌로 뱅.",
+   "ko": "감사합니다. 1유로 20 거슬러 드릴게요.",
+   "note": "je vous rends = 거슬러 드려요(rendre la monnaie = 거스름돈을 주다) · 5 − 3.80 = 1.20",
    "tags": [],
-   "emotion": "stiff"
+   "emotion": "polite"
   },
   {
    "num": 12,
    "speaker": "A",
-   "fr": "Pas de monnaie… J'ai un billet de cinquante.",
-   "rd": "빠 드 모네… 줴 앙 비예 드 생깡뜨.",
-   "ko": "잔돈이 없어요… 50유로 지폐가 있어요.",
-   "note": "la monnaie = 잔돈 · un billet = 지폐",
+   "fr": "Un euro vingt ? Alors encore une baguette !",
+   "rd": "앙 뇌로 뱅 ? 알로르 앙꼬르 윈 바게뜨 !",
+   "ko": "1유로 20이요? 그럼 바게트 하나 더요!",
+   "note": "거스름돈이 바게트 값과 똑같다 · encore une = 하나 더",
    "tags": [],
-   "emotion": "worried"
+   "emotion": "excited"
   },
   {
    "num": 13,
    "speaker": "B",
-   "fr": "Cinquante euros, pour trois euros quatre-vingts ?",
-   "rd": "생깡뜨 외로, 뿌르 트루아 죄로 꺄트르 뱅 ?",
-   "ko": "3유로 80에 50유로요?",
-   "note": "",
+   "fr": "Encore une ? Voilà. Ça fait pile cinq euros.",
+   "rd": "앙꼬르 윈 ? 부알라. 싸 페 삘 생 꾀로.",
+   "ko": "하나 더요? 여기요. 딱 5유로네요.",
+   "note": "pile = 딱, 정확히 · 3.80 + 1.20 = 5.00",
    "tags": [],
-   "emotion": "annoyed"
+   "emotion": "amused"
   },
   {
    "num": 14,
    "speaker": "A",
-   "fr": "Alors, des croissants pour quarante-six euros vingt !",
-   "rd": "알로르, 데 크루아쌍 뿌르 꺄랑뜨 시 죄로 뱅 !",
-   "ko": "그럼 46유로 20어치 크루아상 주세요!",
-   "note": "50 − 3.80 = 46.20 · 거스름돈만큼 더 산다",
+   "fr": "Parfait ! Pas de monnaie, pas de calcul !",
+   "rd": "빠르페 ! 빠 드 모네, 빠 드 깔뀔 !",
+   "ko": "완벽해요! 거스름돈도 없고, 계산도 없고!",
+   "note": "la monnaie = 잔돈, 거스름돈 · pas de ~ = ~ 없음",
    "tags": [],
-   "emotion": "excited"
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Vous comptez bien ! Vous cherchez du travail ?",
+   "rd": "부 꽁떼 비앙 ! 부 셰르셰 뒤 트라바유 ?",
+   "ko": "계산 잘하시네요! 혹시 일자리 찾으세요?",
+   "note": "compter = 세다, 계산하다 · chercher du travail = 일자리를 찾다",
+   "tags": [],
+   "emotion": "teasing"
   }
  ]
 }

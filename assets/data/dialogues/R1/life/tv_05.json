@@ -3,17 +3,17 @@
  "region": "R1",
  "island": "life",
  "kind": "long",
- "title": "큰 숫자 필수 회화 · 파리의 9제곱미터",
+ "title": "큰 숫자 필수 회화 · 1제곱미터만 주세요",
  "emoji": "🏠",
- "scene": "파리에서 집을 구하는 A. 중개인이 아주 작은 원룸을 보여 주며 월세·보증금·매매가를 말한다",
+ "scene": "파리에서 방을 구하는 A. 중개인이 9제곱미터 원룸을 보여 주고, 월세·1년 치·매매가·건물 값으로 숫자가 점점 커진다",
  "where": "파리의 원룸",
  "speakers": {
   "A": "{name}",
   "B": "Agente"
  },
  "register": "polite",
- "twist": 14,
- "twist_type": "reveal",
+ "twist": 12,
+ "twist_type": "chaos",
  "flags": [],
  "purpose": [
   "daily"
@@ -21,153 +21,163 @@
  "domain": [
   "basics"
  ],
- "goal": "큰 숫자: huit cent cinquante·mille huit cent trente-cinq·quatre-vingt-dix mille·trois millions, le loyer·la caution",
+ "goal": "큰 숫자: six cent cinquante·sept mille huit cents·cent mille·cinq millions d'euros, le loyer·par mois·par an",
  "expressions": [
   "le loyer",
-  "la caution",
-  "par mois"
+  "par mois",
+  "cent mille"
  ],
  "series": "토크버스 필수 회화",
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "fr": "Voici le studio. Neuf mètres carrés.",
-   "rd": "부아씨 르 스뛰디오. 뇌프 메트르 꺄레.",
-   "ko": "여기가 원룸이에요. 9제곱미터.",
-   "note": "un studio = 원룸 · mètres carrés = 제곱미터",
+   "fr": "Voici le studio : neuf mètres carrés.",
+   "rd": "부아씨 르 스뛰디오 : 뇌프 메트르 꺄레.",
+   "ko": "여기가 원룸이에요. 9제곱미터예요.",
+   "note": "un studio = 원룸 · mètres carrés = 제곱미터 · voici = 여기 ~입니다",
    "tags": [],
    "emotion": "cheerful"
   },
   {
    "num": 2,
    "speaker": "A",
-   "fr": "C'est petit… C'est combien, le loyer ?",
-   "rd": "쎄 쁘띠… 쎄 꽁비앵, 르 루아이에 ?",
-   "ko": "작네요… 월세는 얼마예요?",
-   "note": "le loyer = 월세",
+   "fr": "Neuf ? C'est petit… Et le loyer ?",
+   "rd": "뇌프 ? 쎄 쁘띠… 에 르 루아이에 ?",
+   "ko": "9요? 작네요… 월세는요?",
+   "note": "le loyer = 월세 · petit = 작은",
    "tags": [],
    "emotion": "worried"
   },
   {
    "num": 3,
    "speaker": "B",
-   "fr": "Huit cent cinquante euros par mois.",
-   "rd": "위 쌍 생깡뜨 외로 빠르 무아.",
-   "ko": "한 달에 850유로요.",
-   "note": "huit cent cinquante = 850 · par mois = 한 달에",
+   "fr": "Six cent cinquante euros par mois.",
+   "rd": "시 쌍 생깡뜨 외로 빠르 무아.",
+   "ko": "한 달에 650유로예요.",
+   "note": "six cent cinquante = 650 · par mois = 한 달에",
    "tags": [],
    "emotion": "polite"
   },
   {
    "num": 4,
    "speaker": "A",
-   "fr": "Huit cent cinquante euros ? Pour neuf mètres carrés ?",
-   "rd": "위 쌍 생깡뜨 외로 ? 뿌르 뇌프 메트르 꺄레 ?",
-   "ko": "850이요? 9제곱미터에?",
-   "note": "",
+   "fr": "Six cent cinquante ! Et par an ?",
+   "rd": "시 쌍 생깡뜨 ! 에 빠르 앙 ?",
+   "ko": "650이요! 그럼 1년이면요?",
+   "note": "par an = 1년에",
    "tags": [],
    "emotion": "surprised"
   },
   {
    "num": 5,
    "speaker": "B",
-   "fr": "C'est Paris ! Et la caution, c'est un mois.",
-   "rd": "쎄 빠리 ! 에 라 꼬씨옹, 쎄 땅 무아.",
-   "ko": "파리잖아요! 그리고 보증금은 한 달 치예요.",
-   "note": "la caution = 보증금",
-   "tags": [],
-   "emotion": "stiff"
-  },
-  {
-   "num": 6,
-   "speaker": "B",
-   "fr": "Et les frais d'agence, c'est cent trente-cinq euros.",
-   "rd": "에 레 프레 다장스, 쎄 쌍 트랑뜨 생끄 외로.",
-   "ko": "그리고 중개 수수료가 135유로예요.",
-   "note": "les frais d'agence = 중개 수수료",
+   "fr": "Sept mille huit cents euros.",
+   "rd": "세뜨 밀 위 쌍 죄로.",
+   "ko": "7,800유로예요.",
+   "note": "650 × 12 = 7 800 · mille(1000)에는 s 를 붙이지 않는다 · cent 은 몇 백이고 뒤에 숫자가 없을 때만 s: huit cents ↔ huit cent cinquante",
    "tags": [],
    "emotion": "polite"
   },
   {
-   "num": 7,
+   "num": 6,
    "speaker": "A",
-   "fr": "Donc… mille huit cent trente-cinq euros !",
-   "rd": "동끄… 밀 위 쌍 트랑뜨 생끄 외로 !",
-   "ko": "그러니까… 1835유로!",
-   "note": "850 + 850 + 135 = 1835 · mille = 1000",
+   "fr": "Sept mille huit cents… Et si j'achète ?",
+   "rd": "세뜨 밀 위 쌍… 에 씨 자셰뜨 ?",
+   "ko": "7,800… 그럼 사면요?",
+   "note": "si j'achète = 내가 산다면(acheter)",
    "tags": [],
-   "emotion": "shout"
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "fr": "Cent mille euros.",
+   "rd": "쌍 밀 외로.",
+   "ko": "10만 유로예요.",
+   "note": "cent mille = 100 000(백 × 천) · cent·mille 앞에는 un 을 붙이지 않는다",
+   "tags": [],
+   "emotion": "polite"
   },
   {
    "num": 8,
-   "speaker": "B",
-   "fr": "Sinon, vous pouvez acheter : quatre-vingt-dix mille euros.",
-   "rd": "씨농, 부 뿌베 아슈떼 : 꺄트르 뱅 디 밀 외로.",
-   "ko": "아니면 사셔도 돼요. 9만 유로예요.",
-   "note": "quatre-vingt-dix mille = 90 000",
-   "tags": [],
-   "emotion": "cheerful"
-  },
-  {
-   "num": 9,
    "speaker": "A",
-   "fr": "Quatre-vingt-dix mille ! Et l'immeuble entier ?",
-   "rd": "꺄트르 뱅 디 밀 ! 에 리뫼블 앙띠에 ?",
-   "ko": "9만! 그럼 건물 전체는요?",
+   "fr": "Cent mille ! Et l'immeuble entier ?",
+   "rd": "쌍 밀 ! 에 리뫼블 앙띠에 ?",
+   "ko": "10만이요! 그럼 건물 전체는요?",
    "note": "l'immeuble = 건물 · entier = 전체",
    "tags": [],
    "emotion": "surprised"
   },
   {
-   "num": 10,
+   "num": 9,
    "speaker": "B",
-   "fr": "Oh… à peu près trois millions d'euros.",
-   "rd": "오… 아 뾔 프레 트루아 밀리옹 되로.",
-   "ko": "음… 300만 유로쯤이요.",
-   "note": "trois millions = 300만 · à peu près = 대략",
+   "fr": "Oh… environ cinq millions d'euros.",
+   "rd": "오… 앙비롱 생 밀리옹 되로.",
+   "ko": "음… 500만 유로쯤이요.",
+   "note": "cinq millions = 500만 · million 뒤에만 de 가 붙는다: cinq millions d'euros ↔ cent mille euros · environ = 대략",
    "tags": [],
    "emotion": "amused"
   },
   {
-   "num": 11,
+   "num": 10,
    "speaker": "A",
-   "fr": "Trois millions… Et la cuisine, elle est où ?",
-   "rd": "트루아 밀리옹… 에 라 뀌진, 엘 레 우 ?",
-   "ko": "300만… 부엌은 어디 있어요?",
-   "note": "la cuisine = 부엌",
-   "tags": [],
-   "emotion": "worried"
-  },
-  {
-   "num": 12,
-   "speaker": "B",
-   "fr": "La cuisine ? Vous êtes dedans.",
-   "rd": "라 뀌진 ? 부 제뜨 드당.",
-   "ko": "부엌이요? 지금 그 안에 계세요.",
-   "note": "dedans = 안에",
-   "tags": [],
-   "emotion": "polite"
-  },
-  {
-   "num": 13,
-   "speaker": "A",
-   "fr": "Et la chambre ?",
-   "rd": "에 라 샹브르 ?",
-   "ko": "그럼 침실은요?",
-   "note": "la chambre = 침실",
+   "fr": "Cent, mille, cent mille, un million… Ça monte vite !",
+   "rd": "쌍, 밀, 쌍 밀, 앙 밀리옹… 싸 몽뜨 비뜨 !",
+   "ko": "백, 천, 십만, 백만… 금방 올라가네요!",
+   "note": "100 · 1 000 · 100 000 · 1 000 000 — 만 은 dix mille, 억 은 cent millions · ça monte = 올라간다",
    "tags": [],
    "emotion": "flustered"
   },
   {
-   "num": 14,
+   "num": 11,
    "speaker": "B",
-   "fr": "Aussi ! Bienvenue chez vous !",
-   "rd": "오씨 ! 비앵브뉘 셰 부 !",
-   "ko": "여기도요. 새집에 오신 걸 환영해요!",
-   "note": "chez vous = 당신 집",
+   "fr": "C'est Paris ! Alors, vous le prenez ?",
+   "rd": "쎄 빠리 ! 알로르, 부 르 프르네 ?",
+   "ko": "파리잖아요! 그래서, 계약하실 거예요?",
+   "note": "vous le prenez ? = 이걸로 하시겠어요?(prendre)",
    "tags": [],
    "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "fr": "Je prends un mètre carré. Un seul.",
+   "rd": "즈 프랑 앙 메트르 꺄레. 앙 쐴.",
+   "ko": "1제곱미터만 할게요. 딱 하나요.",
+   "note": "un seul = 단 하나",
+   "tags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "fr": "Un seul ? Pour quoi faire ?",
+   "rd": "앙 쐴 ? 뿌르 꾸아 페르 ?",
+   "ko": "하나요? 그걸로 뭘 하시게요?",
+   "note": "pour quoi faire ? = 뭐 하려고요?",
+   "tags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "fr": "Ça fait soixante-douze euros par mois. Je dors debout !",
+   "rd": "싸 페 수아쌍뜨 두 죄로 빠르 무아. 즈 도르 드부 !",
+   "ko": "그럼 한 달에 72유로잖아요. 서서 잘게요!",
+   "note": "650 ÷ 9 = 약 72 · soixante-douze = 60+12 = 72 · debout = 서서",
+   "tags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "fr": "Désolée ! C'est neuf mètres carrés ou rien.",
+   "rd": "데졸레 ! 쎄 뇌프 메트르 꺄레 우 리앙.",
+   "ko": "죄송해요! 9제곱미터 전부 아니면 안 돼요.",
+   "note": "ou rien = 아니면 없음 · désolée = 죄송해요(말하는 사람이 여자일 때, 남자는 désolé)",
+   "tags": [],
+   "emotion": "amused"
   }
  ]
 }

@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:french_universe/core/prefs.dart';
 import 'package:french_universe/services/memorized_store.dart';
 import 'package:french_universe/services/word_service.dart';
+import 'package:french_universe/widgets/lemma_chips.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// 낱말표 고침(2026-12-26) — 철자를 고친 낱말의 회화 연결·학습 기록, 바뀐 뜻의 번역.
@@ -26,20 +27,37 @@ void main() {
     expect(MemorizedStore.contains('chat'), isTrue);
   });
 
-  test('뜻이 바뀐 낱말은 20개 언어 번역이 모두 있다', () {
-    final keys = [for (final x in json.decode(File('data/i18n/content_chunks/28.json').readAsStringSync()) as List) x['ko'] as String];
+  test('뜻이 바뀌거나 글자가 같은 말과 가른 낱말은 20개 언어 번역이 모두 있다', () {
     final csv = File('assets/data/vocab/lemmas_fr.csv').readAsStringSync();
-    expect(keys, hasLength(9));
-    for (final k in keys) {
-      expect(csv, contains(',$k,'));
-    }
     final dirs = Directory('data/i18n/content_tr').listSync().whereType<Directory>().toList();
     expect(dirs, hasLength(20));
-    for (final d in dirs) {
-      final tr = json.decode(File('${d.path}/28.json').readAsStringSync()) as Map;
+    for (final n in ['28', '29']) {
+      final keys = [for (final x in json.decode(File('data/i18n/content_chunks/$n.json').readAsStringSync()) as List) x['ko'] as String];
       for (final k in keys) {
-        expect('${tr[k] ?? ''}', isNotEmpty, reason: '${d.path} $k');
+        expect(csv, contains(',$k,'));
+      }
+      for (final d in dirs) {
+        final tr = json.decode(File('${d.path}/$n.json').readAsStringSync()) as Map;
+        for (final k in keys) {
+          expect('${tr[k] ?? ''}', isNotEmpty, reason: '${d.path} $k');
+        }
       }
     }
+  });
+
+  test('글자가 같은 다른 말과 뜻 열쇠를 함께 쓰지 않는다', () async {
+    final w = WordService.instance;
+    await w.ensureLoaded();
+    final ko = {for (final e in w.all) e.word: e.ko};
+    for (final (a, b) in [('dent', 'ce'), ('oiseau', 'nouveau'), ('navire', 'ventre'), ('lune', 'mois'), ('épée', 'couteau'), ('taille', 'clé'), ('lâcher', 'mettre'), ('défendre', 'garder'), ('soupçonner', 'douter')]) {
+      expect(ko[a], isNotNull);
+      expect(ko[a], isNot(ko[b]), reason: '$a · $b');
+    }
+    expect({'이', '새', '배', '달', '개', '표', '종', '키', '해'}.intersection(ko.values.toSet()), isEmpty);
+  });
+
+  test('칩의 짧은 뜻은 첫 뜻만', () {
+    expect(shortGloss('양심 · 의식'), '양심');
+    expect(shortGloss('시간, 날씨'), '시간');
   });
 }

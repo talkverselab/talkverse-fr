@@ -3,6 +3,7 @@ import '../core/tr_text.dart';
 
 import '../core/l10n.dart';
 import '../core/theme.dart';
+import '../core/ui_lang.dart';
 import '../services/dialogue_service.dart';
 import '../services/word_service.dart';
 import 'word_sheet.dart';
@@ -44,6 +45,9 @@ class LemmaChips extends StatelessWidget {
   }
 }
 
+/// 칩에 쓰는 첫 뜻 — 낱말 뜻 전체로 번역을 찾은 다음 자른다(먼저 자르면 열쇠가 달라져 한국어로 남거나 다른 말의 번역이 나온다, 2026-12-26).
+String shortGloss(String ko) => UiLang.trWord(ko).split(RegExp(r'[,;·/，；、／]')).first.trim();
+
 class _Chip extends StatelessWidget {
   final String label;
   final String? gloss;
@@ -67,7 +71,7 @@ class _Chip extends StatelessWidget {
           Text(label, style: TextStyle(fontSize: compact ? 12 : 13.5, fontWeight: FontWeight.w800, color: on ? AppColors.sumi : AppColors.muted)),
           if (gloss != null && gloss!.isNotEmpty) ...[
             const SizedBox(width: 5),
-            Text(gloss!.split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
+            Text(shortGloss(gloss!), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
           ],
         ]),
       ),

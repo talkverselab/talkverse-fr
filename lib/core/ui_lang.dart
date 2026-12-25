@@ -101,11 +101,21 @@ class UiLang {
 
   static Future<void> _load() => _load0();
 
+  /// 서버 원고를 늦게 받은 뒤 번역 묶음을 다시 읽고 떠 있는 화면에 알린다.
+  static Future<void> reload() async {
+    await _load0(fetch: false);
+    contentRev.value++;
+  }
+
   static Future<void> _load0({bool fetch = true}) async {
-    _memo.clear();
-    _s = const {};
-    _c = const {};
-    _t = const [];
+    final lang = code;
+    if (fetch) {
+      // 언어를 바꿀 때만 먼저 비운다 — 같은 언어를 다시 읽는 동안 한국어가 비치지 않게
+      _memo.clear();
+      _s = const {};
+      _c = const {};
+      _t = const [];
+    }
     _old = switch (code) { 'en' => kDictEn, 'ja' => kDictJa, _ => const {} };
     if (code == 'ko') return;
     final s = <String, String>{};
@@ -114,10 +124,10 @@ class UiLang {
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
     final texts = <String>[];
     try {
-      texts.add(await ScriptSync.instance.load('i18n/$code.json'));
+      texts.add(await ScriptSync.instance.load('i18n/$lang.json'));
     } catch (_) {}
     try {
-      final f = await _contentFile(code);
+      final f = await _contentFile(lang);
       if (f.existsSync()) texts.add(await f.readAsString());
     } catch (_) {}
     for (final text in texts) {
@@ -144,6 +154,8 @@ class UiLang {
         }
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     }
+    if (lang != code) return; // 읽는 사이에 다른 언어를 골랐다
+    _memo.clear();
     _s = s;
     _c = c;
     _t = t;

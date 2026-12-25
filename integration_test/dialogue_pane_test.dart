@@ -40,8 +40,8 @@ void main() {
     await UiLang.init();
     await LearnerPrefs.load();
     await AchievementService.instance.load();
-    // 시뮬레이터에서는 그림 내려받기 화면을 건너뛴다(syncFirst=false)
-    await t.pumpWidget(const FrenchUniverseApp(syncFirst: false));
+    // 시뮬레이터에서는 그림 내려받기 화면을 건너뛴다(startup=false)
+    await t.pumpWidget(FrenchUniverseApp(startup: ValueNotifier<bool?>(false)));
     await wait(t, 1500);
     await shot(t, '01_home_wide');
 

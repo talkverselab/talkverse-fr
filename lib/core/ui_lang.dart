@@ -194,9 +194,11 @@ class UiLang {
 
   /// 시험용 — 낱말 번역 묶음을 바로 넣는다.
   @visibleForTesting
-  static void setWordsForTest(String lang, Map<String, String> words) {
+  static void setWordsForTest(String lang, Map<String, String> words, {Map<String, String>? phrases}) {
     code = lang;
     _c = words;
+    if (phrases != null) _s = phrases;
+    _memo.clear();
   }
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.

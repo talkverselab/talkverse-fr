@@ -1,8 +1,11 @@
+import 'package:flutter/foundation.dart' show visibleForTesting;
+
 import '../main.dart';
 import '../screens/episode_screen.dart';
 import '../screens/grammar_lesson_screen.dart';
 import 'speak_match.dart';
 import '../core/l10n.dart';
+import '../core/ui_lang.dart';
 
 /// 검색 대상 문장 — 회화 턴 + 문법 예문.
 class IndexedSentence {
@@ -45,7 +48,7 @@ class ChunkIndexService {
         t.es,
         t.rd ?? '',
         t.ko ?? '',
-        trf('회화 · {0}', [titles['${t.level}/${t.episodeId}'] ?? t.level]),
+        trf('회화 · {0}', [tr(titles['${t.level}/${t.episodeId}'] ?? t.level)]),
         EpisodeCatalog.instance.speaker(t.level, t.speaker).gender,
       ));
     }
@@ -55,7 +58,7 @@ class ChunkIndexService {
           final tl = '${ex['tl'] ?? ''}';
           if (tl.isEmpty) continue;
           _add(IndexedSentence(tl, '${ex['rd'] ?? ''}', '${ex['ko'] ?? ''}',
-              trf('문법 · {0}', [l.title]), 'female'));
+              trf('문법 · {0}', [tr(l.title)]), 'female'));
         }
       }
     }
@@ -63,6 +66,9 @@ class ChunkIndexService {
   }
 
   static final _wordRe = RegExp(r"[\p{L}\p{M}\p{N}'’-]+", unicode: true);
+
+  @visibleForTesting
+  void addForTest(IndexedSentence s) => _add(s);
 
   void _add(IndexedSentence s) {
     final idx = _all.length;
@@ -110,8 +116,14 @@ class ChunkIndexService {
       ];
       return hits.isEmpty ? const [] : [ChunkHit(q, hits)];
     }
+    // 다른 화면 언어 — 화면에 보이는 번역된 뜻에서도 찾는다(2026-12-26). 낱말을 띄어 쓰는 글자는 낱말 첫머리만(art → start 는 빼기).
+    final low = q.toLowerCase();
+    final head = RegExp(r'^[\p{Script=Latin}\p{Script=Cyrillic}]', unicode: true).hasMatch(low)
+        ? RegExp('(?<!\\p{L})${RegExp.escape(low)}', unicode: true)
+        : RegExp(RegExp.escape(low), unicode: true);
+    final byMeaning = UiLang.code == 'ko' ? const <IndexedSentence>[] : [for (final s in _all) if (head.hasMatch(tr(s.ko).toLowerCase())) s];
     final nq = _norm(q);
-    if (nq.isEmpty) return const [];
+    if (nq.isEmpty) return [if (byMeaning.isNotEmpty) ChunkHit(q, byMeaning)];
     final keys = _index.keys.where((k) => k.contains(nq)).toList()
       ..sort((a, b) {
         final ea = a == nq ? 0 : (a.startsWith(nq) ? 1 : 2);
@@ -120,9 +132,12 @@ class ChunkIndexService {
         final c = _index[b]!.length.compareTo(_index[a]!.length);
         return c != 0 ? c : a.length.compareTo(b.length);
       });
+    final exact = _index.containsKey(nq); // 프랑스어에 그대로 있는 말이면 프랑스어 먼저
     return [
+      if (!exact && byMeaning.isNotEmpty) ChunkHit(q, byMeaning),
       for (final k in keys.take(40))
         ChunkHit(_display(k), [for (final i in _index[k]!) _all[i]]),
+      if (exact && byMeaning.isNotEmpty) ChunkHit(q, byMeaning),
     ];
   }
 }

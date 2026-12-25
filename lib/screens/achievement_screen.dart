@@ -189,7 +189,7 @@ class AchievementPane extends StatelessWidget {
         borderRadius: BorderRadius.circular(12),
         onTap: () => ScaffoldMessenger.of(context)
           ..hideCurrentSnackBar()
-          ..showSnackBar(SnackBar(duration: const Duration(seconds: 2), content: Text(b.earned ? trf('{0} {1} — {2} (받음)', [b.emoji, b.title, b.how]) : '${b.emoji} ${b.title} — ${b.how}'))),
+          ..showSnackBar(SnackBar(duration: const Duration(seconds: 2), content: Text(b.earned ? trf('{0} {1} — {2} (받음)', [b.emoji, tr(b.title), tr(b.how)]) : '${b.emoji} ${tr(b.title)} — ${tr(b.how)}'))),
         child: Container(
           padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
           decoration: BoxDecoration(

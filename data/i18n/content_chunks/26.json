@@ -746,13 +746,13 @@
 "fr": "Cette semaine, j'ai bu douze cafés."
 },
 {
-"ko": "숫자 필수 회화 · 번호가 열두 자리?"
+"ko": "숫자 필수 회화 · 번호야, 계산이야?"
 },
 {
-"ko": "랑그 카페. A 가 카미유에게 전화번호를 묻는다. 프랑스 번호는 열 자리이고 두 자리씩 읽는데, 70·80·90 은 덧셈·곱셈으로 말한다. 장면은 카페 한 곳에서 끝까지 이어진다"
+"ko": "랑그 카페. A 가 카미유에게 전화번호를 묻는다. A 의 휴대폰에는 휴대폰 번호 앞자리가 이미 눌려 있고, 카미유는 그 뒤부터 두 자리씩 불러 준다. 70대·90대는 덧셈·곱셈으로 말해서 A 가 자꾸 잘못 받아 적고, 끝자리는 카미유가 A 의 휴대폰에 직접 찍어 준다. 장면은 카페 한 곳에서 끝까지 이어진다"
 },
 {
-"ko": "0~99 숫자: 두 자리씩 읽는 전화번호, soixante-quinze(60+15)·quatre-vingts(4×20)·quatre-vingt-dix-huit(4×20+18)"
+"ko": "0~99 숫자: 두 자리씩 읽는 전화번호, soixante-quinze(60+15)·quatre-vingt-dix-huit(4×20+18), quatre fois vingt(4×20)"
 },
 {
 "ko": "카미유, 네 번호 좀 줄래?",
@@ -763,20 +763,20 @@
 "fr": "Camille, tu me donnes ton numéro ?"
 },
 {
-"ko": "좋지! 영육, 삼십구…",
-"fr": "Avec plaisir ! Zéro six, trente-neuf…"
+"ko": "좋지! 자… 삼십구…",
+"fr": "Avec plaisir ! Alors… trente-neuf…"
 },
 {
-"ko": "zéro six = 06(휴대폰 번호 앞자리) · 이 편의 번호 06 39 98 75 80 은 지어낸 번호다",
-"fr": "Avec plaisir ! Zéro six, trente-neuf…"
+"ko": "alors = 자, 그럼 · 휴대폰 번호 앞자리는 A 가 벌써 눌러 놓아서 카미유는 그다음부터 부른다 · 이 편의 숫자는 지어낸 것이다",
+"fr": "Avec plaisir ! Alors… trente-neuf…"
 },
 {
-"ko": "잠깐! 영, 육, 삼, 구?",
-"fr": "Attends ! Zéro, six, trois, neuf ?"
+"ko": "잠깐! 삼, 구?",
+"fr": "Attends ! Trois, neuf ?"
 },
 {
 "ko": "attends = 잠깐만",
-"fr": "Attends ! Zéro, six, trois, neuf ?"
+"fr": "Attends ! Trois, neuf ?"
 },
 {
 "ko": "응, 근데 두 자리씩 읽어. 삼십구.",
@@ -787,12 +787,12 @@
 "fr": "Oui, mais on lit deux par deux : trente-neuf."
 },
 {
-"ko": "알았어. 영육, 삼십구. 그다음은?",
-"fr": "D'accord. Zéro six, trente-neuf. Et après ?"
+"ko": "알았어. 삼십구. 그다음은?",
+"fr": "D'accord. Trente-neuf. Et après ?"
 },
 {
 "ko": "et après ? = 그다음은?",
-"fr": "D'accord. Zéro six, trente-neuf. Et après ?"
+"fr": "D'accord. Trente-neuf. Et après ?"
 },
 {
 "ko": "그다음은 구십팔.",
@@ -803,7 +803,7 @@
 "fr": "Quatre, vingt, dix, huit ? C'est trop long !"
 },
 {
-"ko": "낱말을 하나씩 숫자로 받아 적었다 · trop long = 너무 긴",
+"ko": "낱말을 하나씩 따로 알아듣고 적기 전에 되묻는 말 · trop long = 너무 긴",
 "fr": "Quatre, vingt, dix, huit ? C'est trop long !"
 },
 {
@@ -823,28 +823,28 @@
 "fr": "C'est un numéro ou un calcul ?"
 },
 {
-"ko": "둘 다! 그리고 끝은 칠십오, 팔십.",
-"fr": "Les deux ! Et la fin : soixante-quinze, quatre-vingts."
+"ko": "둘 다! 그다음은 칠십오…",
+"fr": "Les deux ! Après : soixante-quinze…"
 },
 {
-"ko": "soixante-quinze = 60+15 = 75 · quatre-vingts = 4×20 = 80 · les deux = 둘 다",
-"fr": "Les deux ! Et la fin : soixante-quinze, quatre-vingts."
+"ko": "soixante-quinze = 60+15 = 75 · les deux = 둘 다",
+"fr": "Les deux ! Après : soixante-quinze…"
 },
 {
-"ko": "육십, 십오, 팔십… 됐다, 적었어!",
-"fr": "Soixante, quinze, quatre-vingts… Voilà, c'est noté !"
+"ko": "육십, 십오… 적었어! 끝은?",
+"fr": "Soixante, quinze… C'est noté ! Et la fin ?"
 },
 {
-"ko": "75 를 60 과 15 로 따로 적었다 · c'est noté = 적었어",
-"fr": "Soixante, quinze, quatre-vingts… Voilà, c'est noté !"
+"ko": "75 를 60 과 15 로 따로 적었다 · c'est noté = 적었어 · la fin = 끝",
+"fr": "Soixante, quinze… C'est noté ! Et la fin ?"
 },
 {
-"ko": "어디 봐… 열두 자리? 번호는 열 자리야!",
-"fr": "Fais voir… Douze chiffres ? Un numéro, c'est dix chiffres !"
+"ko": "어디 봐… 육십, 십오? 아니야! 줘 봐, 끝은 내가 찍을게.",
+"fr": "Fais voir… Soixante, quinze ? Non ! Donne, je tape la fin."
 },
 {
-"ko": "A 가 적은 번호 06 39 98 60 15 80 = 열두 자리 · un chiffre = 숫자 한 자리 · fais voir = 보여 줘",
-"fr": "Fais voir… Douze chiffres ? Un numéro, c'est dix chiffres !"
+"ko": "fais voir = 보여 줘 · donne = 줘 봐 · je tape = 내가 (자판으로) 찍을게 — 자꾸 틀리게 적으니 끝자리는 카미유가 A 의 휴대폰에 직접 넣는다",
+"fr": "Fais voir… Soixante, quinze ? Non ! Donne, je tape la fin."
 },
 {
 "ko": "네가 육십, 십오라고 했잖아!",
@@ -859,7 +859,7 @@
 "fr": "Soixante-quinze, ça s'écrit sept, cinq. Soixante plus quinze !"
 },
 {
-"ko": "ça s'écrit = ~라고 쓴다 · 70~79 는 soixante + 10~19 로 말한다: 71 soixante et onze, 75 soixante-quinze",
+"ko": "ça s'écrit = ~라고 쓴다 · 70~79 는 soixante + 10~19 로 말한다: 71 soixante et onze, 75 soixante-quinze · 카미유가 말하면서 A 의 휴대폰에서 고치고 끝자리까지 찍어 준다",
 "fr": "Soixante-quinze, ça s'écrit sept, cinq. Soixante plus quinze !"
 },
 {

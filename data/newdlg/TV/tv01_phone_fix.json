@@ -1,0 +1,10 @@
+{"top": {"title": "숫자 필수 회화 · 번호야, 계산이야?", "scene": "랑그 카페. A 가 카미유에게 전화번호를 묻는다. A 의 휴대폰에는 휴대폰 번호 앞자리가 이미 눌려 있고, 카미유는 그 뒤부터 두 자리씩 불러 준다. 70대·90대는 덧셈·곱셈으로 말해서 A 가 자꾸 잘못 받아 적고, 끝자리는 카미유가 A 의 휴대폰에 직접 찍어 준다. 장면은 카페 한 곳에서 끝까지 이어진다", "goal": "0~99 숫자: 두 자리씩 읽는 전화번호, soixante-quinze(60+15)·quatre-vingt-dix-huit(4×20+18), quatre fois vingt(4×20)"},
+"turns": {
+"2": {"fr": "Avec plaisir ! Alors… trente-neuf…", "rd": "아베끄 쁠레지르 ! 알로르… 트랑뜨 뇌프…", "ko": "좋지! 자… 삼십구…", "note": "alors = 자, 그럼 · 휴대폰 번호 앞자리는 A 가 벌써 눌러 놓아서 카미유는 그다음부터 부른다 · 이 편의 숫자는 지어낸 것이다", "emotion": "cheerful"},
+"3": {"fr": "Attends ! Trois, neuf ?", "rd": "아땅 ! 트루아, 뇌프 ?", "ko": "잠깐! 삼, 구?", "note": "attends = 잠깐만", "emotion": "flustered"},
+"5": {"fr": "D'accord. Trente-neuf. Et après ?", "rd": "다꼬르. 트랑뜨 뇌프. 에 아프레 ?", "ko": "알았어. 삼십구. 그다음은?", "note": "et après ? = 그다음은?", "emotion": "neutral"},
+"7": {"note": "낱말을 하나씩 따로 알아듣고 적기 전에 되묻는 말 · trop long = 너무 긴"},
+"10": {"fr": "Les deux ! Après : soixante-quinze…", "rd": "레 두 ! 아프레 : 수아쌍뜨 깽즈…", "ko": "둘 다! 그다음은 칠십오…", "note": "soixante-quinze = 60+15 = 75 · les deux = 둘 다", "emotion": "teasing"},
+"11": {"fr": "Soixante, quinze… C'est noté ! Et la fin ?", "rd": "수아쌍뜨, 깽즈… 쎄 노떼 ! 에 라 팽 ?", "ko": "육십, 십오… 적었어! 끝은?", "note": "75 를 60 과 15 로 따로 적었다 · c'est noté = 적었어 · la fin = 끝", "emotion": "cheerful"},
+"12": {"fr": "Fais voir… Soixante, quinze ? Non ! Donne, je tape la fin.", "rd": "페 부아르… 수아쌍뜨, 깽즈 ? 농 ! 돈, 즈 따프 라 팽.", "ko": "어디 봐… 육십, 십오? 아니야! 줘 봐, 끝은 내가 찍을게.", "note": "fais voir = 보여 줘 · donne = 줘 봐 · je tape = 내가 (자판으로) 찍을게 — 자꾸 틀리게 적으니 끝자리는 카미유가 A 의 휴대폰에 직접 넣는다", "emotion": "surprised"},
+"14": {"note": "ça s'écrit = ~라고 쓴다 · 70~79 는 soixante + 10~19 로 말한다: 71 soixante et onze, 75 soixante-quinze · 카미유가 말하면서 A 의 휴대폰에서 고치고 끝자리까지 찍어 준다"}}}

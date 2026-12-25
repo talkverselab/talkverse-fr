@@ -1,8 +1,9 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-12-10(빌드 57)
 
 ## ▶ 지금 상태 (12-25, world 계정에서 재개)
-- **빌드 61 끝**: https://apps.talkverse.uk/DnBeJ/1530 (안드로이드, 커밋 11854af, 로컬 M6). 담긴 것: 첫 실행 내려받기 화면을 기기 언어로, 안드로이드 구독 바꾸기, 낱말 뜻 9개·욕 4개. 서버 원고는 rev 26. PC 백업은 PC 재개 뒤.
-- **아이폰(TestFlight)**: 안드로이드가 전 언어 끝난 뒤 uk 가 시작을 알리면, 같은 커밋(11854af)의 앱 코드로 `build_turn.sh` 줄 서서(NOTICES 맨 위 ③).
+- **빌드 61 끝**: https://apps.talkverse.uk/DnBeJ/1530 (안드로이드, 커밋 11854af, 로컬 M6). 담긴 것: 첫 실행 내려받기 화면을 기기 언어로, 안드로이드 구독 바꾸기, 낱말 뜻 9개·욕 4개. 서버 원고는 rev 26(지금 27). PC 백업은 PC 재개 뒤.
+- **아이폰 끝**: TestFlight 빌드 **2612251756**(안드로이드 61 과 같은 앱 코드 11854af, `tools/ios_release.sh --no-backup`). 심사 제출 안 함.
+- **필수 회화 1편 전화번호(사용자 결정 「끝자리를 말하지 않게」) 끝 — 서버 rev 27**: 카미유는 39·98·75 만 부르고 끝은 A 의 휴대폰에 직접 찍어 줌, 제목 「번호야, 계산이야?」. 도구 `data/newdlg/TV/fix_tv01_phone.py`, 번역 20개 언어. 되돌릴 사본 `data/review/server_backup_rev26/`(커밋 안 함). 1편은 녹음한 적이 없어 다시 녹음할 줄 없음. 빌드 61 의 앱 안 원고는 옛 대사이고 서버 것으로 바뀜.
 - 폰에서 확인 안 한 것: 첫 실행 화면, 실제 스토어 결제로 월→연 바꾸기.
 - 기다리는 것: 새 그림(`~/talkverse/READY/fr_culture_art_request_20261225.md`)이 오면 대사와 대조, 녹음 43줄(`~/talkverse/READY/rerecord/fr.tsv`)은 PC 재개 뒤.
 

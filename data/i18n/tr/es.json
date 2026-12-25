@@ -1036,7 +1036,16 @@
   "숫자 필수 회화 · 번호야, 계산이야?": "Diálogos esenciales: los números · ¿Un número o un cálculo?",
   "시간 읽기 필수 회화 · 열두 시간 뒤에 봐": "Diálogos esenciales: la hora · Nos vemos en doce horas",
   "요일 필수 회화 · 너라면 일요일도": "Diálogos esenciales: los días de la semana · Por ti, hasta el domingo",
-  "큰 숫자 필수 회화 · 1제곱미터만 주세요": "Diálogos esenciales: los números grandes · Solo un metro cuadrado"
+  "큰 숫자 필수 회화 · 1제곱미터만 주세요": "Diálogos esenciales: los números grandes · Solo un metro cuadrado",
+  "그림·음성 내려받기": "Descargar imágenes y audio",
+  "그림·음성을 내려받는 중": "Descargando imágenes y audio",
+  "그만 받고 앱 열기": "Detener la descarga y abrir la app",
+  "앱 열기": "Abrir la app",
+  "미리 받아 두면 그림과 음성이 기다림 없이 바로 나옵니다.": "Si los descargas ahora, las imágenes y los audios aparecerán al instante, sin esperas.",
+  "{0}개를 받지 못했습니다.": "No se pudieron descargar: {0}.",
+  "그림과 음성을 모두 받았습니다.": "Se han descargado todas las imágenes y los audios.",
+  "「나중에」를 고르면 받지 않고 앱을 엽니다. 프로필의 설정에서 언제든 받을 수 있습니다.": "Si eliges «Más tarde», la app se abrirá sin descargar nada. Puedes hacer la descarga cuando quieras en Ajustes, dentro de Perfil.",
+  "그림 {0}장 · 음성 {1}개 · 약 {2}MB": "Imágenes: {0} · Audios: {1} · aprox. {2} MB"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

@@ -5,9 +5,11 @@ import 'ui_lang_select_screen.dart';
 import '../widgets/usage_rate_tile.dart';
 import '../core/pane.dart';
 import '../embed.dart' show switchLanguage;
+import '../services/content_sync.dart';
 import '../services/ko_reading.dart';
 import 'about_screen.dart';
 import 'login_screen.dart';
+import 'sync_screen.dart';
 
 import '../core/theme.dart';
 import '../widgets/fr_decor.dart';
@@ -118,6 +120,24 @@ class ProfileScreen extends StatelessWidget {
                   title: tr('한글독음'),
                   subtitle: on ? tr('표시 — 탭하면 숨김') : tr('미표시(기본) — 힘들어도 보지 않고 익혀보세요'),
                   onTap: () => KoReadingPrefs.toggleFrom(context)),
+            ]),
+          ),
+          const SizedBox(height: 8),
+          // 첫 화면에서 「나중에」를 골랐거나 받다 멈춘 그림·음성을 이어 받는 곳(12-25)
+          ValueListenableBuilder<SyncProgress>(
+            valueListenable: ContentSync.instance.progress,
+            builder: (context, p, _) => _SettingsGroup(items: [
+              _SettingItem(
+                  icon: Icons.download_outlined,
+                  title: tr('그림·음성 내려받기'),
+                  subtitle: p.running && p.phase == 'download'
+                      ? '${p.done} / ${p.total}'
+                      : !ContentSync.instance.listed
+                          ? tr('탭해서 확인')
+                          : ContentSync.instance.missing == 0
+                              ? tr('그림과 음성을 모두 받았습니다.')
+                              : syncLeftLabel(),
+                  onTap: () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(builder: (_) => const SyncScreen()))),
             ]),
           ),
           const SizedBox(height: 16),

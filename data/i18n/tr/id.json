@@ -1036,7 +1036,16 @@
   "숫자 필수 회화 · 번호야, 계산이야?": "Percakapan Wajib: Angka · Ini nomor telepon atau soal hitungan?",
   "시간 읽기 필수 회화 · 열두 시간 뒤에 봐": "Percakapan Wajib: Membaca Jam · Sampai jumpa dua belas jam lagi",
   "요일 필수 회화 · 너라면 일요일도": "Percakapan Wajib: Hari · Kalau untukmu, Minggu pun bisa",
-  "큰 숫자 필수 회화 · 1제곱미터만 주세요": "Percakapan Wajib: Angka Besar · Satu meter persegi saja"
+  "큰 숫자 필수 회화 · 1제곱미터만 주세요": "Percakapan Wajib: Angka Besar · Satu meter persegi saja",
+  "그림·음성 내려받기": "Unduh gambar & audio",
+  "그림·음성을 내려받는 중": "Mengunduh gambar & audio",
+  "그만 받고 앱 열기": "Berhenti mengunduh dan buka aplikasi",
+  "앱 열기": "Buka aplikasi",
+  "미리 받아 두면 그림과 음성이 기다림 없이 바로 나옵니다.": "Unduh lebih dulu agar gambar dan audio langsung muncul tanpa menunggu.",
+  "{0}개를 받지 못했습니다.": "{0} item gagal diunduh.",
+  "그림과 음성을 모두 받았습니다.": "Semua gambar dan audio sudah diunduh.",
+  "「나중에」를 고르면 받지 않고 앱을 엽니다. 프로필의 설정에서 언제든 받을 수 있습니다.": "Jika memilih “Nanti”, aplikasi akan dibuka tanpa mengunduh. Anda bisa mengunduhnya kapan saja dari Pengaturan di Profil.",
+  "그림 {0}장 · 음성 {1}개 · 약 {2}MB": "{0} gambar · {1} audio · sekitar {2} MB"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

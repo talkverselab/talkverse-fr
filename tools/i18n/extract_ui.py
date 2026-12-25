@@ -16,6 +16,13 @@ ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣]')
 
 
+# 이미 나간 빌드가 쓰는 문구 — 지금 코드에는 없어도 서버 번역 묶음에서 빼면 그 빌드에 한국어로 나온다(빌드 61까지, 12-25)
+KEEP = (
+    '그림을 내려받는 중', '그림 내려받기', '처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.', '그림 {0}장 · 약 {1}MB',
+    '나중에 — 그림은 볼 때마다 받기', '그림 {0}장을 받지 못했습니다. 다음에 앱을 켤 때 다시 받습니다.', '나중에 — 앱 먼저 열기(뒤에서 계속 받음)',
+)
+
+
 def literals(src):
     """(문자열 조각 목록)들을 낸다 — 붙여 쓴 것끼리 한 묶음."""
     i, n, group, out = 0, len(src), [], []
@@ -114,6 +121,8 @@ def main():
         d = json.loads(fp.read_text(encoding='utf-8'))
         if d.get('series') and HAN.search(d.get('title', '')):
             S.setdefault(d['title'], fp.name) if isinstance(S, dict) else S.add(d['title'])
+    for t in KEEP:
+        S.setdefault(t, '옛 빌드')
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({'s': sorted(S), 't': sorted(T)}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')

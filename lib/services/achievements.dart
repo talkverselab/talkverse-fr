@@ -11,6 +11,7 @@ import 'achievement_service.dart';
 import 'dialogue_service.dart';
 import 'fr_phonetics.dart';
 import 'word_service.dart';
+import '../data/db/seed_loader.dart';
 
 /// 한 갈래의 달성률 — 한 것 / 전체.
 class AchArea {
@@ -188,7 +189,7 @@ class Achieve {
 
     // 앱 DB — 문장 말하기(한 번이라도 통과한 문장) · 문장 카드(외운 문장) · 동사 활용(아는 동사)
     final (turnsAll, turnsLearned, turnIds, verbsAll, verbsKnown) = await _safe(() => dbReader(), (0, 0, const <int>[], 0, 0));
-    final speakPassed = turnIds.where((id) => (p.getInt('speak_best_$id') ?? 0) >= 1).length;
+    final speakPassed = turnIds.where((id) => (p.getInt(SeedLoader.speakKey(id)) ?? 0) >= 1).length;
 
     // 공부한 날 — 여기 적은 날 + 옛 성과 기록(편 완주·그림 카드)의 날짜
     final days = {...?p.getStringList(_kDays), ...ach.activeDays};

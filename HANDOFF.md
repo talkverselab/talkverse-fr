@@ -8,6 +8,7 @@
 - **다음 빌드에 들어갈 것 — 그림·음성 내려받기 묻기**: 「나중에」·「그만 받고 앱 열기」는 정말 멈추고 같은 판이면 켤 때 다시 묻지 않음. 이어 받기·멈추기 = 프로필 → 설정 → 「그림·음성 내려받기」. 크기는 서버 파일 표본으로 잼(처음 받을 때 폰 약 180MB, 태블릿 약 297MB). 옛 빌드가 쓰는 문구 7개는 `tools/i18n/extract_ui.py` KEEP 으로 서버 묶음에 남김 — 지우지 말 것. 시험 `test/sync_consent_test.dart`, 번역은 서버 rev 28. 늦게 온 원고가 열린 목록에 바로 보이는 고침(67c46b0)도 함께.
 - **다음 빌드에 들어갈 것 — 낱말 그림**: 그림 없는 낱말 11개(le·un·à·et·me·en·lui·dans·son·moi·au)에 순위가 같은 음식 그림이 붙던 것 고침. 낱말이 정확히 맞을 때만 보임(`test/word_art_test.dart`).
 - **다음 빌드에 들어갈 것 — 욕설 낱말 빼기(사용자 결정 12-26, uk 전달)**: 정한 20개를 카드·목록·퀴즈에서 모두 뺌(`kHiddenWords`). foutu·connerie·saloperie·déconner 4개는 새로 뺐고, 나머지는 목록의 흐린 「제외 — 비속어」 칸을 없앰(12-03 결정을 대신함). 전부터 숨기던 cul·couille·pédé·emmerder·chiant·gueule 도 목록에서 사라짐. 앱 소개 구간표의 개수도 맞춤. 문구 「제외 — 비속어」는 옛 빌드용으로 KEEP 에 남김.
+- **다음 빌드에 들어갈 것 — 자료를 새로 넣어도 학습 기록 남김(사용자 결정 12-26 「모두 고치기」, uk 전달)**: `version.json` db 번호가 바뀌면 문장 카드 기록(`user_progress`)과 말하기 점수(`speak_best_<턴 id>`)를 (레벨·편·턴 번호)로 새 턴에 되붙임, 지우기~되붙이기는 한 트랜잭션(`seed_loader.dart`, 시험 `test/seed_progress_test.dart`). 다른 기록은 낱말·원형·편 id 에 묶여 있어 그대로 맞음. db 번호는 안 올림(4). 고치기 전 빌드에서 이미 지워진 기록은 되살릴 수 없음.
 - 폰에서 확인 안 한 것: 첫 실행 화면, 실제 스토어 결제로 월→연 바꾸기.
 - 기다리는 것: 새 그림(`~/talkverse/READY/fr_culture_art_request_20261225.md`)이 오면 대사와 대조, 녹음 43줄(`~/talkverse/READY/rerecord/fr.tsv`)은 PC 재개 뒤.
 

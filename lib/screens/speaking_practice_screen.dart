@@ -19,6 +19,7 @@ import 'episode_screen.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
 import '../core/prefs.dart';
+import '../data/db/seed_loader.dart';
 
 /// 단계별 제한 시간(초).
 const _stageSeconds = {1: 10, 2: 5, 3: 2};
@@ -65,7 +66,7 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
       final ep = turns.where((t) => t.level == meta.level && t.episodeId == meta.id).toList();
       if (ep.isEmpty) continue;
       final learned = ep.where((t) => learnedIds.contains(t.id)).length;
-      final passed3 = ep.where((t) => (prefs.getInt('speak_best_${t.id}') ?? 0) >= 3).length;
+      final passed3 = ep.where((t) => (prefs.getInt(SeedLoader.speakKey(t.id)) ?? 0) >= 3).length;
       items.add(_EpItem(meta, ep.length, learned, passed3));
     }
     final anyLearned = items.any((e) => e.learned > 0);
@@ -334,7 +335,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     final turn = _turns[_i];
     if (pass) {
       final prefs = await Prefs.getInstance();
-      final key = 'speak_best_${turn.id}';
+      final key = SeedLoader.speakKey(turn.id);
       if ((prefs.getInt(key) ?? 0) < widget.stage) {
         await prefs.setInt(key, widget.stage);
       }

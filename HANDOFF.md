@@ -3,7 +3,7 @@
 ## 필수 회화 Fable 판 10편 서버 올림(12-25, 사용자 승인 uk 전달) — rev 23, 빌드 없음
 - 서버·앱 원고 `assets/data/dialogues/R1/*/tv_01~10.json` = Fable 판(옛 Opus 판 tv_01~05 를 바꾸고 tv_06~10 을 더함, tv_03 은 life → friends). 서버에서 다시 받아 sha 대조함. 아래 12-21 절의 「서버는 옛 판」은 옛 이야기.
 - 20개 언어 번역(Opus 5.6): 뜻풀이 묶음 26(`data/i18n/content_tr/<코드>/26.json`), 제목은 화면 묶음(`data/i18n/tr`). 편별 원본 `data/newdlg/TV/i18n/`.
-- **뜻풀이 번역 묶음은 따로 올린다**: `python3 tools/i18n/pack_content.py --upload` — 이 커밋 때는 아직 안 올림. 올리기 전까지 새 10편의 뜻·풀이는 다른 화면 언어에서 한국어로 보인다(제목은 번역됨).
+- 뜻풀이 번역 묶음 20개도 올림(`python3 tools/i18n/pack_content.py --upload` — `script_publish.py` 와 따로 도는 명령). 서버에서 다시 받아 20개 모두 같음을 확인. 앱은 ETag 가 바뀌면 다시 받아 다음 화면부터 쓴다.
 - 되돌리기: rev 22 원고·index 사본 `data/newdlg/TV/server_backup_rev22/`(뜻풀이 묶음 12MB 는 같은 폴더 `i18n_content/`, 커밋 안 함).
 
 ## 필수 회화 10편 Fable 판 초안(12-21, uk 전달·사용자 지시) — 커밋만, 서버·빌드·번역·음성·그림 없음

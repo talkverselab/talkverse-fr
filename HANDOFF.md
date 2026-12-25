@@ -1,5 +1,11 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-12-10(빌드 57)
 
+## 필수 회화 Fable 판 10편 서버 올림(12-25, 사용자 승인 uk 전달) — rev 23, 빌드 없음
+- 서버·앱 원고 `assets/data/dialogues/R1/*/tv_01~10.json` = Fable 판(옛 Opus 판 tv_01~05 를 바꾸고 tv_06~10 을 더함, tv_03 은 life → friends). 서버에서 다시 받아 sha 대조함. 아래 12-21 절의 「서버는 옛 판」은 옛 이야기.
+- 20개 언어 번역(Opus 5.6): 뜻풀이 묶음 26(`data/i18n/content_tr/<코드>/26.json`), 제목은 화면 묶음(`data/i18n/tr`). 편별 원본 `data/newdlg/TV/i18n/`.
+- **뜻풀이 번역 묶음은 따로 올린다**: `python3 tools/i18n/pack_content.py --upload` — 이 커밋 때는 아직 안 올림. 올리기 전까지 새 10편의 뜻·풀이는 다른 화면 언어에서 한국어로 보인다(제목은 번역됨).
+- 되돌리기: rev 22 원고·index 사본 `data/newdlg/TV/server_backup_rev22/`(뜻풀이 묶음 12MB 는 같은 폴더 `i18n_content/`, 커밋 안 함).
+
 ## 필수 회화 10편 Fable 판 초안(12-21, uk 전달·사용자 지시) — 커밋만, 서버·빌드·번역·음성·그림 없음
 - `data/newdlg/TV/tv_01~10.json` = **Fable 하위 에이전트가 쓴 초안 10편**(`draft: true`, `topic_reason`). 01~05(숫자·시간·요일·돈·큰 숫자)는 Opus 판을 버리고 새로 씀, 06~10 은 새 편(명사의 성 · tu/vous · avoir 로 말하는 나이·상태 · passé composé 의 avoir/être · imparfait 대 passé composé). 제미나이 검수 1회씩 반영(답 `gemini_review_20261221.txt`·`gemini_review_tv01_05_20261221.txt`), `tools/check_dialogues.py` 오류 0.
 - **앱·서버(rev 22)의 tv_01~05 는 아직 옛 Opus 판**(`assets/data/dialogues/R1/*/tv_0N.json`). 사용자가 서버 올림을 말하면: 초안 10편을 assets 로 옮기고(`draft` 빼기) `test/essential_test.dart` 의 편 수(5)·`build_tv.py`(옛 판 도구, 지워도 됨)를 맞춘 뒤 `script_publish.py --publish`.

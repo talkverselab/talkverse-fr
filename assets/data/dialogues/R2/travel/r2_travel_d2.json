@@ -752,14 +752,12 @@
   {
    "num": 12,
    "speaker": "B",
-   "fr": "Ouais, maintenant je te ramène chez moi ?",
-   "rd": "왜, 메트낭 쥬 트 라멘 셰 므와 ?",
-   "ko": "응, 이제 내가 너 우리 집으로 데려다줄까?",
-   "note": "ouais = 응 · je te ramène = 내가 너 데려다줘",
+   "fr": "Ouais, et maintenant je te ramène chez toi !",
+   "rd": "우애, 에 맹트낭 쥬 뜨 라멘 셰 투아!",
+   "ko": "응, 이제 내가 너희 집까지 데려다줄게!",
+   "note": "maintenant = 이제 · ramener = 데려다주다",
    "tags": [],
-   "new": [
-    "ouais"
-   ],
+   "new": [],
    "emotion": "teasing",
    "ui": "bubble",
    "at": "23:26",
@@ -782,12 +780,6 @@
      "ramène",
      "NOUN",
      "Gender=Masc|Number=Sing"
-    ],
-    [
-     "moi",
-     "moi",
-     "PRON",
-     "Number=Sing|Person=1|PronType=Prs"
     ]
    ],
    "lemmas": [

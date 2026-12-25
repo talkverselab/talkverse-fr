@@ -1012,9 +1012,9 @@
   {
    "num": 12,
    "speaker": "B",
-   "fr": "Bon, je te prépare un truc ce soir. Et je t'offre une bière pour me faire pardonner.",
-   "rd": "봉, 쥬 뜨 프레빠르 앵 트뤽 쓰 쑤아르. 에 쥬 또프르 윈 비에르 뿌르 므 페르 빠르도네.",
-   "ko": "알았어, 오늘 저녁에 내가 뭐 만들어 줄게. 그리고 사과하는 뜻으로 맥주도 한 병 줄게.",
+   "fr": "Bon, je te prépare un truc ce soir. Et je t'offre une limonade pour me faire pardonner.",
+   "rd": "봉, 쥬 뜨 프레빠르 앵 트뤽 쓰 쑤아르. 에 쥬 또프르 윈 리모나드 뿌르 므 페르 빠르도네.",
+   "ko": "알았어, 오늘 저녁에 내가 뭐 만들어 줄게. 그리고 사과하는 뜻으로 레모네이드도 한 병 줄게.",
    "note": "",
    "tags": [],
    "new": [],
@@ -1046,8 +1046,8 @@
      ""
     ],
     [
-     "bière",
-     "bière",
+     "limonade",
+     "limonade",
      ""
     ],
     [
@@ -1130,8 +1130,8 @@
      "Definite=Ind|Gender=Fem|Number=Sing|PronType=Art"
     ],
     [
-     "bière",
-     "bière",
+     "limonade",
+     "limonade",
      "NOUN",
      "Gender=Fem|Number=Sing"
     ],
@@ -1158,17 +1158,17 @@
   {
    "num": 13,
    "speaker": "A",
-   "fr": "La bière qui est dans le frigo ? C'est la mienne aussi.",
-   "rd": "라 비에르 끼 에 당 르 프리고? 쎄 라 미엔 오씨.",
-   "ko": "냉장고에 있는 그 맥주? 그것도 내 거야.",
+   "fr": "La limonade qui est dans le frigo ? C'est la mienne aussi.",
+   "rd": "라 리모나드 끼 에 당 르 프리고? 쎄 라 미엔 오씨.",
+   "ko": "냉장고에 있는 그 레모네이드? 그것도 내 거야.",
    "note": "",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "bière",
-     "bière",
+     "limonade",
+     "limonade",
      ""
     ],
     [
@@ -1195,8 +1195,8 @@
      "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
     ],
     [
-     "bière",
-     "bière",
+     "limonade",
+     "limonade",
      "NOUN",
      "Gender=Fem|Number=Sing"
     ],

@@ -149,9 +149,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "fr": "Ouais. Je pense à l'histoire du peuple juif en France.",
-   "rd": "웨. 쥬 빵쓰 아 리스뚜아르 뒤 뾔쁠 쥐이프 앙 프랑쓰.",
-   "ko": "응. 프랑스의 유대 민족 역사로 할까 해.",
+   "fr": "Ouais. Je pense à l'histoire du cinéma français.",
+   "rd": "웨. 쥬 빵스 아 리스투아르 뒤 씨네마 프랑쎄.",
+   "ko": "응. 프랑스 영화의 역사로 할까 해.",
    "note": "",
    "tags": [],
    "new": [],
@@ -168,13 +168,13 @@
      ""
     ],
     [
-     "peuple",
-     "peuple",
+     "cinéma",
+     "cinéma",
      ""
     ],
     [
-     "juif",
-     "juif",
+     "français",
+     "français",
      ""
     ]
    ],
@@ -204,16 +204,16 @@
      "Gender=Fem|Number=Sing"
     ],
     [
-     "peuple",
-     "peuple",
+     "cinéma",
+     "cinéma",
      "NOUN",
      "Gender=Masc|Number=Sing"
     ],
     [
-     "juif",
-     "juif",
+     "français",
+     "français",
      "ADJ",
-     "Number=Sing"
+     "Gender=Masc"
     ]
    ]
   },

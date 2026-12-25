@@ -722,9 +722,9 @@
   {
    "num": 9,
    "speaker": "A",
-   "fr": "Attends… pourquoi il y a du vin et deux coupes sur la table ?",
-   "rd": "아땅… 뿌르꾸아 일 리 아 뒤 뱅 에 되 꾸쁘 쒸르 라 따블?",
-   "ko": "잠깐… 식탁에 와인이랑 잔 두 개는 왜 있어?",
+   "fr": "Attends… pourquoi il y a des bougies et deux assiettes sur la table ?",
+   "rd": "아땅… 뿌르꾸아 일 리 아 데 부지 에 되 자씨에뜨 쒸르 라 따블르?",
+   "ko": "잠깐… 식탁에 촛불이랑 접시 두 개는 왜 있어?",
    "note": "",
    "tags": [],
    "new": [],
@@ -741,13 +741,13 @@
      ""
     ],
     [
-     "vin",
-     "vin",
+     "bougies",
+     "bougie",
      ""
     ],
     [
-     "coupes",
-     "coupe",
+     "assiettes",
+     "assiette",
      ""
     ],
     [
@@ -788,16 +788,22 @@
      "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
     ],
     [
-     "vin",
-     "vin",
-     "NOUN",
-     "Gender=Masc|Number=Sing"
+     "des",
+     "un",
+     "DET",
+     "Definite=Ind|Number=Plur|PronType=Art"
     ],
     [
-     "coupes",
-     "coupe",
+     "bougies",
+     "bougie",
      "NOUN",
-     "Gender=Masc|Number=Plur"
+     "Gender=Fem|Number=Plur"
+    ],
+    [
+     "assiettes",
+     "assiette",
+     "NOUN",
+     "Gender=Fem|Number=Plur"
     ],
     [
      "la",

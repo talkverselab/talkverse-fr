@@ -699,10 +699,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "fr": "Ouais... et les messages où on dit qu'il est chiant. Flustered total.",
-   "rd": "우애... 에 레 메사주 우 옹 디 낄 에 시앙. 완전 당황.",
-   "ko": "응... 그리고 그가 짜증난다고 한 메시지들까지. 완전 당황이야.",
-   "note": "",
+   "fr": "Ouais... et les messages où on dit qu'il est pénible. La honte.",
+   "rd": "우애... 에 레 메사주 우 옹 디 낄 에 페니블르. 라 옹트.",
+   "ko": "응... 그리고 피곤한 사람이라고 한 메시지들까지. 진짜 창피해.",
+   "note": "pénible = 피곤하게 하는 · la honte = 창피함",
    "tags": [],
    "new": [],
    "emotion": "flustered",
@@ -750,16 +750,22 @@
      "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
     ],
     [
-     "chiant",
-     "chiant",
+     "pénible",
+     "pénible",
      "ADJ",
-     "Gender=Masc|Number=Sing"
+     "Number=Sing"
     ],
     [
-     "total",
-     "total",
-     "ADJ",
-     "Gender=Masc|Number=Sing"
+     "La",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "honte",
+     "honte",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
     ]
    ],
    "lemmas": [
@@ -774,18 +780,13 @@
      ""
     ],
     [
-     "chiant",
-     "chiant",
+     "pénible",
+     "pénible",
      ""
     ],
     [
-     "Flustered",
-     "flustered",
-     ""
-    ],
-    [
-     "total",
-     "total",
+     "honte",
+     "honte",
      ""
     ]
    ]
@@ -1113,10 +1114,10 @@
   {
    "num": 14,
    "speaker": "B",
-   "fr": "D'accord, mais la prochaine tu vérifies avant. Trop con.",
-   "rd": "다코르, 메 라 프로셴 뛰 베리피 아방. 트로 콩.",
-   "ko": "알겠어, 근데 다음엔 확인하고. 너무 바보 같아.",
-   "note": "d'accord = 알겠어 · trop = 너무",
+   "fr": "D'accord, mais la prochaine fois tu vérifies avant. Trop bête.",
+   "rd": "다코르, 메 라 프로셴 푸아 뛰 베리피 아방. 트로 베트.",
+   "ko": "알겠어, 근데 다음엔 먼저 확인해. 너무 바보 같았어.",
+   "note": "d'accord = 알겠어 · trop = 너무 · bête = 바보 같은",
    "tags": [],
    "new": [
     "d'accord",
@@ -1138,7 +1139,13 @@
     ],
     [
      "prochaine",
-     "prochaine",
+     "prochain",
+     "ADJ",
+     "Gender=Fem|Number=Sing"
+    ],
+    [
+     "fois",
+     "fois",
      "NOUN",
      "Gender=Fem|Number=Sing"
     ],
@@ -1149,10 +1156,10 @@
      "Gender=Fem|Number=Plur"
     ],
     [
-     "con",
-     "con",
-     "PRON",
-     "Number=Sing|Person=3"
+     "bête",
+     "bête",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
     ]
    ],
    "lemmas": [
@@ -1163,7 +1170,12 @@
     ],
     [
      "prochaine",
-     "prochaine",
+     "prochain",
+     ""
+    ],
+    [
+     "fois",
+     "fois",
      ""
     ],
     [
@@ -1174,6 +1186,11 @@
     [
      "Trop",
      "trop",
+     ""
+    ],
+    [
+     "bête",
+     "bête",
      ""
     ]
    ]

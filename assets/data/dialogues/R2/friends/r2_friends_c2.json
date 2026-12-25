@@ -351,23 +351,21 @@
   {
    "num": 9,
    "speaker": "B",
-   "fr": "Merde, c'est ouf.",
-   "rd": "메르드, 세 우프.",
-   "ko": "젠장, 대박이다.",
-   "note": "merde = 젠장 · c'est ouf = 대박이다",
+   "fr": "Oh là là, c'est ouf.",
+   "rd": "올 랄 라, 쎄 우프.",
+   "ko": "세상에, 대박이다.",
+   "note": "oh là là = 세상에 · ouf = 대박인",
    "tags": [],
-   "new": [
-    "merde"
-   ],
+   "new": [],
    "emotion": "worried",
    "ui": "bubble",
    "at": "18:27",
    "morph_tags": [
     [
-     "Merde",
-     "merde",
+     "Oh",
+     "oh",
      "NOUN",
-     "Gender=Fem|Number=Sing"
+     "Gender=Masc|Number=Plur"
     ],
     [
      "c'",
@@ -390,8 +388,8 @@
    ],
    "lemmas": [
     [
-     "Merde",
-     "merde",
+     "là",
+     "là",
      ""
     ],
     [

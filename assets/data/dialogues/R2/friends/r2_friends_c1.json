@@ -242,23 +242,21 @@
   {
    "num": 5,
    "speaker": "A",
-   "fr": "Merde, je me suis trompé.",
-   "rd": "메르드, 쥬 므 쉬 트롱페.",
-   "ko": "젠장, 잘못 보냈어.",
-   "note": "merde = 젠장 · je me suis trompé = 내가 실수했다",
+   "fr": "Mince, je me suis trompé.",
+   "rd": "맹스, 쥬 므 쉬 트롱페.",
+   "ko": "이런, 잘못 보냈어.",
+   "note": "mince = 이런 · je me suis trompé = 내가 실수했다",
    "tags": [],
-   "new": [
-    "merde"
-   ],
-   "fr_f": "Merde, je me suis trompée.",
-   "rd_f": "메르드, 쥬 므 쉬 트롱페.",
+   "new": [],
+   "fr_f": "Mince, je me suis trompée.",
+   "rd_f": "맹스, 쥬 므 쉬 트롱페.",
    "emotion": "flustered",
    "ui": "bubble",
    "at": "19:06",
    "morph_tags": [
     [
-     "Merde",
-     "merde",
+     "Mince",
+     "mince",
      "NOUN",
      "Gender=Fem|Number=Sing"
     ],
@@ -289,8 +287,8 @@
    ],
    "morph_tags_f": [
     [
-     "Merde",
-     "merde",
+     "Mince",
+     "mince",
      "NOUN",
      "Gender=Fem|Number=Sing"
     ],
@@ -321,8 +319,8 @@
    ],
    "lemmas": [
     [
-     "Merde",
-     "merde",
+     "Mince",
+     "mince",
      ""
     ],
     [

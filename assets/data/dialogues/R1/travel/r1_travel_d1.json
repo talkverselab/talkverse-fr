@@ -308,36 +308,58 @@
   {
    "num": 7,
    "speaker": "C",
-   "fr": "Train pour Lille. Pars pas.",
-   "rd": "트랭 푸르 릴. 파르 빠.",
-   "ko": "릴행 기차. 내리지 마.",
-   "note": "train pour Lille = 릴행 기차 · pars pas = 내리지 마",
+   "fr": "Ce train va à Lille. Ne descendez pas !",
+   "rd": "쓰 트랭 바 아 릴. 느 데쌍데 파!",
+   "ko": "이 기차는 릴행입니다. 내리지 마세요!",
+   "note": "train = 기차 · descendre = 내리다",
    "tags": [],
    "new": [],
    "emotion": "stiff",
    "morph_tags": [
     [
-     "Train",
+     "Ce",
+     "ce",
+     "DET",
+     "Gender=Masc|Number=Sing|PronType=Dem"
+    ],
+    [
+     "train",
      "train",
      "NOUN",
      "Gender=Masc|Number=Sing"
     ],
     [
-     "Pars",
-     "par",
-     "NOUN",
-     "Gender=Masc|Number=Plur"
+     "va",
+     "aller",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "descendez",
+     "descendre",
+     "VERB",
+     "Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin"
     ]
    ],
    "lemmas": [
     [
-     "Train",
+     "train",
      "train",
      ""
     ],
     [
-     "Pars",
-     "partir",
+     "va",
+     "aller",
+     ""
+    ],
+    [
+     "Ne",
+     "ne",
+     ""
+    ],
+    [
+     "descendez",
+     "descendre",
      ""
     ],
     [

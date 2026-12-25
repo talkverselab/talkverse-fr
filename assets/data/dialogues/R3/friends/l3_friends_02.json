@@ -10,7 +10,10 @@
  "speakers": {
   "A": "{name}",
   "C": "Didier"
- }, "cast": {"C": "man_m"},
+ },
+ "cast": {
+  "C": "man_m"
+ },
  "register": "polite",
  "expressions": [
   "c'est ça ?",
@@ -1064,9 +1067,9 @@
   {
    "num": 12,
    "speaker": "A",
-   "fr": "Ah bon ? Attendez, je vous la remets ! Vous voulez entrer cinq minutes ? Il reste de la bière.",
-   "rd": "아 봉? 아땅데, 쥬 불 라 르메! 부 불레 앙트레 쌩 미뉘뜨? 일 레스뜨 들 라 비에르.",
-   "ko": "그래요? 잠깐만요, 다시 틀어 드릴게요! 오 분만 들어오실래요? 맥주도 남았어요.",
+   "fr": "Ah bon ? Attendez, je vous la remets ! Vous voulez entrer cinq minutes ? Il reste du gâteau.",
+   "rd": "아 봉? 아땅데, 쥬 부 라 르메! 부 불레 앙트레 쌩끄 미뉘뜨? 일 레스뜨 뒤 갸또.",
+   "ko": "그래요? 잠깐만요, 다시 틀어 드릴게요! 오 분만 들어오실래요? 케이크도 남았어요.",
    "note": "",
    "tags": [],
    "new": [],
@@ -1108,8 +1111,8 @@
      ""
     ],
     [
-     "bière",
-     "bière",
+     "gâteau",
+     "gâteau",
      ""
     ]
    ],
@@ -1187,16 +1190,10 @@
      "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
     ],
     [
-     "la",
-     "le",
-     "DET",
-     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
-    ],
-    [
-     "bière",
-     "bière",
+     "gâteau",
+     "gâteau",
      "NOUN",
-     "Gender=Fem|Number=Sing"
+     "Gender=Masc|Number=Sing"
     ]
    ]
   },

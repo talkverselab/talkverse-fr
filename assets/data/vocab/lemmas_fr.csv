@@ -612,7 +612,7 @@ rank,word,reading,ko,en,pos,level,picturable
 611,soleil,,해,sun,n,R4,Y
 612,sauter,,뛰다,to jump,v,R4,Y
 613,bruit,,소음,noise,n,R4,N
-614,connerie,,헛소리,nonsense,n,R4,N
+614,connerie,,헛소리(비속어),nonsense,n,R4,N
 615,bête,,어리석은,stupid,adj,R4,N
 616,supposer,,추측하다,to suppose,v,R4,N
 617,signe,,신호,sign,n,R4,N
@@ -780,7 +780,7 @@ rank,word,reading,ko,en,pos,level,picturable
 779,commandant,,지휘관,commander,n,R4,Y
 780,contraire,,반대,opposite,n,R4,N
 781,but,,목표/골,goal,n,R4,N
-782,foutu,,망한,damned,adj,R4,N
+782,foutu,,망한(거친 말),damned,adj,R4,N
 783,soin,,돌봄,care,n,R4,N
 784,abandonner,,포기하다,to give up,v,R4,N
 785,liberté,,자유,freedom,n,R4,N
@@ -1490,7 +1490,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1489,ménage,,집안일,housework,n,R4,Y
 1490,fidèle,,충실한,faithful,adj,R4,N
 1491,centaine,,백 개쯤,hundred,n,R4,N
-1492,violer,,어기다,to violate,v,R4,N
+1492,violer,,(법을) 어기다 · 성폭행하다,to violate,v,R4,N
 1493,gêner,,방해하다,to bother,v,R4,N
 1494,foule,,군중,crowd,n,R4,Y
 1495,traître,,배신자,traitor,n,R4,N
@@ -1548,7 +1548,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1547,puce,,벼룩,flea,n,R4,Y
 1548,souffrance,,고통,suffering,n,R4,N
 1549,soupe,,수프,soup,n,R4,Y
-1550,aveugle,,눈먼,blind,adj,R4,Y
+1550,aveugle,,시각 장애가 있는,blind,adj,R4,Y
 1551,document,,서류,document,n,R4,Y
 1552,prêter,,빌려주다,to lend,v,R4,N
 1553,horreur,,공포,horror,n,R4,N
@@ -1617,7 +1617,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1616,pêche,,낚시,fishing,n,R4,Y
 1617,modèle,,모델,model,n,R4,N
 1618,contacter,,연락하다,to contact,v,R4,N
-1619,débile,,멍청한,stupid,adj,R4,N
+1619,débile,,멍청한(모욕적인 말),stupid,adj,R4,N
 1620,fournir,,제공하다,to provide,v,R4,N
 1621,logique,,논리,logic,n,R4,N
 1622,magie,,마법,magic,n,R4,Y
@@ -1692,7 +1692,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1691,procureur,,검사,prosecutor,n,R4,N
 1692,pratique,,실용적인,practical,adj,R4,N
 1693,communication,,소통,communication,n,R4,N
-1694,indien,,인디언,Indian,adj,R4,N
+1694,indien,,인도의,Indian,adj,R4,N
 1695,hélas,,아아,alas,intj,R4,N
 1696,procédure,,절차,procedure,n,R4,N
 1697,balancer,,흔들다,to swing,v,R4,Y
@@ -1797,7 +1797,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1796,circonstance,,상황,circumstance,n,R4,N
 1797,plaindre,,불쌍히 여기다,to pity,v,R4,N
 1798,serveur,,종업원,waiter,n,R4,Y
-1799,saloperie,,쓰레기 같은 것,crap,n,R4,N
+1799,saloperie,,쓰레기 같은 것(비속어),crap,n,R4,N
 1800,conclure,,결론짓다,to conclude,v,R4,N
 1801,cruel,,잔인한,cruel,adj,R4,N
 1802,bouffer,,먹다(속어),to eat,v,R4,Y
@@ -1995,7 +1995,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1994,renverser,,엎지르다,to knock over,v,R4,Y
 1995,nager,,수영하다,to swim,v,R4,Y
 1996,tarder,,늦어지다,to delay,v,R4,N
-1997,déconner,,헛소리하다,to mess around,v,R4,N
+1997,déconner,,헛소리하다(비속어),to mess around,v,R4,N
 1998,charme,,매력,charm,n,R4,N
 1999,mineur,,미성년자,minor,n,R4,N
 2000,comparer,,비교하다,to compare,v,R4,N
@@ -2097,7 +2097,7 @@ rank,word,reading,ko,en,pos,level,picturable
 2096,entièrement,,완전히,entirely,adv,R4,N
 2097,sénateur,,상원의원,senator,n,R4,N
 2098,tapis,,양탄자,carpet,n,R4,Y
-2099,sourd,,귀먹은,deaf,adj,R4,N
+2099,sourd,,청각 장애가 있는,deaf,adj,R4,N
 2100,traduire,,번역하다,to translate,v,R4,N
 2101,conduite,,행실,conduct,n,R4,N
 2102,rembourser,,갚다,to repay,v,R4,N

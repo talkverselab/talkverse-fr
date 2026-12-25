@@ -148,15 +148,14 @@
   {
    "num": 4,
    "speaker": "A",
-   "fr": "Mdr trop con.",
-   "rd": "엠데에르 트로 콩.",
-   "ko": "ㅋㅋ 너무 바보.",
-   "note": "mdr = ㅋㅋ · trop = 너무 · con = 바보",
+   "fr": "Mdr trop drôle.",
+   "rd": "엠데에르 트로 드롤.",
+   "ko": "ㅋㅋ 너무 웃겨.",
+   "note": "mdr = ㅋㅋ · trop = 너무 · drôle = 웃긴",
    "tags": [],
    "new": [
     "mdr",
-    "trop",
-    "con"
+    "trop"
    ],
    "emotion": "teasing",
    "ui": "bubble",
@@ -169,10 +168,10 @@
      "Gender=Masc|Number=Plur"
     ],
     [
-     "con",
-     "con",
-     "ADJ",
-     "Gender=Masc|Number=Sing"
+     "drôle",
+     "drôle",
+     "NOUN",
+     "Gender=Masc|Number=Plur"
     ]
    ],
    "lemmas": [
@@ -187,8 +186,8 @@
      ""
     ],
     [
-     "con",
-     "con",
+     "drôle",
+     "drôle",
      ""
     ]
    ]

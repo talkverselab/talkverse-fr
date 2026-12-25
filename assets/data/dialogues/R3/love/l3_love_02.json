@@ -1117,74 +1117,59 @@
   {
    "num": 12,
    "speaker": "A",
-   "fr": "Ou alors… tu veux monter boire un thé ?",
-   "rd": "우 알로르… 뛰 브 몽떼 부아르 앵 떼?",
-   "ko": "아니면… 올라와서 차 한잔할래?",
+   "fr": "Au fait… tu fais quoi, samedi ?",
+   "rd": "오 페뜨… 뛰 페 꾸아, 쌈디?",
+   "ko": "그건 그렇고… 토요일에 뭐 해?",
    "note": "",
    "tags": [],
    "new": [],
    "emotion": "shy",
    "lemmas": [
     [
-     "alors",
-     "alors",
+     "fait",
+     "faire",
      ""
     ],
     [
-     "veux",
-     "vouloir",
-     ""
-    ],
-    [
-     "monter",
-     "monter",
-     ""
-    ],
-    [
-     "boire",
-     "boire",
-     ""
-    ],
-    [
-     "thé",
-     "thé",
+     "samedi",
+     "samedi",
      ""
     ]
    ],
    "morph_tags": [
     [
+     "fait",
+     "fait",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "…",
+     "…",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
      "tu",
-     "tu",
-     "DET",
-     "Definite=Ind|Number=Sing|PronType=Art"
-    ],
-    [
-     "veux",
-     "veux",
-     "ADJ",
-     "Gender=Masc"
-    ],
-    [
-     "monter",
-     "monter",
+     "taire",
      "VERB",
-     "VerbForm=Inf"
+     "Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
     ],
     [
-     "boire",
-     "boire",
-     "VERB",
-     "VerbForm=Inf"
+     "fais",
+     "fai",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
     ],
     [
-     "un",
-     "un",
-     "DET",
-     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+     "quoi",
+     "quoi",
+     "PRON",
+     "PronType=Rel"
     ],
     [
-     "thé",
-     "thé",
+     "samedi",
+     "samedi",
      "NOUN",
      "Gender=Masc|Number=Sing"
     ]
@@ -1193,41 +1178,29 @@
   {
    "num": 13,
    "speaker": "B",
-   "fr": "Un thé ? À minuit ?",
-   "rd": "앵 떼? 아 미뉘?",
-   "ko": "차? 자정에?",
-   "note": "minuit = 자정",
+   "fr": "Samedi ? Rien. Pourquoi ?",
+   "rd": "쌈디? 리앵. 뿌르꾸아?",
+   "ko": "토요일? 아무것도 안 해. 왜?",
+   "note": "",
    "tags": [],
    "new": [],
    "emotion": "surprised",
    "lemmas": [
     [
-     "thé",
-     "thé",
+     "Samedi",
+     "samedi",
      ""
     ],
     [
-     "minuit",
-     "minuit",
+     "Pourquoi",
+     "pourquoi",
      ""
     ]
    ],
    "morph_tags": [
     [
-     "Un",
-     "un",
-     "DET",
-     "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
-    ],
-    [
-     "thé",
-     "thé",
-     "NOUN",
-     "Gender=Masc|Number=Sing"
-    ],
-    [
-     "minuit",
-     "minuit",
+     "Samedi",
+     "samedi",
      "NOUN",
      "Gender=Masc|Number=Sing"
     ]
@@ -1236,32 +1209,38 @@
   {
    "num": 14,
    "speaker": "A",
-   "fr": "J'ai que ça. C'est oui ou c'est non ?",
-   "rd": "줴 끄 싸. 쎄 위 우 쎄 농?",
-   "ko": "그것밖에 없어. 올 거야, 말 거야?",
+   "fr": "On se revoit ? C'est oui ou c'est non ?",
+   "rd": "옹 쓰 르부아? 쎄 위 우 쎄 농?",
+   "ko": "또 만날까? 좋아, 싫어?",
    "note": "",
    "tags": [],
    "new": [],
    "emotion": "flustered",
-   "lemmas": [],
+   "lemmas": [
+    [
+     "revoit",
+     "revoir",
+     ""
+    ]
+   ],
    "morph_tags": [
     [
-     "J'",
-     "je",
+     "On",
+     "on",
      "PRON",
-     "Number=Sing|Person=1"
+     "Number=Sing|Person=3"
     ],
     [
-     "ai",
-     "avoir",
+     "se",
+     "se",
+     "PRON",
+     "Person=3|Reflex=Yes"
+    ],
+    [
+     "revoit",
+     "revoir",
      "VERB",
-     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
-    ],
-    [
-     "ça",
-     "cela",
-     "PRON",
-     "Gender=Masc|Number=Sing|Person=3|PronType=Dem"
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
     ],
     [
      "C'",
@@ -1300,7 +1279,7 @@
    "speaker": "B",
    "fr": "C'est oui. Mais cette fois, note le code.",
    "rd": "쎄 위. 메 쎄뜨 푸아, 노뜨 르 꼬드.",
-   "ko": "갈게. 근데 이번엔 비밀번호 적어 둬.",
+   "ko": "좋아. 근데 이번엔 비밀번호 적어 둬.",
    "note": "",
    "tags": [],
    "new": [],

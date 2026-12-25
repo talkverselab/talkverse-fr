@@ -10,7 +10,10 @@
  "speakers": {
   "A": "{name}",
   "C": "Florence"
- }, "cast": {"C": "woman_m"},
+ },
+ "cast": {
+  "C": "woman_m"
+ },
  "register": "polite",
  "expressions": [
   "Je peux vous aider",
@@ -316,9 +319,9 @@
   {
    "num": 5,
    "speaker": "C",
-   "fr": "Ah, pardon ! Alors plutôt ces fleurs blanches. Elles tiennent deux semaines.",
-   "rd": "아, 빠르동! 알로르 쁠뤼또 쎄 플뢰르 블랑슈. 엘 띠엔 되 쓰멘.",
-   "ko": "아, 죄송해요! 그럼 이 흰 꽃이 낫겠네요. 이 주일은 가요.",
+   "fr": "Ah, pardon ! Alors plutôt ces fleurs-là. Elles tiennent deux semaines.",
+   "rd": "아, 빠르동! 알로르 쁠뤼또 쎄 플뢰르 라. 엘 띠엔 되 쓰멘.",
+   "ko": "아, 죄송해요! 그럼 이 꽃이 낫겠네요. 이 주일은 가요.",
    "note": "",
    "tags": [],
    "new": [],
@@ -345,8 +348,8 @@
      ""
     ],
     [
-     "blanches",
-     "blanc",
+     "-là",
+     "-là",
      ""
     ],
     [
@@ -377,12 +380,6 @@
      "fleurs",
      "fleur",
      "NOUN",
-     "Gender=Fem|Number=Plur"
-    ],
-    [
-     "blanches",
-     "blanc",
-     "ADJ",
      "Gender=Fem|Number=Plur"
     ],
     [

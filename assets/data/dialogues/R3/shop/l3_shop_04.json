@@ -15,7 +15,7 @@
  "expressions": [
   "ça me va",
   "Rien de grave",
-  "C'est foutu",
+  "C'est fichu",
   "mourir de honte",
   "Trop tard",
   "La preuve"
@@ -32,7 +32,7 @@
    "ko": "별일 아니야 — 상대가 걱정할 때 달래는 말"
   },
   {
-   "fr": "C'est foutu",
+   "fr": "C'est fichu",
    "turn": 10,
    "ko": "망했다, 이제 끝났다(친한 사이에서)"
   },
@@ -795,8 +795,8 @@
   {
    "num": 10,
    "speaker": "A",
-   "fr": "C'est foutu, je vais mourir de honte. Par pitié, va enlever mon nom.",
-   "rd": "쎄 푸뛰, 쥬 베 무리르 드 옹뜨. 빠르 삐띠에, 바 앙르베 몽 농.",
+   "fr": "C'est fichu, je vais mourir de honte. Par pitié, va enlever mon nom.",
+   "rd": "쎄 피쉬, 쥬 베 무리르 드 옹뜨. 빠르 삐띠에, 바 앙르베 몽 농.",
    "ko": "망했다, 창피해서 죽을 거야. 제발 가서 내 이름 좀 지워.",
    "note": "",
    "tags": [],
@@ -804,8 +804,8 @@
    "emotion": "worried",
    "lemmas": [
     [
-     "foutu",
-     "foutu",
+     "fichu",
+     "fichu",
      ""
     ],
     [
@@ -853,10 +853,10 @@
      "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
     ],
     [
-     "foutu",
-     "foutu",
-     "ADJ",
-     "Gender=Fem|Number=Sing"
+     "fichu",
+     "fichu",
+     "VERB",
+     "Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass"
     ],
     [
      "je",
@@ -1353,7 +1353,7 @@
    "speaker": "A",
    "fr": "Bon. Une chanson, une seule. Et c'est toi qui paies les verres.",
    "rd": "봉. 윈 샹쏭, 윈 쐴. 에 쎄 뚜아 끼 뻬 레 베르.",
-   "ko": "좋아. 한 곡, 딱 한 곡만이야. 그리고 술값은 네가 내.",
+   "ko": "좋아. 한 곡, 딱 한 곡만이야. 그리고 음료값은 네가 내.",
    "note": "",
    "tags": [],
    "new": [],

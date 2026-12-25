@@ -3,10 +3,10 @@
  "region": "R3",
  "island": "love",
  "kind": "shadow",
- "title": "와인을 잘 아는 척하던 두 사람이 첫 데이트에서 서로 들통난다",
- "emoji": "💘",
- "scene": "와인 바",
- "where": "와인 바",
+ "title": "차를 잘 아는 척하던 두 사람이 첫 데이트에서 서로 들통난다",
+ "emoji": "🍵",
+ "scene": "카페",
+ "where": "카페",
  "speakers": {
   "A": "{name}",
   "B": "Camille"
@@ -56,9 +56,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "fr": "Alors, ce vin, t'en penses quoi ?",
-   "rd": "알로르, 쓰 뱅, 땅 빵쓰 꾸아?",
-   "ko": "자, 이 와인 어떤 것 같아?",
+   "fr": "Alors, ce thé, t'en penses quoi ?",
+   "rd": "알로르, 쓰 떼, 땅 빵쓰 꾸아?",
+   "ko": "자, 이 차 어떤 것 같아?",
    "note": "",
    "tags": [],
    "new": [],
@@ -70,11 +70,6 @@
      ""
     ],
     [
-     "vin",
-     "vin",
-     ""
-    ],
-    [
      "penses",
      "pense",
      ""
@@ -82,16 +77,10 @@
    ],
    "morph_tags": [
     [
-     "ce",
-     "ce",
-     "DET",
-     "Gender=Masc|Number=Sing|PronType=Dem"
-    ],
-    [
-     "vin",
-     "vin",
-     "NOUN",
-     "Gender=Masc|Number=Sing"
+     "thé",
+     "thé",
+     "PRON",
+     "PronType=Rel"
     ],
     [
      "t'",
@@ -220,9 +209,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "fr": "C'est exact. Moi, je le trouve un peu vert, mais excellent quand même.",
-   "rd": "쎄 떼그작뜨. 무아, 쥬 르 트루브 앵 쁘 베르, 메 엑쎌랑 깡 멤.",
-   "ko": "맞아. 난 좀 덜 익은 느낌인데, 그래도 훌륭해.",
+   "fr": "C'est exact. Moi, je le trouve un peu jeune, mais excellent quand même.",
+   "rd": "쎄 떼그작트. 무아, 쥬 르 트루브 앙 쁘 죈, 메 엑쎌랑 깡 멤.",
+   "ko": "맞아. 난 좀 어린 느낌인데, 그래도 훌륭해.",
    "note": "",
    "tags": [],
    "new": [],
@@ -241,6 +230,11 @@
     [
      "peu",
      "peu",
+     ""
+    ],
+    [
+     "jeune",
+     "jeune",
      ""
     ],
     [
@@ -301,15 +295,21 @@
      "un",
      "DET",
      "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
+    ],
+    [
+     "jeune",
+     "jeune",
+     "ADJ",
+     "Number=Sing"
     ]
    ]
   },
   {
    "num": 4,
    "speaker": "A",
-   "fr": "Un peu vert, oui. Exactement.",
-   "rd": "앵 쁘 베르, 위. 에그작뜨망.",
-   "ko": "좀 덜 익었지, 응. 정확해.",
+   "fr": "Un peu jeune, oui. Exactement.",
+   "rd": "앙 쁘 죈, 위. 에그작뜨망.",
+   "ko": "좀 어리지, 응. 정확해.",
    "note": "",
    "tags": [],
    "new": [],
@@ -321,8 +321,8 @@
      ""
     ],
     [
-     "vert",
-     "vert",
+     "jeune",
+     "jeune",
      ""
     ],
     [
@@ -339,10 +339,10 @@
      "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
     ],
     [
-     "vert",
-     "vert",
-     "NOUN",
-     "Gender=Masc|Number=Sing"
+     "jeune",
+     "jeune",
+     "ADJ",
+     "Number=Sing"
     ],
     [
      "oui",
@@ -355,17 +355,17 @@
   {
    "num": 5,
    "speaker": "B",
-   "fr": "{name}, c'est du blanc.",
-   "rd": "{name}, 쎄 뒤 블랑.",
-   "ko": "{name}, 이거 화이트 와인이야.",
-   "note": "",
+   "fr": "{name}, c'est de la menthe.",
+   "rd": "{name}, 쎄 드 라 망뜨.",
+   "ko": "{name}, 이거 민트차야.",
+   "note": "menthe = 민트",
    "tags": [],
    "new": [],
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "blanc",
-     "blanc",
+     "menthe",
+     "menthe",
      ""
     ]
    ],
@@ -379,23 +379,29 @@
     [
      "est",
      "être",
-     "AUX",
+     "VERB",
      "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
     ],
     [
-     "blanc",
-     "blanc",
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "menthe",
+     "menthe",
      "NOUN",
-     "Gender=Masc|Number=Sing"
+     "Gender=Fem|Number=Sing"
     ]
    ]
   },
   {
    "num": 6,
    "speaker": "A",
-   "fr": "Je sais bien que c'est du blanc ! Les fruits rouges, c'était une image.",
-   "rd": "쥬 쎄 비앵 끄 쎄 뒤 블랑! 레 프뤼 루쥬, 쎄떼 뛴 이마쥬.",
-   "ko": "화이트인 거 나도 알아! 붉은 과일은 비유였어.",
+   "fr": "Je sais bien que c'est de la menthe ! Les fruits rouges, c'était une image.",
+   "rd": "쥬 쎄 비앵 끄 쎄 드 라 망뜨! 레 프뤼 루쥬, 쎄떼 윈 이마쥬.",
+   "ko": "민트인 거 나도 알아! 붉은 과일은 비유였어.",
    "note": "",
    "tags": [],
    "new": [],
@@ -412,8 +418,8 @@
      ""
     ],
     [
-     "blanc",
-     "blanc",
+     "menthe",
+     "menthe",
      ""
     ],
     [
@@ -454,14 +460,20 @@
     [
      "est",
      "être",
-     "AUX",
+     "VERB",
      "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
     ],
     [
-     "blanc",
-     "blanc",
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "menthe",
+     "menthe",
      "NOUN",
-     "Gender=Masc|Number=Sing"
+     "Gender=Fem|Number=Sing"
     ],
     [
      "Les",
@@ -510,9 +522,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "fr": "Et ta manière de tenir le verre ? On dirait qu'il va t'attaquer.",
-   "rd": "에 따 마니에르 드 뜨니르 르 베르? 옹 디레 낄 바 따따께.",
-   "ko": "그리고 잔 잡는 그 방식은 뭐야? 잔이 널 공격하기라도 할 것 같네.",
+   "fr": "Et ta manière de tenir la tasse ? On dirait qu'elle va t'attaquer.",
+   "rd": "에 따 마니에르 드 뜨니르 라 따쓰? 옹 디레 껠 바 따따께.",
+   "ko": "그리고 찻잔 잡는 그 방식은 뭐야? 찻잔이 널 공격하기라도 할 것 같네.",
    "note": "",
    "tags": [],
    "new": [],
@@ -529,8 +541,8 @@
      ""
     ],
     [
-     "verre",
-     "verre",
+     "tasse",
+     "tasse",
      ""
     ],
     [
@@ -569,16 +581,16 @@
      "VerbForm=Inf"
     ],
     [
-     "le",
+     "la",
      "le",
      "DET",
-     "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
     ],
     [
-     "verre",
-     "verre",
+     "tasse",
+     "tasse",
      "NOUN",
-     "Gender=Masc|Number=Sing"
+     "Gender=Fem|Number=Sing"
     ],
     [
      "On",
@@ -593,10 +605,10 @@
      "Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin"
     ],
     [
-     "il",
-     "il",
+     "elle",
+     "lui",
      "PRON",
-     "Gender=Masc|Number=Sing|Person=3"
+     "Gender=Fem|Number=Sing|Person=3"
     ],
     [
      "va",
@@ -608,7 +620,7 @@
      "t'",
      "te",
      "PRON",
-     "Number=Sing|Person=3"
+     "Number=Sing|Person=1|Reflex=Yes"
     ],
     [
      "attaquer",
@@ -623,7 +635,7 @@
    "speaker": "A",
    "fr": "Bon, ça va. J'y connais rien. J'ai lu trois lignes sur mon téléphone avant de venir.",
    "rd": "봉, 싸 바. 지 꼬네 리앵. 줴 뤼 트루아 리뉴 쒸르 몽 뗄레폰 아방 드 브니르.",
-   "ko": "그래, 알았어. 나 와인 하나도 몰라. 오기 전에 휴대폰으로 세 줄 읽은 게 다야.",
+   "ko": "그래, 알았어. 나 차 하나도 몰라. 오기 전에 휴대폰으로 세 줄 읽은 게 다야.",
    "note": "",
    "tags": [],
    "new": [],
@@ -751,9 +763,9 @@
   {
    "num": 10,
    "speaker": "A",
-   "fr": "T'as dit que t'adorais le vin ! Je voulais pas avoir l'air bête.",
-   "rd": "따 디 끄 따도레 르 뱅! 쥬 불레 빠 아부아르 레르 베뜨.",
-   "ko": "네가 와인 엄청 좋아한다며! 바보 같아 보이기 싫었단 말이야.",
+   "fr": "T'as dit que t'adorais le thé ! Je voulais pas avoir l'air bête.",
+   "rd": "따 디 끄 따도레 르 떼! 쥬 불레 빠 자부아르 레르 베뜨.",
+   "ko": "네가 차 엄청 좋아한다며! 바보 같아 보이기 싫었단 말이야.",
    "note": "",
    "tags": [],
    "new": [],
@@ -770,8 +782,8 @@
      ""
     ],
     [
-     "vin",
-     "vin",
+     "thé",
+     "thé",
      ""
     ],
     [
@@ -833,10 +845,10 @@
      "Definite=Def|Gender=Masc|Number=Sing|PronType=Art"
     ],
     [
-     "vin",
-     "vin",
-     "NOUN",
-     "Gender=Masc|Number=Sing"
+     "thé",
+     "ther",
+     "VERB",
+     "Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part"
     ],
     [
      "Je",
@@ -984,9 +996,9 @@
   {
    "num": 12,
    "speaker": "A",
-   "fr": "Mais alors… « un peu vert », ça veut dire quoi ?",
-   "rd": "메 잘로르… \"앵 쁘 베르\", 싸 브 디르 꾸아?",
-   "ko": "그럼… \"좀 덜 익었다\"는 건 무슨 뜻이야?",
+   "fr": "Mais alors… « un peu jeune », ça veut dire quoi ?",
+   "rd": "메 알로르… 앙 쁘 죈, 싸 부 디르 꾸아?",
+   "ko": "그럼… \"좀 어리다\"는 건 무슨 뜻이야?",
    "note": "",
    "tags": [],
    "new": [],
@@ -1003,8 +1015,8 @@
      ""
     ],
     [
-     "vert",
-     "vert",
+     "jeune",
+     "jeune",
      ""
     ],
     [
@@ -1026,10 +1038,10 @@
      "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
     ],
     [
-     "vert",
-     "vert",
+     "jeune",
+     "jeune",
      "ADJ",
-     "Gender=Masc|Number=Sing"
+     "Number=Sing"
     ],
     [
      "ça",
@@ -1199,9 +1211,9 @@
   {
    "num": 15,
    "speaker": "B",
-   "fr": "Un sacré rendez-vous, ouais. Bon, on prend quoi, maintenant ? Moi, j'ai rêvé d'un thé toute la soirée.",
-   "rd": "앵 싸크레 랑데부, 웨. 봉, 옹 프랑 꾸아, 맹뜨낭? 무아, 줴 레베 댕 떼 뚜뜨 라 쑤아레.",
-   "ko": "대단한 데이트네, 진짜. 자, 이제 뭐 마실까? 난 저녁 내내 차 한 잔이 간절했어.",
+   "fr": "Un sacré rendez-vous, ouais. Bon, on prend quoi, maintenant ? Moi, j'ai rêvé d'un jus d'orange toute la soirée.",
+   "rd": "앙 싸크레 랑데부, 웨. 봉, 옹 프랑 꾸아, 맹뜨낭? 무아, 줴 레베 댕 쥐 도랑쥬 뚜뜨 라 쑤아레.",
+   "ko": "대단한 데이트네, 진짜. 자, 이제 뭐 마실까? 난 저녁 내내 오렌지 주스가 간절했어.",
    "note": "",
    "tags": [],
    "new": [],
@@ -1248,8 +1260,13 @@
      ""
     ],
     [
-     "thé",
-     "thé",
+     "jus",
+     "jus",
+     ""
+    ],
+    [
+     "orange",
+     "orange",
      ""
     ],
     [
@@ -1331,8 +1348,14 @@
      "Definite=Ind|Gender=Masc|Number=Sing|PronType=Art"
     ],
     [
-     "thé",
-     "thé",
+     "jus",
+     "jus",
+     "NOUN",
+     "Gender=Masc|Number=Sing"
+    ],
+    [
+     "orange",
+     "orange",
      "NOUN",
      "Gender=Masc|Number=Sing"
     ],

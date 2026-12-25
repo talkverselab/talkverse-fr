@@ -18,7 +18,7 @@ class WordEntry {
 /// 12+ 등급 — 퀴즈·카드·레마 칩에 내보내지 않는 비속어(단어장 파일은 한자 프로젝트와 공용이라 여기서 거른다, 출시 심사 점검 2026-11-23).
 /// 2026-12-03 베트남어 기준: 절벽 단어 **목록**에서는 지우지 않고 「제외 — 비속어」로 흐리게 보여 준다([WordService.excluded]). 그 밖은 그대로 뺀다.
 const kHiddenWords = {
-  'putain', 'merde', 'foutre', 'con', 'conne', 'connard', 'connasse', 'cul', 'bordel', 'pute', 'chier', 'salope', 'enculé', 'encule',
+  'putain', 'merde', 'foutre', 'con', 'conne', 'connard', 'connasse', 'cul', 'bordel', 'pute', 'chier', 'salope', 'enculé', 'encule', 'enculer', 'salaud', 'salopard', 'garce',
   'niquer', 'nique', 'bite', 'couille', 'couilles', 'branler', 'pédé', 'enfoiré', 'bâtard', 'emmerder', 'chiant', 'gueule',
 };
 

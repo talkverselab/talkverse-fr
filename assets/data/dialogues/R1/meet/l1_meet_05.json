@@ -10,7 +10,10 @@
  "speakers": {
   "A": "{name}",
   "C": "Léo"
- }, "cast": {"C": "kid"},
+ },
+ "cast": {
+  "C": "kid"
+ },
  "register": "casual",
  "expressions": [
   "tout seul",
@@ -207,22 +210,22 @@
   {
    "num": 4,
    "speaker": "A",
-   "fr": "OK, on va la chercher. Donne-moi la main.",
-   "rd": "오께, 옹 바 라 셰르셰. 돈 무아 라 맹.",
-   "ko": "좋아, 같이 찾으러 가자. 손 줘.",
+   "fr": "OK, on l'attend ici. Donne-moi la main.",
+   "rd": "오케, 옹 라땅 이씨. 돈 무아 라 맹.",
+   "ko": "좋아, 여기서 같이 기다리자. 손 줘.",
    "note": "",
    "tags": [],
    "new": [],
    "emotion": "gentle",
    "lemmas": [
     [
-     "va",
-     "aller",
+     "attend",
+     "attendre",
      ""
     ],
     [
-     "chercher",
-     "chercher",
+     "ici",
+     "ici",
      ""
     ],
     [
@@ -245,22 +248,16 @@
      "Number=Sing|Person=3"
     ],
     [
-     "va",
-     "aller",
-     "VERB",
-     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
-    ],
-    [
-     "la",
+     "l'",
      "le",
      "PRON",
-     "Gender=Fem|Number=Sing|Person=3"
+     "Number=Sing|Person=3"
     ],
     [
-     "chercher",
-     "chercher",
+     "attend",
+     "attendre",
      "VERB",
-     "VerbForm=Inf"
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
     ],
     [
      "-moi",
@@ -387,27 +384,27 @@
   {
    "num": 7,
    "speaker": "C",
-   "fr": "Moi, c'est Léo. Bon, maintenant, je te connais.",
-   "rd": "무아, 쎄 레오. 봉, 맹뜨낭, 쥬 뜨 꼬네.",
-   "ko": "난 레오. 됐어, 이제 아는 사람이야.",
+   "fr": "Moi, c'est Léo. Mais je te donne pas la main !",
+   "rd": "무아, 쎄 레오. 메 쥬 뜨 돈 빠 라 맹!",
+   "ko": "난 레오. 그래도 손은 안 줄 거야!",
    "note": "",
    "tags": [],
    "new": [],
    "emotion": "cheerful",
    "lemmas": [
     [
-     "Bon",
-     "bon",
+     "donne",
+     "donne",
      ""
     ],
     [
-     "maintenant",
-     "maintenant",
+     "pas",
+     "pas",
      ""
     ],
     [
-     "connais",
-     "connaître",
+     "main",
+     "main",
      ""
     ]
    ],
@@ -425,12 +422,6 @@
      "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
     ],
     [
-     "Bon",
-     "bon",
-     "ADJ",
-     "Gender=Masc|Number=Sing"
-    ],
-    [
      "je",
      "je",
      "PRON",
@@ -443,10 +434,22 @@
      "Number=Sing|Person=1|Reflex=Yes"
     ],
     [
-     "connais",
-     "connaître",
+     "donne",
+     "donne",
      "VERB",
-     "Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin"
+     "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"
+    ],
+    [
+     "la",
+     "le",
+     "DET",
+     "Definite=Def|Gender=Fem|Number=Sing|PronType=Art"
+    ],
+    [
+     "main",
+     "main",
+     "NOUN",
+     "Gender=Fem|Number=Sing"
     ]
    ]
   },

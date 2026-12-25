@@ -9,8 +9,8 @@
  "where": "치과 진료실",
  "speakers": {
   "A": "{name}",
-  "C": "Éric"
- }, "cast": {"C": "man_m"},
+  "C": "Carole"
+ }, "cast": {"C": "woman_m"},
  "register": "polite",
  "expressions": [
   "où avez-vous mal ?",

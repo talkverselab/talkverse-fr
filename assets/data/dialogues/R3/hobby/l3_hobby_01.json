@@ -66,7 +66,7 @@
    "lemmas": [
     [
      "rappelle",
-     "rappell",
+     "rappeler",
      ""
     ],
     [
@@ -266,7 +266,7 @@
     ],
     [
      "rends",
-     "rend",
+     "rendre",
      ""
     ],
     [
@@ -448,7 +448,7 @@
    "lemmas": [
     [
      "tombe",
-     "tombe",
+     "tomber",
      ""
     ],
     [
@@ -514,7 +514,7 @@
    "lemmas": [
     [
      "regarde",
-     "regarde",
+     "regarder",
      ""
     ],
     [
@@ -661,12 +661,12 @@
    "lemmas": [
     [
      "Arrête",
-     "arrête",
+     "arrêter",
      ""
     ],
     [
      "cours",
-     "cours",
+     "courir",
      ""
     ],
     [
@@ -686,7 +686,7 @@
     ],
     [
      "bus",
-     "boire",
+     "bus",
      ""
     ],
     [
@@ -791,12 +791,12 @@
    "lemmas": [
     [
      "respire",
-     "respir",
+     "respirer",
      ""
     ],
     [
      "part",
-     "part",
+     "partir",
      ""
     ],
     [
@@ -925,12 +925,12 @@
    "lemmas": [
     [
      "jures",
-     "jure",
+     "jurer",
      ""
     ],
     [
      "abandonnes",
-     "abandonne",
+     "abandonner",
      ""
     ],
     [
@@ -1001,7 +1001,7 @@
    "lemmas": [
     [
      "reste",
-     "reste",
+     "rester",
      ""
     ],
     [
@@ -1115,7 +1115,7 @@
    "lemmas": [
     [
      "attends",
-     "attend",
+     "attendre",
      ""
     ],
     [
@@ -1191,7 +1191,7 @@
     ],
     [
      "paies",
-     "paie",
+     "payer",
      ""
     ]
    ],

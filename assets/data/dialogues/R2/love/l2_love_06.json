@@ -60,7 +60,7 @@
    "lemmas": [
     [
      "pleures",
-     "pleure",
+     "pleurer",
      ""
     ]
    ],
@@ -107,7 +107,7 @@
     ],
     [
      "Reste",
-     "reste",
+     "rester",
      ""
     ],
     [
@@ -511,7 +511,7 @@
    "lemmas": [
     [
      "Quelle",
-     "quell",
+     "quel",
      ""
     ],
     [
@@ -546,11 +546,6 @@
    "new": [],
    "emotion": "tsukkomi",
    "lemmas": [
-    [
-     "-là",
-     "-là",
-     ""
-    ],
     [
      "nom",
      "nom",

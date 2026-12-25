@@ -88,7 +88,7 @@
     ],
     [
      "sort",
-     "sort",
+     "sortir",
      ""
     ],
     [
@@ -156,7 +156,7 @@
     ],
     [
      "cherche",
-     "cherche",
+     "chercher",
      ""
     ]
    ]
@@ -416,7 +416,7 @@
    "lemmas": [
     [
      "Attends",
-     "attend",
+     "attendre",
      ""
     ],
     [
@@ -435,8 +435,8 @@
      ""
     ],
     [
-     "bas",
-     "bas",
+     "là-bas",
+     "là-bas",
      ""
     ]
    ]
@@ -559,7 +559,7 @@
    "lemmas": [
     [
      "mienne",
-     "mienne",
+     "mien",
      ""
     ]
    ]
@@ -790,7 +790,7 @@
     ],
     [
      "ramène",
-     "ramène",
+     "ramener",
      ""
     ]
    ]

@@ -60,7 +60,7 @@
    "lemmas": [
     [
      "joues",
-     "joue",
+     "jouer",
      ""
     ],
     [
@@ -70,7 +70,7 @@
     ],
     [
      "manque",
-     "manque",
+     "manquer",
      ""
     ]
    ],
@@ -218,7 +218,7 @@
     ],
     [
      "donne",
-     "donne",
+     "donner",
      ""
     ],
     [
@@ -393,7 +393,7 @@
    "lemmas": [
     [
      "gardes",
-     "garde",
+     "garder",
      ""
     ],
     [
@@ -403,7 +403,7 @@
     ],
     [
      "attends",
-     "attend",
+     "attendre",
      ""
     ],
     [
@@ -464,7 +464,7 @@
    "lemmas": [
     [
      "Attends",
-     "attend",
+     "attendre",
      ""
     ],
     [
@@ -548,7 +548,7 @@
     ],
     [
      "joue",
-     "joue",
+     "jouer",
      ""
     ]
    ],

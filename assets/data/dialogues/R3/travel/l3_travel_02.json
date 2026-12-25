@@ -325,7 +325,7 @@
     ],
     [
      "Essaie",
-     "essaie",
+     "essayer",
      ""
     ],
     [
@@ -335,7 +335,7 @@
     ],
     [
      "Respire",
-     "respir",
+     "respirer",
      ""
     ]
    ],
@@ -405,7 +405,7 @@
     ],
     [
      "tombe",
-     "tombe",
+     "tomber",
      ""
     ]
    ],
@@ -594,7 +594,7 @@
     ],
     [
      "ta",
-     "ta",
+     "ton",
      ""
     ],
     [
@@ -648,7 +648,7 @@
    "lemmas": [
     [
      "Ferme",
-     "ferme",
+     "fermer",
      ""
     ],
     [
@@ -986,7 +986,7 @@
     ],
     [
      "bouge",
-     "bouge",
+     "bouger",
      ""
     ],
     [
@@ -1053,7 +1053,7 @@
    "lemmas": [
     [
      "seconde",
-     "second",
+     "seconde",
      ""
     ],
     [
@@ -1161,7 +1161,7 @@
     ],
     [
      "froide",
-     "froide",
+     "froid",
      ""
     ]
    ],

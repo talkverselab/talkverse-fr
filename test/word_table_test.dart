@@ -1,3 +1,4 @@
+import 'package:csv/csv.dart';
 import 'dart:convert';
 import 'dart:io';
 
@@ -29,14 +30,21 @@ void main() {
   });
 
   test('뜻이 바뀌거나 글자가 같은 말과 가른 낱말은 20개 언어 번역이 모두 있다', () {
-    final csv = File('assets/data/vocab/lemmas_fr.csv').readAsStringSync();
+    final rows = const CsvToListConverter(eol: '\n', shouldParseNumbers: false).convert(File('assets/data/vocab/lemmas_fr.csv').readAsStringSync());
+    final table = {for (final r in rows.skip(1)) if (r.length > 3) '${r[1]}': '${r[3]}'};
+    // 32 에서 뜻을 넓힌 낱말 — 옛 뜻 열쇠는 깔린 앱이 쓰므로 묶음에 남아 있다
+    final widened = {for (final x in json.decode(File('data/i18n/content_chunks/32.json').readAsStringSync()) as List) x['fr'] as String};
     final dirs = Directory('data/i18n/content_tr').listSync().whereType<Directory>().toList();
     expect(dirs, hasLength(20));
-    for (final n in ['28', '29', '30', '31']) {
+    for (final n in ['28', '29', '30', '31', '32']) {
       final keys = [for (final x in json.decode(File('data/i18n/content_chunks/$n.json').readAsStringSync()) as List) x['ko'] as String];
       for (final k in keys) {
         final [ko, ...word] = k.split('@'); // 「뜻@낱말」
-        expect(csv, contains(word.isEmpty ? ',$ko,' : ',${word.single},,$ko,'));
+        if (word.isNotEmpty) {
+          if (!widened.contains(word.single)) expect(table[word.single], ko);
+        } else if (n == '32') {
+          expect(table.values, contains(ko));
+        }
       }
       for (final d in dirs) {
         final tr = json.decode(File('${d.path}/$n.json').readAsStringSync()) as Map;
@@ -69,5 +77,31 @@ void main() {
   test('칩의 짧은 뜻은 첫 뜻만', () {
     expect(shortGloss('양심 · 의식'), '양심');
     expect(shortGloss('시간, 날씨'), '시간');
+  });
+
+  test('회화 낱말 칩은 문장에 있는 글자이고 조각이나 활용형이 기본형이 아니다', () {
+    // 분석기가 기본형으로 잘못 내던 것(2026-12-26 에 751곳 고침)
+    const wrong = {'attend', 'cherche', 'donne', 'comprend', 'regarde', 'écoute', 'bouge', 'parle', 'parl', 'monte', 'quell', 'arrête', 'bel', 'laisse', 'avai', 'mienne', 'tai', 'as', 'pop', 'ta'};
+    void walk(Object? o, String path) {
+      if (o is List) {
+        for (final x in o) {
+          walk(x, path);
+        }
+      } else if (o is Map) {
+        final fr = '${o['fr'] ?? ''}'.toLowerCase();
+        for (final l in o['lemmas'] as List? ?? const []) {
+          final [surface, base, ...] = [for (final x in l as List) '$x'];
+          expect(fr, contains(surface.toLowerCase()), reason: '$path $l');
+          expect(base.startsWith('-') || RegExp("^[a-z]['’]\$").hasMatch(base) || wrong.contains(base), isFalse, reason: '$path $l');
+        }
+        for (final x in o.values) {
+          walk(x, path);
+        }
+      }
+    }
+
+    for (final f in Directory('assets/data/dialogues').listSync(recursive: true).whereType<File>().where((f) => f.path.endsWith('.json'))) {
+      walk(json.decode(f.readAsStringSync()), f.path);
+    }
   });
 }

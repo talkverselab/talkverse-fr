@@ -119,7 +119,7 @@
    "lemmas": [
     [
      "appelles",
-     "appelle",
+     "appeler",
      ""
     ]
    ],
@@ -157,7 +157,7 @@
    "lemmas": [
     [
      "attends",
-     "attend",
+     "attendre",
      ""
     ]
    ],
@@ -189,7 +189,7 @@
    "lemmas": [
     [
      "attends",
-     "attend",
+     "attendre",
      ""
     ],
     [
@@ -343,12 +343,7 @@
    "emotion": "gentle",
    "lemmas": [
     [
-     "Peut",
-     "pouvoir",
-     ""
-    ],
-    [
-     "peut-être",
+     "Peut-être",
      "peut-être",
      ""
     ],
@@ -439,7 +434,7 @@
     ],
     [
      "reste",
-     "reste",
+     "rester",
      ""
     ],
     [
@@ -505,7 +500,7 @@
     ],
     [
      "Attends",
-     "attend",
+     "attendre",
      ""
     ],
     [

@@ -45,6 +45,8 @@ for fpath in files:
     for ep in eps:
         for t in ep.get('turns', []):
             text = t.get('fr') or t.get('tl') or t.get('es') or ''
+            # 이미 있는 칩은 사람이 고친 것(2026-12-26, 751곳)이라 문장에 그대로 맞으면 다시 만들지 않는다
+            if t.get('lemmas') and all(l[0].lower() in text.lower() for l in t['lemmas']): continue
             doc = nlp(VAR.sub(' ', text))
             out = []; seen = set()
             for tok in doc:

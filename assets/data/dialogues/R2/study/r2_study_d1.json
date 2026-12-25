@@ -155,7 +155,7 @@
    "lemmas": [
     [
      "marche",
-     "marche",
+     "marcher",
      ""
     ],
     [
@@ -245,7 +245,7 @@
     ],
     [
      "montres",
-     "montre",
+     "montrer",
      ""
     ],
     [
@@ -350,7 +350,7 @@
    "lemmas": [
     [
      "fait",
-     "faire",
+     "fait",
      ""
     ],
     [
@@ -812,12 +812,12 @@
    "lemmas": [
     [
      "marche",
-     "marche",
+     "marcher",
      ""
     ],
     [
      "garde-les",
-     "garde-le",
+     "garder",
      ""
     ]
    ]

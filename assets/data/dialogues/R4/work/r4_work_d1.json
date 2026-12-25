@@ -230,7 +230,7 @@
     ],
     [
      "imprime",
-     "imprim",
+     "imprimer",
      ""
     ]
    ]
@@ -276,12 +276,12 @@
    "lemmas": [
     [
      "Attends",
-     "attend",
+     "attendre",
      ""
     ],
     [
      "faut",
-     "faut",
+     "falloir",
      ""
     ],
     [
@@ -529,7 +529,7 @@
     ],
     [
      "débranche",
-     "débranche",
+     "débrancher",
      ""
     ]
    ]
@@ -726,7 +726,7 @@
    "lemmas": [
     [
      "avais",
-     "avai",
+     "avoir",
      ""
     ],
     [
@@ -851,7 +851,7 @@
     ],
     [
      "voie",
-     "voie",
+     "voir",
      ""
     ]
    ]
@@ -968,7 +968,7 @@
     ],
     [
      "reparle",
-     "reparle",
+     "reparler",
      ""
     ]
    ]

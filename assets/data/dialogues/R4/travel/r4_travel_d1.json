@@ -81,7 +81,7 @@
    "lemmas": [
     [
      "bienvenue",
-     "bienvenu",
+     "bienvenue",
      ""
     ],
     [
@@ -311,7 +311,7 @@
    "lemmas": [
     [
      "monte",
-     "monte",
+     "monter",
      ""
     ]
    ]
@@ -536,7 +536,7 @@
     ],
     [
      "lises",
-     "lise",
+     "lire",
      ""
     ],
     [
@@ -613,7 +613,7 @@
     ],
     [
      "madame",
-     "monsieur",
+     "madame",
      ""
     ],
     [
@@ -707,7 +707,7 @@
     ],
     [
      "reste",
-     "reste",
+     "rester",
      ""
     ],
     [
@@ -802,7 +802,7 @@
     ],
     [
      "marche",
-     "marche",
+     "marcher",
      ""
     ],
     [
@@ -955,7 +955,7 @@
    "lemmas": [
     [
      "avais",
-     "avai",
+     "avoir",
      ""
     ],
     [
@@ -1015,7 +1015,7 @@
    "lemmas": [
     [
      "monte",
-     "monte",
+     "monter",
      ""
     ],
     [
@@ -1085,12 +1085,12 @@
     ],
     [
      "prochaine",
-     "prochaine",
+     "prochain",
      ""
     ],
     [
      "vérifies",
-     "vérifie",
+     "vérifier",
      ""
     ]
    ]

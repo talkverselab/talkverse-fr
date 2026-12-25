@@ -54,7 +54,7 @@
    "lemmas": [
     [
      "Attends",
-     "attend",
+     "attendre",
      ""
     ]
    ],
@@ -226,11 +226,6 @@
      "connais",
      "connaître",
      ""
-    ],
-    [
-     "Théo",
-     "théo",
-     ""
     ]
    ],
    "morph_tags": [
@@ -285,12 +280,12 @@
    "lemmas": [
     [
      "Désolée",
-     "désolée",
+     "désolé",
      ""
     ],
     [
      "cherche",
-     "cherche",
+     "chercher",
      ""
     ],
     [
@@ -492,7 +487,7 @@
     ],
     [
      "cherches",
-     "cherche",
+     "chercher",
      ""
     ],
     [

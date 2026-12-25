@@ -65,12 +65,12 @@
     ],
     [
      "aide",
-     "aide",
+     "aider",
      ""
     ],
     [
      "cherche",
-     "cherche",
+     "chercher",
      ""
     ],
     [
@@ -230,12 +230,12 @@
    "lemmas": [
     [
      "raconte",
-     "racont",
+     "raconter",
      ""
     ],
     [
      "promis",
-     "promis",
+     "promettre",
      ""
     ]
    ],
@@ -284,7 +284,7 @@
     ],
     [
      "préfères",
-     "préfère",
+     "préférer",
      ""
     ],
     [
@@ -539,7 +539,7 @@
    "lemmas": [
     [
      "mens",
-     "men",
+     "mentir",
      ""
     ],
     [
@@ -706,7 +706,7 @@
     ],
     [
      "promis",
-     "promis",
+     "promettre",
      ""
     ]
    ],

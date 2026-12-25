@@ -185,7 +185,7 @@ class Achieve {
     // 절벽 단어 — 퀴즈에서 맞힌 낱말(제외 낱말은 분모에 없다)
     await WordService.instance.ensureLoaded();
     final cliffAll = {for (final w in WordService.instance.all) if (w.rank >= 1 && w.rank <= kLearnEnd) w.word}; // 학습 범위(L0~L4 1,238위)까지 — 2026-12-10
-    final cliffWords = (await marks('cliff_word')).intersection(cliffAll).length;
+    final cliffWords = (await marks('cliff_word')).map(currentWord).toSet().intersection(cliffAll).length;
 
     // 앱 DB — 문장 말하기(한 번이라도 통과한 문장) · 문장 카드(외운 문장) · 동사 활용(아는 동사)
     final (turnsAll, turnsLearned, turnIds, verbsAll, verbsKnown) = await _safe(() => dbReader(), (0, 0, const <int>[], 0, 0));

@@ -10,13 +10,14 @@ import 'package:french_universe/services/word_service.dart';
 /// 비속어는 단어 카드·목록·퀴즈 어디에도 나오지 않는다(사용자 결정 2026-12-26, 12세 기준).
 const _banned = [
   'putain', 'merde', 'foutre', 'foutu', 'con', 'connerie', 'connard', 'bordel', 'pute', 'chier', //
-  'salaud', 'salope', 'salopard', 'saloperie', 'enfoiré', 'enculer', 'bite', 'déconner', 'garce', 'bâtard',
+  'salaud', 'salope', 'salopard', 'saloperie', 'enfoiré', 'enculer', 'bite', 'déconner', 'garce', 'bâtard', //
+  'pisser', 'crétin', 'abruti', 'débile', 'taré', 'imbécile',
 ];
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('정한 20개는 단어장·레마 찾기에 없고 보통 뜻이 있는 말은 남는다', () async {
+  test('정한 낱말은 단어장·레마 찾기에 없고 보통 뜻이 있는 말은 남는다', () async {
     final w = WordService.instance;
     await w.ensureLoaded();
     final words = w.all.map((e) => e.word).toSet();
@@ -51,7 +52,7 @@ void main() {
     addTearDown(t.view.reset);
     await t.pumpWidget(const MaterialApp(home: AboutScreen()));
     await t.pump();
-    for (final n in [39, 158, 511, 211, 304, 757]) {
+    for (final n in [39, 158, 511, 211, 303, 752]) {
       expect(find.text('$n어'), findsOneWidget, reason: '$n');
     }
   });

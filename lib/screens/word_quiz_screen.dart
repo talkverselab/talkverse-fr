@@ -8,6 +8,7 @@ import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/tts_service.dart';
+import '../services/word_service.dart' show currentWord;
 
 /// 단어 퀴즈 복습 — 일본어앱 빌드 110 「외국어 단어 퀴즈」를 프랑스어 절벽 단어용으로(2026-11-18).
 /// 두 꼴 — 표기(악센트·겹자음을 바르게 쓴 것 고르기)와 뜻 고르기, 보기 1~4, 10문제. 틀린 단어는 다음 복습에 먼저.
@@ -73,7 +74,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
 
   Future<void> _build() async {
     final p = await Prefs.getInstance();
-    final wrong = (p.getStringList(_kWrong) ?? const []).toSet();
+    final wrong = (p.getStringList(_kWrong) ?? const <String>[]).map(currentWord).toSet();
     final uniq = <String, GQWord>{for (final w in widget.words) w.ja: w}.values.toList()..shuffle(_rnd);
     uniq.sort((a, b) => (wrong.contains(b.ja) ? 1 : 0) - (wrong.contains(a.ja) ? 1 : 0));
     final picked = uniq.take(kWordQuizSize).toList()..shuffle(_rnd);
@@ -94,7 +95,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
 
   Future<void> _record(String ja, bool ok) async {
     final p = await Prefs.getInstance();
-    final s = (p.getStringList(_kWrong) ?? const []).toSet();
+    final s = (p.getStringList(_kWrong) ?? const <String>[]).map(currentWord).toSet();
     ok ? s.remove(ja) : s.add(ja);
     await p.setStringList(_kWrong, s.toList());
     if (ok) widget.onRight?.call(ja);

@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 import '../core/prefs.dart';
+import 'word_service.dart' show currentWord;
 
 /// 외우기 모드: 전체 보기 / 프랑스어·독음 가림 / 뜻 가림.
 enum StudyMode { all, hideTx, hideKo }
@@ -15,7 +16,7 @@ class MemorizedStore {
   static Future<void> load() async {
     if (_loaded) return;
     final p = await Prefs.getInstance();
-    _set.addAll(p.getStringList(_key) ?? const []);
+    _set.addAll((p.getStringList(_key) ?? const <String>[]).map(currentWord)); // 표기를 고친 낱말도 외운 표시가 남게
     _loaded = true;
     version.value++;
   }

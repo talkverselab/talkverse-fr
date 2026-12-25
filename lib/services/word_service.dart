@@ -18,7 +18,13 @@ const kHiddenWords = {
   'putain', 'merde', 'foutre', 'con', 'conne', 'connard', 'connasse', 'cul', 'bordel', 'pute', 'chier', 'salope', 'enculé', 'encule', 'enculer', 'salaud', 'salopard', 'garce',
   'niquer', 'nique', 'bite', 'couille', 'couilles', 'branler', 'pédé', 'enfoiré', 'bâtard', 'emmerder', 'chiant', 'gueule',
   'foutu', 'connerie', 'saloperie', 'déconner',
+  // 사람을 깎아내리는 말·거친 말(사용자 결정 2026-12-26 「모두 빼기」)
+  'pisser', 'crétin', 'abruti', 'débile', 'taré', 'imbécile',
 };
+
+/// 표기를 고친 낱말(옛 글자 → 새 글자, 2026-12-26). 회화 원고의 레마와 옛 학습 기록은 옛 글자를 쓰므로 읽을 때 새 글자로 잇는다.
+const kRenamedWords = {'oeil': 'œil'};
+String currentWord(String word) => kRenamedWords[word] ?? word;
 
 bool isExcludedWord(String word) => kHiddenWords.contains(word.trim().toLowerCase());
 
@@ -57,7 +63,7 @@ class WordService {
   /// 기본형으로 단어장 항목 찾기 — 문장 레마 칩용. 반환: 기본형 → 단어.
   Future<Map<String, WordEntry>> byLemmas(Iterable<String> bases) async {
     await ensureLoaded();
-    return {for (final b in bases) if (_byWord[b] != null) b: _byWord[b]!};
+    return {for (final b in bases) if (_byWord[currentWord(b)] case final w?) b: w};
   }
 
   /// 가르치는 단어 전부 — 카드·퀴즈·달성률이 쓴다(제외 낱말 없음).

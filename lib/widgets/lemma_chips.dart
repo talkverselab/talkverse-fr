@@ -30,7 +30,7 @@ class LemmaChips extends StatelessWidget {
           children: [
             for (final l in lemmas)
               _Chip(
-                label: l.base,
+                label: found[l.base]?.word ?? l.base, // 표기를 고친 낱말은 새 글자로
                 gloss: found[l.base]?.gloss,
                 compact: compact,
                 onTap: found[l.base] == null ? null : () => showWordSheet(context, found[l.base]!),

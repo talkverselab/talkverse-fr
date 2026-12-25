@@ -226,7 +226,7 @@ rank,word,reading,ko,en,pos,level,picturable
 225,combien,,얼마나,how much,adv,R4,N
 226,sens,,"의미, 감각",sense,n,R4,N
 227,enfin,,마침내,finally,adv,R4,N
-228,souvenir,,기억하다,to remember,v,R4,N
+228,souvenir,,기억하다(재귀) · 추억,to remember; memory,v,R4,N
 229,tant,,그만큼,so much,adv,R4,N
 230,tard,,늦게,late,adv,R4,N
 231,chance,,행운,luck,n,R4,N
@@ -250,7 +250,7 @@ rank,word,reading,ko,en,pos,level,picturable
 249,affaire,,"일, 사건",matter,n,R4,N
 250,compte,,"계좌, 계산",account,n,R4,N
 251,longtemps,,오랫동안,long time,adv,R4,N
-252,oeil,,눈 (몸),eye,n,R4,Y
+252,œil,,눈 (몸),eye,n,R4,Y
 253,fort,,강한,strong,adj,R4,Y
 254,côté,,옆,side,n,R4,N
 255,oublier,,잊다,to forget,v,R4,N
@@ -334,7 +334,7 @@ rank,word,reading,ko,en,pos,level,picturable
 333,con,,바보,idiot,n,R4,N
 334,garde,,"경비, 보호",guard,n,R4,Y
 335,content,,기쁜,glad,adj,R4,Y
-336,asseoir,,앉히다,to sit,v,R4,Y
+336,asseoir,,앉다(재귀) · 앉히다,to sit down; to seat,v,R4,Y
 337,dur,,"딱딱한, 어려운",hard,adj,R4,N
 338,apprendre,,배우다,to learn,v,R4,N
 339,marche,,"걷기, 계단",walk,n,R4,N
@@ -597,7 +597,7 @@ rank,word,reading,ko,en,pos,level,picturable
 596,soirée,,저녁 파티,party,n,R4,Y
 597,complètement,,완전히,completely,adv,R4,N
 598,rejoindre,,합류하다,to join,v,R4,N
-599,dépêcher,,서두르다,to hurry,v,R4,N
+599,dépêcher,,서두르다(재귀),to hurry (reflexive),v,R4,N
 600,mission,,임무,mission,n,R4,N
 601,soldat,,군인,soldier,n,R4,Y
 602,meurtre,,살인,murder,n,R4,N
@@ -729,7 +729,7 @@ rank,word,reading,ko,en,pos,level,picturable
 728,danger,,위험,danger,n,R4,N
 729,machine,,기계,machine,n,R4,Y
 730,coin,,구석,corner,n,R4,Y
-731,travers,,가로질러,across,adv,R4,N
+731,travers,,~을 가로질러(à와 함께),"across, through (with à)",adv,R4,N
 732,gosse,,아이,kid,n,R4,Y
 733,neuf,,아홉(9),nine,num,R4,Y
 734,classe,,교실/학급,class,n,R4,Y
@@ -791,7 +791,7 @@ rank,word,reading,ko,en,pos,level,picturable
 790,rater,,놓치다,to miss,v,R4,N
 791,court,,짧은,short,adj,R4,Y
 792,responsable,,책임 있는,responsible,adj,R4,N
-793,vol,,비행/도둑질,flight,n,R4,N
+793,vol,,비행/도둑질,flight; theft,n,R4,N
 794,cousin,,사촌,cousin,n,R4,Y
 795,blague,,농담,joke,n,R4,N
 796,monstre,,괴물,monster,n,R4,Y
@@ -1271,7 +1271,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1270,posséder,,소유하다,to own,v,R4,N
 1271,déclarer,,선언하다,to declare,v,R4,N
 1272,échapper,,빠져나가다,to escape,v,R4,N
-1273,sergent,,병장,sergeant,n,R4,Y
+1273,sergent,,하사,sergeant,n,R4,Y
 1274,salon,,거실,living room,n,R4,Y
 1275,paquet,,소포,package,n,R4,Y
 1276,malin,,영리한,clever,adj,R4,N
@@ -1511,7 +1511,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1510,site,,장소,site,n,R4,N
 1511,urgence,,응급,emergency,n,R4,N
 1512,barre,,막대,bar,n,R4,Y
-1513,lunette,,안경,glasses,n,R4,Y
+1513,lunette,,안경(주로 복수),glasses (usually plural),n,R4,Y
 1514,particulier,,특별한,particular,adj,R4,N
 1515,communiste,,공산주의자,communist,n,R4,N
 1516,vingt,,스물,twenty,num,R4,N
@@ -1521,7 +1521,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1520,brave,,용감한,brave,adj,R4,N
 1521,goûter,,맛보다,to taste,v,R4,Y
 1522,manteau,,외투,coat,n,R4,Y
-1523,major,,소령,major,n,R4,N
+1523,major,,원사(부사관 최고 계급),major (highest NCO rank),n,R4,N
 1524,chiffre,,숫자,digit,n,R4,Y
 1525,entrée,,입구,entrance,n,R4,Y
 1526,corde,,밧줄,rope,n,R4,Y
@@ -1557,7 +1557,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1556,patte,,발 (동물),paw,n,R4,Y
 1557,amusant,,재미있는,fun,adj,R4,N
 1558,navré,,미안한,sorry,adj,R4,N
-1559,chouette,,올빼미,owl,n,R4,Y
+1559,chouette,,올빼미 · 멋진(입말),owl; great (informal),n,R4,Y
 1560,gâcher,,망치다,to waste,v,R4,N
 1561,dette,,빚,debt,n,R4,N
 1562,peindre,,칠하다,to paint,v,R4,Y
@@ -1714,7 +1714,6 @@ rank,word,reading,ko,en,pos,level,picturable
 1713,sacrifier,,희생하다,to sacrifice,v,R4,N
 1714,ordure,,쓰레기,garbage,n,R4,Y
 1715,mardi,,화요일,Tuesday,n,R4,N
-1716,œil,,눈 (몸),eye,n,R4,Y
 1717,suicider,,자살하다,to kill oneself,v,R4,N
 1718,singe,,원숭이,monkey,n,R4,Y
 1719,occasion,,기회,opportunity,n,R4,N
@@ -1968,7 +1967,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1967,tradition,,전통,tradition,n,R4,N
 1968,volontaire,,자원봉사자,volunteer,n,R4,N
 1969,apprécier,,좋아하다,to appreciate,v,R4,N
-1970,condamné,,사형수,convict,n,R4,N
+1970,condamné,,유죄 판결을 받은 사람,convict,n,R4,N
 1971,barbe,,수염,beard,n,R4,Y
 1972,éliminer,,제거하다,to eliminate,v,R4,N
 1973,piéger,,함정에 빠뜨리다,to trap,v,R4,N

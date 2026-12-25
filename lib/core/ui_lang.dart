@@ -189,7 +189,15 @@ class UiLang {
   }
 
   /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면 학습 자료 쪽 번역을 쓴다.
-  static String trWord(String ko) => code == 'ko' ? ko : (_c[ko] ?? tr(ko));
+  /// [word] = 프랑스어 낱말. 한국어 뜻이 같은 낱말끼리(dire·parler = 말하다) 번역이 다르면 묶음에 「뜻@낱말」 열쇠가 있다(2026-12-26).
+  static String trWord(String ko, [String? word]) => code == 'ko' ? ko : (_c['$ko@$word'] ?? _c[ko] ?? tr(ko));
+
+  /// 시험용 — 낱말 번역 묶음을 바로 넣는다.
+  @visibleForTesting
+  static void setWordsForTest(String lang, Map<String, String> words) {
+    code = lang;
+    _c = words;
+  }
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {

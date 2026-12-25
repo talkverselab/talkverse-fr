@@ -37,6 +37,10 @@ def main():
         s, t, c, empty, han, ph = {}, [], {}, 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
+                if '@' in ko:
+                    # 「뜻@낱말」 — 한국어 뜻이 같은 낱말끼리 번역이 다를 때(앱 UiLang.trWord 가 먼저 찾는다)
+                    if tr and not HAN.search(tr): c[ko] = tr
+                    continue
                 if ko in ui:
                     # 화면 문구가 이긴다. 다만 겹치는 낱말 뜻(「나」= Me / I)은 "c" 칸에 따로 실어 낱말 화면에서만 쓴다
                     if tr and not HAN.search(tr): c[ko] = tr

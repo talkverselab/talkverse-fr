@@ -1,0 +1,534 @@
+[
+ {
+  "ko": "너@tu",
+  "fr": "tu"
+ },
+ {
+  "ko": "너@toi",
+  "fr": "toi"
+ },
+ {
+  "ko": "그것@cela",
+  "fr": "cela"
+ },
+ {
+  "ko": "그것@ça",
+  "fr": "ça"
+ },
+ {
+  "ko": "말하다@dire",
+  "fr": "dire"
+ },
+ {
+  "ko": "말하다@parler",
+  "fr": "parler"
+ },
+ {
+  "ko": "알다@savoir",
+  "fr": "savoir"
+ },
+ {
+  "ko": "알다@connaître",
+  "fr": "connaître"
+ },
+ {
+  "ko": "떠나다@partir",
+  "fr": "partir"
+ },
+ {
+  "ko": "떠나다@quitter",
+  "fr": "quitter"
+ },
+ {
+  "ko": "듣다@écouter",
+  "fr": "écouter"
+ },
+ {
+  "ko": "듣다@entendre",
+  "fr": "entendre"
+ },
+ {
+  "ko": "미안한@désolé",
+  "fr": "désolé"
+ },
+ {
+  "ko": "미안한@navré",
+  "fr": "navré"
+ },
+ {
+  "ko": "두려움@peur",
+  "fr": "peur"
+ },
+ {
+  "ko": "두려움@crainte",
+  "fr": "crainte"
+ },
+ {
+  "ko": "돌아가다@rentrer",
+  "fr": "rentrer"
+ },
+ {
+  "ko": "돌아가다@retourner",
+  "fr": "retourner"
+ },
+ {
+  "ko": "바꾸다@changer",
+  "fr": "changer"
+ },
+ {
+  "ko": "바꾸다@transformer",
+  "fr": "transformer"
+ },
+ {
+  "ko": "살다@vivre",
+  "fr": "vivre"
+ },
+ {
+  "ko": "살다@habiter",
+  "fr": "habiter"
+ },
+ {
+  "ko": "충분히@assez",
+  "fr": "assez"
+ },
+ {
+  "ko": "충분히@suffisamment",
+  "fr": "suffisamment"
+ },
+ {
+  "ko": "용서하다@excuser",
+  "fr": "excuser"
+ },
+ {
+  "ko": "용서하다@pardonner",
+  "fr": "pardonner"
+ },
+ {
+  "ko": "되찾다@retrouver",
+  "fr": "retrouver"
+ },
+ {
+  "ko": "되찾다@récupérer",
+  "fr": "récupérer"
+ },
+ {
+  "ko": "~처럼 보이다@sembler",
+  "fr": "sembler"
+ },
+ {
+  "ko": "~처럼 보이다@paraître",
+  "fr": "paraître"
+ },
+ {
+  "ko": "때리다@battre",
+  "fr": "battre"
+ },
+ {
+  "ko": "때리다@frapper",
+  "fr": "frapper"
+ },
+ {
+  "ko": "데려오다@ramener",
+  "fr": "ramener"
+ },
+ {
+  "ko": "데려오다@amener",
+  "fr": "amener"
+ },
+ {
+  "ko": "정확히@exactement",
+  "fr": "exactement"
+ },
+ {
+  "ko": "정확히@précisément",
+  "fr": "précisément"
+ },
+ {
+  "ko": "던지다@jeter",
+  "fr": "jeter"
+ },
+ {
+  "ko": "던지다@lancer",
+  "fr": "lancer"
+ },
+ {
+  "ko": "위험@risque",
+  "fr": "risque"
+ },
+ {
+  "ko": "위험@danger",
+  "fr": "danger"
+ },
+ {
+  "ko": "멋진@génial",
+  "fr": "génial"
+ },
+ {
+  "ko": "멋진@cool",
+  "fr": "cool"
+ },
+ {
+  "ko": "멋진@merveilleux",
+  "fr": "merveilleux"
+ },
+ {
+  "ko": "멋진@superbe",
+  "fr": "superbe"
+ },
+ {
+  "ko": "멋진@chic",
+  "fr": "chic"
+ },
+ {
+  "ko": "바닥@fond",
+  "fr": "fond"
+ },
+ {
+  "ko": "바닥@sol",
+  "fr": "sol"
+ },
+ {
+  "ko": "어리석은@bête",
+  "fr": "bête"
+ },
+ {
+  "ko": "어리석은@stupide",
+  "fr": "stupide"
+ },
+ {
+  "ko": "신호@signe",
+  "fr": "signe"
+ },
+ {
+  "ko": "신호@signal",
+  "fr": "signal"
+ },
+ {
+  "ko": "훌륭한@magnifique",
+  "fr": "magnifique"
+ },
+ {
+  "ko": "훌륭한@excellent",
+  "fr": "excellent"
+ },
+ {
+  "ko": "치우다@dégager",
+  "fr": "dégager"
+ },
+ {
+  "ko": "치우다@débarrasser",
+  "fr": "débarrasser"
+ },
+ {
+  "ko": "확인하다@vérifier",
+  "fr": "vérifier"
+ },
+ {
+  "ko": "확인하다@confirmer",
+  "fr": "confirmer"
+ },
+ {
+  "ko": "확인하다@identifier",
+  "fr": "identifier"
+ },
+ {
+  "ko": "산@mont",
+  "fr": "mont"
+ },
+ {
+  "ko": "산@montagne",
+  "fr": "montagne"
+ },
+ {
+  "ko": "폐하@majesté",
+  "fr": "majesté"
+ },
+ {
+  "ko": "폐하@sire",
+  "fr": "sire"
+ },
+ {
+  "ko": "노래@chant",
+  "fr": "chant"
+ },
+ {
+  "ko": "노래@chanson",
+  "fr": "chanson"
+ },
+ {
+  "ko": "만들다@créer",
+  "fr": "créer"
+ },
+ {
+  "ko": "만들다@fabriquer",
+  "fr": "fabriquer"
+ },
+ {
+  "ko": "바라다@souhaiter",
+  "fr": "souhaiter"
+ },
+ {
+  "ko": "바라다@espérer",
+  "fr": "espérer"
+ },
+ {
+  "ko": "특별한@spécial",
+  "fr": "spécial"
+ },
+ {
+  "ko": "특별한@particulier",
+  "fr": "particulier"
+ },
+ {
+  "ko": "포기하다@abandonner",
+  "fr": "abandonner"
+ },
+ {
+  "ko": "포기하다@renoncer",
+  "fr": "renoncer"
+ },
+ {
+  "ko": "악마@diable",
+  "fr": "diable"
+ },
+ {
+  "ko": "악마@démon",
+  "fr": "démon"
+ },
+ {
+  "ko": "끔찍한@terrible",
+  "fr": "terrible"
+ },
+ {
+  "ko": "끔찍한@horrible",
+  "fr": "horrible"
+ },
+ {
+  "ko": "끔찍한@affreux",
+  "fr": "affreux"
+ },
+ {
+  "ko": "전체의@entier",
+  "fr": "entier"
+ },
+ {
+  "ko": "전체의@total",
+  "fr": "total"
+ },
+ {
+  "ko": "결과@résultat",
+  "fr": "résultat"
+ },
+ {
+  "ko": "결과@conséquence",
+  "fr": "conséquence"
+ },
+ {
+  "ko": "막다@empêcher",
+  "fr": "empêcher"
+ },
+ {
+  "ko": "막다@parer",
+  "fr": "parer"
+ },
+ {
+  "ko": "막다@bloquer",
+  "fr": "bloquer"
+ },
+ {
+  "ko": "그림@image",
+  "fr": "image"
+ },
+ {
+  "ko": "그림@tableau",
+  "fr": "tableau"
+ },
+ {
+  "ko": "그림@dessin",
+  "fr": "dessin"
+ },
+ {
+  "ko": "그림@peinture",
+  "fr": "peinture"
+ },
+ {
+  "ko": "우연@hasard",
+  "fr": "hasard"
+ },
+ {
+  "ko": "우연@coïncidence",
+  "fr": "coïncidence"
+ },
+ {
+  "ko": "회의@réunion",
+  "fr": "réunion"
+ },
+ {
+  "ko": "회의@séance",
+  "fr": "séance"
+ },
+ {
+  "ko": "회의@conférence",
+  "fr": "conférence"
+ },
+ {
+  "ko": "시험@test",
+  "fr": "test"
+ },
+ {
+  "ko": "시험@examen",
+  "fr": "examen"
+ },
+ {
+  "ko": "할머니@grand-mère",
+  "fr": "grand-mère"
+ },
+ {
+  "ko": "할머니@mamie",
+  "fr": "mamie"
+ },
+ {
+  "ko": "연결@lien",
+  "fr": "lien"
+ },
+ {
+  "ko": "연결@connexion",
+  "fr": "connexion"
+ },
+ {
+  "ko": "안녕 (헤어질 때)@adieu",
+  "fr": "adieu"
+ },
+ {
+  "ko": "안녕 (헤어질 때)@ciao",
+  "fr": "ciao"
+ },
+ {
+  "ko": "쥐@rat",
+  "fr": "rat"
+ },
+ {
+  "ko": "쥐@souris",
+  "fr": "souris"
+ },
+ {
+  "ko": "존재@présence",
+  "fr": "présence"
+ },
+ {
+  "ko": "존재@existence",
+  "fr": "existence"
+ },
+ {
+  "ko": "정리하다@arranger",
+  "fr": "arranger"
+ },
+ {
+  "ko": "정리하다@ranger",
+  "fr": "ranger"
+ },
+ {
+  "ko": "즐거운@joyeux",
+  "fr": "joyeux"
+ },
+ {
+  "ko": "즐거운@agréable",
+  "fr": "agréable"
+ },
+ {
+  "ko": "행동@action",
+  "fr": "action"
+ },
+ {
+  "ko": "행동@comportement",
+  "fr": "comportement"
+ },
+ {
+  "ko": "매혹하다@ravir",
+  "fr": "ravir"
+ },
+ {
+  "ko": "매혹하다@enchanter",
+  "fr": "enchanter"
+ },
+ {
+  "ko": "고발하다@accuser",
+  "fr": "accuser"
+ },
+ {
+  "ko": "고발하다@dénoncer",
+  "fr": "dénoncer"
+ },
+ {
+  "ko": "나타나다@figurer",
+  "fr": "figurer"
+ },
+ {
+  "ko": "나타나다@apparaître",
+  "fr": "apparaître"
+ },
+ {
+  "ko": "휴식@repos",
+  "fr": "repos"
+ },
+ {
+  "ko": "휴식@pause",
+  "fr": "pause"
+ },
+ {
+  "ko": "옮기다@déplacer",
+  "fr": "déplacer"
+ },
+ {
+  "ko": "옮기다@transférer",
+  "fr": "transférer"
+ },
+ {
+  "ko": "놀라운@extraordinaire",
+  "fr": "extraordinaire"
+ },
+ {
+  "ko": "놀라운@étonnant",
+  "fr": "étonnant"
+ },
+ {
+  "ko": "위원회@commission",
+  "fr": "commission"
+ },
+ {
+  "ko": "위원회@comité",
+  "fr": "comité"
+ },
+ {
+  "ko": "엄청@hyper",
+  "fr": "hyper"
+ },
+ {
+  "ko": "엄청@vachement",
+  "fr": "vachement"
+ },
+ {
+  "ko": "단계@étape",
+  "fr": "étape"
+ },
+ {
+  "ko": "단계@phase",
+  "fr": "phase"
+ },
+ {
+  "ko": "성격@caractère",
+  "fr": "caractère"
+ },
+ {
+  "ko": "성격@personnalité",
+  "fr": "personnalité"
+ },
+ {
+  "ko": "동맹@allié",
+  "fr": "allié"
+ },
+ {
+  "ko": "동맹@alliance",
+  "fr": "alliance"
+ }
+]

@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:french_universe/core/prefs.dart';
+import 'package:french_universe/core/ui_lang.dart';
 import 'package:french_universe/services/memorized_store.dart';
 import 'package:french_universe/services/word_service.dart';
 import 'package:french_universe/widgets/lemma_chips.dart';
@@ -31,10 +32,11 @@ void main() {
     final csv = File('assets/data/vocab/lemmas_fr.csv').readAsStringSync();
     final dirs = Directory('data/i18n/content_tr').listSync().whereType<Directory>().toList();
     expect(dirs, hasLength(20));
-    for (final n in ['28', '29']) {
+    for (final n in ['28', '29', '30', '31']) {
       final keys = [for (final x in json.decode(File('data/i18n/content_chunks/$n.json').readAsStringSync()) as List) x['ko'] as String];
       for (final k in keys) {
-        expect(csv, contains(',$k,'));
+        final [ko, ...word] = k.split('@'); // 「뜻@낱말」
+        expect(csv, contains(word.isEmpty ? ',$ko,' : ',${word.single},,$ko,'));
       }
       for (final d in dirs) {
         final tr = json.decode(File('${d.path}/$n.json').readAsStringSync()) as Map;
@@ -54,6 +56,14 @@ void main() {
       expect(ko[a], isNot(ko[b]), reason: '$a · $b');
     }
     expect({'이', '새', '배', '달', '개', '표', '종', '키', '해'}.intersection(ko.values.toSet()), isEmpty);
+  });
+
+  test('한국어 뜻이 같은 낱말은 낱말마다 제 번역이 먼저 나온다', () {
+    addTearDown(() => UiLang.setWordsForTest('ko', const {}));
+    UiLang.setWordsForTest('en', const {'말하다': 'to say · to speak', '말하다@parler': 'to speak'});
+    expect(UiLang.trWord('말하다', 'parler'), 'to speak');
+    expect(UiLang.trWord('말하다', 'dire'), 'to say · to speak');
+    expect(shortGloss('말하다', 'parler'), 'to speak');
   });
 
   test('칩의 짧은 뜻은 첫 뜻만', () {

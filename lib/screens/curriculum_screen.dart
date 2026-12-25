@@ -142,7 +142,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       body: _loading
           ? const Center(child: CircularProgressIndicator())
           : ListenableBuilder(
-              listenable: Access.changes,
+              listenable: Listenable.merge([Access.changes, DialogueService.instance.listChanges, _svc.changed]),
               builder: (context, _) => ListView(
                 padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
                 children: _levelPick || (_st.level != null && _svc.levelLocked(_st.level!)) ? _levelPicker() : [_todayCard(), const SizedBox(height: 12), ..._courseBody()],

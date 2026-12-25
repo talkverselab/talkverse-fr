@@ -47,12 +47,14 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
       ),
       body: _loading
           ? const Center(child: CircularProgressIndicator(color: AppColors.beni))
-          : ListView(
+          : ListenableBuilder(
+              listenable: svc.listChanges,
+              builder: (context, _) => ListView(
               padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
               children: [
-                const _TodayCut(),
+                _TodayCut(key: UniqueKey()),
                 const SizedBox(height: 10),
-                const _EssentialRow(), // 토크버스 필수 회화 — 서버 원고의 series 로(12-14)
+                _EssentialRow(key: UniqueKey()), // 토크버스 필수 회화 — 서버 원고의 series 로(12-14)
                 for (final lv in svc.regions)
                   if (svc.count(lv) > 0) ...[
                     _LevelHeader(lv: lv, count: svc.count(lv)),
@@ -67,14 +69,14 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
                     const SizedBox(height: 10),
                   ],
               ],
-            ),
+            )),
     );
   }
 }
 
 /// 「오늘의 컷」 — 마지막으로 열었던 편(없으면 현재 레벨 첫 편)의 장면 컷 + 읽기 시작(시안 02 홈).
 class _TodayCut extends StatelessWidget {
-  const _TodayCut();
+  const _TodayCut({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -113,7 +115,7 @@ class _TodayCut extends StatelessWidget {
 
 /// 회화 목록 맨 위 줄 — 「토크버스 필수 회화」 편을 「★ 필수 n」 뱃지 카드로. 편이 없으면 줄도 없다.
 class _EssentialRow extends StatelessWidget {
-  const _EssentialRow();
+  const _EssentialRow({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -233,7 +235,9 @@ class DialogueListScreen extends StatelessWidget {
   const DialogueListScreen({super.key, required this.region, required this.island});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(listenable: DialogueService.instance.listChanges, builder: (context, _) => _page(context));
+
+  Widget _page(BuildContext context) {
     final list = DialogueService.instance.list(region: region, island: island).where((d) => !d.essential).toList();
     return Scaffold(
       backgroundColor: AppColors.washi,

@@ -22,6 +22,18 @@ void main() {
         'files': {a: 'old-a', b: 'same-b'},
       };
 
+  test('나란히 불러도 받아 둔 새 원고를 읽고, 서버 확인이 빠지지 않는다', () async {
+    Directory('${dir.path}/files/dialogues/R0/friends').createSync(recursive: true);
+    File('${dir.path}/files/$a').writeAsStringSync(newA);
+    File('${dir.path}/state.json').writeAsStringSync(json.encode({'rev': 3, 'files': {a: sha(newA)}, 'removed': <String>[]}));
+    var asked = 0;
+    final s = ScriptSync.forTest(dir: dir, fetch: (_) async { asked++; return null; }, baseline: base(2));
+    s.init().ignore(); // 읽는 중
+    final (text, _) = await (s.load(a), s.refresh()).wait;
+    expect(text, newA);
+    expect(asked, 1);
+  });
+
   test('서버 rev 가 크면 바뀐 파일만 받고, 빠진 편·새 편을 안다. 새 빌드(rev 같음)면 받은 것을 버린다', () async {
     final asked = <String>[];
     Future<String?> fetch(String url) async {

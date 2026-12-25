@@ -246,6 +246,9 @@ class DialogueService {
   /// 원고가 서버 판으로 바뀌어 다시 읽힐 때마다 오른다.
   final ValueNotifier<int> revision = ValueNotifier(0);
 
+  /// 편 목록을 그리는 화면이 듣는 것 — 원고나 번역 묶음이 늦게 와도 열려 있는 목록이 바뀐다.
+  late final Listenable listChanges = Listenable.merge([revision, UiLang.contentRev]);
+
   Future<void> _load() async {
     _lastOpened = (await Prefs.getInstance()).getString(_prefLast);
     await ScriptSync.instance.init();

@@ -39,7 +39,7 @@ class ScriptSync {
   Future<String?> Function(String url)? _fetch;
 
   Directory? _dir;
-  bool _ready = false;
+  Future<void>? _init;
   int baseRev = 0;
   Map<String, String> _base = {};
 
@@ -62,10 +62,11 @@ class ScriptSync {
   /// 문법 스텝처럼 「목록에 있는 것만 그린다」 화면이 쓴다(사용자 지시 2026-11-23 「DB 가 업데이트되면 앱을 빌드 안 하고 스텝이 늘어날 수도 줄어들 수도」).
   Set<String> get files => {..._base.keys, ..._over.keys}.difference(_removed);
 
-  /// 기기 상태만 읽는다(네트워크 없음). 여러 번 불러도 한 번만.
-  Future<void> init() async {
-    if (_ready) return;
-    _ready = true;
+  /// 기기 상태만 읽는다(네트워크 없음). 한 번만 읽고, 나란히 불러도 모두 다 읽을 때까지 기다린다
+  /// (읽는 중에 돌아오면 받아 둔 새 원고 대신 앱 안 것을 읽거나 서버 확인이 빠진다, uk 12-25).
+  Future<void> init() => _init ??= _readState();
+
+  Future<void> _readState() async {
     try {
       final b = _testBaseline ?? json.decode(utf8.decode((await rootBundle.load(assetPath(_kBaseline))).buffer.asUint8List())) as Map<String, dynamic>;
       baseRev = (b['rev'] as int?) ?? 0;

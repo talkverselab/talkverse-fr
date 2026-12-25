@@ -35,7 +35,8 @@ late final AppDatabase appDb;
 bool _inited = false;
 
 /// 켤 때 뒤에서 하는 일의 결과 — null 이면 아직 하는 중(시작 화면), 끝나면 그림 내려받기 화면을 먼저 띄울지.
-final ValueNotifier<bool?> _startup = ValueNotifier(null);
+/// embedInit 이 도중에 실패해도 시작 화면에 갇히지 않게 처음 값은 false.
+final ValueNotifier<bool?> _startup = ValueNotifier(false);
 
 /// 「다른 언어 배우기」 — 통합 앱이 넘긴 콜백(없으면 메뉴를 안 보인다).
 VoidCallback? switchLanguage;
@@ -67,6 +68,7 @@ Future<void> embedInit({bool standalone = false}) async {
   await _safe(CurriculumPlanStore.instance.load);
   unawaited(CurriculumPlanStore.instance.refresh());
   // 오래 걸리는 일은 기다리지 않는다 — 시작 화면을 먼저 그리고 뒤에서 한다(uk 12-25: 느린 망에서 로고만 오래 보임)
+  _startup.value = null;
   _startupWork().then((v) => _startup.value = v, onError: (Object e) {
     debugPrint('embedInit: $e');
     _startup.value = false;

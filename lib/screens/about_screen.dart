@@ -5,6 +5,7 @@ import '../core/cliff.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/word_service.dart';
 
 /// 앱 소개 — 이 앱의 뼈대인 **절벽구간**을 설명한다(사용자 지시 2026-11-07, 일본어앱과 같은 구조. 프랑스어는 문자 기준 절벽이 없어 단어 기준만).
 /// 공개 저장소 규칙: 말뭉치 제공처·작품 이름은 적지 않는다. 숫자 출처 docs/CLIFF_FR.md.
@@ -86,16 +87,24 @@ class _CliffTable extends StatelessWidget {
   static const _colors = [AppColors.beni, AppColors.kinDeep, AppColors.matcha, AppColors.ai, AppColors.rojoLight, AppColors.muted];
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => FutureBuilder<void>(future: WordService.instance.ensureLoaded(), builder: (context, _) => _table());
+
+  /// 개수는 앱에 실제로 나오는 낱말 수(비속어 제외) — 단어장을 읽기 전에는 순위 폭.
+  static int _count(int from, int to) {
+    final w = WordService.instance;
+    return w.count == 0 ? to - from + 1 : w.countBetween(from, to);
+  }
+
+  Widget _table() {
     final unit = tr('어');
     final rows = <(String, String, String, String)>[];
     var prev = 0;
     for (var i = 0; i < kWordCliffs.length; i++) {
       final end = kWordCliffs[i];
-      rows.add((kCliffNames[i], '${prev + 1}-$end', '${end - prev}$unit', '${kWordCliffPct[i]}%'));
+      rows.add((kCliffNames[i], '${prev + 1}-$end', '${_count(prev + 1, end)}$unit', '${kWordCliffPct[i]}%'));
       prev = end;
     }
-    rows.add((cliffLabel('R6'), '${prev + 1}-$kWordCap', '${kWordCap - prev}$unit', '$kWordCapPct%'));
+    rows.add((cliffLabel('R6'), '${prev + 1}-$kWordCap', '${_count(prev + 1, kWordCap)}$unit', '$kWordCapPct%'));
     return Container(
       decoration: BoxDecoration(border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(8)),
       child: Column(

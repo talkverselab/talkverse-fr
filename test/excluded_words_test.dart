@@ -3,61 +3,56 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:french_universe/core/cliff.dart';
+import 'package:french_universe/screens/about_screen.dart';
 import 'package:french_universe/screens/word_freq_screen.dart';
 import 'package:french_universe/services/word_service.dart';
 
-/// 비속어는 숨기지 않고 「제외 — 비속어」로 보여 준다(베트남어 기준 2026-12-03) — 목록에만, 학습 쪽에는 없음.
+/// 비속어는 단어 카드·목록·퀴즈 어디에도 나오지 않는다(사용자 결정 2026-12-26, 12세 기준).
+const _banned = [
+  'putain', 'merde', 'foutre', 'foutu', 'con', 'connerie', 'connard', 'bordel', 'pute', 'chier', //
+  'salaud', 'salope', 'salopard', 'saloperie', 'enfoiré', 'enculer', 'bite', 'déconner', 'garce', 'bâtard',
+];
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('제외 낱말은 따로 실리고 가르치는 단어·레마 찾기에는 없다', () async {
+  test('정한 20개는 단어장·레마 찾기에 없고 보통 뜻이 있는 말은 남는다', () async {
     final w = WordService.instance;
     await w.ensureLoaded();
-    final ex = w.excluded;
-    expect(ex.map((e) => e.word), containsAll(['merde', 'putain', 'con']));
-    expect(ex.every((e) => e.excluded && e.ko.isEmpty && isExcludedWord(e.word)), isTrue);
-    final teach = w.all.map((e) => e.word).toSet();
-    for (final e in ex) {
-      expect(teach, isNot(contains(e.word)));
-    }
-    expect(w.all.any((e) => e.excluded), isFalse);
-    expect(await w.byLemmas(['merde', 'être']), {'être': isNotNull});
-    // 분모는 그대로: 2,000위 안 가르치는 단어 + 제외 낱말 = 2,000
-    final inCap = w.all.where((e) => e.rank >= 1 && e.rank <= kWordCap).length;
-    final exCap = ex.where((e) => e.rank >= 1 && e.rank <= kWordCap).length;
-    expect(exCap, greaterThan(0));
-    expect(inCap + exCap, lessThanOrEqualTo(kWordCap));
+    final words = w.all.map((e) => e.word).toSet();
+    expect(words.intersection(_banned.toSet()), isEmpty);
+    expect(await w.byLemmas([..._banned, 'être']), {'être': isNotNull});
+    expect(words, containsAll(['baiser', 'crever']));
   });
 
-  test('묶음 — 제외 낱말은 20어에 세지 않고 앞 묶음에 붙는다', () {
-    final items = [for (var i = 1; i <= 45; i++) i];
-    bool ex(int i) => i == 5 || i == 21 || i == 45;
-    final units = chunkTeachable<int>(items, ex, 20);
-    expect(units.length, 3);
-    expect(units[0].where((i) => !ex(i)).length, 20);
-    expect(units[0].last, 22); // 20번째 가르치는 낱말 = 22 (5·21 제외)
-    expect(units[1].first, 23);
-    expect(units[1].where((i) => !ex(i)).length, 20);
-    expect(units[2], [43, 44, 45]);
-    // 제외 낱말을 숨기던 때의 묶음과 같은 구성
-    final old = chunkTeachable<int>(items.where((i) => !ex(i)).toList(), (_) => false, 20);
-    expect([for (final u in units) u.where((i) => !ex(i)).toList()], old);
-  });
-
-  testWidgets('절벽 단어 화면 — 제외 낱말은 표시가 붙고 눌러도 아무 일이 없다', (t) async {
+  testWidgets('절벽 단어 화면 — 비속어 칸이 없다', (t) async {
     SharedPreferences.setMockInitialValues({});
     await t.runAsync(() => WordService.instance.ensureLoaded());
-    t.view.physicalSize = const Size(1200, 6000);
+    t.view.physicalSize = const Size(1200, 60000); // 2,000어가 한 번에 다 그려지는 높이
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
     await t.pumpWidget(const MaterialApp(home: WordFreqScreen()));
     await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
     await t.pump();
     await t.pump();
-    final tile = find.byKey(const ValueKey('word-excluded-merde'));
-    await t.scrollUntilVisible(tile, 600, scrollable: find.byType(Scrollable).last);
-    expect(tile, findsOneWidget);
-    expect(find.descendant(of: tile, matching: find.text('제외 — 비속어')), findsOneWidget);
-    expect(find.descendant(of: tile, matching: find.byType(InkWell)), findsNothing);
+    final inCap = WordService.instance.all.where((e) => e.rank >= 1 && e.rank <= kWordCap).toList();
+    expect(find.text(inCap.first.word), findsWidgets);
+    expect(find.text(inCap.last.word), findsWidgets); // 끝까지 그려졌는지
+    for (final b in _banned) {
+      expect(find.text(b), findsNothing, reason: b);
+    }
+    expect(find.text('제외 — 비속어'), findsNothing);
+  });
+
+  testWidgets('앱 소개 구간표 — 개수는 실제로 나오는 낱말 수', (t) async {
+    await t.runAsync(() => WordService.instance.ensureLoaded());
+    t.view.physicalSize = const Size(1200, 6000);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    await t.pumpWidget(const MaterialApp(home: AboutScreen()));
+    await t.pump();
+    for (final n in [39, 158, 511, 211, 304, 757]) {
+      expect(find.text('$n어'), findsOneWidget, reason: '$n');
+    }
   });
 }

@@ -9,8 +9,8 @@
  "where": "아침의 카페",
  "speakers": {
   "A": "{name}",
-  "C": "Inconnue"
- },
+  "C": "Juliette"
+ }, "cast": {"C": "woman_y"},
  "register": "polite",
  "expressions": [
   "je vous en prie",

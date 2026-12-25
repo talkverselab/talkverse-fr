@@ -9,8 +9,8 @@
  "where": "식당",
  "speakers": {
   "A": "{name}",
-  "C": "Serveur"
- },
+  "C": "Clément"
+ }, "cast": {"C": "man_y"},
  "register": "polite",
  "expressions": [
   "Bon appétit",

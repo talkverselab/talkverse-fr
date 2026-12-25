@@ -9,8 +9,8 @@
  "where": "화장품 가게",
  "speakers": {
   "A": "{name}",
-  "C": "Vendeuse"
- },
+  "C": "Charlotte"
+ }, "cast": {"C": "woman_y"},
  "register": "polite",
  "expressions": [
   "en ce moment",

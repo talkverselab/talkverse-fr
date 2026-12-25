@@ -9,8 +9,8 @@
  "where": "영화관 상영관",
  "speakers": {
   "A": "{name}",
-  "C": "Cliente"
- },
+  "C": "Christine"
+ }, "cast": {"C": "woman_m"},
  "register": "polite",
  "expressions": [
   "c'est pour votre sécurité",

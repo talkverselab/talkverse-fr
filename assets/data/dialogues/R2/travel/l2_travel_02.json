@@ -9,8 +9,8 @@
  "where": "호텔 프런트, 밤",
  "speakers": {
   "A": "{name}",
-  "C": "Réceptionniste"
- },
+  "C": "Mathilde"
+ }, "cast": {"C": "woman_y"},
  "register": "polite",
  "expressions": [
   "j'ai un problème avec",

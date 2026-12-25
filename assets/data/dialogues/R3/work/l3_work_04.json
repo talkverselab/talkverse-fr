@@ -9,8 +9,8 @@
  "where": "어학원 교실",
  "speakers": {
   "A": "{name}",
-  "C": "Professeure"
- },
+  "C": "Claire"
+ }, "cast": {"C": "woman_m"},
  "register": "formal",
  "expressions": [
   "Aucune idée",

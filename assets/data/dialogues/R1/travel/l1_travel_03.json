@@ -9,8 +9,8 @@
  "where": "호텔 프런트",
  "speakers": {
   "A": "{name}",
-  "C": "Réceptionniste"
- },
+  "C": "Émilie"
+ }, "cast": {"C": "woman_y"},
  "register": "polite",
  "expressions": [
   "changer de chambre",

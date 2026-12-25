@@ -9,8 +9,8 @@
  "where": "등산 동호회 사무실",
  "speakers": {
   "A": "{name}",
-  "C": "Responsable"
- },
+  "C": "Delphine"
+ }, "cast": {"C": "woman_m"},
  "register": "polite",
  "expressions": [
   "C'est bien vous",

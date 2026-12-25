@@ -9,8 +9,8 @@
  "where": "위고네 집 거실",
  "speakers": {
   "A": "{name}",
-  "C": "Mère de Hugo"
- },
+  "C": "Isabelle"
+ }, "cast": {"C": "woman_m"},
  "register": "polite",
  "expressions": [
   "comme d'habitude",

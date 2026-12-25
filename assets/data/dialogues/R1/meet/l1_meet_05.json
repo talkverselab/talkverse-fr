@@ -9,8 +9,8 @@
  "where": "공원",
  "speakers": {
   "A": "{name}",
-  "C": "Petit garçon"
- },
+  "C": "Nathan"
+ }, "cast": {"C": "kid"},
  "register": "casual",
  "expressions": [
   "tout seul",

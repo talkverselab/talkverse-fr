@@ -9,8 +9,8 @@
  "where": "달리는 기차 안",
  "speakers": {
   "A": "{name}",
-  "C": "Contrôleur"
- },
+  "C": "Patrick"
+ }, "cast": {"C": "man_m"},
  "register": "formal",
  "expressions": [
   "Il y a un petit problème",

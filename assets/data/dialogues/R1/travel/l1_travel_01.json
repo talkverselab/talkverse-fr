@@ -9,8 +9,8 @@
  "where": "기차역 매표소",
  "speakers": {
   "A": "{name}",
-  "C": "Guichetier"
- },
+  "C": "Pascal"
+ }, "cast": {"C": "man_m"},
  "register": "polite",
  "expressions": [
   "je voudrais",

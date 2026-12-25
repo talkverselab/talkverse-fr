@@ -9,8 +9,8 @@
  "where": "아침, 전화 통화",
  "speakers": {
   "A": "{name}",
-  "C": "Responsable"
- },
+  "C": "Caroline"
+ }, "cast": {"C": "woman_m"},
  "register": "polite",
  "expressions": [
   "excusez-moi de vous déranger",

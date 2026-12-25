@@ -9,8 +9,8 @@
  "where": "동네 빵집",
  "speakers": {
   "A": "{name}",
-  "B": "Boulangère"
- },
+  "B": "Martine"
+ }, "cast": {"B": "woman_m"},
  "register": "polite",
  "twist": 12,
  "twist_type": "reveal",

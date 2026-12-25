@@ -9,8 +9,8 @@
  "where": "결혼식장 테라스",
  "speakers": {
   "A": "{name}",
-  "C": "Témoin"
- },
+  "C": "Sébastien"
+ }, "cast": {"C": "man_m"},
  "register": "polite",
  "expressions": [
   "pas du tout",

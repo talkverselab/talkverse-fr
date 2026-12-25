@@ -9,8 +9,8 @@
  "where": "그림 교실",
  "speakers": {
   "A": "{name}",
-  "C": "Professeure"
- },
+  "C": "Hélène"
+ }, "cast": {"C": "woman_m"},
  "register": "polite",
  "expressions": [
   "je vous préviens",

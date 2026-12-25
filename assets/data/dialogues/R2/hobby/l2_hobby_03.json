@@ -9,8 +9,8 @@
  "where": "주말 벼룩시장",
  "speakers": {
   "A": "{name}",
-  "C": "Vendeur"
- },
+  "C": "Vincent"
+ }, "cast": {"C": "man_y"},
  "register": "polite",
  "expressions": [
   "tout est à vendre",

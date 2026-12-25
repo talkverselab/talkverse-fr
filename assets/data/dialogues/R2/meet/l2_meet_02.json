@@ -9,8 +9,8 @@
  "where": "아파트 현관문 앞",
  "speakers": {
   "A": "{name}",
-  "C": "Voisine"
- },
+  "C": "Céline"
+ }, "cast": {"C": "woman_m"},
  "register": "polite",
  "expressions": [
   "Excusez-moi de",

@@ -9,8 +9,8 @@
  "where": "전화 통화",
  "speakers": {
   "A": "{name}",
-  "B": "Maman"
- },
+  "B": "Nathalie"
+ }, "cast": {"B": "woman_m"},
  "register": "casual",
  "expressions": [
   "T'es où",

@@ -9,8 +9,8 @@
  "where": "시민 강좌 교실, 저녁",
  "speakers": {
   "A": "{name}",
-  "C": "Professeur"
- },
+  "C": "François"
+ }, "cast": {"C": "man_m"},
  "register": "polite",
  "expressions": [
   "au fond",

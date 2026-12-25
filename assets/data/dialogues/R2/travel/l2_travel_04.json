@@ -9,8 +9,8 @@
  "where": "옛 성, 왕의 방",
  "speakers": {
   "A": "{name}",
-  "C": "Guide"
- },
+  "C": "Élodie"
+ }, "cast": {"C": "woman_y"},
  "register": "polite",
  "expressions": [
   "en bon état",

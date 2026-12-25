@@ -9,8 +9,8 @@
  "where": "사무실",
  "speakers": {
   "A": "{name}",
-  "C": "Technicien"
- },
+  "C": "Kevin"
+ }, "cast": {"C": "man_y"},
  "register": "polite",
  "expressions": [
   "je vous écoute",

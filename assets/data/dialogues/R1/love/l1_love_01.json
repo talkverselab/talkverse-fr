@@ -10,8 +10,8 @@
  "speakers": {
   "A": "{name}",
   "B": "Léa",
-  "C": "Serveur"
- },
+  "C": "Nicolas"
+ }, "cast": {"C": "man_y"},
  "register": "casual",
  "expressions": [
   "autre chose",

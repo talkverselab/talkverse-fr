@@ -9,8 +9,8 @@
  "where": "기차 안",
  "speakers": {
   "A": "{name}",
-  "C": "Contrôleur"
- },
+  "C": "Franck"
+ }, "cast": {"C": "man_m"},
  "register": "polite",
  "expressions": [
   "il y a dix minutes",

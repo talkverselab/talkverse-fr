@@ -9,8 +9,8 @@
  "where": "공원 입구, 관리인 사무실 앞",
  "speakers": {
   "A": "{name}",
-  "C": "Gardien"
- },
+  "C": "Thierry"
+ }, "cast": {"C": "man_m"},
  "register": "polite",
  "expressions": [
   "Il est comment",

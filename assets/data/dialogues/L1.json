@@ -17,7 +17,7 @@
    "gender": "female"
   },
   "Voisin": {
-   "name": "Voisin",
+   "name": "Gérard",
    "role": "",
    "gender": "male"
   },
@@ -37,12 +37,12 @@
    "gender": "female"
   },
   "Contrôleuse": {
-   "name": "Contrôleuse",
+   "name": "Sandrine",
    "role": "",
    "gender": "female"
   },
   "Client": {
-   "name": "Client",
+   "name": "Olivier",
    "role": "",
    "gender": "male"
   }

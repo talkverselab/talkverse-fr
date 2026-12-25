@@ -9,8 +9,8 @@
  "where": "건물 관리실 앞",
  "speakers": {
   "A": "{name}",
-  "C": "Gardienne"
- },
+  "C": "Corinne"
+ }, "cast": {"C": "woman_m"},
  "register": "polite",
  "expressions": [
   "à propos de",

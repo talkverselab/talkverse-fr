@@ -9,8 +9,8 @@
  "where": "회사 엘리베이터",
  "speakers": {
   "A": "{name}",
-  "C": "Femme"
- },
+  "C": "Catherine"
+ }, "cast": {"C": "woman_m"},
  "register": "polite",
  "expressions": [
   "Ça se voit",

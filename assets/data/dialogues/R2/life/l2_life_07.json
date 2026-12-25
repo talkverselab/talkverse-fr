@@ -9,8 +9,8 @@
  "where": "건물 현관",
  "speakers": {
   "A": "{name}",
-  "C": "Gardien"
- },
+  "C": "Bruno"
+ }, "cast": {"C": "man_m"},
  "register": "polite",
  "expressions": [
   "Ceci est à vous",

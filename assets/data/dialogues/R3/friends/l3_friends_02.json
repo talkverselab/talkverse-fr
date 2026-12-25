@@ -9,8 +9,8 @@
  "where": "내 아파트 현관",
  "speakers": {
   "A": "{name}",
-  "C": "Voisin"
- },
+  "C": "Didier"
+ }, "cast": {"C": "man_m"},
  "register": "polite",
  "expressions": [
   "c'est ça ?",

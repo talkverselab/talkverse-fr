@@ -9,8 +9,8 @@
  "where": "꽃집",
  "speakers": {
   "A": "{name}",
-  "C": "Fleuriste"
- },
+  "C": "Florence"
+ }, "cast": {"C": "woman_m"},
  "register": "polite",
  "expressions": [
   "Je peux vous aider",

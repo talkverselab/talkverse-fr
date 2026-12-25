@@ -9,8 +9,8 @@
  "where": "미술관",
  "speakers": {
   "A": "{name}",
-  "C": "Dame"
- },
+  "C": "Françoise"
+ }, "cast": {"C": "woman_o"},
  "register": "polite",
  "expressions": [
   "vous ne trouvez pas",

@@ -9,8 +9,8 @@
  "where": "파리의 원룸",
  "speakers": {
   "A": "{name}",
-  "B": "Agente"
- },
+  "B": "Valérie"
+ }, "cast": {"B": "woman_m"},
  "register": "polite",
  "twist": 12,
  "twist_type": "chaos",

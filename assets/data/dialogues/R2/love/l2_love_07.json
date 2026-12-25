@@ -9,8 +9,8 @@
  "where": "박물관 전시실, 옛 그림 앞",
  "speakers": {
   "A": "{name}",
-  "C": "Inconnu"
- },
+  "C": "Adrien"
+ }, "cast": {"C": "man_y"},
  "register": "polite",
  "expressions": [
   "à cause d'",

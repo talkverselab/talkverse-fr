@@ -1,5 +1,11 @@
 # HANDOFF — talkverse-fr (프랑스어 앱) · 2026-12-10(빌드 57)
 
+## 조연 이름표(12-25, 사용자 지시 uk 전달) — 저장소만 고침, 서버 올림 남음
+- 역할로만 적힌 조연 73명(70편)에 프랑스의 흔한 이름을 지음: 표와 도구 `data/newdlg/side_names.py`. 대사·뜻은 그대로, 이름표(`speakers`)와 목소리 칸(`cast`, 이미 녹음한 계획에서 옮김)만 바뀜.
+- **조연 이름은 여성 = e 로 끝남, 남성 = e 로 안 끝남**: 앱 `_guessGender` 가 그렇게 목소리 성별을 고른다. 새 조연도 이 규칙으로.
+- 옛 묶음 `assets/data/dialogues/L1.json` 의 이름 3개도 고침(서버로 안 가고 다음 빌드에 실림).
+- **남은 것**: `python3 tools/script_publish.py --publish`(바뀜 70 · 새로 0 · 빠짐 0 → rev 24), 올린 뒤 `assets/data/script_rev.json` 커밋. 되돌릴 사본 = rev 23, `data/review/server_backup_rev23/`(커밋 안 함) 또는 커밋 4d103ac 의 원고.
+
 ## 필수 회화 Fable 판 10편 서버 올림(12-25, 사용자 승인 uk 전달) — rev 23, 빌드 없음
 - 서버·앱 원고 `assets/data/dialogues/R1/*/tv_01~10.json` = Fable 판(옛 Opus 판 tv_01~05 를 바꾸고 tv_06~10 을 더함, tv_03 은 life → friends). 서버에서 다시 받아 sha 대조함. 아래 12-21 절의 「서버는 옛 판」은 옛 이야기.
 - 20개 언어 번역(Opus 5.6): 뜻풀이 묶음 26(`data/i18n/content_tr/<코드>/26.json`), 제목은 화면 묶음(`data/i18n/tr`). 편별 원본 `data/newdlg/TV/i18n/`.

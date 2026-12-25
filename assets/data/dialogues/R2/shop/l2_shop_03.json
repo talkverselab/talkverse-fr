@@ -9,8 +9,8 @@
  "where": "그릇 가게",
  "speakers": {
   "A": "{name}",
-  "C": "Vendeuse"
- },
+  "C": "Justine"
+ }, "cast": {"C": "woman_y"},
  "register": "polite",
  "expressions": [
   "Ne bougez pas",

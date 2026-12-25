@@ -9,8 +9,8 @@
  "where": "결혼식 피로연장",
  "speakers": {
   "A": "{name}",
-  "C": "Invité"
- },
+  "C": "Damien"
+ }, "cast": {"C": "man_y"},
  "register": "polite",
  "expressions": [
   "Ce n'est pas grave",

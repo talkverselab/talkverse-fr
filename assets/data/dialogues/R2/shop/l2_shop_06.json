@@ -9,8 +9,8 @@
  "where": "은행 창구",
  "speakers": {
   "A": "{name}",
-  "C": "Employé"
- },
+  "C": "Benjamin"
+ }, "cast": {"C": "man_y"},
  "register": "polite",
  "expressions": [
   "c'est tout",

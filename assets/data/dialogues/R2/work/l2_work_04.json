@@ -9,8 +9,8 @@
  "where": "회사 면접실",
  "speakers": {
   "A": "{name}",
-  "C": "Recruteur"
- },
+  "C": "Marc"
+ }, "cast": {"C": "man_m"},
  "register": "polite",
  "expressions": [
   "J'ai envie de",

@@ -9,8 +9,8 @@
  "where": "식당 입구",
  "speakers": {
   "A": "{name}",
-  "C": "Serveur"
- },
+  "C": "Valentin"
+ }, "cast": {"C": "man_y"},
  "register": "polite",
  "expressions": [
   "Au nom de",

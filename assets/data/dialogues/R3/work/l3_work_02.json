@@ -9,8 +9,8 @@
  "where": "부장실",
  "speakers": {
   "A": "{name}",
-  "C": "Directrice"
- },
+  "C": "Véronique"
+ }, "cast": {"C": "woman_m"},
  "register": "formal",
  "expressions": [
   "C'est-à-dire",

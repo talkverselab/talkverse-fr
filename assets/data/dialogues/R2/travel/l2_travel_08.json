@@ -9,8 +9,8 @@
  "where": "박물관 분실물 창구",
  "speakers": {
   "A": "{name}",
-  "C": "Employé"
- },
+  "C": "Quentin"
+ }, "cast": {"C": "man_y"},
  "register": "polite",
  "expressions": [
   "je crois",

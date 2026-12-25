@@ -28,6 +28,10 @@ for c in chunks:
     empty = sum(1 for k in ks if k in d and not d[k])
     # 「낱말 = 뜻」 짝 수가 원문보다 적으면 짝이 빠졌거나 줄이 밀린 것(2026-12-08 공통 검사)
     pair = [k for k in ks if d.get(k) and k.count(' = ') and d[k].count('=') < k.count(' = ')]
+    # 번역 끝에 「 | 프랑스어 원문」이 붙어 온 것(2026-12-26 lo 691줄) — 화면에 그대로 나온다
+    tail = [k for k in ks if d.get(k) and d[k].count('|') > k.count('|')]
+    if tail:
+        print(c.stem, f'원문 꼬리 {len(tail)}', tail[:3]); bad_n += 1; continue
     if len(gl) > 2:
         print(c.stem, f'밀림 의심: 「낱말 = 뜻」 줄 {len(gl)}개에서 프랑스어 낱말이 사라짐', gl[:3]); bad_n += 1; continue
     if pair:

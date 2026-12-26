@@ -34,15 +34,19 @@ void main() {
     final table = {for (final r in rows.skip(1)) if (r.length > 3) '${r[1]}': '${r[3]}'};
     // 32 에서 뜻을 넓힌 낱말 — 옛 뜻 열쇠는 깔린 앱이 쓰므로 묶음에 남아 있다
     final widened = {for (final x in json.decode(File('data/i18n/content_chunks/32.json').readAsStringSync()) as List) x['fr'] as String};
-    // 33 에서 뜻을 다시 고친 낱말(crever·ficher)
-    final again = {for (final x in json.decode(File('data/i18n/content_chunks/33.json').readAsStringSync()) as List) x['fr'] as String: x['ko'] as String};
+    // 33·34 에서 뜻을 다시 고친 낱말(crever·ficher·date·maîtresse·violer·buter)
+    const last = ['33', '34'];
+    final again = {
+      for (final n in last)
+        for (final x in json.decode(File('data/i18n/content_chunks/$n.json').readAsStringSync()) as List) x['fr'] as String: x['ko'] as String
+    };
     again.forEach((w, ko) => expect(table[w], ko));
     final dirs = Directory('data/i18n/content_tr').listSync().whereType<Directory>().toList();
     expect(dirs, hasLength(20));
-    for (final n in ['28', '29', '30', '31', '32', '33']) {
+    for (final n in ['28', '29', '30', '31', '32', ...last]) {
       final keys = [
         for (final x in json.decode(File('data/i18n/content_chunks/$n.json').readAsStringSync()) as List)
-          if (n == '33' || !again.containsKey(x['fr'])) x['ko'] as String
+          if (last.contains(n) || !again.containsKey(x['fr'])) x['ko'] as String
       ];
       for (final k in keys) {
         final [ko, ...word] = k.split('@'); // 「뜻@낱말」

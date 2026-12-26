@@ -20,6 +20,8 @@ const kHiddenWords = {
   'foutu', 'connerie', 'saloperie', 'déconner',
   // 사람을 깎아내리는 말·거친 말(사용자 결정 2026-12-26 「모두 빼기」)
   'pisser', 'crétin', 'abruti', 'débile', 'taré', 'imbécile',
+  // 배설 낱말·거친 입말(사용자 결정 2026-12-26 「욕설·성 낱말만 빼기」)
+  'péter', 'dégueulasse',
 };
 
 /// 표기를 고친 낱말(옛 글자 → 새 글자, 2026-12-26). 회화 원고의 레마와 옛 학습 기록은 옛 글자를 쓰므로 읽을 때 새 글자로 잇는다.

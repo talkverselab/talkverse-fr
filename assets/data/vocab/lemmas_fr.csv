@@ -1236,7 +1236,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1235,adresse,,주소,address,n,R4,N
 1236,volonté,,의지,will,n,R4,N
 1237,changement,,변화,change,n,R4,N
-1238,date,,날짜 · 데이트,date,n,R4,N
+1238,date,,"날짜 · 데이트 (입말, un date)",date,n,R4,N
 1239,gâteau,,케이크,cake,n,R4,Y
 1240,désir,,욕망,desire,n,R4,N
 1241,concentrer,,집중하다,to concentrate,v,R4,N
@@ -1320,7 +1320,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1319,rythme,,리듬,rhythm,n,R4,N
 1320,repartir,,다시 떠나다,to leave again,v,R4,N
 1321,moral,,사기,morale,n,R4,N
-1322,maîtresse,,정부 (애인),mistress,n,R4,N
+1322,maîtresse,,여자 선생님 · 여주인,schoolteacher,n,R4,N
 1323,lycée,,고등학교,high school,n,R4,Y
 1324,rang,,줄,row,n,R4,N
 1325,mêler,,섞다,to mix,v,R4,N
@@ -1490,7 +1490,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1489,ménage,,집안일,housework,n,R4,Y
 1490,fidèle,,충실한,faithful,adj,R4,N
 1491,centaine,,백 개쯤,hundred,n,R4,N
-1492,violer,,(법을) 어기다 · 성폭행하다,to violate,v,R4,N
+1492,violer,,(법을) 어기다,to violate,v,R4,N
 1493,gêner,,방해하다,to bother,v,R4,N
 1494,foule,,군중,crowd,n,R4,Y
 1495,traître,,배신자,traitor,n,R4,N
@@ -2126,7 +2126,7 @@ rank,word,reading,ko,en,pos,level,picturable
 2126,indiquer,,가리키다,to indicate,v,R4,Y
 2127,ajouter,,더하다,to add,v,R4,N
 2128,collection,,수집품,collection,n,R4,N
-2129,buter,,죽이다(속어),to kill,v,R4,N
+2129,buter,,발이 걸리다 · 부딪히다 (buter contre),to stumble,v,R4,N
 2130,habitude,,습관,habit,n,R4,N
 2131,dispute,,말다툼,argument,n,R4,Y
 2132,matière,,재료,material,n,R4,N

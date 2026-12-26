@@ -11,7 +11,7 @@ import 'package:french_universe/services/word_service.dart';
 const _banned = [
   'putain', 'merde', 'foutre', 'foutu', 'con', 'connerie', 'connard', 'bordel', 'pute', 'chier', //
   'salaud', 'salope', 'salopard', 'saloperie', 'enfoiré', 'enculer', 'bite', 'déconner', 'garce', 'bâtard', //
-  'pisser', 'crétin', 'abruti', 'débile', 'taré', 'imbécile',
+  'pisser', 'crétin', 'abruti', 'débile', 'taré', 'imbécile', 'péter', 'dégueulasse',
 ];
 
 void main() {
@@ -52,7 +52,7 @@ void main() {
     addTearDown(t.view.reset);
     await t.pumpWidget(const MaterialApp(home: AboutScreen()));
     await t.pump();
-    for (final n in [39, 158, 511, 211, 303, 752]) {
+    for (final n in [39, 158, 511, 211, 303, 750]) {
       expect(find.text('$n어'), findsOneWidget, reason: '$n');
     }
   });

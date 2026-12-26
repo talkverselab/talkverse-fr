@@ -5,6 +5,7 @@ D1 INSERT OR REPLACE(키에 ?v= 붙이지 않음 — 매니페스트가 sha1 앞
   /usr/bin/python3 tools/scene_upload.py [편id ...]   (없으면 ~/talkverse/fr-art/scene/fr 전부)
 운영 R2·D1 에 쓰므로 실행은 사용자 승인 뒤(2026-11-03 자동 모드가 막음)."""
 import datetime, hashlib, json, os, re, subprocess, sys, tempfile
+from concurrent.futures import ThreadPoolExecutor
 ART = os.path.expanduser('~/talkverse/fr-art/scene/fr')
 CWD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W = ['npx', '-y', 'wrangler@4']
@@ -26,9 +27,15 @@ def size(p):
 
 
 def main():
-    eps = sys.argv[1:] or sorted(os.listdir(ART))
+    # --src=<폴더>: fr-art 대신 다른 원본 폴더(예: READY/klein_conv_fr_…) · --new-only: 이미 그림이 있는 편이 끼어 있으면 멈춤
+    global ART
+    ART = next((os.path.expanduser(a[6:]) for a in sys.argv if a.startswith('--src=')), ART)
+    eps = [a for a in sys.argv[1:] if not a.startswith('--')] or sorted(os.listdir(ART))
     have = d1_sha()
-    sql, n_up, n_skip, bad = [], 0, 0, []
+    old = sorted({e for e, _ in have} & set(eps))
+    if '--new-only' in sys.argv and old:
+        sys.exit(f'이미 그림이 있는 편 {old} — 덮어쓰지 않음')
+    sql, puts, n_up, n_skip, bad = [], [], 0, 0, []
     tmp = tempfile.mkdtemp()
     now = datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M:%S')
     for ep in eps:
@@ -52,14 +59,18 @@ def main():
             subprocess.run(['cwebp', '-quiet', '-q', '86', src, '-o', big], check=True)
             subprocess.run(['cwebp', '-quiet', '-q', '86', '-resize', '584', '0', src, '-o', small], check=True)
             k1, k2 = f'scene/fr/{ep}/cut{n}.webp', f'scene/fr/{ep}/cut{n}_584.webp'
-            for k, f in ((k1, big), (k2, small)):
-                r = wr(['r2', 'object', 'put', f'talkverse-art/{k}', '--file', f, '--content-type', 'image/webp', '--remote'])
-                if r.returncode != 0:
-                    print('R2 실패', k, r.stderr[-300:], flush=True); sys.exit(1)
+            puts += [(k1, big), (k2, small)]
             sql.append(f"INSERT OR REPLACE INTO art_scenes (lang, episode, cut, key_1168, key_584, w, h, sha1, created_at) "
                        f"VALUES ('fr','{ep}',{n},'{k1}','{k2}',{w},{h},'{sha}','{now}');")
             n_up += 1
-            print('UP', ep, n, flush=True)
+    def put(kf):
+        r = wr(['r2', 'object', 'put', f'talkverse-art/{kf[0]}', '--file', kf[1], '--content-type', 'image/webp', '--remote'])
+        return kf[0], r.returncode, r.stderr[-300:]
+    with ThreadPoolExecutor(4) as ex:  # 파일을 다 올린 뒤에만 목록(D1)에 적는다
+        fail = [x for x in ex.map(put, puts) if x[1] != 0]
+    if fail:
+        print('R2 실패', fail, flush=True); sys.exit(1)
+    print('R2', len(puts), flush=True)
     if sql:
         f = os.path.join(tmp, 'x.sql')
         open(f, 'w').write('\n'.join(sql) + '\n')

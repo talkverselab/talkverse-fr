@@ -39,6 +39,27 @@ List<String> frenchMisspellings(String w, Set<String> real) {
   return out.where((s) => s != w && s.isNotEmpty && !real.contains(s)).toList();
 }
 
+final _paren = RegExp(r'[(（][^)）]*[)）]');
+final _senseSep = RegExp(r'[·,;/、，；၊]');
+
+/// 「찾다 · 구하다 (일을)」 → {찾다, 구하다}. 괄호 안 설명은 견줄 때 뺀다(뜻이 괄호뿐이면 그대로).
+Set<String> glossSenses(String gloss) {
+  final bare = gloss.replaceAll(_paren, ' ');
+  return {
+    for (final s in (bare.trim().isEmpty ? gloss : bare).toLowerCase().split(_senseSep))
+      if (s.trim().isNotEmpty) s.trim().replaceAll(RegExp(r'\s+'), ' ')
+  };
+}
+
+/// 뜻 문제의 틀린 보기로 쓸 수 있는 뜻 — 정답과 하나라도 겹치는 낱말은 뺀다(답이 둘이 된다).
+List<String> wrongGlosses(GQWord w, Iterable<GQWord> pool) {
+  final mine = glossSenses(w.ko);
+  return {
+    for (final o in pool)
+      if (o.ja != w.ja && o.ko != w.ko && !glossSenses(o.ko).any(mine.contains)) o.ko
+  }.toList();
+}
+
 class _Q {
   final GQWord w;
   final bool spelling; // true = 표기, false = 뜻
@@ -86,7 +107,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
       if (k.isEven && miss.length == 3) {
         qs.add(_Q(w, true, [w.ja, ...miss]..shuffle(_rnd)));
       } else {
-        final others = ({for (final o in uniq) if (o.ko != w.ko) o.ko}.toList()..shuffle(_rnd)).take(3);
+        final others = (wrongGlosses(w, uniq)..shuffle(_rnd)).take(3);
         qs.add(_Q(w, false, [w.ko, ...others]..shuffle(_rnd)));
       }
     }

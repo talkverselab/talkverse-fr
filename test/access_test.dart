@@ -7,6 +7,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:french_universe/data/access.dart';
 import 'package:french_universe/data/purchase.dart';
+import 'package:french_universe/screens/episode_screen.dart';
+import 'package:french_universe/screens/grammar_lesson_screen.dart';
 import 'package:french_universe/screens/paywall_screen.dart';
 import 'package:french_universe/services/curriculum_plan.dart';
 import 'package:french_universe/services/dialogue_service.dart';
@@ -55,6 +57,19 @@ void main() {
     expect(Access.regionLocked('R5'), isTrue);
     expect([0, 1, 2].map(Access.grammarStepLocked), [false, false, true]);
     expect([0, 4, 5].map(Access.senseLevelLocked), [false, false, true]);
+  });
+
+  test('문장 카드·문장 말하기·청크 검색에 나오는 글은 모두 무료 범위', () async {
+    // 이 화면들은 잠금을 보지 않고 앱 DB(옛 L1~L3.json)와 문법 예문을 그대로 읽는다 — 유료 편이나 셋째 문법 스텝이 들어오면 여기서 걸린다(12-29)
+    await DialogueService.instance.ensureLoaded();
+    await EpisodeCatalog.instance.ensureLoaded();
+    final ids = EpisodeCatalog.instance.all.map((m) => m.id).toList();
+    expect(ids, isNotEmpty);
+    for (final id in ids) {
+      expect(Access.dialogueLocked(DialogueService.instance.byId(id)!), isFalse, reason: id);
+    }
+    final steps = await GrammarLesson.loadAll();
+    expect([for (var i = 0; i < steps.length; i++) i].where(Access.grammarStepLocked), isEmpty);
   });
 
   test('이용권 있으면 모두 열림', () async {

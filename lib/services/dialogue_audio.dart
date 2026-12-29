@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart' show debugPrint;
 
+import '../data/db/app_database.dart' show TurnRow;
 import 'content_sync.dart';
 import 'dialogue_service.dart';
 import 'learner_prefs.dart';
@@ -56,7 +57,8 @@ class DialogueAudio {
       await TtsService.instance.stop();
       final p = _player ??= AudioPlayer();
       await p.stop();
-      _wait?.complete();
+      final old = _wait;
+      if (old != null && !old.isCompleted) old.complete(); // 끝까지 들은 녹음은 이미 끝나 있다 — 또 끝내면 오류가 나 다음 줄부터 기기 음성으로 넘어갔다(12-29)
       final done = _wait = Completer<void>();
       final sub = p.onPlayerComplete.listen((_) {
         if (!done.isCompleted) done.complete();
@@ -95,6 +97,13 @@ Future<void> speakTurn(Dialogue d, DialogueTurn t, {double rate = 1.0}) async {
   if (await DialogueAudio.instance.play(d.id, t.num, rate: rate, script: t.tl)) return;
   final s = t.tl.replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
   await TtsService.instance.speakAs(s, gender: d.voiceGender(t.speaker), rate: rate * 0.45);
+}
+
+/// DB 의 회화 줄 하나 읽기(문장 카드·문장 말하기·청크 검색·학습 탭 회화): 녹음이 화면 글과 맞으면 녹음, 아니면 기기 TTS(12-29).
+Future<void> speakRow(TurnRow t, {required String gender}) async {
+  final id = t.episodeId;
+  if (id != null && await DialogueAudio.instance.play(id, t.num, script: t.es)) return;
+  await TtsService.instance.speakAs(t.es, gender: t.speaker == 'A' ? LearnerPrefs.gender.value : gender);
 }
 
 /// L0 문장·언어감각 예문 하나 읽기: 녹음이 있으면 그것, 없으면 기기 TTS.

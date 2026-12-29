@@ -10,7 +10,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
 import '../main.dart';
-import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../services/ko_reading.dart';
 import '../widgets/fr_decor.dart';
 import 'sentence_flashcard_screen.dart';
@@ -114,7 +114,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -156,8 +156,8 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
   Future<void> _speak(TurnRow t) async {
     final sp = EpisodeCatalog.instance.speaker(t.level, t.speaker);
     setState(() => _speakingEs = t.es);
-    await TtsService.instance.speakAs(t.es, gender: sp.gender);
-    if (mounted) setState(() => _speakingEs = null);
+    await speakRow(t, gender: sp.gender);
+    if (mounted && _speakingEs == t.es) setState(() => _speakingEs = null);
   }
 
   @override

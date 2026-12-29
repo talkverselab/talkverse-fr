@@ -13,7 +13,7 @@ import '../main.dart';
 import '../services/ko_reading.dart';
 import '../services/speak_match.dart';
 import '../services/speech_service.dart';
-import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../widgets/fr_decor.dart';
 import 'episode_screen.dart';
 import '../core/platform.dart';
@@ -246,6 +246,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     _timer?.cancel();
     _delay?.cancel();
     SpeechService.instance.cancel();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -395,7 +396,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
 
   void _say(TurnRow t) {
     final g = EpisodeCatalog.instance.speaker(t.level, t.speaker).gender;
-    TtsService.instance.speakAs(t.es, gender: g);
+    speakRow(t, gender: g);
   }
 
   @override

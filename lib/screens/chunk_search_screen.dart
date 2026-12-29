@@ -4,6 +4,7 @@ import '../core/tr_text.dart';
 import '../core/theme.dart';
 import '../services/chunk_index_service.dart';
 import '../services/ko_reading.dart';
+import '../services/dialogue_audio.dart';
 import '../services/speak_match.dart';
 import '../services/tts_service.dart';
 import '../widgets/fr_decor.dart';
@@ -39,6 +40,7 @@ class _ChunkSearchScreenState extends State<ChunkSearchScreen> {
   @override
   void dispose() {
     _ctrl.dispose();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -173,7 +175,10 @@ class _HitCardState extends State<_HitCard> {
               children: [
                 IconButton(
                   icon: const Icon(Icons.volume_up, color: AppColors.rojo),
-                  onPressed: () => TtsService.instance.speak(h.chunk),
+                  onPressed: () async {
+                    await DialogueAudio.instance.stop();
+                    await TtsService.instance.speak(h.chunk);
+                  },
                 ),
                 Icon(_open ? Icons.expand_less : Icons.expand_more),
               ],
@@ -213,7 +218,11 @@ class _SentenceRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return InkWell(
-      onTap: () => TtsService.instance.speakAs(s.tl, gender: s.gender),
+      onTap: () async {
+        if (s.row != null) return speakRow(s.row!, gender: s.gender);
+        await DialogueAudio.instance.stop(); // 나던 녹음과 겹치지 않게
+        await TtsService.instance.speakAs(s.tl, gender: s.gender);
+      },
       child: Padding(
         padding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
         child: Row(

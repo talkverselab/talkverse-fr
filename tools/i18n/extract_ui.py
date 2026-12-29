@@ -125,6 +125,13 @@ def main():
     for t in KEEP:
         S.setdefault(t, '옛 빌드')
     out = ROOT / 'data/i18n/ui_src.json'
+    # 전에 뽑은 문구는 코드에서 없어져도 남긴다 — 빼면 이미 깔린 앱에서 한국어로 나온다(uk 공지 12-27)
+    now = len(S), len(T)
+    if out.exists():
+        old = json.loads(out.read_text(encoding='utf-8'))
+        for t in old['s']: S.setdefault(t, '옛 문구')
+        for t in old['t']: T.setdefault(t, '옛 문구') if isinstance(T, dict) else T.add(t)
+    print('코드에서 없어졌지만 남긴 옛 문구: 문장', len(S) - now[0], '틀', len(T) - now[1])
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({'s': sorted(S), 't': sorted(T)}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
     print('문장', len(S), '틀', len(T), '글자', sum(map(len, S)) + sum(map(len, T)), '→', out.relative_to(ROOT))
